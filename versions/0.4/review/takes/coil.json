@@ -1,0 +1,471 @@
+{
+  "uid": "06780257ed9e1599537af1e1e03f0becf7f6744b1e5a91938b2d5031520aed05",
+  "slug": "coil",
+  "source": {
+    "file": "Crossing.blend",
+    "scene_sha256": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 649,
+  "last": 720,
+  "frames": 72,
+  "seconds": 286.26,
+  "bytes": 283389341,
+  "sha256": "e143f3c59b0c60637dcfb04a1155aac33b127ac997a37d5824d70b056a15ac70",
+  "decoded_sha256": "b05fd044067fa9b3e944b1cc9d18888989736cd64f03b335b30e215536a7fc95",
+  "exposures": [
+    {
+      "frame": 649,
+      "hash": "9746d82c4b8bb5f0119eef1235d9ffb9b936d48a4055e638294a3bbad1cd8c57",
+      "time": 4.322,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 650,
+      "hash": "6991ff4be21065d7e6eba636d7af8b2a7363388070beb070ad8c0e932d7f9bef",
+      "time": 2.684,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 651,
+      "hash": "290285066d6b0ed7b82ae3051a75f1867d00e74adc459ac4579667ac91baf566",
+      "time": 2.526,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 652,
+      "hash": "8a4082c85b992bc6ee38af429faa1d8fbce9bdb9716f5a1e32697a345e967ef1",
+      "time": 2.609,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 653,
+      "hash": "c98e1cb0917dee1b997d5bf067ec828aba60304b70bff29c593855b0353c36c6",
+      "time": 2.835,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 654,
+      "hash": "88aa966332ac8c9bb5bba2ca44ce681305a584fc0aacf738a7337d419e15ae44",
+      "time": 5.745,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 655,
+      "hash": "001892b5eef048714f49a35561fe1956caa13eaf6cb41ef2919faa0452d14944",
+      "time": 3.149,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 656,
+      "hash": "fb7ebe787f0b33e418d9104c68997e43caa9d694f8affb29e1f64b5a4c47f691",
+      "time": 3.122,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 657,
+      "hash": "d534021923a0093e065f2c70275338b681dd7983d47e25aee25d5b9f92b6bcee",
+      "time": 3.663,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 658,
+      "hash": "d7736b556b7d355a4ad1ec8aa28322095e6143a6dfc1ae8005e54e2816b6ee25",
+      "time": 3.409,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 659,
+      "hash": "4a5edb05d02adf201b0f96d8c0fc0cc00090f7bd33f95d3d81ec84f14d3bee0a",
+      "time": 2.944,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 660,
+      "hash": "4707c91cfe83ea4020d1ce621227d2bbe62a2bd145f3f7588fe69296a90857de",
+      "time": 3.391,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 661,
+      "hash": "10f4e708d9e5f2c6537308570857b4642072acc71cde4addd243ce817b368b9e",
+      "time": 2.775,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 662,
+      "hash": "0f02aee12adde15b91d05a7deb14909714095d58ed20f7683c843a188cc80425",
+      "time": 5.296,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 663,
+      "hash": "1031520e29a71676b53ae7c610b1b76df1fae21b495bdecf3416fd6867b8bd47",
+      "time": 4.169,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 664,
+      "hash": "83cfe23c714b7ce9bf9d02637461d507da67f0d2a9015ed888ddf991e6d0b29c",
+      "time": 3.268,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 665,
+      "hash": "9daceb7a3bc479520cfe0b58073e65b53bb200cf41da725b3486c718a1fb55e6",
+      "time": 3.728,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 666,
+      "hash": "bf7ea0150b46176601aaad8ca160f1cae6a93284abc9fa8056e1309112818e54",
+      "time": 3.245,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 667,
+      "hash": "73665ccdfac24e4969e2b4bdfe08997074ebcd603c1834098668b7539d6ff907",
+      "time": 2.942,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 668,
+      "hash": "e1f25a044a249dfd2f6402316364a25af2fe06c4ef478705c8ccdb71c032593c",
+      "time": 2.818,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 669,
+      "hash": "f74725ea626e0ab9329c0732cce9976fe337490856020edd9dabe3a25207208e",
+      "time": 2.832,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 670,
+      "hash": "bd841c388a63f45c34ce01bc51f05a9990b1940aa3a4bfdaaa3a403b0306e635",
+      "time": 3.045,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 671,
+      "hash": "07067437e171193b6c7e88f9819b7836005cddd657b5c64aa9dec49089475560",
+      "time": 3.226,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 672,
+      "hash": "180cad5974aba0d64929d71721b1772f5e597becd592a85e926692e4d45cb649",
+      "time": 3.721,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 673,
+      "hash": "7dea9a0c54ebd8a7874bd5e206286ab675e86fe9c24f2a8658fee047899d67de",
+      "time": 3.82,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 674,
+      "hash": "e3b1da3ee7ddf6420d0a2ec9e841e0e6e00b9bd3687cbf9a1983e6c35a54a8be",
+      "time": 3.659,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 675,
+      "hash": "ced927f384f28c9d90c3547a8ec9f80c66326d3b97d8c725b9c2ecb1b02efe69",
+      "time": 3.809,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 676,
+      "hash": "c2c1859d6d467807e827d8f55ae4225d2f10eb4fbc26471d608bab74dcaf1ee2",
+      "time": 3.839,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 677,
+      "hash": "67ad82e477cb7f92cfd440a8e9a85611d1a127da920b0439d06ef56ca91ff4f8",
+      "time": 3.117,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 678,
+      "hash": "ee8a8cdc3e54fe9d21949fdb2a98e635088850d6981e3ee747810a44212cd197",
+      "time": 3.267,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 679,
+      "hash": "8d666f1268a494f03c9c07e6c0f94a6b1f2c8bf9b590e5848d2144c6052b83c3",
+      "time": 3.658,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 680,
+      "hash": "b1e5716a6fb6f57613d3ea2137b2c1713b40598fa6618ee3e042e64e24d49d54",
+      "time": 3.238,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 681,
+      "hash": "8fc4b8a31fd74edc300b4297cb60dfd34dbd553a82c887c3f58f561a213dca90",
+      "time": 3.415,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 682,
+      "hash": "a8f154530c8caf9db481b98c188dac88e03c0143c6c8e13787d78b59fc4d1b1a",
+      "time": 3.555,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 683,
+      "hash": "df3da96aeb84a37e267a88399f7100cb3c414c2876c2e6131c3023e77d6205bb",
+      "time": 4.849,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 684,
+      "hash": "3762d4d44c90cd1051ceac68f1b9b51987f56ca5960f71a62996f42f6e21d34b",
+      "time": 2.834,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 685,
+      "hash": "ca04c910df4e9cb9ce1af308537a9643026ba5bce3cd6e1b5fa1c9868924d36b",
+      "time": 2.497,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 686,
+      "hash": "ba65f68efacef6161dccc3bece590dc82b7547f89d4c02311d78f2d37bb96b54",
+      "time": 3.23,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 687,
+      "hash": "655442ee7a6fd2b927093b371d965854c619d131fdde0a616d45dc44121d4d92",
+      "time": 2.923,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 688,
+      "hash": "c002f25065f4e12371b2752c7f00f99a83b420c89b0d0cf9a34f843994533f27",
+      "time": 4.761,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 689,
+      "hash": "b7e0e8bc37a9ad724bd20b7ef3ed9ebba6b3bd7c9ad1f17b7ceb615eadc5ef23",
+      "time": 3.722,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 690,
+      "hash": "29371c877030972e2e7a602ef491d47d3ff4160c4b64ffc32d4835274318d739",
+      "time": 3.263,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 691,
+      "hash": "a1b17116cdd8a72a9e77387c211627fdc477d3751054562c90839ac15f7fc552",
+      "time": 2.954,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 692,
+      "hash": "94c83802093a1a1f8789963f70930f285ad833bd5d7a7efc66558710a85b2df3",
+      "time": 3.107,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 693,
+      "hash": "a39490a8b00c303acb5abc26f8c284b23454171ab61fb5d96101682077da0e08",
+      "time": 3.205,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 694,
+      "hash": "8332bfdb189aa9a323ebdedeae6a3475897cc710eb06410cc7cea50ca84d1834",
+      "time": 3.211,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 695,
+      "hash": "369d8afbaa461c98cc353b2e854ac0ac66f8a76498779a5e29f7b81c8cb8454f",
+      "time": 3.338,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 696,
+      "hash": "8dfdf753859b37c5b8b52996c52f55cdb6149d80f17daf5603af111443b648e5",
+      "time": 2.969,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 697,
+      "hash": "e33a22ce29d5643da3b3d65270d8ec8d3e7ac41478790bc390b6b40b220ef404",
+      "time": 3.723,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 698,
+      "hash": "512a837e6e995c4ed789b19ea04364f934862bb715521c74fdfc9c6927af47fe",
+      "time": 3.464,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 699,
+      "hash": "922e32512ed4b00e6d1a6c6ba194e97b3330d4f56dffe7ccf012be498923ab7b",
+      "time": 3.815,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 700,
+      "hash": "96212e1695368230868f27bf73d1932b427f322041cb7808cf2a5f5dd3388e0f",
+      "time": 2.93,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 701,
+      "hash": "e6ed84182212a50c941d456a8b66d17daa9557583069f547821da7547c01ddf5",
+      "time": 3.666,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 702,
+      "hash": "cc71c48bf3c62b78b60553150b468a11ea613bfd0985f306892402566bbeb0af",
+      "time": 3.332,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 703,
+      "hash": "a90985e45a2bfe33e1a205031e39ee94146bb65f82ad713d001a57103c9453be",
+      "time": 2.952,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 704,
+      "hash": "eb401b9329c3c29af46f1d0fe1d6e5e66fc1c523380b3f22610b43b1a3a505b1",
+      "time": 2.804,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 705,
+      "hash": "4427216c06beb69066072b9ca69b7647d6d3297b4d30de712d3bf3954ed32d42",
+      "time": 2.682,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 706,
+      "hash": "374760875320d26225ca1cf860e3f7ae91aa79eb988db3f43a58d73a0b983a90",
+      "time": 2.876,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 707,
+      "hash": "b12cf361e35b920fca44584fbb93b7b0a7b29fd0ebc4acaa4283ba8654d4da04",
+      "time": 3.27,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 708,
+      "hash": "3c9bfa513d9a78e8fa6a1bc69ac6ad239a1eee6a3776c60d36f7cf6cca50b1af",
+      "time": 3.77,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 709,
+      "hash": "07506bd68148b5b586e4fcac7259573c86ebf69a0f77e2032b7b64f1d9fe0552",
+      "time": 3.862,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 710,
+      "hash": "f8a34a1dcd829ad27cf25bb6fc33f0a46d0bebdeb5478817aeba310a6ad67876",
+      "time": 2.575,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 711,
+      "hash": "c3dcb49928b0e38d6c21813268381c571ac9b4abc22a22c25d73d2e59d9f278e",
+      "time": 2.64,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 712,
+      "hash": "1af2b539541c85465d2d6c444067931ee325383bcf1c78dd5a6f0036fd447ef7",
+      "time": 2.795,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 713,
+      "hash": "5479b2b783c47be709024fd2eb76402e6bd940ec58152aa6c1c8d251368f6749",
+      "time": 2.627,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 714,
+      "hash": "caef80c882d5980143c3508eb6935f8b6a44057d94e1a4e3a7011bc262b75509",
+      "time": 2.622,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 715,
+      "hash": "e7e794d6375815c63a1f8a088b5cccb1fa4425d440e666797467c913c42ff7d0",
+      "time": 2.747,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 716,
+      "hash": "3b5201d09ae11cc04c7496e6865736897ecdb2c7aeb9348f29e7ef8ccb136337",
+      "time": 3.0,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 717,
+      "hash": "695b29cc6bb08bf5648e5decdbd7f4ca53c8e3aeee121fb79a63a08966ff2747",
+      "time": 3.15,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 718,
+      "hash": "4960e9420bfddc25df3a98fcd5e845c0b6a8628ba1046ccd083a2c915be87a6c",
+      "time": 3.283,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 719,
+      "hash": "c977711f5535bfaa6be880585abfca7e98ef5483b43cef76a32db3914de7481b",
+      "time": 4.282,
+      "camera": "CAM 07  绳下   •   coil"
+    },
+    {
+      "frame": 720,
+      "hash": "1ea333580c9fa5fd5514528fae588d4f62b042c3e54662b486a6db4d277a8507",
+      "time": 3.522,
+      "camera": "CAM 07  绳下   •   coil"
+    }
+  ]
+}

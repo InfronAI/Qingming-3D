@@ -1,0 +1,918 @@
+[
+  {
+    "id": "S01",
+    "title": "张择端本 · 长卷",
+    "file": "images/song.jpg",
+    "size": [
+      38414,
+      1800
+    ],
+    "author": "北宋 · 张择端",
+    "publisher": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Alongtheriver_QingMing.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/86/Alongtheriver_QingMing.jpg",
+    "sha256": "ad9ccd836874141c985c8db89589d7f6960719eda8281966646eb41a6ed02950",
+    "mark": "PD-Art",
+    "note": "自右向左读卷。先看河的起弯、船坞与岸线，再定位桥下漕船。"
+  },
+  {
+    "id": "S02",
+    "title": "桥、船与看客",
+    "file": "images/crossing.jpg",
+    "size": [
+      3600,
+      1800
+    ],
+    "author": "北宋 · 张择端",
+    "publisher": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/43/Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg",
+    "sha256": "36a8c05f47a4bf21d81d9837e69dbcae427bb917af27f12268cae27ae6377618",
+    "mark": "PD-Art",
+    "note": "拱脚有岸，船身与桥斜交。栏杆外两条长绳和舱顶的支篙可辨。"
+  },
+  {
+    "id": "S03",
+    "title": "桥前伞盖与店面",
+    "file": "images/market.jpg",
+    "size": [
+      4206,
+      1733
+    ],
+    "author": "北宋 · 张择端",
+    "publisher": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9B%BE.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/eb/%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9B%BE.jpg",
+    "sha256": "32d1b31ef144887c9e6730d9d17aea7f3156396364bdd2ddf4e272cff044abd8",
+    "mark": "PD-Art",
+    "note": "桥头前方的门楼、挑担、伞盖、屋脊与小船形成四层遮挡。"
+  },
+  {
+    "id": "S04",
+    "title": "栏杆与摊棚",
+    "file": "images/bridge.jpg",
+    "size": [
+      1876,
+      1202
+    ],
+    "author": "北宋 · 张择端",
+    "publisher": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Qingming_shanghe_tu_bridge.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Qingming_shanghe_tu_bridge.jpg",
+    "sha256": "72e657a0a520f5eeb9ec9383cf77cc4bfd50f35a65d262f8857db02a70d872b1",
+    "mark": "PD-Art",
+    "note": "斜撑朝外，横条密排。伞下窄摊和行道间留出缝隙。"
+  },
+  {
+    "id": "S05",
+    "title": "牵缆与泊船",
+    "file": "images/tow.jpg",
+    "size": [
+      2292,
+      1089
+    ],
+    "author": "北宋 · 张择端",
+    "publisher": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Qingming_shanghe_tu_towboat.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Qingming_shanghe_tu_towboat.jpg",
+    "sha256": "5c794a5f9e51d8784360b23097ed52e83ab7f52829112c47558255b52161fc6f",
+    "mark": "PD-Art",
+    "note": "观察曳索的弧垂、帆索扇形展开、船尾舵和舱檐的间断。"
+  },
+  {
+    "id": "S06",
+    "title": "街面与檐下",
+    "file": "images/street.jpg",
+    "size": [
+      1473,
+      864
+    ],
+    "author": "北宋 · 张择端",
+    "publisher": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Qingming_shanghe_tu_street.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Qingming_shanghe_tu_street.jpg",
+    "sha256": "49184519454a66472d2440d243791f26deecdf6b2b22ef9249047acd4d1d049a",
+    "mark": "PD-old",
+    "note": "柜台、软帘、铺招和木构开间，借给桥头街面。"
+  },
+  {
+    "id": "S07",
+    "title": "城门与人流",
+    "file": "images/gate.jpg",
+    "size": [
+      1065,
+      1308
+    ],
+    "author": "北宋 · 张择端",
+    "publisher": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Qingming_shanghe_tu_gate_tower.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Qingming_shanghe_tu_gate_tower.jpg",
+    "sha256": "9d78c828ef27b3f02fdb36d63315f4a9055cc80609ce367b4fcc8b6c73a4a9c6",
+    "mark": "PD-Art",
+    "note": "比较车辆和檐口比例。城门与桥分处长卷不同位置。"
+  },
+  {
+    "id": "S08",
+    "title": "郊外柳株 · 黑白图",
+    "file": "images/bank.jpg",
+    "size": [
+      3968,
+      2232
+    ],
+    "author": "北宋 · 张择端",
+    "publisher": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_PRE_Restoration_Detail.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/89/Along_the_River_During_the_Qingming_Festival_PRE_Restoration_Detail.jpg",
+    "sha256": "a08ccdfca43818f421960052660b027824faf290bb2f5a03963a6c8a0006c8af",
+    "mark": "PD-Art",
+    "note": "老树截顶后的分叉、短条与疏枝。图名沿用来源，不据此判断修复史。"
+  },
+  {
+    "id": "M01",
+    "title": "明人本 · 对读",
+    "file": "images/ming.png",
+    "size": [
+      21844,
+      1109
+    ],
+    "author": "明 · 佚名",
+    "publisher": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9B%BE%E5%8D%B7.png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9B%BE%E5%8D%B7.png",
+    "sha256": "47c7ab1f1c7fca1eaa55d30a397879086851f432b52e45640401ecd9da4f34ee",
+    "mark": "PD-Art",
+    "note": "另本。比较街角密度和桥式，避免移用其建筑为宋本实证。"
+  },
+  {
+    "id": "Q01",
+    "title": "清院本 · 对读",
+    "file": "images/qing.jpg",
+    "size": [
+      30000,
+      926
+    ],
+    "author": "清 · 陈枚、孙祜、金昆、戴洪、程志道",
+    "publisher": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:QingMingShangHeTu_Big.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e9/QingMingShangHeTu_Big.jpg",
+    "sha256": "07a886d193a8dc56e0a1efe64da1e85694485d0186c3999a2a345b1c543ca433",
+    "mark": "PD-Art",
+    "note": "院画版本。明亮重彩与长街扩写仅作对读，影片以宋本决定空间。"
+  },
+  {
+    "id": "A01",
+    "title": "佚名本 · 野渡",
+    "file": "images/met/DP120038.jpg",
+    "size": [
+      4000,
+      2353
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120038.jpg",
+    "sha256": "dbb27d7a6386241e7a397e801c1eef66cf1c265c9839f5b28a9690d440b0836a",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 47.18.1，分拍第 1 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "A02",
+    "title": "佚名本 · 村外舟行",
+    "file": "images/met/DP120039.jpg",
+    "size": [
+      4000,
+      2320
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120039.jpg",
+    "sha256": "c68806cf3489ca0ceb20bebd1836e4433f62da4cf14fcfc172384950a4ae5027",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 47.18.1，分拍第 2 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "A03",
+    "title": "佚名本 · 渡口舟楫",
+    "file": "images/met/DP120040.jpg",
+    "size": [
+      4000,
+      2317
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120040.jpg",
+    "sha256": "e3ea408c749d56452153d4fd88f56e798d56f0083b9d006ad0f4ea077725f9d9",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 47.18.1，分拍第 3 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "A04",
+    "title": "佚名本 · 两岸相望",
+    "file": "images/met/DP120041.jpg",
+    "size": [
+      4000,
+      2326
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120041.jpg",
+    "sha256": "0ea8a5ef5a7ab81528693ec895baa683c880528dca51466f09b6e22730df215b",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 47.18.1，分拍第 4 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "A05",
+    "title": "佚名本 · 桥侧泊船",
+    "file": "images/met/DP120042.jpg",
+    "size": [
+      4000,
+      2099
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120042.jpg",
+    "sha256": "c3cb0149b4d30f4f06523c3abfed38061837fb73026582b928bca0912f0b6798",
+    "mark": "Public Domain",
+    "note": "桥腹露出一圈浅色的弧面，桥外并泊数船。将它与宋本 S02 的梁头、桥侧箍木对看。"
+  },
+  {
+    "id": "A06",
+    "title": "佚名本 · 上桥坡道",
+    "file": "images/met/DP120043.jpg",
+    "size": [
+      4000,
+      2326
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120043.jpg",
+    "sha256": "070c7296dc5761c2b2e6f3f0c121d002479176b0e9f67ee3ec68359a6e021da4",
+    "mark": "Public Domain",
+    "note": "坡道和街道连成斜线，铺棚沿坡道一边接一边。右侧与上一张有重叠。"
+  },
+  {
+    "id": "A07",
+    "title": "佚名本 · 城垣与水门",
+    "file": "images/met/DP120044.jpg",
+    "size": [
+      4000,
+      2282
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120044.jpg",
+    "sha256": "41e82088ec2f1a9d8eb8925a38117b97fd4046196fb7626f7eff7f4fb6e381b7",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 47.18.1，分拍第 7 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "A08",
+    "title": "佚名本 · 入城长街",
+    "file": "images/met/DP120045.jpg",
+    "size": [
+      4000,
+      2299
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120045.jpg",
+    "sha256": "41219f55707d794320b55e70c82b9ed25dbace399e69e487810981c0b9bc8132",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 47.18.1，分拍第 8 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "A09",
+    "title": "佚名本 · 红楼门面",
+    "file": "images/met/DP120046.jpg",
+    "size": [
+      1947,
+      852
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120046.jpg",
+    "sha256": "2072f1ab48affdac892922e1ddb9449693f2da83a507098a73d515d1f91d5ac5",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 47.18.1，分拍第 9 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "A10",
+    "title": "佚名本 · 曲巷",
+    "file": "images/met/DP120047.jpg",
+    "size": [
+      4000,
+      2302
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120047.jpg",
+    "sha256": "725efe3077cdef0e8c38fb8569a085cc0460ba9d9ea0d9f80c7630ea216339c3",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 47.18.1，分拍第 10 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "A11",
+    "title": "佚名本 · 人群围聚",
+    "file": "images/met/DP120048.jpg",
+    "size": [
+      4000,
+      2299
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120048.jpg",
+    "sha256": "6ecd10901e3e810e7332438cdc000a49ba0d8b315d9b9f313123d1de9ed579ef",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 47.18.1，分拍第 11 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "A12",
+    "title": "佚名本 · 院墙与广场",
+    "file": "images/met/DP120049.jpg",
+    "size": [
+      4000,
+      2249
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120049.jpg",
+    "sha256": "8172f905a656344ff45a081c182e595dd1e4d3c056d39c28873d00a0c753d109",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 47.18.1，分拍第 12 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "A13",
+    "title": "佚名本 · 临场楼棚",
+    "file": "images/met/DP120050.jpg",
+    "size": [
+      4000,
+      2344
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120050.jpg",
+    "sha256": "1e39e3b68734b47ba99d493c379cecc6d6d9177f36528e98b24e52f04439b25f",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 47.18.1，分拍第 13 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "A14",
+    "title": "佚名本 · 空地仪仗",
+    "file": "images/met/DP120051.jpg",
+    "size": [
+      4000,
+      2353
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120051.jpg",
+    "sha256": "a813cb34d6d2f6249d376bb16f4af7aeb43e4bfe6d0f15cb9469763b07659537",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 47.18.1，分拍第 14 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "A15",
+    "title": "佚名本 · 台下观者",
+    "file": "images/met/DP120052.jpg",
+    "size": [
+      4000,
+      2174
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120052.jpg",
+    "sha256": "381fff991c49b0176430ac2dc9bc15a85a3e92a1dc1eafd9cc156f1705b98f6d",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 47.18.1，分拍第 15 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "A16",
+    "title": "佚名本 · 青山",
+    "file": "images/met/DP120053.jpg",
+    "size": [
+      4000,
+      2356
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120053.jpg",
+    "sha256": "268e658e3289f67a52a2702c5fae8609aaddebdb00476926b7f1013f2d93918c",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 47.18.1，分拍第 16 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "A17",
+    "title": "佚名本 · 山门",
+    "file": "images/met/DP120054.jpg",
+    "size": [
+      4000,
+      2353
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120054.jpg",
+    "sha256": "bd1084dbfab516eb81c43859c69738e56fd5593dae562321ae8630d0ff6d5171",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 47.18.1，分拍第 17 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "A18",
+    "title": "佚名本 · 归径",
+    "file": "images/met/DP120055.jpg",
+    "size": [
+      4000,
+      2329
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120055.jpg",
+    "sha256": "36334e8e47be2a5cf72bd049c210fa20a62d0880fad3a80bb51bbce7db069aa5",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 47.18.1，分拍第 18 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "A19",
+    "title": "佚名本 · 山路与行旅",
+    "file": "images/met/DP120056.jpg",
+    "size": [
+      4000,
+      2332
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120056.jpg",
+    "sha256": "169e4c74bde804e257344b6254218db534a2b8a8ca9ae1e535021068c5227895",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 47.18.1，分拍第 19 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "A20",
+    "title": "佚名本 · 卷后题字",
+    "file": "images/met/DP120057.jpg",
+    "size": [
+      4000,
+      2335
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/36048",
+    "accession": "47.18.1",
+    "credit": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP120057.jpg",
+    "sha256": "193d5657b918d0b543ecb202f1aa5569bb87dc37a1d3b741f8eea9f11d4ce466",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 47.18.1，分拍第 20 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B01",
+    "title": "仿仇英本 · 装帧与系带",
+    "file": "images/met/DP165338.jpg",
+    "size": [
+      2902,
+      4000
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165338.jpg",
+    "sha256": "8c7e7a78fb80948d7a2eadcff8a3cd5858879d6648fe3a4a854dcf6628fcdf4c",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 1 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B02",
+    "title": "仿仇英本 · 展卷",
+    "file": "images/met/DP165339.jpg",
+    "size": [
+      4000,
+      2577
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165339.jpg",
+    "sha256": "4ebf6b6215090f72c8d4520dc2f09f166df362e76335a71e78428c4d737c513c",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 2 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B03",
+    "title": "仿仇英本 · 画前装裱一",
+    "file": "images/met/DP165340.jpg",
+    "size": [
+      4000,
+      2577
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165340.jpg",
+    "sha256": "4d5f361dde01557109ffce8c908bca7307d986798bb543f259df1d06b78a6d49",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 3 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B04",
+    "title": "仿仇英本 · 画前装裱二",
+    "file": "images/met/DP165341.jpg",
+    "size": [
+      4000,
+      2577
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165341.jpg",
+    "sha256": "ca260a101f5e523716a62ac5a59dad968217112496abce7a449b4dfb96e098e9",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 4 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B05",
+    "title": "仿仇英本 · 题字与远山",
+    "file": "images/met/DP165342.jpg",
+    "size": [
+      4000,
+      2138
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165342.jpg",
+    "sha256": "cb1677fc248a8ca0f8e01f7f2887705bfda8a6451ef0797d63dd891f648581ba",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 5 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B06",
+    "title": "仿仇英本 · 山石柳岸",
+    "file": "images/met/DP165343.jpg",
+    "size": [
+      4000,
+      2103
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165343.jpg",
+    "sha256": "4f3553ad90b9deeb8385dc52e7bd68da12b9ab7b4c9b22c6daf5f9bd6f4f6180",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 6 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B07",
+    "title": "仿仇英本 · 村道与屋舍",
+    "file": "images/met/DP165344.jpg",
+    "size": [
+      4000,
+      2094
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165344.jpg",
+    "sha256": "ea7a12a332d9a289750b63055ebe85e8ba842995de42f01e0dc0a03bf717bc44",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 7 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B08",
+    "title": "仿仇英本 · 大船与人群",
+    "file": "images/met/DP165345.jpg",
+    "size": [
+      4000,
+      2121
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165345.jpg",
+    "sha256": "8ddac2cbf96805bc49ba3d97b606885433f744a4660107e21b24edba4ea1d123",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 8 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B09",
+    "title": "仿仇英本 · 河中船影",
+    "file": "images/met/DP165346.jpg",
+    "size": [
+      4000,
+      2131
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165346.jpg",
+    "sha256": "84a446d7b732cc0f2d438760f9d7e9225f02c90b6ddb98f5cf4ca6bf682f8db1",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 9 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B10",
+    "title": "仿仇英本 · 拱桥两端",
+    "file": "images/met/DP165348.jpg",
+    "size": [
+      3891,
+      2027
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165348.jpg",
+    "sha256": "0b58ff16200faa3581725b22f77bc242a22b4369967d7cf0eebeb541863acafc",
+    "mark": "Public Domain",
+    "note": "船只在拱下错行。靠桥的屋顶和岸边成排的树身分出两路行人。"
+  },
+  {
+    "id": "B11",
+    "title": "仿仇英本 · 城墙",
+    "file": "images/met/DP165349.jpg",
+    "size": [
+      4000,
+      2125
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165349.jpg",
+    "sha256": "8b96218039d51ea6f57f85ce4bbd96ce53193ae8077b092cbbad4dbd197a655c",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 11 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B12",
+    "title": "仿仇英本 · 城内街景",
+    "file": "images/met/DP165350.jpg",
+    "size": [
+      4000,
+      2121
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165350.jpg",
+    "sha256": "d7df538e5ffa50280930e8c99808299075244a53df330fc3416f16c792ea4e12",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 12 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B13",
+    "title": "仿仇英本 · 临河街巷",
+    "file": "images/met/DP165351.jpg",
+    "size": [
+      4000,
+      2128
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165351.jpg",
+    "sha256": "9304176b81b36c6ce769a7a43a473f8b596c3cdf9d2cbf2ddb227a6b11b17dc3",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 13 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B14",
+    "title": "仿仇英本 · 铺面",
+    "file": "images/met/DP165352.jpg",
+    "size": [
+      4000,
+      2078
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165352.jpg",
+    "sha256": "549a3cd3bb9388eaf32a2443449806025e9049a771856e6bf6a83325dbee98a1",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 14 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B15",
+    "title": "仿仇英本 · 仪仗与水岸",
+    "file": "images/met/DP165353.jpg",
+    "size": [
+      4000,
+      2090
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165353.jpg",
+    "sha256": "9c5719d4d02b96e4e08aaac139f1d0847ebc1e0be618dbd39842f7bb164e1b53",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 15 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B16",
+    "title": "仿仇英本 · 亭桥游船",
+    "file": "images/met/DP165354.jpg",
+    "size": [
+      4000,
+      2097
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165354.jpg",
+    "sha256": "084052edab615617c3271073d4440e9d0ea081abbcfd28a9558489d5e08c7e57",
+    "mark": "Public Domain",
+    "note": "卷末另有一座亭桥，桥间只一亭，远离前段的闹市。"
+  },
+  {
+    "id": "B17",
+    "title": "仿仇英本 · 卷尾与题字",
+    "file": "images/met/DP165355.jpg",
+    "size": [
+      4000,
+      2095
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165355.jpg",
+    "sha256": "1249188dcbfdb129b5ea136974d62b36ccaddcd1bdbe3eecb5f36b17cf40a3af",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 17 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B18",
+    "title": "仿仇英本 · 题跋一",
+    "file": "images/met/DP165356.jpg",
+    "size": [
+      4000,
+      2105
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165356.jpg",
+    "sha256": "410bfe663a48d1f2508a9a26e25d8f1f53d52b999a8a5a6cc946213b621ed2ac",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 18 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B19",
+    "title": "仿仇英本 · 题跋二",
+    "file": "images/met/DP165357.jpg",
+    "size": [
+      4000,
+      2113
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165357.jpg",
+    "sha256": "ba322bc7fed5ae3830f9993b33ec6a539d868d4e0890694a6e34dfd67ace16b7",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 19 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B20",
+    "title": "仿仇英本 · 题跋三",
+    "file": "images/met/DP165358.jpg",
+    "size": [
+      3999,
+      2076
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165358.jpg",
+    "sha256": "9b9c0742bc8f9134f3da1c522d0195e3e820bb11ac06126a4c0358c6026fef27",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 20 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B21",
+    "title": "仿仇英本 · 题跋四",
+    "file": "images/met/DP165359.jpg",
+    "size": [
+      4000,
+      2064
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165359.jpg",
+    "sha256": "a5deae1c24005bcb90baa6807ff2762324a0e9288419312a5a44836d3018e0cc",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 21 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  },
+  {
+    "id": "B22",
+    "title": "仿仇英本 · 卷末",
+    "file": "images/met/DP165360.jpg",
+    "size": [
+      4000,
+      2471
+    ],
+    "author": "清 · 佚名",
+    "publisher": "The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/51284",
+    "accession": "11.170",
+    "credit": "Rogers Fund, 1911",
+    "original": "https://images.metmuseum.org/CRDImages/as/original/DP165360.jpg",
+    "sha256": "27ed60b5ffc9759f6f19d6662c0e98be23f71165e4c2f76a72d3529afe2096a9",
+    "mark": "Public Domain",
+    "note": "大都会艺术博物馆藏 11.170，分拍第 22 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"
+  }
+]

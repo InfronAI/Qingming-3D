@@ -1,0 +1,27 @@
+{
+  "shot": "counter",
+  "name": "清明上河图  ·  49  案上杯盘",
+  "order": 49,
+  "frames": 144,
+  "objects": 764,
+  "actors": 98,
+  "meshes": 649,
+  "vertices": 925981,
+  "deformations": 218,
+  "limbs": {
+    "案前执壶  ·  7651": [
+      0.5143,
+      0.0,
+      0.7222,
+      3.25
+    ],
+    "案前驻足  ·  7662": [
+      0.4799,
+      2.8333,
+      0.7393,
+      0.6667
+    ]
+  },
+  "external": [],
+  "sha256": "f3a209844f0ab8480cdc9d70d627b3afe51af22fccfba896bb7934c5be022e4e"
+}

@@ -1,0 +1,45 @@
+{
+  "source": "FFV1 camera takes",
+  "records": [
+    {
+      "shot": "embrace",
+      "frame": 14,
+      "feature_frame": 6686,
+      "crop": [
+        1512,
+        756,
+        296,
+        220
+      ],
+      "early": "8565359af48f3c228871f0a7c277373d95ef44dec83d8b49fd9eb8d3c65b44fe",
+      "reshot": "ed2c0829793224f8c4538374c638d2064f17af8a58057aae3ed82488a668a6d1"
+    },
+    {
+      "shot": "embrace",
+      "frame": 132,
+      "feature_frame": 6804,
+      "crop": [
+        1512,
+        756,
+        148,
+        300
+      ],
+      "early": "8565359af48f3c228871f0a7c277373d95ef44dec83d8b49fd9eb8d3c65b44fe",
+      "reshot": "ed2c0829793224f8c4538374c638d2064f17af8a58057aae3ed82488a668a6d1"
+    },
+    {
+      "shot": "together",
+      "frame": 16,
+      "feature_frame": 6928,
+      "crop": [
+        1664,
+        832,
+        0,
+        158
+      ],
+      "early": "9a4f0eddd1384b9216d4bc5387cfebd5a9a1e0803dde60463ee0e32dfae8ae2a",
+      "reshot": "fca1c7bc88c226f154e10fc81b0859dbc6ce5d041726d5886393f7eda4bc0e4c"
+    }
+  ],
+  "image": "8086030f065034c5d7fbd60ddbb0f2015ac1a46cfbdd76e10e1b488f394d5e65"
+}

@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "哎，在呢！",
+    "instruct": "年轻男声，爽朗地回应妹妹，语速快，干脆利落。",
+    "seed": 99044867,
+    "temperature": 0.89
+  },
+  "seconds": 1.12,
+  "rate": 24000,
+  "elapsed": 0.614,
+  "hash": "b5cee3cfc6d5e484a569416b94516135b7de6d2c806d519d9974e960d7fdbe74"
+}

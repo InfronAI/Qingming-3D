@@ -1,0 +1,21 @@
+{
+  "shot": "wind",
+  "name": "纸燕过虹桥  ·  15  迎风跑",
+  "order": 15,
+  "frames": 120,
+  "objects": 482,
+  "actors": 32,
+  "meshes": 308,
+  "vertices": 1091886,
+  "deformations": 75,
+  "limbs": {
+    "小满  ·  915": [
+      0.5007,
+      1.4583,
+      0.7827,
+      0.7083
+    ]
+  },
+  "external": [],
+  "sha256": "6fb3579ad12ac302146b9784f91704d3f83e8288175a5ffb4874429b80c2a63c"
+}

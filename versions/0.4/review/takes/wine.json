@@ -1,0 +1,908 @@
+{
+  "uid": "4919cd0b54ece8f29a45a42e705b6819059c4217343c482be8c70d0539bf9a52",
+  "slug": "wine",
+  "source": {
+    "file": "48-wine.blend",
+    "scene_sha256": "725a178fb8a0501702d2eb4589500c9197728a7a6d5c12d5c1bd0eca7a37e62d",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1,
+  "last": 144,
+  "frames": 144,
+  "seconds": 366.8,
+  "bytes": 734029989,
+  "sha256": "d2e6538f22d15b4f1b5b255f85cf6abff86e886775b91429235a43ce8e6db446",
+  "decoded_sha256": "dc9357ce4b3797f9a88639a7ebf2e5c63c9774c013645d29a3b9fde1035ce5d3",
+  "exposures": [
+    {
+      "frame": 1,
+      "hash": "e465fd5455142eb2cccf01a428281cf84bef8fe40d92271aacd1a39ba94e9bc7",
+      "time": 2.168,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 2,
+      "hash": "de0424834a11d8d2a8b7d31a78cfe58412142f7c6242e0db2bdb8b5687b740d5",
+      "time": 2.539,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 3,
+      "hash": "47a9042815194f2823b5a974cf73db937a2c5bfb6daecb67f20c32fccfa54c09",
+      "time": 2.195,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 4,
+      "hash": "2257fff7bce06494e0442f701650d5d0f175559c495e23870be3d6e99ad1d2da",
+      "time": 2.056,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 5,
+      "hash": "b2b00fd4480157f92432d7f251cec6ccabc4008842a8e7370934fe84a3e6de18",
+      "time": 1.863,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 6,
+      "hash": "210b88756cbe855b6904aad308083a230b298bb4a91e413acff175f924dc0c09",
+      "time": 2.358,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 7,
+      "hash": "ed57819fc977025aa3861141f62b0443ca78b97622cd304d81319f12ab632671",
+      "time": 2.173,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 8,
+      "hash": "da268172daab9e50158709b5e2f26bdb03310a5ef96fa47763f2fda481dafb72",
+      "time": 2.218,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 9,
+      "hash": "fb376d1800255d38cd83f62eea4554bd528f08b6b233b93020f2d7321eac2ba4",
+      "time": 2.166,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 10,
+      "hash": "5df6fc004c89b2d1cb0202881cf40a902f88c494a6d07df92a4ccde7d08d1565",
+      "time": 1.816,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 11,
+      "hash": "3e69d5517186d52f1e26dcf0e3a462a31045409e04def08760d546e1703d237e",
+      "time": 2.01,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 12,
+      "hash": "ccbffa6404d00c93c528bfae9f607dabe9a75dc5c10178dacc9b72a10551c2e2",
+      "time": 2.346,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 13,
+      "hash": "33400db073a56f5d7c424edf30477ad49895a6def0985761f11b7ea9a84a53c3",
+      "time": 2.143,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 14,
+      "hash": "62814605af2f8785bd3c1dd5c4e83f6cc19faba7f913f3a45b86a0a34b49533f",
+      "time": 1.558,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 15,
+      "hash": "cfcfc56123c3e75a95b3f7b8ddf6fead110f4830ce926cb00b664a3529533e15",
+      "time": 1.376,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 16,
+      "hash": "b64c60fe935df104aff1dc2a6d29870a354aec40fcaf749501660cdc083c3065",
+      "time": 1.511,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 17,
+      "hash": "d799acb90de2e6683cda9cf74247e73c1b8777885bc831d315c14a6ed1e15c73",
+      "time": 1.422,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 18,
+      "hash": "e757438e841c1e2583ae92ad0ba1899552bfeed3e16f616bcf9d753ac82f3d66",
+      "time": 1.404,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 19,
+      "hash": "295200382e6ef50bbb79e7c2ba5139a6651405ce9999bab832753b1342fb4774",
+      "time": 1.494,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 20,
+      "hash": "17dec25ba288239a28a4a3c293ca3aa2deb35e5d9b99de73aaa1a64363cc2b66",
+      "time": 1.815,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 21,
+      "hash": "397aa883edeeb619421d380a07b56b74df7960f15b356110f1b628a8df5868b0",
+      "time": 1.855,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 22,
+      "hash": "4d026bc98aa24f36716b08034a5262e4bdc23afe14e4ef44254a106ebb434854",
+      "time": 2.037,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 23,
+      "hash": "3c7d3a7c08b275bcf44195b87c02db86b1580e81ad9fc1b342eb8e40ce7a7311",
+      "time": 1.482,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 24,
+      "hash": "6c9b089fb26807a2a78cc2f608112b8d26ae664158d932b15762e8d6ba67dbe2",
+      "time": 1.491,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 25,
+      "hash": "7af59e9771d048e4d68870a23639df62dbea9e0bc440eed7ddf178b05c52b748",
+      "time": 1.51,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 26,
+      "hash": "e794170db6d7b1aa4a5a9df9dc905fd4665deae6e522e53043f617db670b84dc",
+      "time": 1.472,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 27,
+      "hash": "fd20e6257da58cc0044736ade5fcd13cd4f2a1ebe883639fb7acab0a371e462f",
+      "time": 1.671,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 28,
+      "hash": "bb7e4e9c597b081c909aae70240ba7fa6d0ee2158ff6dd2fc1d2decad7546571",
+      "time": 1.518,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 29,
+      "hash": "f3a6529ad5c77f08f430086399564305da62b3c3afd8ee5c6d026142dbec3224",
+      "time": 1.631,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 30,
+      "hash": "eed946d7d4a360f7b172fad9ebd4b9abc19c40b37a8ddbfd1d15cf387fa606cd",
+      "time": 1.698,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 31,
+      "hash": "a32308410f1ef4d01d02f5fdb175caff9079898a19aecbe17bfdbc7055a9c107",
+      "time": 1.592,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 32,
+      "hash": "a79240c1f19563dc7c7f2fd2a2d1f8a881025f72e2dbef133cf6cca231ab07db",
+      "time": 1.507,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 33,
+      "hash": "e3980eeeddd63c438698a8789cc454e74fc5859cd157f538d4442644257df745",
+      "time": 1.559,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 34,
+      "hash": "5b5b65c66f3aa53d8ed7c0d048efa3174e783dbb856a30177f56147133e97e15",
+      "time": 1.803,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 35,
+      "hash": "42bdeb1738da579ad5dd4a685cd27b02b51d670c987c02c338af64c16ece29f2",
+      "time": 2.26,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 36,
+      "hash": "13568f31ab56fc20c65836bbc33c5f9c365ecfe8d96c80c0dca063b5f6eaf73b",
+      "time": 2.107,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 37,
+      "hash": "a527f3518acb3a4f4af8873c3f81668569224649c6e31d549d85281dc056059b",
+      "time": 1.739,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 38,
+      "hash": "f30bf6044ddd39fb864c7ab262cf83969baea39256a0d1e3fb2b5c55c6da0dde",
+      "time": 1.799,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 39,
+      "hash": "b8adfbca0ed0b2316ef71c549cb4955d7141e66a6dc89f33de7fc97549ea4771",
+      "time": 1.637,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 40,
+      "hash": "2e7f6378f60f6139ef72c8d88af1ccd023acae57fa3df0c5939c69ac41192911",
+      "time": 1.671,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 41,
+      "hash": "654ee1b4afc3c7b09d1f500b9d91a8369901231f0b88ae209e4d5c383dc53c76",
+      "time": 1.49,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 42,
+      "hash": "dddba4f9f4ecbad2934af7e641e37f90a860da866210fe82a7f46dbe52dfa4d4",
+      "time": 1.51,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 43,
+      "hash": "03bfe15393746830d66a52da730db88ab801348b51e2e303b38bd2d0c2068b74",
+      "time": 1.648,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 44,
+      "hash": "ce05cb8ac6cbfd2e9dfa8188e4d942de59ab141ab2ae80795ee75d02d3ee8547",
+      "time": 1.722,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 45,
+      "hash": "1924808f63e8a5b6bd218a4d12bb9e1e544fc303a0411a141805bb349d6334b7",
+      "time": 1.916,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 46,
+      "hash": "788f8d937c9613e0d7ad5e24f198108df741b9faa653eb13d40b73d9f427f6eb",
+      "time": 1.669,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 47,
+      "hash": "fa06d53b849697b80737e54b523fa3c96b180e267e3ad48c75be06d09658d04a",
+      "time": 1.835,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 48,
+      "hash": "4f1b77223fa8425155d0401255ad3863bec3858bfeaa6d7e9f0344f1cdd53629",
+      "time": 2.346,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 49,
+      "hash": "298eb4d95681ef347a7dafd3bcdd29badab501a1e197cf00218f4ab4474c58cd",
+      "time": 2.064,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 50,
+      "hash": "f54eadb8e3b7fc22a23f3628ab6e084bfc9fa9a5ea39eab1249c5ef9758b68ee",
+      "time": 1.845,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 51,
+      "hash": "30be24d8ab99fce1756f995afcb4f39131e52305b81e221d3748d8188f71cf4d",
+      "time": 2.115,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 52,
+      "hash": "2ee367afbf48c905808fc98d56fe376396d08d38d027156699ede77434f95872",
+      "time": 2.09,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 53,
+      "hash": "ec9f6791da13f280798fa92ded0f204dd19225595857236ff9f04aa899e4e6fd",
+      "time": 1.964,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 54,
+      "hash": "9a4532d7b73ede73a428d99231d0208fc614dbe9d98a89eb85b4952ac21b7a51",
+      "time": 1.787,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 55,
+      "hash": "db3936de377e95d0db72c5590680d46738a13537b64185a4fa8b11abbf55aec4",
+      "time": 1.875,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 56,
+      "hash": "b30591d4a15d06495de261a10a57a18d547bbd596fbf322fd5bb46a293923928",
+      "time": 2.419,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 57,
+      "hash": "5198ff6f73ccb0504ac99803aaad0f88b049d3e3a56518cd4cd46a2530fe8c47",
+      "time": 1.706,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 58,
+      "hash": "fecc9eac86f8ffce05c8463e780414b2be62a0f0c2cb33f8a6e18dae1f11dd39",
+      "time": 1.552,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 59,
+      "hash": "908bc0c907ab410b12905d76cdb07a5e3b3c8bed115fd957fc2f2c168ce4684a",
+      "time": 1.639,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 60,
+      "hash": "e95e8fb50597a8876b7eb37a22ff0c1d94e76b3549edeb3f7c446254abd79984",
+      "time": 1.63,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 61,
+      "hash": "9ecd584c049e11fe2bc4a5b0cebce6209771f8f0e777448bf7ba18b617de0abe",
+      "time": 1.722,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 62,
+      "hash": "537e383053a769f8b5834dc1d21ed5b4cd97f5ce6cc4a7320c78a50f736c80d3",
+      "time": 1.923,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 63,
+      "hash": "606a4fa99c2a631a5dd9f5ffd96ca29b76b06c4c7a2963a43515c154a3eea45d",
+      "time": 1.863,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 64,
+      "hash": "059140e73bde2933db18a207268236d9322b6bde77dd0e418e347112533e56f4",
+      "time": 2.404,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 65,
+      "hash": "a47132958bd1b8c3badad64d4dc5f877bd65ab4b3af3305b4132ad24c8d1c3b5",
+      "time": 1.987,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 66,
+      "hash": "ad4cf2d02c938164fef66950f89e005d4fbe9cd26f852ba2321f4430a966be57",
+      "time": 1.834,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 67,
+      "hash": "3d51d939f68368f7575778549495c33f33fe8d0910c0fe6f694d850c2ba7f7ec",
+      "time": 1.538,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 68,
+      "hash": "ca969e3c63d8506332f060262abcee8a645033b7cb6160ce0be77721cb32bc3f",
+      "time": 1.809,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 69,
+      "hash": "6b996a6bce0fd685e910a70b71dd1ba74e19f76b0a1854b1fc6a274a8afe29f4",
+      "time": 1.592,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 70,
+      "hash": "28cd0467fc0fd5a9d47a01d95a4ec32b5db27ff01742acf1697c1256a645c4ce",
+      "time": 1.679,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 71,
+      "hash": "fa5203bfd363abc01289fbfa0a9160094c054eb4eeda2222bf5c3e86e7abf428",
+      "time": 1.578,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 72,
+      "hash": "f50fd030c44cfe4f52c6821f17777986cc7132724f6c9868ae0b30c1f5865733",
+      "time": 1.595,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 73,
+      "hash": "866104a964639747e1429c0aec262394c70b35a2244d056ac4bc57cc2a476c70",
+      "time": 1.543,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 74,
+      "hash": "48dc4a1e92349e2cb7735604ee63bc9459b35b7df34e3803b5ff286bc437440a",
+      "time": 1.464,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 75,
+      "hash": "057ffb22eea90706094617288f028be2b69619a8e6214d815b857b24bf0a5091",
+      "time": 1.472,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 76,
+      "hash": "718469e9761191051fb2789dc6a9f6443353e621225ecec1b811034bb3a2be57",
+      "time": 1.404,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 77,
+      "hash": "c9a308279bf0780c79404ca9e4aa814219ed750d270434d9ff004dbc723faa6b",
+      "time": 1.441,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 78,
+      "hash": "986b5dc90c246e3ce2bc81c3abf3533b9fe8ab3fadc87094c597b5cb812ec59c",
+      "time": 1.396,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 79,
+      "hash": "bd117afbfa294fa9ca9d4b597b511dcff808188cf46da5632e8e2b94367b0077",
+      "time": 1.404,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 80,
+      "hash": "2bbba24bd293095e4f0cfabaf8a871150024dc1cddde05a0be4b2fc16e6c497e",
+      "time": 1.421,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 81,
+      "hash": "2b3ed36302999a9730dea4518f2d85eb905239e16c651b05af359e9f9da7b2cd",
+      "time": 1.467,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 82,
+      "hash": "9d3bb8dfb1149121523108ccc4a9138e3a2f144dd03d1020aa0b6478ceef15ce",
+      "time": 1.407,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 83,
+      "hash": "91d5b9a228a0395ed7893e855bbd3b5cad292151e0b10245b2228351dcbacaec",
+      "time": 1.667,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 84,
+      "hash": "d55a12b97b7074b76b486e6754fd8273d1c2adc1ae191240426db1a693e1f29e",
+      "time": 1.591,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 85,
+      "hash": "18f7c6b92a2af9b10facfd7e9a20abbe4ccd8bcb8290803ea33b3938494de0d4",
+      "time": 1.595,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 86,
+      "hash": "caaeea1b02305c4c34f0e6ae4bea2c69c1e5f4e2f38b078a167b6a7a5bbdd173",
+      "time": 1.39,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 87,
+      "hash": "634bf502b7e9414a1dd5aac2f454aa4ade7f8e0702ea543842a3ddb22bbb4f49",
+      "time": 1.663,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 88,
+      "hash": "dda26d9939d2336bc8c970fc617aa30f76d8d8eb4e796888e5301581d26c33b2",
+      "time": 1.543,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 89,
+      "hash": "347448d40ae6c7c8b686d4d817a23a7853447e96edee1fe3de434502bbd0215e",
+      "time": 1.903,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 90,
+      "hash": "074b69085bc31a2f8bc26a23f86768a93d261ef8b2a331177d2df3c3f256a9f8",
+      "time": 2.032,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 91,
+      "hash": "f268e8f41ecea43638b3116b3ec4986b6a80bca3ec25cd2346bb3fa744698519",
+      "time": 1.585,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 92,
+      "hash": "87c0253a8b34cd2a6bc13edbbf50988d45d15883a75bb57d9e030fb27a768a9a",
+      "time": 1.612,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 93,
+      "hash": "bbb8ccb691ec21735bddd8de17ac39784018c5855a5a3b3db745ec0966c42569",
+      "time": 1.377,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 94,
+      "hash": "aaca5413c100015000a198c886cef943a59309326dbe309f71755f564675cc3a",
+      "time": 1.396,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 95,
+      "hash": "0f06aabe854af8b7527d8ff3803de60f389e00a2823f3631a2c1f679e5b2f9db",
+      "time": 1.683,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 96,
+      "hash": "57cda87d74f98e6e80ab86906a154752c1c9818d2e3de9b803a874b08a94a90f",
+      "time": 1.75,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 97,
+      "hash": "4621cbc9de8c7d1d2707fb20f52d357831539629ab15892b7d94dbb2bd683089",
+      "time": 1.73,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 98,
+      "hash": "578cc8df7d403a292ce2a37f64c91b934f5e2556914001ef4bcb0f93f640ed4f",
+      "time": 2.088,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 99,
+      "hash": "7b656ca7fad63a42b77eb5608f293dbffd395f05187afe7d3a0c7f7251036150",
+      "time": 1.79,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 100,
+      "hash": "2a034f24b09c56855c1566c03014cfd4428ee7e0d947295d83067bfd475bbbed",
+      "time": 2.186,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 101,
+      "hash": "e53fb971a899cdbdc8cca73bda17f31fb0e424fc76d39934b78da36890251a49",
+      "time": 1.754,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 102,
+      "hash": "14b817e836c323e2adc3d9ac412904552286291e5e6c427138a7eee7ca32ec05",
+      "time": 2.123,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 103,
+      "hash": "a76f41df783035990b8137be6f82c0ac3fb58b19ae4c60f9832836858c4ce460",
+      "time": 2.097,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 104,
+      "hash": "4637814bc36ee7aaec3f9abfa425cd2423cd064d36f46cef413be128584a3394",
+      "time": 2.236,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 105,
+      "hash": "8d781ce80ad13034d284d497a1f3ef94c78366f0ca57f5a177d5c990e4e3817d",
+      "time": 2.003,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 106,
+      "hash": "a03955262423da62eb87163f758316d5c007e9ee74b55188e17851236598e552",
+      "time": 2.033,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 107,
+      "hash": "6ae13c0974b811d368f5fec4cf9aa038851b8969bf2f57baae79d39992991ccb",
+      "time": 1.736,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 108,
+      "hash": "6cde0e50498f585ded3a7fbe0d38299af5bd86ddadf01e84fa57231507ded230",
+      "time": 2.2,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 109,
+      "hash": "51e576251da4ff19e11862564c8adf57b38de69252a8272a146fb532e61d9a03",
+      "time": 1.563,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 110,
+      "hash": "eabf2d2f78fe67de269c7e0e01f1e7bdad5d38db7316a921d8b841da551e7889",
+      "time": 2.524,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 111,
+      "hash": "ebfc3db966c5b2f7af3c63b95b7bc1a11d78d177b887402a58e03471ccf10e00",
+      "time": 2.629,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 112,
+      "hash": "82bcdbf4c39b1728202ce09641164f1070c213f2c9b6ed4b751cd8920555731e",
+      "time": 2.242,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 113,
+      "hash": "7896ef23a772730abbbfec518e374bb761e5741787cd38b1bf61258cf6fc1eef",
+      "time": 2.374,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 114,
+      "hash": "c8b1a5ffd583b99d734ed8f0bce214abadc5ea981289fe947ddfcabe228e571d",
+      "time": 1.658,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 115,
+      "hash": "dca3e3433b4307b7e2b0410467a5be8dcb3e885d2d270381fe77fe6d07fbfc38",
+      "time": 1.393,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 116,
+      "hash": "40806144a01444ee764e94d773dd335435ce43ab33a6b3a85f32c33095e34049",
+      "time": 1.53,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 117,
+      "hash": "55bdb6caa98b2177e17d0b41bb75f7adf479dba054dc2d9ef5fd981874629c2d",
+      "time": 1.335,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 118,
+      "hash": "db001fd5a1b9b3fb46d56cc5996b009ece030d24362803a0cc7f874744edef79",
+      "time": 1.415,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 119,
+      "hash": "ad9fe676011d51e3b283fd097087e13ed1f06037345f403f4da626d5f7d9e231",
+      "time": 1.349,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 120,
+      "hash": "66cf3e8397052b3e229a98f3224c2168a6d959cce4d9448aa7f36a8885aa251e",
+      "time": 1.384,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 121,
+      "hash": "3e471d5ebfaff28ccd3fabd8caf6b3d5bfd7da23f808ba7c676787a135a486db",
+      "time": 1.418,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 122,
+      "hash": "f2594fb0b044a2905e22bb79f8abf82f3194be6a91f0ee36d014915c75712082",
+      "time": 1.313,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 123,
+      "hash": "c3990e5d2aabee844af5a5ed017143ffbd0fd1e326dee5d559d02f6322c48ea7",
+      "time": 1.396,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 124,
+      "hash": "f5d9041310227a01600bd3b0184125d5851989e3586335e23a0158a10782c54e",
+      "time": 1.57,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 125,
+      "hash": "871fbe8abecd94df5141b1455deccb82e0b24dfa263148d5da491faced2bc06a",
+      "time": 1.455,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 126,
+      "hash": "93468ea0a1e80670f28d99ba2461a4c04cc4414d7698cffccf50c2a2bf5fc6c3",
+      "time": 1.451,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 127,
+      "hash": "f930d1310334c1c09da98a9baf9a131790a2584771aa8db4b7bee34ec7e06ab8",
+      "time": 1.404,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 128,
+      "hash": "85768a743a48cc616482efd21ae2c6fff9ec45526d97da9b66e7281f3bf40eb5",
+      "time": 1.384,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 129,
+      "hash": "0d6f49788b995852553da15c37ce7d13482b734b78a8a97cb89162fd86c673b8",
+      "time": 1.733,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 130,
+      "hash": "12f907575238a7f7a560c2f76d1320997f0b973da88d62370180ea9fffd3bb90",
+      "time": 1.616,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 131,
+      "hash": "1a28d052b7a3deaa339755fbe1e86a9b58ed8f517b26a1a513010c7811f9d321",
+      "time": 1.514,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 132,
+      "hash": "03c6e441b05c82b0464bd66479f9540931057641cc86cd7c52f7e9ed4449f7d0",
+      "time": 1.955,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 133,
+      "hash": "98f4e9ebf1b52d0be7e2969a21cf63eea63a72df74bb97b39fcdfdfc407d062f",
+      "time": 1.762,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 134,
+      "hash": "8421b11eb390ccf83cfc8b7e6cda55adb1050ecbee3d2a269f221039eb7c1164",
+      "time": 1.649,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 135,
+      "hash": "6de3837de57f23f0890ac69969e033c5b0ba1919b79e19b0808def09e208b33e",
+      "time": 1.347,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 136,
+      "hash": "fa727af2442b0a7314f4a8de82ce473e6774b733e985826a39036f85807622bc",
+      "time": 1.746,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 137,
+      "hash": "3654e17faf3b8164ffd1e1b970f46dff9832f530ec51889227d2c95b0b37ffc9",
+      "time": 1.951,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 138,
+      "hash": "653cb2475662a91a866af3fe2e9f387eafba6f18b13c04cc3deed74056bbc0e1",
+      "time": 1.815,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 139,
+      "hash": "8c78d1cf065dce650387207225af0b1b7ef108c5c2f2b1a1c6e67c38635dfe52",
+      "time": 2.16,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 140,
+      "hash": "d70a2ea4a08fbd6522e6480c8f91623e85c2c9e6777c07410923cc2e99b3c097",
+      "time": 1.55,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 141,
+      "hash": "bd7adbfd3744eca325c08955bbd58a8808544504aba07f99648c8a0bfcc0f7e7",
+      "time": 1.382,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 142,
+      "hash": "32ddcd3c71457e4f0ff26eee8d19af39f298d68e66d6fb54310cae6783777cac",
+      "time": 1.782,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 143,
+      "hash": "eb600faa3050cbbe0769badc6130c93778eb8ea7313d6aacf797f3c929571299",
+      "time": 1.297,
+      "camera": "摄影机  ·  wine"
+    },
+    {
+      "frame": 144,
+      "hash": "65b7a5bc74f79db4432906071eddd323fa08de9719b0f493c673b1bb7e4bc260",
+      "time": 1.483,
+      "camera": "摄影机  ·  wine"
+    }
+  ],
+  "streamed": {
+    "script": "stream_roll.py",
+    "sha256": "dfeb567d8e1c604e5dfc0183fddbe22e2acff7cd4b570f8f8156249341a23982",
+    "retained": 0
+  }
+}

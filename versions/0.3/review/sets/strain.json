@@ -1,0 +1,21 @@
+{
+  "shot": "strain",
+  "name": "纸燕过虹桥  ·  20  绷紧",
+  "order": 20,
+  "frames": 120,
+  "objects": 283,
+  "actors": 16,
+  "meshes": 155,
+  "vertices": 521499,
+  "deformations": 37,
+  "limbs": {
+    "小满  ·  915": [
+      0.52,
+      3.5,
+      0.7347,
+      0.625
+    ]
+  },
+  "external": [],
+  "sha256": "ba35cb6212b1542fcf625bfaefd7fdf076a2e7f8d6a233508cf12be4e1eab6a0"
+}

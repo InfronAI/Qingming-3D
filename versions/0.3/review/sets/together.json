@@ -1,0 +1,27 @@
+{
+  "shot": "together",
+  "name": "纸燕过虹桥  ·  60  再放一次",
+  "order": 60,
+  "frames": 144,
+  "objects": 826,
+  "actors": 84,
+  "meshes": 619,
+  "vertices": 1329627,
+  "deformations": 178,
+  "limbs": {
+    "小满  ·  915": [
+      0.3543,
+      3.5833,
+      0.7817,
+      3.25
+    ],
+    "船工  ·  爹  ·  024": [
+      0.5946,
+      3.5,
+      0.78,
+      5.875
+    ]
+  },
+  "external": [],
+  "sha256": "1be7e9d3de9b7a2489ba37d9e886dafa46b63dc6c0e23997a817d14d0302b145"
+}

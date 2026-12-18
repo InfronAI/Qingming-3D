@@ -1,0 +1,21 @@
+{
+  "shot": "carry",
+  "name": "纸燕过虹桥  ·  12  借过",
+  "order": 12,
+  "frames": 120,
+  "objects": 410,
+  "actors": 23,
+  "meshes": 241,
+  "vertices": 721497,
+  "deformations": 48,
+  "limbs": {
+    "小满  ·  915": [
+      0.6176,
+      2.3333,
+      0.7429,
+      0.875
+    ]
+  },
+  "external": [],
+  "sha256": "aac42cb501217e4278a19209a53e90b2cbb28c9aba73b4170f1dbe98f38ec345"
+}

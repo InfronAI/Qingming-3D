@@ -1,0 +1,306 @@
+{
+  "key": "145c0ff64798dad703b9636cd92f9e4c821426ac3fe9bcd6bc5d2349777b8807",
+  "source": "5bf4ef5bbfc02238284a5aa36c23a208947df5581f883542180b17d98d8e7a53",
+  "file": {
+    "sha256": "5979661405eab06fa9f6c8f7b451cde5aef7e5e315e72c48427ad4f9f74ef4c8",
+    "bytes": 95448236,
+    "seconds": 300,
+    "frames": 7200,
+    "dimensions": [
+      1440,
+      720
+    ],
+    "fps": 24,
+    "pixels": "yuv420p",
+    "video": "h264",
+    "profile": "High",
+    "color": [
+      "bt709",
+      "iec61966-2-1",
+      "bt709"
+    ],
+    "rate": 2218742,
+    "audio": "aac",
+    "chapters": [
+      {
+        "name": "郊野行旅",
+        "start": 0,
+        "end": 52
+      },
+      {
+        "name": "汴河舟楫",
+        "start": 52,
+        "end": 110
+      },
+      {
+        "name": "虹桥一霎",
+        "start": 110,
+        "end": 180
+      },
+      {
+        "name": "桥市沿街",
+        "start": 180,
+        "end": 220
+      },
+      {
+        "name": "城门内外",
+        "start": 220,
+        "end": 258
+      },
+      {
+        "name": "汴京市井",
+        "start": 258,
+        "end": 300
+      }
+    ],
+    "keyframes": 116,
+    "synchronous_cuts": 54,
+    "sound": {
+      "samples": 14400000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "max_error": 0.03504157066345215,
+      "correlation": [
+        0.999831438160126,
+        0.9998210159952224
+      ],
+      "measured": {
+        "i": -17.52,
+        "tp": -2.25,
+        "lra": 4.2,
+        "thresh": -27.56
+      }
+    }
+  },
+  "comparison": {
+    "frames": 7200,
+    "size": [
+      720,
+      360
+    ],
+    "min_change": 1.5023945473251028,
+    "psnr_min": 31.27459138154528,
+    "worst_frame": 6336,
+    "psnr_avg": 36.4087592532342,
+    "audio_payload": "8bc5bbe58b7ec553977d3ba61f70502e5ef9333f11b4294dcecd099657d01a54",
+    "cuts": [
+      {
+        "shot": "brook",
+        "minimum": 33.22077989224694
+      },
+      {
+        "shot": "train",
+        "minimum": 33.2808015201895
+      },
+      {
+        "shot": "hoof",
+        "minimum": 35.75875640331872
+      },
+      {
+        "shot": "hamlet",
+        "minimum": 33.258898855198005
+      },
+      {
+        "shot": "copse",
+        "minimum": 32.90539062103243
+      },
+      {
+        "shot": "sedan",
+        "minimum": 33.76726615797741
+      },
+      {
+        "shot": "retinue",
+        "minimum": 35.234204540069186
+      },
+      {
+        "shot": "byway",
+        "minimum": 34.36843169513217
+      },
+      {
+        "shot": "inlet",
+        "minimum": 32.37240681905223
+      },
+      {
+        "shot": "rope",
+        "minimum": 36.8999467453165
+      },
+      {
+        "shot": "plank",
+        "minimum": 34.23957682588917
+      },
+      {
+        "shot": "stack",
+        "minimum": 36.019734218207894
+      },
+      {
+        "shot": "tally",
+        "minimum": 37.457207760228684
+      },
+      {
+        "shot": "tables",
+        "minimum": 37.34914548400692
+      },
+      {
+        "shot": "moored",
+        "minimum": 34.29690498872321
+      },
+      {
+        "shot": "rigging",
+        "minimum": 37.209257190767026
+      },
+      {
+        "shot": "cable",
+        "minimum": 34.22284380435711
+      },
+      {
+        "shot": "pull",
+        "minimum": 36.05295676392144
+      },
+      {
+        "shot": "reach",
+        "minimum": 33.923561043008334
+      },
+      {
+        "shot": "tow",
+        "minimum": 35.244471379168964
+      },
+      {
+        "shot": "hull",
+        "minimum": 32.69678055368586
+      },
+      {
+        "shot": "street",
+        "minimum": 34.432660015993456
+      },
+      {
+        "shot": "look",
+        "minimum": 35.25749269057114
+      },
+      {
+        "shot": "bow",
+        "minimum": 32.66652285625757
+      },
+      {
+        "shot": "coil",
+        "minimum": 34.895224767384526
+      },
+      {
+        "shot": "scroll",
+        "minimum": 32.730056847366804
+      },
+      {
+        "shot": "haul",
+        "minimum": 35.0248548787698
+      },
+      {
+        "shot": "step",
+        "minimum": 32.877420787711145
+      },
+      {
+        "shot": "align",
+        "minimum": 34.48451639975949
+      },
+      {
+        "shot": "belly",
+        "minimum": 36.87345352260345
+      },
+      {
+        "shot": "out",
+        "minimum": 32.630187264010324
+      },
+      {
+        "shot": "relief",
+        "minimum": 35.870357038423435
+      },
+      {
+        "shot": "wake",
+        "minimum": 37.29864369598856
+      },
+      {
+        "shot": "part",
+        "minimum": 33.08372420804427
+      },
+      {
+        "shot": "landing",
+        "minimum": 33.789290999607495
+      },
+      {
+        "shot": "barrow",
+        "minimum": 33.804228737404095
+      },
+      {
+        "shot": "inn",
+        "minimum": 32.1528067914305
+      },
+      {
+        "shot": "balcony",
+        "minimum": 35.994108259989076
+      },
+      {
+        "shot": "bend",
+        "minimum": 34.77706076488343
+      },
+      {
+        "shot": "canopy",
+        "minimum": 40.899440733481775
+      },
+      {
+        "shot": "cartroad",
+        "minimum": 32.985094316694955
+      },
+      {
+        "shot": "crossroad",
+        "minimum": 33.55956982189393
+      },
+      {
+        "shot": "screen",
+        "minimum": 35.13898535722039
+      },
+      {
+        "shot": "footbridge",
+        "minimum": 34.35883528964976
+      },
+      {
+        "shot": "tower",
+        "minimum": 33.504416172084234
+      },
+      {
+        "shot": "outside",
+        "minimum": 34.723485703293136
+      },
+      {
+        "shot": "inside",
+        "minimum": 35.50655793365662
+      },
+      {
+        "shot": "wine",
+        "minimum": 31.27459138154528
+      },
+      {
+        "shot": "counter",
+        "minimum": 37.857981461685625
+      },
+      {
+        "shot": "chairs",
+        "minimum": 34.242714342145916
+      },
+      {
+        "shot": "stalls",
+        "minimum": 35.59672236251465
+      },
+      {
+        "shot": "well",
+        "minimum": 37.188456395209435
+      },
+      {
+        "shot": "pail",
+        "minimum": 39.045623155281184
+      },
+      {
+        "shot": "avenue",
+        "minimum": 33.879778764686534
+      }
+    ]
+  },
+  "target_kbps": 2220
+}

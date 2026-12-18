@@ -1,0 +1,759 @@
+{
+  "uid": "868b6b13d0a24846502260b0689e6aa811f4b438df79e269afa8f5d3eb0dda38",
+  "slug": "footbridge",
+  "source": {
+    "file": "44-footbridge.blend",
+    "scene_sha256": "3dc60f0b6fb372c6a9254e7987ae76ad1ebf79396cdcd3735a9977ea4926f416",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1,
+  "last": 120,
+  "frames": 120,
+  "seconds": 270.078,
+  "bytes": 526407962,
+  "sha256": "f741fc80e65c2830eab0bf89f7155ede62e55e8df75d458f69f70f9b872a036d",
+  "decoded_sha256": "ee5327e811248d58788b7c673db2b017a710811ca505fe19e8723ef05209f2b8",
+  "exposures": [
+    {
+      "frame": 1,
+      "hash": "a377fc7886adb236e3d9465207b4fb3100b9f18bc3be52e9c175e4e82b05ae23",
+      "time": 2.784,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 2,
+      "hash": "026259384b0004093023250754524b0dff1b423c3d210a57045e35c66c8a21cc",
+      "time": 2.284,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 3,
+      "hash": "8c81404aacacc83b63febd52b224d930ba8ba71c53131d094330aab55281c88c",
+      "time": 2.302,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 4,
+      "hash": "83d3a92a2e61efe19d3889bc6c0f8c106e9fef8a542a9fe43a7a242148dd7690",
+      "time": 1.913,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 5,
+      "hash": "0456461b4b512b84d6da101ecbfcc405599952e5289e1895f23dc4938fc6c6a8",
+      "time": 2.119,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 6,
+      "hash": "98f6bf16aab339f270ab99879ce6f1774c77adea969e7eede521434b0038364a",
+      "time": 1.929,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 7,
+      "hash": "4b3ddf0f8c1856674a4abfc2de5edbd3ce1997951477dc5cacbb11d2a35c9714",
+      "time": 2.424,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 8,
+      "hash": "90f826b337ad96c1e849f9251bba101d57b3d5ea00d0ed8c0ae6d1332432d30b",
+      "time": 2.824,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 9,
+      "hash": "9df4ba7c6ca6d7cf858cfbb8960ed2b564f8b3e67c7de6acdfd2326ac3a8d917",
+      "time": 2.089,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 10,
+      "hash": "886e0a0b21d5b3ad4c6ac007c399f9cf6ce7dc54b5282f03b370a47726b71a94",
+      "time": 2.131,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 11,
+      "hash": "66547bd67dfff410630b742b4a9bb0c8b15e226ae25cd6d7253d13bb29dc5aa9",
+      "time": 2.331,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 12,
+      "hash": "2e371e05005b2a6fc2f3545f4ca5c0f6eeeb6a4feadd7ffa824c0a6ba32b7180",
+      "time": 2.341,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 13,
+      "hash": "e530b1e2ac524f2ee7812376549bb71a6b85b574bf89756e429f4ec41430989d",
+      "time": 2.377,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 14,
+      "hash": "823f37ac8c80f47eaddcf75ad916217238cbe550e5644bde1bb6a8e6031999ac",
+      "time": 1.789,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 15,
+      "hash": "03900e6ad840de10e7c55f7cd18edc259ef02eff7950a639477ae2533c321803",
+      "time": 1.879,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 16,
+      "hash": "c251a63d33103fe56d834bc58e35abdde35bcb75e4a574a03d6db02378dbb991",
+      "time": 1.983,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 17,
+      "hash": "75422f125110139fb9b490e37a78f78ded30651b1c6ec5935ea4ec46feb68fcb",
+      "time": 1.654,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 18,
+      "hash": "34f582c4fbcfc38a589f9181ea6944c89e84199f8cc89081467a2b28a7694cd1",
+      "time": 1.686,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 19,
+      "hash": "2ab2dcd29b3607c5a609608008758335f1f88eb8fb13c89034b315ef5ae121eb",
+      "time": 1.762,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 20,
+      "hash": "aaf1a47e1d460872d90e90c7d3dc80c1b0ffb15ba173359559ea45da7c755c06",
+      "time": 1.828,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 21,
+      "hash": "603f45db38c09b2014b25e441cfc08612faca8f6d2e4f0b5aa40b6aa109c4e63",
+      "time": 1.738,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 22,
+      "hash": "4b9923c1f16796c9840340035809bc0a154486e3c78e332fa881840dcdcb7ce4",
+      "time": 2.246,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 23,
+      "hash": "1e59bcd70d913e8e6899c61ef0c62daa48dd36848b3f2af7c56562b7286705e9",
+      "time": 1.913,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 24,
+      "hash": "67f1647b478d0c16c97f1be5e85c46b5da7cec0ec51ad69644297670d0a2ad66",
+      "time": 1.816,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 25,
+      "hash": "4e5d6479c6285b26b7e7485746889899d56c49dda565830f0d598017b355cf17",
+      "time": 2.07,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 26,
+      "hash": "bbaec47acb0fe9000a866915ab0a144618d579061eec592460d27ac1f68eeb3a",
+      "time": 2.027,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 27,
+      "hash": "cc5bd307354d4e30da1c4133e7be47a09778ecdebbac1b865a38aecc54acbb85",
+      "time": 2.098,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 28,
+      "hash": "2e817af941deb9fa0a32d13190d1bc1ed2395aefb56ed8a9449723f74f211379",
+      "time": 1.908,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 29,
+      "hash": "60202ed2c751b29235be3f9181ee365659392057dace76ba80c26ac8dd85c3f3",
+      "time": 1.883,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 30,
+      "hash": "b6bd59b8711f614b16f4deaa988a6e957509dd9dd759656c3d33034035cb4670",
+      "time": 1.876,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 31,
+      "hash": "00f95d3858c73e1c7f93f8f61c171ed66004665f0a75887ac3a372eac0efa287",
+      "time": 1.88,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 32,
+      "hash": "eab3da6c31b16464c89c36c93e022c1d182ddf5d8719545be7914b666bec9338",
+      "time": 1.845,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 33,
+      "hash": "0b10679683e569a617fff0422d0541b3a9454e158816f526a35417e7002d3025",
+      "time": 1.732,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 34,
+      "hash": "ca5e7ab1fec724627ed4fb2d9ff99a7756647c211db38cec9b7c8dee2f0bc0f1",
+      "time": 1.783,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 35,
+      "hash": "c86428b5ae0c105131a52890c60efb23e9ec828fad858d4ff7902667448d7f60",
+      "time": 1.69,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 36,
+      "hash": "30c9f8e9385875bac9f55af963ad1533de1c97aa7a250f28e1fcf3fe46779985",
+      "time": 1.938,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 37,
+      "hash": "60fe99c1207ee918da852d4c0424a4798f5c56b7d293e3c1c2da1cbde804eb5b",
+      "time": 1.9,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 38,
+      "hash": "00a76d9d7339f3ea8d461d2df58511dfe7c6daf4251097c06d388a734722dcdc",
+      "time": 2.125,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 39,
+      "hash": "fdc8e92e9470409d3e3181ebe7115af91eeb6369c9daa614021b32df5efada13",
+      "time": 1.85,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 40,
+      "hash": "1c60aaa845a39681fccd77196bb2c4fd1e310738bc3fd52fad65278a669bd0b7",
+      "time": 1.842,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 41,
+      "hash": "b929fdb1829c8d0533f279f546aaccc1208334e4081baf2d805664877bd63e91",
+      "time": 1.859,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 42,
+      "hash": "a556956b8dcc80dd659f3daf700d6e33b7d4b393e4b1b804b3c06917e299d174",
+      "time": 1.841,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 43,
+      "hash": "66c834a2fae3ed7b647f5861250c8c63f395fec68bbd94dc96e6ceb1960739a2",
+      "time": 1.669,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 44,
+      "hash": "08413ba510351ebc214d0f899a48927e7184520342e8a7e4e25ade88f6c1d723",
+      "time": 1.743,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 45,
+      "hash": "ff998d2390071634260212d1eb538fe6688039e443facd7f1f053ace24662423",
+      "time": 1.898,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 46,
+      "hash": "e6b49a5f56f63c8ee535adb4c728f6c6f8a8f5b7aaaa87796517de762584c8a1",
+      "time": 1.816,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 47,
+      "hash": "15fff96a4d63108a69e52b59612f8e55173022bdfdc0f4aafa1734d9dfd9b6ee",
+      "time": 1.865,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 48,
+      "hash": "22d9f038456e932d7401e9e81f76ab9f7bea5b5a734cb1e7b4fa4248c65508b9",
+      "time": 1.843,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 49,
+      "hash": "9a6bf8dbb41fee004927d5187b80465f8c15c9b27d1863cb229b2c587d5ec41b",
+      "time": 1.731,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 50,
+      "hash": "98b2c801e6a57e0e44e87d409a34711a4aea576a1fde2202dd8d5cb5298857e5",
+      "time": 1.856,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 51,
+      "hash": "b1191b585dc61847aef1b8e2ef10d0c29caee60c9997cd35cd79577ffa4a162f",
+      "time": 1.694,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 52,
+      "hash": "acab1f0cca7c68481fcf28f221889d9a82ca7b76b925f139f627a46ec4032031",
+      "time": 1.746,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 53,
+      "hash": "9bc80cf76258d69445f4fec7b01914c53c8cba1426e5db945796376d9d5a35da",
+      "time": 1.796,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 54,
+      "hash": "0ebc7323b6faee3d58a251b923de96f1affd5f04f615800cd278b9a5e5aaeb0c",
+      "time": 1.788,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 55,
+      "hash": "6ceb83d6462e7569be3849b192b22cb648e1fec7ecb228234018f58532b63edc",
+      "time": 1.733,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 56,
+      "hash": "16a81a8e0ce92274daf9e400421220a93da03a8b3dace434e63d94ba7e7a58be",
+      "time": 1.718,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 57,
+      "hash": "4c23794bd8b1f3670a90369d2d0f2b8441f60aa2994b871b5b42954ed74677f2",
+      "time": 2.037,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 58,
+      "hash": "011f56431bfea69256e903b129c78cd343cbc8cc4621ffbc4b4251b55a144706",
+      "time": 1.819,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 59,
+      "hash": "506c48348d7a64a935582e149be7190fa4ad7aa4a2a887cc463339b9d8bd2b93",
+      "time": 1.842,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 60,
+      "hash": "f22cfbecba453491f97089c20ab30b290ee14141d9c857ee22d8bdab69772081",
+      "time": 1.703,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 61,
+      "hash": "1c94a7e3e84d90c4f88fec7c3be2d661b336c81f90a76b2893cdc94f2d285f24",
+      "time": 1.712,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 62,
+      "hash": "c975bb2bc88df68d6a290aac1403700f366df48ee9677f467c17795d70297bdf",
+      "time": 1.719,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 63,
+      "hash": "90eabc7c67fe61088729c50d3cf4647257530ab520684c1e0ea1d9828c9f77fe",
+      "time": 1.657,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 64,
+      "hash": "91c884ad88dbe77758d97d0c8081ea2518a0ec70368c2c72d64da7e7906ab152",
+      "time": 2.115,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 65,
+      "hash": "d84ea00921b62f231d864e2959051aeabc3a25d3906110368a5d21036f661521",
+      "time": 1.938,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 66,
+      "hash": "6b998b75d9584cfff0be9ebff6bfd1f2ce767a0d41dc500343746769a6ce5963",
+      "time": 1.919,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 67,
+      "hash": "13a32dd53b7fd845ee08e1881eb8463f6cde1874e6854c6cb69761da726bc936",
+      "time": 1.849,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 68,
+      "hash": "aaf7b26b0f41b3e36dc9a92e2cf95d18ea1309e14a6cfa35ac1e5e9584476e75",
+      "time": 1.702,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 69,
+      "hash": "9f2228b967b7a6469fac831f2ccc17c544fa1fcf6b03fdf7f3a3a0e1fe708d0d",
+      "time": 1.71,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 70,
+      "hash": "d62828849469b9782ac6876c8ab2248996abf7249d013e9b0c17b8bc614c1f00",
+      "time": 1.741,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 71,
+      "hash": "05d7d57d3100ca876af9794fade34d5bb005df92cb131c2c4fa07b92ee126699",
+      "time": 1.743,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 72,
+      "hash": "c1c500c734b8a93a6a6f581303cd7ae349c38deefdc1249242bd4eeda1904e34",
+      "time": 2.001,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 73,
+      "hash": "f7c8f588c6f7f072a3f7fa4807a1aa978977ff3a2711eb863ffdb5eb610cfd69",
+      "time": 1.774,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 74,
+      "hash": "3da7b59e90a81f055f15fa8b0c43ba6955283f41af06d04ddd2c2069f90a75a5",
+      "time": 1.828,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 75,
+      "hash": "68db2b80997e0a2bf8ed69d24cd6be8c217ac54659ac5679835aa5449844d21a",
+      "time": 1.8,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 76,
+      "hash": "0f17a31681affcafe86c73968bb6623e21804324d3c6ce2e1f7939b9d0de399b",
+      "time": 1.718,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 77,
+      "hash": "0f6ccee889007d80e97a52d8e54ab6c41f1271f6d7c47da08b4a6933f328d5ed",
+      "time": 1.718,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 78,
+      "hash": "9c1e802fe2c664c63f430013e726ee4177f8495de9f689ed2bcf304f80c69445",
+      "time": 1.663,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 79,
+      "hash": "bc2362501c3bd7944a3c71850a8b0fa33f0ca09b2500e2832dd1656fb842ccf0",
+      "time": 1.62,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 80,
+      "hash": "cff004ead82e746ac91a1fedb77173571698b80b6dc93f5ffbf5be04ad6bf489",
+      "time": 1.681,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 81,
+      "hash": "d1602abc081d1bad5652208a7e4e51f0f348845daf345cddd1722d7942ebc37e",
+      "time": 1.612,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 82,
+      "hash": "c842019af34597a19a7d1a9e491e5a9c233d4c6dd10a7ba38de5a8ebb16daf65",
+      "time": 1.73,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 83,
+      "hash": "f05120b0bb01f132ed1e15745aa6404729eeed5c940dd22c00146f1f456a7374",
+      "time": 1.668,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 84,
+      "hash": "aa167f84696c72630f60cd0a94659bebb3dde5155e5f33fc68585238e9272eb8",
+      "time": 1.753,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 85,
+      "hash": "61abc91222dc13866c47c824c5ed70267cc1d5c32c726692ac4fc4d471ba314c",
+      "time": 1.908,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 86,
+      "hash": "ab2046b2b5bf0274a160fe1a2143637d0a82c53c0eccf64d6b6fc32daec8737d",
+      "time": 1.78,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 87,
+      "hash": "3bbd0c0b7c9e6bc4072249a594c79073b76e2ba1bb47b0cb16dafc401dbee48d",
+      "time": 1.693,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 88,
+      "hash": "7a7d7c309efe90a43c54449152616d5c21d7c65266cde4d697a80dfc39c15536",
+      "time": 1.86,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 89,
+      "hash": "af7d7f16d076cea0897fddb1a1523ed36911bb4a2eb4718455e19b7394b6681e",
+      "time": 1.648,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 90,
+      "hash": "20bb53033efc39f243fbd24051e3c197f772f4d93ba95dc427aedfe2747d9d23",
+      "time": 1.656,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 91,
+      "hash": "999529a7c51f134b5e2c8064cfc1f087ec3845952c8c7f7d677851a91e5bca69",
+      "time": 1.584,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 92,
+      "hash": "6b286ac2faa4525b947dd245e2a59283a8d1ff0618bc7614781d98760d846feb",
+      "time": 1.633,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 93,
+      "hash": "3b75f24b86093873454c7b355cb6d28ae06836b12d810ee6f85f6ec45d54ae1c",
+      "time": 1.642,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 94,
+      "hash": "e3566852978a8be2b9f43c14d91b7369af1360389f9978d4d37a16d87bf2cb14",
+      "time": 1.81,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 95,
+      "hash": "0ac70633eec24843ae6b12da2e04f9c09dccbc631767cb87a256ffb412303bc9",
+      "time": 1.749,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 96,
+      "hash": "4539ac6598fca89206276547f4da3e5b097bb49e94dd9f1c0f4445f4fc1b3e7c",
+      "time": 1.679,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 97,
+      "hash": "3f27ba7ff1df5cdba27eefad984adc30b3a69911506e9b272786358324ac5b04",
+      "time": 1.554,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 98,
+      "hash": "ef0f94419f6872d78bd0ccb8471a22c467b162ef213c6e39ee766f75c0ea755e",
+      "time": 1.722,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 99,
+      "hash": "0f4b30575f54c82d83e1dd1dd49a80c2e9fbd3e8e98188ef2b468976222c5fca",
+      "time": 1.66,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 100,
+      "hash": "50d0fe3a8e5ec708ec236958b2ecbec5e3149543a4690eea172af8b8ea7f255f",
+      "time": 1.768,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 101,
+      "hash": "00dbb3f0bb56218359c53c1b0dbcbab2adef30c438d6ddd63fe7773d766853c1",
+      "time": 1.81,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 102,
+      "hash": "a4ed5c0bdc8b249621f9d29d829d0a38ab1258fd3ad7be242a934f5523c927e5",
+      "time": 1.747,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 103,
+      "hash": "6d6a51eed968e00681a2444f55135ec82e9ffa9688530ab15e0b89c64193eb1a",
+      "time": 1.64,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 104,
+      "hash": "25b85b2ceb882f900878f33ad83b77289c19750581a1c13b241d0cd0547fdf7e",
+      "time": 1.733,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 105,
+      "hash": "06d1caa4987cff938b2ccb27c3cd26791560fcd7c6ef4d4a5fd26829265a1e42",
+      "time": 1.625,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 106,
+      "hash": "d7ee4532fda7ff316732a87c2d9b3825298b378d2f09d5afd9d959a417b6fa97",
+      "time": 1.697,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 107,
+      "hash": "5f0a7a3020eb97c0a1c59af89996e9196b8f3f3357ec8ee394ee8c16d473e7fc",
+      "time": 1.78,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 108,
+      "hash": "4d3c429fa657c3f699aeaf5049a30ff02a3b7a31f09dfab3c468e20103a8e4e5",
+      "time": 1.691,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 109,
+      "hash": "495567323fc843e97ff85220d141d4bbf811ae14dd5778e6627e8e25c21c6857",
+      "time": 1.628,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 110,
+      "hash": "71c728e8dc61ee0600013ac6b9247f4cd54c8a98d4806be2185b491f8481ea51",
+      "time": 1.612,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 111,
+      "hash": "d096808dead720e4e7823776c561c353cc055eb1da79c132ed177900991ea45e",
+      "time": 1.766,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 112,
+      "hash": "2d2a801ff2ba360f88e39d66a6980926c496762c6a7f168720ee1c37effaab75",
+      "time": 1.722,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 113,
+      "hash": "2b225dee1281e7a6062235e67b070da4a095a3fda5bbb29b0a6a13ba747d24d5",
+      "time": 1.616,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 114,
+      "hash": "1ae3f43d69971b8f0def310bae7eb2ff7a5205a9a5862ef7064a49212f09a8b9",
+      "time": 1.733,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 115,
+      "hash": "b625438489e1f9cbf0a67d498d65b003f7f157e5b0c7b8c8362fd2a47c91a235",
+      "time": 2.162,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 116,
+      "hash": "e18f992868a8e639531854a366972c481a554fb2b348065c946f7d01ef0a1e34",
+      "time": 1.811,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 117,
+      "hash": "ba5dfc0e0753b57a62fbf5411311b67d2a7bc891d6ba295aba4784c49b7fc015",
+      "time": 1.592,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 118,
+      "hash": "746cdedcd75053048a2d4b0ec0695f116e4d71eeab8d8e506510113a13a4972b",
+      "time": 1.478,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 119,
+      "hash": "f0a97ff137b998c1502698855fb9569bbe8e8f28be55701f6227a24c6689d2a3",
+      "time": 1.503,
+      "camera": "摄影机  ·  footbridge"
+    },
+    {
+      "frame": 120,
+      "hash": "b19508c879bd9d5362e4bb47728c623a9269b196b87b35127a7c91f29d284dea",
+      "time": 1.468,
+      "camera": "摄影机  ·  footbridge"
+    }
+  ]
+}

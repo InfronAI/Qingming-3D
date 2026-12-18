@@ -1,0 +1,51 @@
+{
+  "source": "FFV1 camera takes",
+  "records": [
+    {
+      "shot": "patch",
+      "frame": 80,
+      "feature_frame": 5936,
+      "crop": [
+        2160,
+        1080,
+        0,
+        0
+      ],
+      "early": "cfbd6b08d1e80dd7c62386ec1fb07b94751481f7711b6417a84fa44b76edd1e5",
+      "reshot": "06d2f01671478cb4f76930d5988dcb717a4a0c34cb5804b2bdee83cfd6de0bb6"
+    },
+    {
+      "shot": "sew",
+      "frame": 16,
+      "feature_frame": 6016,
+      "crop": [
+        2160,
+        1080,
+        0,
+        0
+      ],
+      "early": "b1fe83dba530f32b1404873fd9e36f1f58d4ad8ba5b5fc9bedc8c3cbb97fbac2",
+      "reshot": "5fbe635e0f71cfb0920d9a3c2bd255c20aee517d33f2f5bb5ae3b4d29bda16f5"
+    }
+  ],
+  "image": "3b255d68ea2801b7a21b90ad3c2a8299798d2ee3fd8bd545b2c1078486519c80",
+  "detail": "5acbe7c169256801c7ed8125a5f5389d4cd4dd58306fee97a5f0686d9c108877",
+  "sew_frames": [
+    8,
+    11,
+    13,
+    16,
+    20,
+    23,
+    26,
+    30,
+    34,
+    38,
+    43,
+    48,
+    58,
+    63,
+    70,
+    100
+  ]
+}

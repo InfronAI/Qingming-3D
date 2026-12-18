@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "桥上人多。走散了，就在原地等我。",
+    "instruct": "年轻男子，明朗温和的哥哥，普通话自然亲切。边走边关照妹妹，认真耐心，语速略快。",
+    "seed": 11296871,
+    "temperature": 0.69
+  },
+  "seconds": 3.68,
+  "rate": 24000,
+  "elapsed": 1.789,
+  "hash": "3880a205300a0c052eef24b16c8f8baccc651d50ad5d55fe764a3670b0863ee7"
+}

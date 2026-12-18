@@ -1,0 +1,21 @@
+{
+  "shot": "brush",
+  "name": "纸燕过虹桥  ·  09  点睛",
+  "order": 9,
+  "frames": 168,
+  "objects": 48,
+  "actors": 1,
+  "meshes": 22,
+  "vertices": 214126,
+  "deformations": 3,
+  "limbs": {
+    "小满  ·  915": [
+      0.4715,
+      0.0,
+      0.7502,
+      3.25
+    ]
+  },
+  "external": [],
+  "sha256": "ad3eef21390b02f2af7615840a0535c35838a1927bd5cd3aacae183f87c15d14"
+}

@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "serena",
+    "text": "说好了，在这儿等。",
+    "instruct": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。坚定地轻声对自己说，声音不抖。",
+    "seed": 233735860,
+    "temperature": 0.78
+  },
+  "seconds": 1.84,
+  "rate": 24000,
+  "elapsed": 2.99,
+  "hash": "deabc7867464d638778182efb52dbb1d7260a9fda6862463dfc5ae2498cc2909"
+}

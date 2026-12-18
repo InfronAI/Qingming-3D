@@ -1,0 +1,4 @@
+interface:
+  display_name: "汴河戏本 · 从画卷到分镜"
+  short_description: "从画中人、物和声音提炼剧情，输出双版本分场、对白表与镜头时间码"
+  default_prompt: "请用 $qingming-story 从两声鼓和一声哨出发，生成一份可拍摄的分镜与对白表。"

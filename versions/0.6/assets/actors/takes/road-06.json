@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "ryan",
+    "text": "劳驾，去河边怎么走？",
+    "instruct": "清楚明亮的年轻男人，向前方人大声问路，语速稍快，说得连贯，声音洪亮。",
+    "seed": 96526682,
+    "temperature": 0.69
+  },
+  "seconds": 2.0,
+  "rate": 24000,
+  "elapsed": 4.048,
+  "hash": "d87008b1ec039cc530f576159fc9a42482b170d26af6d8c614ecf70850e30c31"
+}

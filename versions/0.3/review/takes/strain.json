@@ -1,0 +1,759 @@
+{
+  "uid": "af93299a36a4706cd854c83848249ab771718b989a1753afd7778a5537cd3cde",
+  "slug": "strain",
+  "source": {
+    "file": "20-strain.blend",
+    "scene_sha256": "ba35cb6212b1542fcf625bfaefd7fdf076a2e7f8d6a233508cf12be4e1eab6a0",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1,
+  "last": 120,
+  "frames": 120,
+  "seconds": 193.821,
+  "bytes": 358171311,
+  "sha256": "3de39b153f881e5b0ddef93de5de361122736d44da117feb469b209f513e53d5",
+  "decoded_sha256": "164d46b74c1b27fec9c96cdded876c2e17db41774544a67d00272b2fa32bb552",
+  "exposures": [
+    {
+      "frame": 1,
+      "hash": "b7aa403360e73c040900100ee41538efafe16c0a48409b084210e63b0f3e3cfe",
+      "time": 2.051,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 2,
+      "hash": "2fb28ad2abdc64ef2fb7388778c7dc2f238743e7d5876e28e950fcc7d0023bc8",
+      "time": 1.533,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 3,
+      "hash": "c60b693a23f87b51446435dfcf50d511d539ed1807ad0ed91b167fc277398a5e",
+      "time": 1.525,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 4,
+      "hash": "6d6df60d9b1fb3dd0c33d76fcf8a29cbcc6ef4e0255db949a60bf24922963d97",
+      "time": 1.467,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 5,
+      "hash": "634f700e9ecb2f96db47e46e2d7df288645f7618d31b3f7d7952751138f43e95",
+      "time": 1.395,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 6,
+      "hash": "725175ae87b9eee4e2433f3f29785bea6f3af6219f96c74d6e5e4097a56283ab",
+      "time": 1.455,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 7,
+      "hash": "5e68520df3a958444b3c148912d8404f255a1be5120c6a2fd6e56602a00f5100",
+      "time": 1.459,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 8,
+      "hash": "6fd1748b40878a560e4b849a8e0ee20b3c46188b33fe78b513f0277bf35a8e0f",
+      "time": 1.431,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 9,
+      "hash": "373c98d2bb15e46360d7c8d6a61118f09da1488b4d0ee24ec339d7efb78325f3",
+      "time": 1.37,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 10,
+      "hash": "cf2a4ead8910e077c6a9a07ce8fe167fceb7c3be5edf1f353f2074e5e4284caf",
+      "time": 1.397,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 11,
+      "hash": "3918bf7781c5c261a5ce10cef305e55a4a9d1a6116944ae52367afaec41100e6",
+      "time": 1.378,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 12,
+      "hash": "84a0acddc12a3def0ff92b396735a60c77e7100e405179c735e21fe5d59f5d25",
+      "time": 1.424,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 13,
+      "hash": "22d71f92f7aa04b34aedfaaba4aaee1006c77063a12a97db104d23b326cc23a5",
+      "time": 1.408,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 14,
+      "hash": "6c76d84457a21f8737add8fdeba8a1e364a12ebdaea3e0eb55d71350c4cb40c7",
+      "time": 1.392,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 15,
+      "hash": "de2b3cb3adaa438fc36aa364cb35553db1474e1015f5bc3bc57cfa5a716183e9",
+      "time": 1.375,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 16,
+      "hash": "dce126a11269197eb4545a36946b07578ca42e9c97292696500a6fd40a5143d7",
+      "time": 1.397,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 17,
+      "hash": "75e1888d1e2268873db656ed64134a6c92a075586c5df0dd8c566b6b6231db24",
+      "time": 1.385,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 18,
+      "hash": "b25c86abaca3f163e7255ef505cee4a5886cf152bcbd1395e85aef98ace32fc1",
+      "time": 1.432,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 19,
+      "hash": "c57cfca2980070e1944f98f11f0c02d45f38a048d9946510248561da12a7bacd",
+      "time": 1.475,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 20,
+      "hash": "7cb5213738d9b1fa028fa32e316e36a9f440e0fc17c282f866eee54513a84f1f",
+      "time": 1.531,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 21,
+      "hash": "4e7b5f9e906fc5a95c05b82fde38e9275b1550f5adb7df17c319150cd8e731b8",
+      "time": 1.404,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 22,
+      "hash": "f4abb17d57a235c2dd2e6d3285e4b53d23d4a15193571a38cebdb956ff63a4c6",
+      "time": 1.379,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 23,
+      "hash": "256954548b44ade210f1ed9010570f09472ffc63d47829054e4e86b51b51abd6",
+      "time": 1.357,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 24,
+      "hash": "83950f45c77d7de5081bf3c4ea55bca76552a39f97711404a70be0771e6d7a37",
+      "time": 1.379,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 25,
+      "hash": "1c26b80dd9cad8b9d9f76d8f3e198d42d4a7c9fe89fa8bb9440b26c136454aaa",
+      "time": 1.368,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 26,
+      "hash": "f6cd940190f8be753b22d7dc567b14340ffc0ce5ce02f5fd11f372b859be27e4",
+      "time": 1.407,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 27,
+      "hash": "894af4ad9e82c19eda0a4cd0b66ebe903863146cc33f5cce648e106c3b0d3c57",
+      "time": 1.383,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 28,
+      "hash": "429af7a144b21b3e1a66682f9d34d4accb95a9c8aa706f5f668720a7fd9f5a9a",
+      "time": 1.485,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 29,
+      "hash": "456c701ff3f4cd144846579ae646097d7308b3a27bee331bb46e56ce27c76abf",
+      "time": 1.474,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 30,
+      "hash": "df5081f62e09e92fce34b7c88dc69f5513e68dd25f1a857ca4a44638aa1200f7",
+      "time": 1.434,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 31,
+      "hash": "f0ae5d5b35054e57bbb7b09f3299f51c301e8c8968605ae9ce0695af945293cf",
+      "time": 1.376,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 32,
+      "hash": "cb42be7ca15a56ccd5d332577aa28b727e564fe1c3c521feaf658cc8612f7a33",
+      "time": 1.4,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 33,
+      "hash": "1eced5e9f8ca4f97deb02649996c1a298200913fcd17c21292fb586e672c690f",
+      "time": 1.392,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 34,
+      "hash": "1f25a8895a6c4a3173c477eb5e7aecfe44bf5824ef34ea9d980d396df628918e",
+      "time": 1.466,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 35,
+      "hash": "2ab4dc6ff9497701e2b63ffb4ab12c5dd91d755e2fb718da671e4b602d50efc8",
+      "time": 1.352,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 36,
+      "hash": "f6aed6c6faa9976481ab481d82c897098ba82cbad50178b036bf57644e8411ea",
+      "time": 1.325,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 37,
+      "hash": "31d70cb3fd7b8f8d935d71f14ba4e330c571f559fde133bab37b60e5e8c48a9c",
+      "time": 1.366,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 38,
+      "hash": "26f74e400786e33a5c9e1f650090bb9b968103be6a383f4e2e7f54cb8d2a5cce",
+      "time": 1.358,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 39,
+      "hash": "27e0ed36434906780d2bcc6057e26eabf94a4c76c67ce8006f62aedb515f92e5",
+      "time": 1.34,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 40,
+      "hash": "d939cfeef170bb0fffe2afca16cfff7b16f70cf9c0890b8fa7742080d0ce2e1b",
+      "time": 1.353,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 41,
+      "hash": "19fb2fbd1e8638ee2221c4dd8ad0ff2241b7f7d13dd0606e1442e324c047844b",
+      "time": 1.351,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 42,
+      "hash": "80f1fc72b7ceb922391c64858dd09ae2da0e5e85911269d971b9e106736b5732",
+      "time": 1.351,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 43,
+      "hash": "ef13b186b2d4d16ae6052b1a93c70ce8273f2cb0e39cb7135569c3954e503861",
+      "time": 1.395,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 44,
+      "hash": "10a7c1bbf52a4a7b6f1041ab08b94cb4d7f993011045d7c040ac6e01ee5edbaf",
+      "time": 1.363,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 45,
+      "hash": "0d358f403fb3e93d18a094f63f2363fa178019ca0183167f87d1291115172bcf",
+      "time": 1.455,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 46,
+      "hash": "7b176e2c7b8744655f6a223269ffb53a3c51f3423ced24f8dfe3701521270725",
+      "time": 1.421,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 47,
+      "hash": "3b06e348463ba4f534a43ba355ef18915436d0628abd968e9221f7dd59ba8805",
+      "time": 1.342,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 48,
+      "hash": "a9036c1c81a0e5adee41332692bd6cb3b8f24739997c82461ffb563cc560be74",
+      "time": 1.333,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 49,
+      "hash": "846a67276ca455f4c4f6f4a7b014da0bfa305d2f840cb9e17356df038ec926fb",
+      "time": 1.348,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 50,
+      "hash": "29c48486117467cdb64d9b0ceeb5b2fe8a2f6e1802afa9627bd1383cd3b0acf8",
+      "time": 1.338,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 51,
+      "hash": "87761b3adf33c83183fb6b4410ce65568a8464ba031284529c2e1e6b763a4bc8",
+      "time": 1.372,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 52,
+      "hash": "0939e7e0fe7b558e9f8b0881b4cd5881b1a8dbf700445da271af2a45c0f7447b",
+      "time": 1.355,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 53,
+      "hash": "9e4b9227775207b438adc0b3224baca32a826484e777247d2fa8a72176e5e582",
+      "time": 1.425,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 54,
+      "hash": "75b29e47242d745e820b38ac8ff002bca0bf2e9b1d32e2bb43a2e771a57c493c",
+      "time": 1.356,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 55,
+      "hash": "ec26a9aa35e69069716571031f44675b34396ac1c13b878fa5f587cac41410b5",
+      "time": 1.358,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 56,
+      "hash": "e9a6066ceca42c3d6445224645ae0f9ffce5a2dfdfea67fde2af59ee4af03697",
+      "time": 1.383,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 57,
+      "hash": "d09297f55d010c363393b3fd61ebec2f103f578b0d4310967616d190f65ae9e3",
+      "time": 1.457,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 58,
+      "hash": "5d0df8336434718a4a523018f1edeb513e719269a9c34d8048f491ebad58008a",
+      "time": 1.488,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 59,
+      "hash": "84f6b2e9b2913ade6b43d2506b563cebabd09deedd7d9f1639dd82cd645d4c88",
+      "time": 1.47,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 60,
+      "hash": "208b7a3f4b6b9e3dbc1c41f5b48cb7ff91c1b13e32af4116fe11e219becfd202",
+      "time": 1.414,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 61,
+      "hash": "cfbdd5a70718aae8a113d3bd47b93541d3ef930c578d9872c4252e0564138ea2",
+      "time": 1.374,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 62,
+      "hash": "1e596c47d68b856f446c8df3515a1bbf94e73532e4a46ad5489e843d6470b651",
+      "time": 1.364,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 63,
+      "hash": "3b636cca766d2e9ccad0df4826c2cf3cafd1661ee43213d43e10cb880e465ca9",
+      "time": 1.35,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 64,
+      "hash": "1894c8c37248ff9c037cfba30be20460efe230e1ef525bf9914cb2714e83876c",
+      "time": 1.365,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 65,
+      "hash": "3583f6a883ad0e5bf477eb40b3d8ba04e4e0f516d03e683626056115c194fa89",
+      "time": 1.359,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 66,
+      "hash": "ff8e6dd442014a432ef38e9b757fddb782b486e1261e4809178f49c6b9b9b86e",
+      "time": 1.338,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 67,
+      "hash": "bc429fd357c67e6ddc1bb8f56abb6028eacdb41fa1b2f8f65e4c47bb6cb29299",
+      "time": 1.432,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 68,
+      "hash": "6e69656256454beaff4c9c33db81c25960a2b510332f7423b2af3aa2a4cc195d",
+      "time": 1.429,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 69,
+      "hash": "2cf1cc97cab95ffb94969bc172edd3ac8702ab6c29f3a304423179eab2e531ae",
+      "time": 1.382,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 70,
+      "hash": "5916123d07cb1d9881a1e381d5f5b4adfb718d3e8e2807347bbea6e661490e12",
+      "time": 1.341,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 71,
+      "hash": "3164ec5979d5513ee3cd7dcfb45da5169c316b5cee9ad87c01a5e3a8de84e067",
+      "time": 1.334,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 72,
+      "hash": "1f42cc1289b861b75a626c4b7c692e0c1a7c2c04aab51c066100888edbcbe310",
+      "time": 1.343,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 73,
+      "hash": "be9397c7239f590928e25cd824b1bc6f41e4c15508ece824401d0ffac183aa8f",
+      "time": 1.399,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 74,
+      "hash": "74211e0f8b3efb7d0122d3bc527db42d750540ada3fac954a4f208bb5eac977b",
+      "time": 1.394,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 75,
+      "hash": "e9654f95a6495f456e0c82596799cb8a1f10a928ffdf13e48f96c33e34b48b56",
+      "time": 1.461,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 76,
+      "hash": "471c7f626cb7fd59600e51212357de3f5d2b6fed6420435ed8e8699f6ed149fb",
+      "time": 1.348,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 77,
+      "hash": "c8cc7a6e081f1198988d5a4a9ffcb7f16965d2e858d3f7816a2b30ac32d5d18b",
+      "time": 1.344,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 78,
+      "hash": "772c98af3063e3e6b4da481eba2a0dd5b8e5d57eaa7f570f245331f0dbcf2932",
+      "time": 1.339,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 79,
+      "hash": "3770f371e25608e1c28000ceca2a40ca8c1b495a1ea3668c9ecbf3a62cf6204b",
+      "time": 1.343,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 80,
+      "hash": "f9b93c6fec12f14e0b705c32097042c338f09959592ecb06abeb3afd2db95aa0",
+      "time": 1.33,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 81,
+      "hash": "1bd248393521c6485226799df96013b699c27721c273a5cd40fcd253502253db",
+      "time": 1.341,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 82,
+      "hash": "90329cf3a4b4dfb987af2ac584927aefdac538c5c55a1fd1ca115e9a87ec8171",
+      "time": 1.341,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 83,
+      "hash": "575fb74de5810e92c62880a9c994f94fbbb6723094880e0bccf13e12395d5f4d",
+      "time": 1.337,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 84,
+      "hash": "e259a9d7a58a84460f5d284f6cffafb3953b87164a87cbe3edc4e9f6a1087b57",
+      "time": 1.331,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 85,
+      "hash": "9168e6197706a444808fac2080160eafc87a7cffd47d9eeaeeaf15867b73d9b4",
+      "time": 1.357,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 86,
+      "hash": "b6f134ed2f13b27b86970cc7d8a88467b2aa0e3b87912f211f63701c852a5ac1",
+      "time": 1.337,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 87,
+      "hash": "e682e716b3c88cf484a23c44a186d12e116211d6aea6a6dbdad6ca29d01b0f95",
+      "time": 1.349,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 88,
+      "hash": "bdcf4d137fb102229833de96582c982e509b4f7a234c6e0b3692f7635c52186e",
+      "time": 1.325,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 89,
+      "hash": "62136673b84c816bb9c87c23b1adeb82b05aa0dcee173e1ad31b6d74ed031842",
+      "time": 1.358,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 90,
+      "hash": "dcf9e7f034f31b3dfcbf1fdc153c87169c7ab41fa5c7d787fec4d98572d81136",
+      "time": 1.342,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 91,
+      "hash": "36b6c798536509305f9ef7aec4f1d73c893afb790da06ecedd5e3f67c318a3e6",
+      "time": 1.354,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 92,
+      "hash": "f03cd6b65d9ff5142642272fb4f8826288e1cbc7e7b386b89940d13fbe5fd574",
+      "time": 1.34,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 93,
+      "hash": "7bc474d45e4a1fccb2306fb11d61759efdbe5d6d06370ea18fd2744d9407a8cc",
+      "time": 1.318,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 94,
+      "hash": "67f9511481661fd65a7d798c6e69d833ff569ea1e9a1ba469eeeb027cbd4b78a",
+      "time": 1.327,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 95,
+      "hash": "6c9ef90e200764c0158a2bca51269e26da8982cc4432113621fa3e7113b983c6",
+      "time": 1.316,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 96,
+      "hash": "5555befc63170e6a91dc94c5baf9e61ce9f1380874d083bea04558de1ec13220",
+      "time": 1.341,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 97,
+      "hash": "36cb084e78ab376c5a9b4c5863a878ed230f824df2e876d7514d58555cc1659b",
+      "time": 1.34,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 98,
+      "hash": "563d1db0a2d36281b4ae0f1537a570fa4d3070796e90eca37c3ad9acba0a1e78",
+      "time": 1.411,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 99,
+      "hash": "cb948f570824fbedc8d32780477093a339c0af8f196e2a067c14833532f58c88",
+      "time": 1.353,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 100,
+      "hash": "a74bd58d7495da15c0c3c5ec9fbf80c43255f5748c095c1aeaea21470ac5d4c8",
+      "time": 1.38,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 101,
+      "hash": "0c49e123e2e066e797d885d315aedd030344ae284df1fc9cca7e85dc5134ca1e",
+      "time": 1.339,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 102,
+      "hash": "8f7d47f566d6753ed3a4200922969cd2068ceb1e4627f742d1d12976d0e432e0",
+      "time": 1.384,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 103,
+      "hash": "81b202ee3848a6323cf603148f65009e7cd9e4e0e094df5f4c0a6db17f2278ff",
+      "time": 1.362,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 104,
+      "hash": "2f5447a0e9da5cf8a2bfa1224cf58d9bd174ccfb2aab7cb41a0b9fe118fae78f",
+      "time": 1.359,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 105,
+      "hash": "669dcb0ff432cb3b452f2892ed496cdc60c3f80074bb422b1cfa7841968686e9",
+      "time": 1.349,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 106,
+      "hash": "e8e3676ff9e1fdf8c1d4185f89eac8173a7497f96b06cc25b0e8f52ae67f548e",
+      "time": 1.418,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 107,
+      "hash": "cafbccebadc580505608d997df8083aaefd5c49aff8ac9caf8de1c0addcbc1f2",
+      "time": 1.363,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 108,
+      "hash": "15f0a2e53ce034e613c1bcf176dc6a77d6ecb9b2d28e044ab1830e466c1070c0",
+      "time": 1.371,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 109,
+      "hash": "84190264c518147ba58f066fc1550c8e43bf298159f5904bda34229445aa9eae",
+      "time": 1.399,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 110,
+      "hash": "1c0647c5d0019cad5356f4a91db2d498d83df3e147557a43fbe7261fb19ec769",
+      "time": 1.383,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 111,
+      "hash": "397342a1283cdc7d9e31afa7a28b7c2464b6c14d9a76c8d6eae59136a36c0971",
+      "time": 1.382,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 112,
+      "hash": "94056d6affc2d171d7973017f0d00a18155d774e2aeabe1b7b52efac7622ddb4",
+      "time": 1.405,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 113,
+      "hash": "6194aa5caf21dda4d5330a8c9e5a8cd0a0892a7d4071ae846123fc34b66949b8",
+      "time": 1.392,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 114,
+      "hash": "2b7adbbbde6876758bed61dd2efa3e724e7db9dbd0f870d6364bec87f82ea660",
+      "time": 1.45,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 115,
+      "hash": "909626d85afcd65f90f392222490445a005916e725f4c4369a8f9a1ff7e2425c",
+      "time": 1.401,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 116,
+      "hash": "ee461cce45c078f5fbf69e3f6bbbb0c3c54f3d1271776007fbd4de012eed7e61",
+      "time": 1.412,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 117,
+      "hash": "8de6da5340a696d5e915f06f0cb844ac77666b6bb7506aaccd1f176688156e47",
+      "time": 1.395,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 118,
+      "hash": "4ec68754d20aed1f1992fc14cd88ad7945e0c2d8a4e6f3811005b9a259387592",
+      "time": 1.394,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 119,
+      "hash": "079c73784828c82bd2bd4a4906a5654fcc973e8678ac15114a0b67d7578c7f46",
+      "time": 1.385,
+      "camera": "摄影机  ·  strain"
+    },
+    {
+      "frame": 120,
+      "hash": "1928765deefb1bb39fbf6c514a9ef9e93c119a8faa46776da576b1716ee1cacc",
+      "time": 1.394,
+      "camera": "摄影机  ·  strain"
+    }
+  ]
+}

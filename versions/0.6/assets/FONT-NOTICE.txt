@@ -1,0 +1,21 @@
+Signs.otf
+Noto Serif CJK TC Bold, Version 2.003. Copyright 2017–2024 Adobe.
+Noto is a trademark of Google Inc.
+
+The glyph subset used by the shop signs was prepared with FontTools 4.69.1
+from the same local typeface used for the 0.1 production. The subset is
+distributed under the SIL Open Font License 1.1. See OFL.txt. The original
+project is at https://github.com/notofonts/noto-cjk.
+The text inventory for this subset is in letters.txt.
+
+Tablet.otf
+The separate sign for 趙太丞家 uses four characters from the same Noto Serif
+CJK TC Bold typeface. This subset was prepared with FontTools 4.69.1.
+It has the same copyright and SIL Open Font License as Signs.otf.
+
+Voice-Serif.otf
+The embedded editing subtitles use a separately named subset of Noto Serif
+CJK TC Bold (Version 2.003, copyright 2017–2024 Adobe), prepared with
+FontTools for the Chinese and English dialogue in edition 0.6. Its internal
+family name is Bian River Third Note. The source, license, and copyright are
+the same as for Signs.otf. See OFL.txt.

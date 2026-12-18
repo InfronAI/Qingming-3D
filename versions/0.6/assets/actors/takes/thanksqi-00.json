@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "vivian",
+    "text": "谢谢姐姐！",
+    "instruct": "小男孩，童声清脆，好奇，普通话自然。开心的小孩拿到礼物，欢快清楚。",
+    "seed": 135357153,
+    "temperature": 0.78
+  },
+  "seconds": 0.96,
+  "rate": 24000,
+  "elapsed": 0.563,
+  "hash": "1abbb75b20a73eb3e4b2711e2c64bf90f295a87ca75c99001ae303ccd3720ba0"
+}

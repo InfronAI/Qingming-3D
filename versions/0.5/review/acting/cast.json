@@ -1,0 +1,333 @@
+{
+  "cues": 47,
+  "roles": 34,
+  "animated_people": 40,
+  "native_sets": 19,
+  "recut_frames": 3024,
+  "recut_shots": 24,
+  "sets": [
+    {
+      "set": "02-train.blend",
+      "sha256": "c3f6c845fe6d3d6fc0e8d890e77bfba2bbbdc4b6272b29923b220a258b8f0685",
+      "replacements": [
+        "train"
+      ],
+      "cast": [
+        3360
+      ],
+      "cues": [
+        "easy"
+      ]
+    },
+    {
+      "set": "04-hamlet.blend",
+      "sha256": "e846434f7b4d8f3532f4ced9ee298cc59f6f910d12be58b776a64f4e3883f2dc",
+      "replacements": [
+        "hamlet"
+      ],
+      "cast": [
+        3251,
+        3331
+      ],
+      "cues": [
+        "road",
+        "willows"
+      ]
+    },
+    {
+      "set": "06-sedan.blend",
+      "sha256": "5875c83436437ff1d3cf515ad0a1512c81baccbe99fb2e04c4c3e3bc256a4151",
+      "replacements": [
+        "sedan"
+      ],
+      "cast": [
+        3151,
+        3152
+      ],
+      "cues": [
+        "pace",
+        "even",
+        "stride"
+      ]
+    },
+    {
+      "set": "11-plank.blend",
+      "sha256": "43ff1dbf6c682d51d11ee173e8eab81761342995ffd75abe51557aac826cfc92",
+      "replacements": [
+        "plank"
+      ],
+      "cast": [
+        4473,
+        4487
+      ],
+      "cues": [
+        "where"
+      ]
+    },
+    {
+      "set": "12-stack.blend",
+      "sha256": "46bc0f08dabc4f66b8af31c5733427b5cdfbe4bb7d9cb89f71f3f54d65e0e19d",
+      "replacements": [
+        "stack"
+      ],
+      "cast": [
+        4473,
+        4487
+      ],
+      "cues": [
+        "stack",
+        "soft",
+        "rest"
+      ]
+    },
+    {
+      "set": "13-tally.blend",
+      "sha256": "83f77bc2a18c6fabbb80a7317e4f7b65e694216be86af81b0fba7139fb3ade90",
+      "replacements": [
+        "tally"
+      ],
+      "cast": [
+        4473,
+        4487,
+        4522,
+        4602
+      ],
+      "cues": [
+        "later",
+        "rest"
+      ]
+    },
+    {
+      "set": "14-tables.blend",
+      "sha256": "b449bb5d8d5861558470d989a2414764f73e8b2d49c4a1591421dce27ce6f01e",
+      "replacements": [
+        "tables"
+      ],
+      "cast": [
+        4473,
+        4487,
+        4522,
+        4602
+      ],
+      "cues": [
+        "window",
+        "cups"
+      ]
+    },
+    {
+      "set": "16-rigging.blend",
+      "sha256": "14fb56677c35649793f803cff55d1e3b44feb78d679c00c02a3375b326d37c2c",
+      "replacements": [
+        "rigging"
+      ],
+      "cast": [
+        4632
+      ],
+      "cues": [
+        "line"
+      ]
+    },
+    {
+      "set": "17-cable.blend",
+      "sha256": "7361c9cc4c397296083b3a52e154b8950e3fd0024ad103417c9e3d9d132a3913",
+      "replacements": [
+        "cable"
+      ],
+      "cast": [
+        103,
+        104,
+        4632
+      ],
+      "cues": [
+        "heard"
+      ]
+    },
+    {
+      "set": "18-pull.blend",
+      "sha256": "ac2cdbf752f2fa631fe91f6043ebaf2a480472d2132b26e6186df8f0ffa83f9b",
+      "replacements": [
+        "pull"
+      ],
+      "cast": [
+        103,
+        104
+      ],
+      "cues": [
+        "ho",
+        "heave"
+      ]
+    },
+    {
+      "set": "Crossing.blend",
+      "sha256": "818027c4cfd54e0316a662fd56f90f7a74a751d53eee3ada1b1a6df146ea3142",
+      "replacements": [
+        "look",
+        "bow",
+        "coil",
+        "haul",
+        "out",
+        "relief"
+      ],
+      "cast": [
+        6,
+        18,
+        24,
+        25,
+        59,
+        61,
+        84,
+        85,
+        86,
+        92
+      ],
+      "cues": [
+        "here",
+        "furl",
+        "down",
+        "thanks",
+        "brace",
+        "hold",
+        "mast",
+        "safe",
+        "farewell",
+        "rope",
+        "catch"
+      ]
+    },
+    {
+      "set": "36-barrow.blend",
+      "sha256": "05710922daf796e0deb237cbd22907f0989983b812474acac510e47f3c7340b9",
+      "replacements": [
+        "barrow"
+      ],
+      "cast": [
+        6178,
+        6455
+      ],
+      "cues": [
+        "wheel",
+        "close"
+      ]
+    },
+    {
+      "set": "40-canopy.blend",
+      "sha256": "75ab27185cf6fafbaf43c2dff2314597b38bdda20ba92a90ee97e22b85e29c44",
+      "replacements": [
+        "canopy"
+      ],
+      "cast": [
+        6745,
+        6747
+      ],
+      "cues": [
+        "hot",
+        "rush"
+      ]
+    },
+    {
+      "set": "44-footbridge.blend",
+      "sha256": "f91fc8e50ad999ee7cee1b7c680b78f7743cc49eedaf669f836aa9a6c93fbce7",
+      "replacements": [
+        "footbridge"
+      ],
+      "cast": [
+        7125,
+        7126,
+        7127,
+        7128
+      ],
+      "cues": [
+        "watch",
+        "see",
+        "ripple"
+      ]
+    },
+    {
+      "set": "46-outside.blend",
+      "sha256": "e27db1b7da046022365b8b40400e06f57d8f7489c95657a101fd32182ba8228c",
+      "replacements": [
+        "outside"
+      ],
+      "cast": [
+        7529,
+        7544
+      ],
+      "cues": [
+        "camel",
+        "pass"
+      ]
+    },
+    {
+      "set": "49-counter.blend",
+      "sha256": "52e3e333ee687d80f2cc1075d0ce840e88835fdf4c30d8d2a17924f46260d9ee",
+      "replacements": [
+        "counter"
+      ],
+      "cast": [
+        7651,
+        7662
+      ],
+      "cues": [
+        "serve",
+        "enjoy",
+        "order",
+        "enough"
+      ]
+    },
+    {
+      "set": "51-stalls.blend",
+      "sha256": "4e6b3bfa60a518858d70073a8d88ffb23de7f41301930e74effcf04ae653a917",
+      "replacements": [
+        "stalls"
+      ],
+      "cast": [
+        8272,
+        8281,
+        8285,
+        8400,
+        8401,
+        8420
+      ],
+      "cues": [
+        "makeway",
+        "letting"
+      ]
+    },
+    {
+      "set": "52-well.blend",
+      "sha256": "d0b03856853d9902fa1e10c65c7249d316b973737433eec7fdac6e28155390f1",
+      "replacements": [
+        "well"
+      ],
+      "cast": [
+        8272,
+        8281,
+        8285,
+        8400,
+        8401,
+        8420
+      ],
+      "cues": [
+        "lift",
+        "help"
+      ]
+    },
+    {
+      "set": "53-pail.blend",
+      "sha256": "6a92f69ffa990cbbd7a03cbe231ac691be48a9d94870503679edec747ed4aed8",
+      "replacements": [
+        "pail"
+      ],
+      "cast": [
+        8400,
+        8401,
+        8420
+      ],
+      "cues": [
+        "lift",
+        "done",
+        "place"
+      ]
+    }
+  ]
+}

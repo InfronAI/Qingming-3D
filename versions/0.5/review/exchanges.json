@@ -1,0 +1,542 @@
+{
+  "source": "86156d53f955a95afe20f5254ff781719d0fc2c248c1d244a0ce2793b2709b46",
+  "recipe": "ea8a292aad5e5dcc330188a12834f9c49cbb637e97e630f544072303df049d43",
+  "set": [
+    {
+      "n": 1,
+      "name": "驴队上路",
+      "file": "output/voices/01-easy.m4a",
+      "first": 442128,
+      "last": 574872,
+      "seconds": 2.7655,
+      "members": [
+        "easy"
+      ],
+      "chapter": 1,
+      "entries": [
+        [
+          "easy",
+          0.133,
+          2.3355
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "name": "篱前问路",
+      "file": "output/voices/02-road.m4a",
+      "first": 939408,
+      "last": 1222319,
+      "seconds": 5.893979166666667,
+      "members": [
+        "road",
+        "willows"
+      ],
+      "chapter": 1,
+      "entries": [
+        [
+          "road",
+          0.133,
+          2.062917
+        ],
+        [
+          "willows",
+          2.863,
+          5.463979
+        ]
+      ]
+    },
+    {
+      "n": 3,
+      "name": "齐步抬轿",
+      "file": "output/voices/03-pace.m4a",
+      "first": 1569648,
+      "last": 1873983,
+      "seconds": 6.3403125,
+      "members": [
+        "pace",
+        "stride",
+        "even"
+      ],
+      "chapter": 1,
+      "entries": [
+        [
+          "pace",
+          0.133,
+          2.086208
+        ],
+        [
+          "stride",
+          2.703,
+          4.957062
+        ],
+        [
+          "even",
+          5.273,
+          5.910312
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "name": "脚夫卸货",
+      "file": "output/voices/04-where.m4a",
+      "first": 3221328,
+      "last": 3817396,
+      "seconds": 12.418083333333334,
+      "members": [
+        "where",
+        "stack",
+        "soft",
+        "rest",
+        "later"
+      ],
+      "chapter": 2,
+      "entries": [
+        [
+          "where",
+          0.133,
+          1.871042
+        ],
+        [
+          "stack",
+          2.953,
+          5.232917
+        ],
+        [
+          "soft",
+          5.533,
+          6.758
+        ],
+        [
+          "rest",
+          7.793,
+          9.156833
+        ],
+        [
+          "later",
+          10.183,
+          11.988083
+        ]
+      ]
+    },
+    {
+      "n": 5,
+      "name": "靠河这桌",
+      "file": "output/voices/05-cups.m4a",
+      "first": 3910128,
+      "last": 4126066,
+      "seconds": 4.498708333333333,
+      "members": [
+        "cups",
+        "window"
+      ],
+      "chapter": 2,
+      "entries": [
+        [
+          "cups",
+          0.133,
+          1.778271
+        ],
+        [
+          "window",
+          2.573,
+          4.068708
+        ]
+      ]
+    },
+    {
+      "n": 6,
+      "name": "岸上应声",
+      "file": "output/voices/06-line.m4a",
+      "first": 4559568,
+      "last": 4821582,
+      "seconds": 5.458625,
+      "members": [
+        "line",
+        "heard"
+      ],
+      "chapter": 2,
+      "entries": [
+        [
+          "line",
+          0.133,
+          2.333
+        ],
+        [
+          "heard",
+          4.253,
+          5.028625
+        ]
+      ]
+    },
+    {
+      "n": 7,
+      "name": "一齐使劲",
+      "file": "output/voices/07-heave.m4a",
+      "first": 4990128,
+      "last": 5194942,
+      "seconds": 4.266958333333333,
+      "members": [
+        "heave",
+        "ho"
+      ],
+      "chapter": 2,
+      "entries": [
+        [
+          "heave",
+          0.133,
+          2.158542
+        ],
+        [
+          "ho",
+          2.563,
+          3.836958
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "name": "隔水递绳",
+      "file": "output/voices/08-mast.m4a",
+      "first": 6189168,
+      "last": 6607018,
+      "seconds": 8.705208333333333,
+      "members": [
+        "mast",
+        "rope",
+        "here",
+        "catch"
+      ],
+      "chapter": 3,
+      "entries": [
+        [
+          "mast",
+          0.133,
+          2.178
+        ],
+        [
+          "rope",
+          2.503,
+          3.530583
+        ],
+        [
+          "here",
+          4.243,
+          6.044417
+        ],
+        [
+          "catch",
+          7.623,
+          8.275208
+        ]
+      ]
+    },
+    {
+      "n": 9,
+      "name": "放桅绞绳",
+      "file": "output/voices/09-furl.m4a",
+      "first": 6808848,
+      "last": 7118997,
+      "seconds": 6.4614375,
+      "members": [
+        "furl",
+        "brace",
+        "hold"
+      ],
+      "chapter": 3,
+      "entries": [
+        [
+          "furl",
+          0.133,
+          2.127042
+        ],
+        [
+          "brace",
+          3.213,
+          5.153
+        ],
+        [
+          "hold",
+          5.363,
+          6.031438
+        ]
+      ]
+    },
+    {
+      "n": 10,
+      "name": "过桥低头",
+      "file": "output/voices/10-down.m4a",
+      "first": 7507248,
+      "last": 7562262,
+      "seconds": 1.146125,
+      "members": [
+        "down"
+      ],
+      "chapter": 3,
+      "entries": [
+        [
+          "down",
+          0.133,
+          0.716125
+        ]
+      ]
+    },
+    {
+      "n": 11,
+      "name": "挥手道别",
+      "file": "output/voices/11-thanks.m4a",
+      "first": 7824048,
+      "last": 8208192,
+      "seconds": 8.003,
+      "members": [
+        "thanks",
+        "farewell",
+        "safe"
+      ],
+      "chapter": 3,
+      "entries": [
+        [
+          "thanks",
+          0.133,
+          2.928812
+        ],
+        [
+          "farewell",
+          4.028,
+          5.983
+        ],
+        [
+          "safe",
+          6.018,
+          7.573
+        ]
+      ]
+    },
+    {
+      "n": 12,
+      "name": "小心车轮",
+      "file": "output/voices/12-wheel.m4a",
+      "first": 8977488,
+      "last": 9174402,
+      "seconds": 4.102375,
+      "members": [
+        "wheel",
+        "close"
+      ],
+      "chapter": 4,
+      "entries": [
+        [
+          "wheel",
+          0.133,
+          1.406958
+        ],
+        [
+          "close",
+          2.093,
+          3.672375
+        ]
+      ]
+    },
+    {
+      "n": 13,
+      "name": "茶还烫着",
+      "file": "output/voices/13-rush.m4a",
+      "first": 9983808,
+      "last": 10251792,
+      "seconds": 5.583,
+      "members": [
+        "rush",
+        "hot"
+      ],
+      "chapter": 4,
+      "entries": [
+        [
+          "rush",
+          0.133,
+          1.472729
+        ],
+        [
+          "hot",
+          3.248,
+          5.153
+        ]
+      ]
+    },
+    {
+      "n": 14,
+      "name": "平桥看水",
+      "file": "output/voices/14-watch.m4a",
+      "first": 11135088,
+      "last": 11396832,
+      "seconds": 5.453,
+      "members": [
+        "watch",
+        "ripple",
+        "see"
+      ],
+      "chapter": 5,
+      "entries": [
+        [
+          "watch",
+          0.133,
+          1.049375
+        ],
+        [
+          "ripple",
+          1.623,
+          3.383
+        ],
+        [
+          "see",
+          3.563,
+          5.023
+        ]
+      ]
+    },
+    {
+      "n": 15,
+      "name": "驼队借道",
+      "file": "output/voices/15-camel.m4a",
+      "first": 11770128,
+      "last": 11974951,
+      "seconds": 4.267145833333333,
+      "members": [
+        "camel",
+        "pass"
+      ],
+      "chapter": 5,
+      "entries": [
+        [
+          "camel",
+          0.133,
+          1.941688
+        ],
+        [
+          "pass",
+          2.478,
+          3.837146
+        ]
+      ]
+    },
+    {
+      "n": 16,
+      "name": "店家斟茶",
+      "file": "output/voices/16-order.m4a",
+      "first": 12664368,
+      "last": 12945077,
+      "seconds": 5.848104166666666,
+      "members": [
+        "order",
+        "serve",
+        "enough",
+        "enjoy"
+      ],
+      "chapter": 6,
+      "entries": [
+        [
+          "order",
+          0.133,
+          1.578
+        ],
+        [
+          "serve",
+          1.613,
+          2.194833
+        ],
+        [
+          "enough",
+          2.863,
+          4.298
+        ],
+        [
+          "enjoy",
+          4.543,
+          5.418104
+        ]
+      ]
+    },
+    {
+      "n": 17,
+      "name": "街口让路",
+      "file": "output/voices/17-makeway.m4a",
+      "first": 13200048,
+      "last": 13394003,
+      "seconds": 4.040729166666667,
+      "members": [
+        "makeway",
+        "letting"
+      ],
+      "chapter": 6,
+      "entries": [
+        [
+          "makeway",
+          0.133,
+          1.439792
+        ],
+        [
+          "letting",
+          2.373,
+          3.610729
+        ]
+      ]
+    },
+    {
+      "n": 18,
+      "name": "井边汲水",
+      "file": "output/voices/18-help.m4a",
+      "first": 13491408,
+      "last": 13975500,
+      "seconds": 10.08525,
+      "members": [
+        "help",
+        "lift",
+        "place",
+        "done"
+      ],
+      "chapter": 6,
+      "entries": [
+        [
+          "help",
+          0.133,
+          1.384292
+        ],
+        [
+          "lift",
+          2.443,
+          4.182562
+        ],
+        [
+          "place",
+          5.423,
+          7.361396
+        ],
+        [
+          "done",
+          8.733,
+          9.65525
+        ]
+      ]
+    }
+  ],
+  "files": {
+    "output/voices/01-easy.m4a": "8c3fe637de0024c7bd0ef17177a91509bd23d344d58e7b3e0b8951467484f0db",
+    "output/voices/02-road.m4a": "137ba4ef2d847cb4812327935c09629db7f3c3caa8d067df745050367b451468",
+    "output/voices/03-pace.m4a": "caa3dfe407630ae00fa78a6555a8488343fa67159c037b49fb8939b689bf37a1",
+    "output/voices/04-where.m4a": "c7e1421af9c2eca717405c74d7350802f6821bb87a2b5a165235a534c6e65576",
+    "output/voices/05-cups.m4a": "d1b7e460dc0785e5d7fd5385b593bcd54f941ea9332112b14e2ad1761d54ec25",
+    "output/voices/06-line.m4a": "ecfc87cd863b77f68b57fede7a74dbdb1199c91497999ee71aeae2cacff72be3",
+    "output/voices/07-heave.m4a": "73220ca1a5dcdf7cfe0b13fc191aaa266a7dec28342ea92ad75a44a082227787",
+    "output/voices/08-mast.m4a": "90aaa9cd8e8ada0aa436908f3a9306fad8c157b957fc6cd4c9f6c60203f1b21e",
+    "output/voices/09-furl.m4a": "b8290a4e63f86118a4d60dec85ffcc8cb52d1db75e71f923f6bba7b220fc719a",
+    "output/voices/10-down.m4a": "7ec909f89d9367f8e7937d33778a2acdcab1c808f45ee4015f92cb20edaf9a88",
+    "output/voices/11-thanks.m4a": "5da21ee0efd9bfebb098ec45ad8c9fb84224edb284fe4bf643503f144f3ea00a",
+    "output/voices/12-wheel.m4a": "45f6b6f7cfc155d6f8a9279c2556640696212febd517fcf2bec01c1b760d9ffc",
+    "output/voices/13-rush.m4a": "5d0d3da18e88089b78246cd87d27635baacd5bb8685c67972cd1eae8063d82c2",
+    "output/voices/14-watch.m4a": "9708a26edc9866b9fc0fc971daef3880a0bd95a5308c75fd3defa2ea194eecb9",
+    "output/voices/15-camel.m4a": "3133089efbd1ed5c26004492e4edd789e126a5885022f72c329d5d9ea36d6e11",
+    "output/voices/16-order.m4a": "8cae3075c58641372bced776e8e8dd5bba6a73bd92531b607ee3d36ed9e09ca0",
+    "output/voices/17-makeway.m4a": "2aa9b1c3d02cd0665a1b39214c32e4d2168e26609a3b9b029fa1646a7c41ea09",
+    "output/voices/18-help.m4a": "bb993d911eb3caeeee1d7008ce9c16e89c5897392574278b16fdb7ec313ad9a3"
+  }
+}

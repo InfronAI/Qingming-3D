@@ -1,0 +1,338 @@
+[
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 6.0,
+    "pan": -0.3925461761341834,
+    "distance": 3.0241295764166147
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 6.0,
+    "pan": 0.46910876038303967,
+    "distance": 2.803345345817446
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 12.0,
+    "pan": -0.40692234215087525,
+    "distance": 2.9114046325007594
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 12.0,
+    "pan": 0.47881400570485333,
+    "distance": 2.661188129935016
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 18.0,
+    "pan": -0.43641436845394904,
+    "distance": 2.7913977679709094
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 18.0,
+    "pan": 0.4808434057662077,
+    "distance": 2.528715271525088
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 24.0,
+    "pan": -0.46802746851403815,
+    "distance": 2.6823858321737473
+  },
+  {
+    "kind": "call",
+    "bird": "Mallard · hen",
+    "frame": 24.0,
+    "pan": 0.3148563692055843,
+    "distance": 2.3148157407087666
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 24.0,
+    "pan": 0.48851837789871233,
+    "distance": 2.4279988114940902
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 30.0,
+    "pan": -0.48162507884540295,
+    "distance": 2.599662773048203
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 30.0,
+    "pan": 0.5072338907790767,
+    "distance": 2.365781158574244
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 36.0,
+    "pan": -0.4692020456384268,
+    "distance": 2.550349285673237
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 36.0,
+    "pan": 0.5266615957641828,
+    "distance": 2.331927579942856
+  },
+  {
+    "kind": "duck_dip",
+    "bird": "Mallard · drake",
+    "frame": 37.0,
+    "pan": -0.7983170905830241,
+    "distance": 2.6882164535207558
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 42.0,
+    "pan": -0.4435720129017504,
+    "distance": 2.5342501841829437
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 42.0,
+    "pan": 0.5310197096473089,
+    "distance": 2.3093375413306063
+  },
+  {
+    "kind": "duck_lift",
+    "bird": "Mallard · drake",
+    "frame": 43.0,
+    "pan": -0.781416410303174,
+    "distance": 2.671973842889529
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 48.0,
+    "pan": -0.4341205578841366,
+    "distance": 2.5462790712747916
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 48.0,
+    "pan": 0.5075752253055786,
+    "distance": 2.282438419353242
+  },
+  {
+    "kind": "bead",
+    "bird": "Mallard · drake",
+    "frame": 52.87900733947754,
+    "pan": -0.735225434045583,
+    "distance": 2.6594244416702897
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 54.0,
+    "pan": -0.45801075767656513,
+    "distance": 2.5798845936877863
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 54.0,
+    "pan": 0.4601217494936602,
+    "distance": 2.2460840241594795
+  },
+  {
+    "kind": "call",
+    "bird": "Mallard · drake",
+    "frame": 60.0,
+    "pan": -0.6976370718654449,
+    "distance": 2.642289246687342
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 60.0,
+    "pan": -0.4917003310056993,
+    "distance": 2.625840631487151
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 60.0,
+    "pan": 0.4215784953421794,
+    "distance": 2.2072397724320365
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 66.0,
+    "pan": -0.5061927270631522,
+    "distance": 2.670038861137464
+  },
+  {
+    "kind": "duck_dip",
+    "bird": "Mallard · hen",
+    "frame": 66.0,
+    "pan": 0.07282115574834466,
+    "distance": 2.2019447071712395
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 66.0,
+    "pan": 0.4127040825016371,
+    "distance": 2.1686683419544885
+  },
+  {
+    "kind": "duck_lift",
+    "bird": "Mallard · hen",
+    "frame": 71.0,
+    "pan": 0.06535795760458701,
+    "distance": 2.1545084117119107
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 72.0,
+    "pan": -0.48689643268093097,
+    "distance": 2.6994069719728615
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 72.0,
+    "pan": 0.4303912336536637,
+    "distance": 2.131628091896574
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 78.0,
+    "pan": -0.4428532582523054,
+    "distance": 2.7112475995624306
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 78.0,
+    "pan": 0.4532099595190935,
+    "distance": 2.1003522649848017
+  },
+  {
+    "kind": "bead",
+    "bird": "Mallard · hen",
+    "frame": 79.77042961120605,
+    "pan": 0.1270340555409378,
+    "distance": 2.123797099561456
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 84.0,
+    "pan": -0.41205904689238143,
+    "distance": 2.71887833741803
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 84.0,
+    "pan": 0.4415260032843389,
+    "distance": 2.081074920870993
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 90.0,
+    "pan": -0.40006801900707123,
+    "distance": 2.735043335027338
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 90.0,
+    "pan": 0.41093789539669434,
+    "distance": 2.0886397895610127
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 96.0,
+    "pan": -0.38738372558836504,
+    "distance": 2.7666403312942554
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 96.0,
+    "pan": 0.40378825087018727,
+    "distance": 2.13258933901498
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 102.0,
+    "pan": -0.3624954425254246,
+    "distance": 2.8189573704380977
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 102.0,
+    "pan": 0.4266217109109401,
+    "distance": 2.210553957389707
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 108.0,
+    "pan": -0.3214017983669515,
+    "distance": 2.893851943105081
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 108.0,
+    "pan": 0.46001049762324936,
+    "distance": 2.3136272659103883
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 114.0,
+    "pan": -0.2791035380255203,
+    "distance": 2.9934726873349375
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 114.0,
+    "pan": 0.46940953521749074,
+    "distance": 2.428483157027528
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · drake",
+    "frame": 120.0,
+    "pan": -0.2568754016255436,
+    "distance": 3.1161248444153133
+  },
+  {
+    "kind": "wake",
+    "bird": "Mallard · hen",
+    "frame": 120.0,
+    "pan": 0.43710779818645756,
+    "distance": 2.541496588873246
+  }
+]

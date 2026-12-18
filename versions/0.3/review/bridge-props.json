@@ -1,0 +1,114 @@
+{
+  "source": {
+    "reference": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+    "wide": "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+    "caught": "18f8a5c33a16d3907c4db68b4affd51895acd8fc429f180c1a0a789bfd56b5c9",
+    "find": "8584ea76778861660cae3c9e5246ecd436fb73cb4e44db71e5a6ddd33d600fcb",
+    "call": "fc259172815f8fa56a09b431e7b2b9cc84ab717934b2af19fd6480c123d188c3",
+    "purchase": "25f7eacecfec20a2ce6c1f12de0c7bd83681ce1436ac4a3a6c4590c001fddd51",
+    "listen": "24b67011b90c3ccd108485bd5332f8f8a762d9ac2f1d1ecc0b88d9455bc69d89",
+    "loose": "65964bd92e23564753287e04aed006a54830a78afe01fe642088772cfe165f5a"
+  },
+  "nodes": [
+    "漕舟   •   Main boat",
+    "绞绳人  ·  024",
+    "船橹 1  •  sweep",
+    "船橹 2  •  sweep",
+    "船橹 3  •  sweep",
+    "船橹 4  •  sweep"
+  ],
+  "reference_frames": 1680,
+  "views": {
+    "wide": {
+      "offset_frames": 0,
+      "frames": 984,
+      "world_max_abs": 0.0,
+      "prop": "漕舟   •   Main boat",
+      "local_frame": 337,
+      "reference_frame": 337,
+      "oar_max_abs": 0.0,
+      "child_samples": 984,
+      "child_m": 0.0,
+      "hook_samples": 984,
+      "hook_m": 0.0009368201103404892
+    },
+    "caught": {
+      "offset_frames": 0,
+      "frames": 120,
+      "world_max_abs": 0.0,
+      "prop": "漕舟   •   Main boat",
+      "local_frame": 1,
+      "reference_frame": 1,
+      "oar_max_abs": 0.0,
+      "child_samples": 0,
+      "child_m": 0,
+      "hook_samples": 69,
+      "hook_m": 6.743495761743046e-07
+    },
+    "find": {
+      "offset_frames": 0,
+      "frames": 144,
+      "world_max_abs": 0.0,
+      "prop": "漕舟   •   Main boat",
+      "local_frame": 1,
+      "reference_frame": 1,
+      "oar_max_abs": 0.0,
+      "child_samples": 108,
+      "child_m": 0.0,
+      "hook_samples": 0,
+      "hook_m": 0
+    },
+    "call": {
+      "offset_frames": 408,
+      "frames": 96,
+      "world_max_abs": 0.0,
+      "prop": "漕舟   •   Main boat",
+      "local_frame": 1,
+      "reference_frame": 409,
+      "oar_max_abs": 0.0,
+      "child_samples": 96,
+      "child_m": 0.0,
+      "hook_samples": 0,
+      "hook_m": 0
+    },
+    "purchase": {
+      "offset_frames": 744,
+      "frames": 96,
+      "world_max_abs": 0.0,
+      "prop": "漕舟   •   Main boat",
+      "local_frame": 1,
+      "reference_frame": 745,
+      "oar_max_abs": 0.0,
+      "child_samples": 0,
+      "child_m": 0,
+      "hook_samples": 0,
+      "hook_m": 0
+    },
+    "listen": {
+      "offset_frames": 1128,
+      "frames": 96,
+      "world_max_abs": 0.0,
+      "prop": "漕舟   •   Main boat",
+      "local_frame": 1,
+      "reference_frame": 1129,
+      "oar_max_abs": 0.0,
+      "child_samples": 96,
+      "child_m": 0.0,
+      "hook_samples": 0,
+      "hook_m": 0
+    },
+    "loose": {
+      "offset_frames": 1560,
+      "frames": 120,
+      "world_max_abs": 0.0,
+      "prop": "漕舟   •   Main boat",
+      "local_frame": 1,
+      "reference_frame": 1561,
+      "oar_max_abs": 0.0,
+      "child_samples": 0,
+      "child_m": 0,
+      "hook_samples": 181,
+      "hook_m": 6.743495761743046e-07
+    }
+  }
+}

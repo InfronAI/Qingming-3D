@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "uncle_fu",
+    "text": "慢点儿，慢点儿！",
+    "instruct": "常年赶路的男子，声音低沉，亲切地吆喝着牲口放慢脚步。",
+    "seed": 157457766,
+    "temperature": 0.78
+  },
+  "seconds": 2.08,
+  "rate": 24000,
+  "elapsed": 1.633,
+  "hash": "02a1d3ccc1529df2687f190f2461e3e5e41914d2668e8530c47c22fa6e99b280"
+}

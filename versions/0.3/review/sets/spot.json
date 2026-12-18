@@ -1,0 +1,21 @@
+{
+  "shot": "spot",
+  "name": "纸燕过虹桥  ·  49  回身",
+  "order": 49,
+  "frames": 96,
+  "objects": 173,
+  "actors": 11,
+  "meshes": 128,
+  "vertices": 418054,
+  "deformations": 40,
+  "limbs": {
+    "船工  ·  爹  ·  024": [
+      0.5037,
+      0.375,
+      0.7592,
+      0.875
+    ]
+  },
+  "external": [],
+  "sha256": "8ea80f9b1d1a29d2a8271c49ee564379b08e63636cd65ed8efacdc67c5bcffe6"
+}

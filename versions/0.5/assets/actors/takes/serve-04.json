@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "好嘞！",
+    "instruct": "年轻小伙子，开朗热情，明快利落地招呼客人，声音清晰亲切。",
+    "seed": 123777461,
+    "temperature": 0.78
+  },
+  "seconds": 0.64,
+  "rate": 24000,
+  "elapsed": 0.433,
+  "hash": "4642818d912690d20163bd8c7761391b8e003647bbcce167a290cdbee5802a4a"
+}

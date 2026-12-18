@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+if [ -z "${PYTHON:-}" ]; then
+    if [ -x .venv/bin/python ]; then PYTHON=.venv/bin/python
+    elif [ -x .tools/venv/bin/python ]; then PYTHON=.tools/venv/bin/python
+    else PYTHON=python3
+    fi
+fi
+if [ "${1:-}" = film ]; then
+    shift
+    exec "$PYTHON" -Bu src/feature.py "$@"
+fi
+exec "$PYTHON" -Bu src/produce.py "$@"

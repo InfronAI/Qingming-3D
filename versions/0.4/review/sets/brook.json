@@ -1,0 +1,14 @@
+{
+  "shot": "brook",
+  "name": "清明上河图  ·  01  野水疏林",
+  "order": 1,
+  "frames": 216,
+  "objects": 144,
+  "actors": 5,
+  "meshes": 116,
+  "vertices": 879749,
+  "deformations": 30,
+  "limbs": {},
+  "external": [],
+  "sha256": "f6c671aa509dc453bdc7471e54d1c0ca7cfdb8d0fea270ec726bdd5deef32465"
+}

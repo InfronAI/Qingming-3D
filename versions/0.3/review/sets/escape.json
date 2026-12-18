@@ -1,0 +1,14 @@
+{
+  "shot": "escape",
+  "name": "纸燕过虹桥  ·  22  脱手",
+  "order": 22,
+  "frames": 120,
+  "objects": 987,
+  "actors": 88,
+  "meshes": 617,
+  "vertices": 1187834,
+  "deformations": 186,
+  "limbs": {},
+  "external": [],
+  "sha256": "d2c0ceb8d98c12e4a16348fa63babd3a5236fc011c9b004ea64952c25cad7df3"
+}

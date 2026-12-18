@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "vivian",
+    "text": "都往我这边站！",
+    "instruct": "热心直爽的中年女子，亲切的普通话。大声招呼人群，干练有力。",
+    "seed": 255736391,
+    "temperature": 0.78
+  },
+  "seconds": 1.6,
+  "rate": 24000,
+  "elapsed": 1.914,
+  "hash": "caa35e90b4f7d25ae1d7e6add66b6f8828ed8151c084a32c72172f08eb7cb20a"
+}

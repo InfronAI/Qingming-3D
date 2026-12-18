@@ -1,0 +1,21 @@
+{
+  "shot": "screen",
+  "name": "清明上河图  ·  43  车帘",
+  "order": 43,
+  "frames": 144,
+  "objects": 849,
+  "actors": 100,
+  "meshes": 702,
+  "vertices": 1270476,
+  "deformations": 221,
+  "limbs": {
+    "牵车  ·  5307": [
+      0.4806,
+      3.1667,
+      0.7382,
+      5.5833
+    ]
+  },
+  "external": [],
+  "sha256": "65652cef1501a675d338a61cdaad9e915994a7d54b107b6fd6b5a65ffddbcca0"
+}

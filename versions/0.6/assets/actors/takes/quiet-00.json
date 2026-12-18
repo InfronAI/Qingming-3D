@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "serena",
+    "text": "各位，能不能……静一静？",
+    "instruct": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。鼓起勇气喊住众人，先犹豫一下，再放开音量。",
+    "seed": 110475123,
+    "temperature": 0.78
+  },
+  "seconds": 3.92,
+  "rate": 24000,
+  "elapsed": 4.264,
+  "hash": "a33e2f6e5e8d2ce112cb93fc44e3edd91fc15ed4f74cdb3f8b5e3f6f0a485b1d"
+}

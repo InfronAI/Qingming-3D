@@ -1,0 +1,14 @@
+{
+  "shot": "tower",
+  "name": "清明上河图  ·  45  城门楼",
+  "order": 45,
+  "frames": 192,
+  "objects": 781,
+  "actors": 73,
+  "meshes": 575,
+  "vertices": 1327431,
+  "deformations": 179,
+  "limbs": {},
+  "external": [],
+  "sha256": "5c503501d639a1832e5024de209d2df0971b5f44ebbf67f9b892cc4484378635"
+}

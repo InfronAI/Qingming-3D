@@ -1,0 +1,1155 @@
+{
+  "stems": {
+    "delivery": {
+      "Qingming.wav": {
+        "frames": 14400000,
+        "rate": 48000,
+        "channels": 2,
+        "subtype": "PCM_24",
+        "sha256": "9892b20a80f270b28cfa6c2bf7e3ee3d603fb3f0c02a9c8ea2fdbdbf02ef4358"
+      },
+      "Dialogue.wav": {
+        "frames": 14400000,
+        "rate": 48000,
+        "channels": 2,
+        "subtype": "PCM_24",
+        "sha256": "86156d53f955a95afe20f5254ff781719d0fc2c248c1d244a0ce2793b2709b46"
+      },
+      "Music-Effects.wav": {
+        "frames": 14400000,
+        "rate": 48000,
+        "channels": 2,
+        "subtype": "PCM_24",
+        "sha256": "517d9ed1c62921dbbfbbc92583f6a38db878bdec00990801a40db2ccad6a8eda"
+      }
+    },
+    "residual_lsb": 0,
+    "pcm_frames": 14400000,
+    "original_beds": {
+      "stems/01-strings.wav": "44627ccb7881ff9f7de7133f0349fefbeae6ecfa787f6aa1f3031757eaadf7ac",
+      "stems/02-winds.wav": "27b3aeecab378bb741c736ee32f969be5d7fa4bd081df55e86435e05ecc5251e",
+      "stems/03-pulse.wav": "e8aaffc2552c30d7859a993c49d74cb2d28027b1831cacdda99b04d08c6a1bd0",
+      "stems/04-water.wav": "068510bf5b9924264b22e4390968c189009cf1222f8d0655a6ae56b420efaedd",
+      "stems/05-work.wav": "9671019736b10eb5e7120d9e8be8b66fc1781070414e01e9a4ffde1920dff0c7",
+      "stems/06-market.wav": "7ed386efd6ab0f0621f968f09b37dfdb6b53e8a151cc2931e529ec243805599b",
+      "stems/08-breeze.wav": "54aa7a202768176ed42d324a993ed8f7e8d1f5b10bdb8c7a9ee30335247d0f1a",
+      "stems/09-steps.wav": "423a6013179c8d6718b68570e7cc91c2367ba1349e5dbf9a0778fb5920261f22",
+      "stems/10-spaces.wav": "b8e1b73654639dfe0f0ce50fe54ad1f67e06d0e15029ec0c3c2f54f456fa8c9d"
+    }
+  },
+  "acting": {
+    "performance": [
+      {
+        "key": "easy",
+        "role": "赶脚人",
+        "person": 3360,
+        "source": "easy-00.wav",
+        "timbre": "uncle_fu",
+        "frames": {
+          "first_jaw": 227,
+          "last_jaw": 276,
+          "moving_keys": 47,
+          "jaw_max": 0.8995
+        },
+        "first_sample": 448512,
+        "samples": 105720,
+        "offset_samples": 5,
+        "correlation": 0.95482,
+        "speech_vs_bed_dB": 6.012,
+        "peak": -4.193,
+        "speech_rms": -20.452,
+        "space": "lane"
+      },
+      {
+        "key": "road",
+        "role": "行路人",
+        "person": 3251,
+        "source": "road-06.wav",
+        "timbre": "ryan",
+        "frames": {
+          "first_jaw": 481,
+          "last_jaw": 518,
+          "moving_keys": 30,
+          "jaw_max": 0.8638
+        },
+        "first_sample": 945792,
+        "samples": 92636,
+        "offset_samples": 2,
+        "correlation": 0.98954,
+        "speech_vs_bed_dB": 7.087,
+        "peak": -5.418,
+        "speech_rms": -20.902,
+        "space": "country"
+      },
+      {
+        "key": "willows",
+        "role": "篱边人",
+        "person": 3331,
+        "source": "willows-12.wav",
+        "timbre": "vivian",
+        "frames": {
+          "first_jaw": 540,
+          "last_jaw": 600,
+          "moving_keys": 55,
+          "jaw_max": 0.8919
+        },
+        "first_sample": 1076832,
+        "samples": 124847,
+        "offset_samples": 2,
+        "correlation": 0.94805,
+        "speech_vs_bed_dB": 7.482,
+        "peak": -5.781,
+        "speech_rms": -20.164,
+        "space": "country"
+      },
+      {
+        "key": "pace",
+        "role": "后轿夫",
+        "person": 3151,
+        "source": "pace-02.wav",
+        "timbre": "dylan",
+        "frames": {
+          "first_jaw": 790,
+          "last_jaw": 834,
+          "moving_keys": 43,
+          "jaw_max": 0.8927
+        },
+        "first_sample": 1576032,
+        "samples": 93754,
+        "offset_samples": 3,
+        "correlation": 0.94787,
+        "speech_vs_bed_dB": 4.941,
+        "peak": -4.314,
+        "speech_rms": -20.31,
+        "space": "lane"
+      },
+      {
+        "key": "stride",
+        "role": "前轿夫",
+        "person": 3152,
+        "source": "stride-03.wav",
+        "timbre": "ryan",
+        "frames": {
+          "first_jaw": 852,
+          "last_jaw": 903,
+          "moving_keys": 43,
+          "jaw_max": 0.8397
+        },
+        "first_sample": 1699392,
+        "samples": 108195,
+        "offset_samples": 4,
+        "correlation": 0.97707,
+        "speech_vs_bed_dB": 5.208,
+        "peak": -5.324,
+        "speech_rms": -21.157,
+        "space": "lane"
+      },
+      {
+        "key": "even",
+        "role": "后轿夫",
+        "person": 3151,
+        "source": "even-02.wav",
+        "timbre": "dylan",
+        "frames": {
+          "first_jaw": 913,
+          "last_jaw": 926,
+          "moving_keys": 14,
+          "jaw_max": 0.7226
+        },
+        "first_sample": 1822752,
+        "samples": 30591,
+        "offset_samples": 1,
+        "correlation": 0.92305,
+        "speech_vs_bed_dB": 5.65,
+        "peak": -4.729,
+        "speech_rms": -20.887,
+        "space": "lane"
+      },
+      {
+        "key": "where",
+        "role": "脚夫",
+        "person": 4473,
+        "source": "where-04.wav",
+        "timbre": "ryan",
+        "frames": {
+          "first_jaw": 1615,
+          "last_jaw": 1655,
+          "moving_keys": 27,
+          "jaw_max": 0.8884
+        },
+        "first_sample": 3227712,
+        "samples": 83426,
+        "offset_samples": 2,
+        "correlation": 0.97269,
+        "speech_vs_bed_dB": 4.484,
+        "peak": -6.209,
+        "speech_rms": -21.383,
+        "space": "quay"
+      },
+      {
+        "key": "stack",
+        "role": "点货人",
+        "person": 4487,
+        "source": "stack-00.wav",
+        "timbre": "uncle_fu",
+        "frames": {
+          "first_jaw": 1683,
+          "last_jaw": 1735,
+          "moving_keys": 45,
+          "jaw_max": 0.8832
+        },
+        "first_sample": 3363072,
+        "samples": 109436,
+        "offset_samples": 3,
+        "correlation": 0.94382,
+        "speech_vs_bed_dB": 7.374,
+        "peak": -3.207,
+        "speech_rms": -20.326,
+        "space": "quay"
+      },
+      {
+        "key": "soft",
+        "role": "点货人",
+        "person": 4487,
+        "source": "soft-03.wav",
+        "timbre": "uncle_fu",
+        "frames": {
+          "first_jaw": 1745,
+          "last_jaw": 1770,
+          "moving_keys": 26,
+          "jaw_max": 0.7498
+        },
+        "first_sample": 3486912,
+        "samples": 58800,
+        "offset_samples": 1,
+        "correlation": 0.90885,
+        "speech_vs_bed_dB": 4.524,
+        "peak": -5.544,
+        "speech_rms": -21.152,
+        "space": "quay"
+      },
+      {
+        "key": "rest",
+        "role": "点货人",
+        "person": 4487,
+        "source": "rest-00.wav",
+        "timbre": "uncle_fu",
+        "frames": {
+          "first_jaw": 1799,
+          "last_jaw": 1829,
+          "moving_keys": 23,
+          "jaw_max": 0.8821
+        },
+        "first_sample": 3595392,
+        "samples": 65464,
+        "offset_samples": 1,
+        "correlation": 0.87454,
+        "speech_vs_bed_dB": 8.117,
+        "peak": -5.156,
+        "speech_rms": -20.781,
+        "space": "quay"
+      },
+      {
+        "key": "later",
+        "role": "脚夫",
+        "person": 4473,
+        "source": "later-01.wav",
+        "timbre": "ryan",
+        "frames": {
+          "first_jaw": 1857,
+          "last_jaw": 1896,
+          "moving_keys": 35,
+          "jaw_max": 0.8918
+        },
+        "first_sample": 3710112,
+        "samples": 86644,
+        "offset_samples": 3,
+        "correlation": 0.84848,
+        "speech_vs_bed_dB": 6.525,
+        "peak": -4.464,
+        "speech_rms": -21.11,
+        "space": "far"
+      },
+      {
+        "key": "cups",
+        "role": "端茶人",
+        "person": 4602,
+        "source": "cups-03.wav",
+        "timbre": "dylan",
+        "frames": {
+          "first_jaw": 1960,
+          "last_jaw": 1997,
+          "moving_keys": 33,
+          "jaw_max": 0.8955
+        },
+        "first_sample": 3916512,
+        "samples": 78973,
+        "offset_samples": 3,
+        "correlation": 0.9407,
+        "speech_vs_bed_dB": 5.403,
+        "peak": -4.841,
+        "speech_rms": -19.949,
+        "space": "shelter"
+      },
+      {
+        "key": "window",
+        "role": "棚下茶客",
+        "person": 4522,
+        "source": "window-03.wav",
+        "timbre": "vivian",
+        "frames": {
+          "first_jaw": 2018,
+          "last_jaw": 2051,
+          "moving_keys": 29,
+          "jaw_max": 0.8517
+        },
+        "first_sample": 4033632,
+        "samples": 71794,
+        "offset_samples": 3,
+        "correlation": 0.90882,
+        "speech_vs_bed_dB": 7.357,
+        "peak": -5.67,
+        "speech_rms": -20.332,
+        "space": "shelter"
+      },
+      {
+        "key": "line",
+        "role": "理绳人",
+        "person": 4632,
+        "source": "line-01.wav",
+        "timbre": "dylan",
+        "frames": {
+          "first_jaw": 2285,
+          "last_jaw": 2335,
+          "moving_keys": 51,
+          "jaw_max": 0.8984
+        },
+        "first_sample": 4565952,
+        "samples": 105600,
+        "offset_samples": 2,
+        "correlation": 0.95763,
+        "speech_vs_bed_dB": 6.057,
+        "peak": -4.149,
+        "speech_rms": -18.972,
+        "space": "river"
+      },
+      {
+        "key": "heard",
+        "role": "领纤人",
+        "person": 104,
+        "source": "heard-00.wav",
+        "timbre": "ryan",
+        "frames": {
+          "first_jaw": 2384,
+          "last_jaw": 2399,
+          "moving_keys": 16,
+          "jaw_max": 0.8974
+        },
+        "first_sample": 4763712,
+        "samples": 37230,
+        "offset_samples": 3,
+        "correlation": 0.90569,
+        "speech_vs_bed_dB": 4.853,
+        "peak": -6.153,
+        "speech_rms": -20.992,
+        "space": "far"
+      },
+      {
+        "key": "heave",
+        "role": "领纤人",
+        "person": 104,
+        "source": "heave-03.wav",
+        "timbre": "ryan",
+        "frames": {
+          "first_jaw": 2500,
+          "last_jaw": 2546,
+          "moving_keys": 33,
+          "jaw_max": 1.0
+        },
+        "first_sample": 4996512,
+        "samples": 97226,
+        "offset_samples": 3,
+        "correlation": 0.87767,
+        "speech_vs_bed_dB": 4.924,
+        "peak": -5.25,
+        "speech_rms": -21.85,
+        "space": "lane"
+      },
+      {
+        "key": "ho",
+        "role": "纤夫",
+        "person": 103,
+        "source": "ho-04.wav",
+        "timbre": "uncle_fu",
+        "frames": {
+          "first_jaw": 2559,
+          "last_jaw": 2586,
+          "moving_keys": 28,
+          "jaw_max": 0.8874
+        },
+        "first_sample": 5113152,
+        "samples": 61150,
+        "offset_samples": 2,
+        "correlation": 0.98701,
+        "speech_vs_bed_dB": 5.082,
+        "peak": -6.707,
+        "speech_rms": -20.35,
+        "space": "lane"
+      },
+      {
+        "key": "mast",
+        "role": "扶栏人",
+        "person": 59,
+        "source": "mast-03.wav",
+        "timbre": "uncle_fu",
+        "frames": {
+          "first_jaw": 3099,
+          "last_jaw": 3145,
+          "moving_keys": 38,
+          "jaw_max": 1.0
+        },
+        "first_sample": 6195552,
+        "samples": 98160,
+        "offset_samples": 2,
+        "correlation": 0.95798,
+        "speech_vs_bed_dB": 9.647,
+        "peak": -4.66,
+        "speech_rms": -20.556,
+        "space": "rail"
+      },
+      {
+        "key": "rope",
+        "role": "递绳人",
+        "person": 92,
+        "source": "rope-09.wav",
+        "timbre": "dylan",
+        "frames": {
+          "first_jaw": 3156,
+          "last_jaw": 3179,
+          "moving_keys": 20,
+          "jaw_max": 1.0
+        },
+        "first_sample": 6309312,
+        "samples": 49324,
+        "offset_samples": 3,
+        "correlation": 0.92479,
+        "speech_vs_bed_dB": 8.743,
+        "peak": -3.43,
+        "speech_rms": -20.103,
+        "space": "rail"
+      },
+      {
+        "key": "here",
+        "role": "船头领航",
+        "person": 6,
+        "source": "here-01.wav",
+        "timbre": "ryan",
+        "frames": {
+          "first_jaw": 3198,
+          "last_jaw": 3238,
+          "moving_keys": 33,
+          "jaw_max": 1.0
+        },
+        "first_sample": 6392832,
+        "samples": 86468,
+        "offset_samples": 3,
+        "correlation": 0.95198,
+        "speech_vs_bed_dB": 5.705,
+        "peak": -3.465,
+        "speech_rms": -19.777,
+        "space": "river"
+      },
+      {
+        "key": "catch",
+        "role": "递绳人",
+        "person": 92,
+        "source": "catch-07.wav",
+        "timbre": "dylan",
+        "frames": {
+          "first_jaw": 3279,
+          "last_jaw": 3292,
+          "moving_keys": 14,
+          "jaw_max": 0.9212
+        },
+        "first_sample": 6555072,
+        "samples": 31306,
+        "offset_samples": 3,
+        "correlation": 0.92272,
+        "speech_vs_bed_dB": 4.563,
+        "peak": -3.942,
+        "speech_rms": -19.921,
+        "space": "rail"
+      },
+      {
+        "key": "furl",
+        "role": "船头领航",
+        "person": 6,
+        "source": "furl-02.wav",
+        "timbre": "ryan",
+        "frames": {
+          "first_jaw": 3409,
+          "last_jaw": 3453,
+          "moving_keys": 29,
+          "jaw_max": 1.0
+        },
+        "first_sample": 6815232,
+        "samples": 95714,
+        "offset_samples": 3,
+        "correlation": 0.91741,
+        "speech_vs_bed_dB": 4.703,
+        "peak": -6.238,
+        "speech_rms": -22.617,
+        "space": "far"
+      },
+      {
+        "key": "brace",
+        "role": "绞绳人",
+        "person": 24,
+        "source": "brace-03.wav",
+        "timbre": "dylan",
+        "frames": {
+          "first_jaw": 3483,
+          "last_jaw": 3526,
+          "moving_keys": 32,
+          "jaw_max": 0.8179
+        },
+        "first_sample": 6963072,
+        "samples": 93120,
+        "offset_samples": 1,
+        "correlation": 0.95336,
+        "speech_vs_bed_dB": 5.458,
+        "peak": -4.944,
+        "speech_rms": -20.432,
+        "space": "deck"
+      },
+      {
+        "key": "hold",
+        "role": "绞绳同伴",
+        "person": 25,
+        "source": "hold-12.wav",
+        "timbre": "aiden",
+        "frames": {
+          "first_jaw": 3535,
+          "last_jaw": 3547,
+          "moving_keys": 13,
+          "jaw_max": 0.8988
+        },
+        "first_sample": 7066272,
+        "samples": 32085,
+        "offset_samples": 2,
+        "correlation": 0.98503,
+        "speech_vs_bed_dB": 8.36,
+        "peak": -6.365,
+        "speech_rms": -18.576,
+        "space": "deck"
+      },
+      {
+        "key": "down",
+        "role": "船头领航",
+        "person": 6,
+        "source": "down-13.wav",
+        "timbre": "ryan",
+        "frames": {
+          "first_jaw": 3758,
+          "last_jaw": 3769,
+          "moving_keys": 12,
+          "jaw_max": 0.9344
+        },
+        "first_sample": 7513632,
+        "samples": 27990,
+        "offset_samples": 3,
+        "correlation": 0.88989,
+        "speech_vs_bed_dB": 10.582,
+        "peak": -3.777,
+        "speech_rms": -17.384,
+        "space": "wood"
+      },
+      {
+        "key": "thanks",
+        "role": "船头领航",
+        "person": 6,
+        "source": "thanks-01.wav",
+        "timbre": "ryan",
+        "frames": {
+          "first_jaw": 3917,
+          "last_jaw": 3980,
+          "moving_keys": 58,
+          "jaw_max": 1.0
+        },
+        "first_sample": 7830432,
+        "samples": 134199,
+        "offset_samples": 3,
+        "correlation": 0.94238,
+        "speech_vs_bed_dB": 5.4,
+        "peak": -6.51,
+        "speech_rms": -19.566,
+        "space": "river"
+      },
+      {
+        "key": "farewell",
+        "role": "桥上女子",
+        "person": 86,
+        "source": "farewell-03.wav",
+        "timbre": "serena",
+        "frames": {
+          "first_jaw": 4010,
+          "last_jaw": 4053,
+          "moving_keys": 40,
+          "jaw_max": 0.9712
+        },
+        "first_sample": 8017392,
+        "samples": 93840,
+        "offset_samples": 3,
+        "correlation": 0.91773,
+        "speech_vs_bed_dB": 6.015,
+        "peak": -5.73,
+        "speech_rms": -20.435,
+        "space": "rail"
+      },
+      {
+        "key": "safe",
+        "role": "目送的老客",
+        "person": 85,
+        "source": "safe-03.wav",
+        "timbre": "uncle_fu",
+        "frames": {
+          "first_jaw": 4058,
+          "last_jaw": 4092,
+          "moving_keys": 35,
+          "jaw_max": 0.6967
+        },
+        "first_sample": 8112912,
+        "samples": 74640,
+        "offset_samples": 1,
+        "correlation": 0.95585,
+        "speech_vs_bed_dB": 5.583,
+        "peak": -7.318,
+        "speech_rms": -21.683,
+        "space": "near"
+      },
+      {
+        "key": "wheel",
+        "role": "推车人",
+        "person": 6178,
+        "source": "wheel-01.wav",
+        "timbre": "uncle_fu",
+        "frames": {
+          "first_jaw": 4494,
+          "last_jaw": 4521,
+          "moving_keys": 28,
+          "jaw_max": 0.9789
+        },
+        "first_sample": 8983872,
+        "samples": 61150,
+        "offset_samples": 3,
+        "correlation": 0.90073,
+        "speech_vs_bed_dB": 4.924,
+        "peak": -5.087,
+        "speech_rms": -20.01,
+        "space": "street"
+      },
+      {
+        "key": "close",
+        "role": "过路人",
+        "person": 6455,
+        "source": "close-06.wav",
+        "timbre": "dylan",
+        "frames": {
+          "first_jaw": 4540,
+          "last_jaw": 4575,
+          "moving_keys": 25,
+          "jaw_max": 0.8521
+        },
+        "first_sample": 9077952,
+        "samples": 75810,
+        "offset_samples": 1,
+        "correlation": 0.90722,
+        "speech_vs_bed_dB": 4.667,
+        "peak": -5.555,
+        "speech_rms": -22.158,
+        "space": "street"
+      },
+      {
+        "key": "rush",
+        "role": "邻桌茶客",
+        "person": 6747,
+        "source": "rush-06.wav",
+        "timbre": "ryan",
+        "frames": {
+          "first_jaw": 4997,
+          "last_jaw": 5026,
+          "moving_keys": 29,
+          "jaw_max": 0.8939
+        },
+        "first_sample": 9990192,
+        "samples": 64307,
+        "offset_samples": 3,
+        "correlation": 0.94968,
+        "speech_vs_bed_dB": 9.598,
+        "peak": -3.702,
+        "speech_rms": -19.747,
+        "space": "shelter"
+      },
+      {
+        "key": "hot",
+        "role": "饮茶人",
+        "person": 6745,
+        "source": "hot-06.wav",
+        "timbre": "uncle_fu",
+        "frames": {
+          "first_jaw": 5071,
+          "last_jaw": 5112,
+          "moving_keys": 37,
+          "jaw_max": 0.8253
+        },
+        "first_sample": 10139712,
+        "samples": 91440,
+        "offset_samples": 2,
+        "correlation": 0.9931,
+        "speech_vs_bed_dB": 8.516,
+        "peak": -5.737,
+        "speech_rms": -20.744,
+        "space": "near"
+      },
+      {
+        "key": "watch",
+        "role": "黄衫女子",
+        "person": 7125,
+        "source": "watch-04.wav",
+        "timbre": "serena",
+        "frames": {
+          "first_jaw": 5573,
+          "last_jaw": 5591,
+          "moving_keys": 19,
+          "jaw_max": 0.8298
+        },
+        "first_sample": 11141472,
+        "samples": 43986,
+        "offset_samples": 1,
+        "correlation": 0.95227,
+        "speech_vs_bed_dB": 4.591,
+        "peak": -6.896,
+        "speech_rms": -20.397,
+        "space": "near"
+      },
+      {
+        "key": "ripple",
+        "role": "平桥指水人",
+        "person": 7128,
+        "source": "ripple-02.wav",
+        "timbre": "uncle_fu",
+        "frames": {
+          "first_jaw": 5608,
+          "last_jaw": 5647,
+          "moving_keys": 38,
+          "jaw_max": 0.8955
+        },
+        "first_sample": 11212992,
+        "samples": 84480,
+        "offset_samples": 2,
+        "correlation": 0.89218,
+        "speech_vs_bed_dB": 5.72,
+        "peak": -3.211,
+        "speech_rms": -19.39,
+        "space": "rail"
+      },
+      {
+        "key": "see",
+        "role": "黄衫女子",
+        "person": 7125,
+        "source": "see-00.wav",
+        "timbre": "serena",
+        "frames": {
+          "first_jaw": 5654,
+          "last_jaw": 5686,
+          "moving_keys": 20,
+          "jaw_max": 0.8991
+        },
+        "first_sample": 11306112,
+        "samples": 70080,
+        "offset_samples": 3,
+        "correlation": 0.96325,
+        "speech_vs_bed_dB": 4.72,
+        "peak": -6.895,
+        "speech_rms": -22.411,
+        "space": "near"
+      },
+      {
+        "key": "camel",
+        "role": "牵驼人",
+        "person": 7529,
+        "source": "camel-03.wav",
+        "timbre": "dylan",
+        "frames": {
+          "first_jaw": 5891,
+          "last_jaw": 5931,
+          "moving_keys": 34,
+          "jaw_max": 0.8995
+        },
+        "first_sample": 11776512,
+        "samples": 86817,
+        "offset_samples": 3,
+        "correlation": 0.9009,
+        "speech_vs_bed_dB": 5.525,
+        "peak": -3.971,
+        "speech_rms": -20.733,
+        "space": "street"
+      },
+      {
+        "key": "pass",
+        "role": "挑担人",
+        "person": 7544,
+        "source": "pass-01.wav",
+        "timbre": "ryan",
+        "frames": {
+          "first_jaw": 5946,
+          "last_jaw": 5976,
+          "moving_keys": 19,
+          "jaw_max": 0.8937
+        },
+        "first_sample": 11889072,
+        "samples": 65239,
+        "offset_samples": 2,
+        "correlation": 0.96806,
+        "speech_vs_bed_dB": 4.712,
+        "peak": -6.428,
+        "speech_rms": -22.229,
+        "space": "street"
+      },
+      {
+        "key": "order",
+        "role": "伞下客",
+        "person": 7662,
+        "source": "order-00.wav",
+        "timbre": "uncle_fu",
+        "frames": {
+          "first_jaw": 6337,
+          "last_jaw": 6368,
+          "moving_keys": 24,
+          "jaw_max": 0.8946
+        },
+        "first_sample": 12670752,
+        "samples": 69360,
+        "offset_samples": 2,
+        "correlation": 0.86331,
+        "speech_vs_bed_dB": 8.03,
+        "peak": -2.498,
+        "speech_rms": -20.83,
+        "space": "store"
+      },
+      {
+        "key": "serve",
+        "role": "执壶人",
+        "person": 7651,
+        "source": "serve-04.wav",
+        "timbre": "dylan",
+        "frames": {
+          "first_jaw": 6373,
+          "last_jaw": 6384,
+          "moving_keys": 11,
+          "jaw_max": 0.8273
+        },
+        "first_sample": 12741792,
+        "samples": 27928,
+        "offset_samples": 3,
+        "correlation": 0.94427,
+        "speech_vs_bed_dB": 11.918,
+        "peak": -3.07,
+        "speech_rms": -20.694,
+        "space": "store"
+      },
+      {
+        "key": "enough",
+        "role": "伞下客",
+        "person": 7662,
+        "source": "enough-00.wav",
+        "timbre": "uncle_fu",
+        "frames": {
+          "first_jaw": 6402,
+          "last_jaw": 6434,
+          "moving_keys": 21,
+          "jaw_max": 0.8832
+        },
+        "first_sample": 12801792,
+        "samples": 68880,
+        "offset_samples": 2,
+        "correlation": 0.89475,
+        "speech_vs_bed_dB": 9.298,
+        "peak": -4.786,
+        "speech_rms": -21.845,
+        "space": "store"
+      },
+      {
+        "key": "enjoy",
+        "role": "执壶人",
+        "person": 7651,
+        "source": "enjoy-01.wav",
+        "timbre": "dylan",
+        "frames": {
+          "first_jaw": 6443,
+          "last_jaw": 6460,
+          "moving_keys": 17,
+          "jaw_max": 0.7091
+        },
+        "first_sample": 12882432,
+        "samples": 42005,
+        "offset_samples": 3,
+        "correlation": 0.9639,
+        "speech_vs_bed_dB": 9.767,
+        "peak": -6.608,
+        "speech_rms": -19.468,
+        "space": "store"
+      },
+      {
+        "key": "makeway",
+        "role": "伞下招呼人",
+        "person": 8272,
+        "source": "makeway-00.wav",
+        "timbre": "ryan",
+        "frames": {
+          "first_jaw": 6605,
+          "last_jaw": 6634,
+          "moving_keys": 30,
+          "jaw_max": 0.8812
+        },
+        "first_sample": 13206432,
+        "samples": 62726,
+        "offset_samples": 3,
+        "correlation": 0.94928,
+        "speech_vs_bed_dB": 4.976,
+        "peak": -5.893,
+        "speech_rms": -19.977,
+        "space": "street"
+      },
+      {
+        "key": "letting",
+        "role": "回首人",
+        "person": 8281,
+        "source": "letting-03.wav",
+        "timbre": "dylan",
+        "frames": {
+          "first_jaw": 6659,
+          "last_jaw": 6686,
+          "moving_keys": 19,
+          "jaw_max": 0.89
+        },
+        "first_sample": 13313952,
+        "samples": 59411,
+        "offset_samples": 3,
+        "correlation": 0.96416,
+        "speech_vs_bed_dB": 4.884,
+        "peak": -5.341,
+        "speech_rms": -21.908,
+        "space": "street"
+      },
+      {
+        "key": "help",
+        "role": "等水人",
+        "person": 8420,
+        "source": "help-04.wav",
+        "timbre": "dylan",
+        "frames": {
+          "first_jaw": 6750,
+          "last_jaw": 6777,
+          "moving_keys": 24,
+          "jaw_max": 0.8985
+        },
+        "first_sample": 13497792,
+        "samples": 60062,
+        "offset_samples": 3,
+        "correlation": 0.94465,
+        "speech_vs_bed_dB": 6.876,
+        "peak": -3.707,
+        "speech_rms": -20.556,
+        "space": "well"
+      },
+      {
+        "key": "lift",
+        "role": "右井汲水人",
+        "person": 8400,
+        "source": "lift-00.wav",
+        "timbre": "ryan",
+        "frames": {
+          "first_jaw": 6807,
+          "last_jaw": 6844,
+          "moving_keys": 31,
+          "jaw_max": 0.8946
+        },
+        "first_sample": 13608672,
+        "samples": 83499,
+        "offset_samples": 3,
+        "correlation": 0.95195,
+        "speech_vs_bed_dB": 7.553,
+        "peak": -4.954,
+        "speech_rms": -20.526,
+        "space": "well"
+      },
+      {
+        "key": "place",
+        "role": "左井汲水人",
+        "person": 8401,
+        "source": "place-03.wav",
+        "timbre": "uncle_fu",
+        "frames": {
+          "first_jaw": 6877,
+          "last_jaw": 6921,
+          "moving_keys": 34,
+          "jaw_max": 0.8896
+        },
+        "first_sample": 13751712,
+        "samples": 93043,
+        "offset_samples": 1,
+        "correlation": 0.88279,
+        "speech_vs_bed_dB": 10.173,
+        "peak": -5.719,
+        "speech_rms": -20.668,
+        "space": "well"
+      },
+      {
+        "key": "done",
+        "role": "右井汲水人",
+        "person": 8400,
+        "source": "done-02.wav",
+        "timbre": "ryan",
+        "frames": {
+          "first_jaw": 6957,
+          "last_jaw": 6975,
+          "moving_keys": 19,
+          "jaw_max": 0.7316
+        },
+        "first_sample": 13910592,
+        "samples": 44268,
+        "offset_samples": 3,
+        "correlation": 0.96678,
+        "speech_vs_bed_dB": 11.059,
+        "peak": -4.62,
+        "speech_rms": -20.033,
+        "space": "well"
+      }
+    ],
+    "distinct_speakers": 34,
+    "base_presets": 6,
+    "duration": 72.55881,
+    "max_offset_samples": 5,
+    "lowest_ratio": 4.484,
+    "lowest_confidence": 0.84848,
+    "sets": 19,
+    "mouths": 47,
+    "listeners_and_speakers": 40
+  },
+  "excerpts": [
+    {
+      "name": "驴队上路",
+      "file": "01-easy.m4a",
+      "offset_samples": 0,
+      "correlation": 0.99998
+    },
+    {
+      "name": "篱前问路",
+      "file": "02-road.m4a",
+      "offset_samples": 0,
+      "correlation": 0.99995
+    },
+    {
+      "name": "齐步抬轿",
+      "file": "03-pace.m4a",
+      "offset_samples": 0,
+      "correlation": 0.99997
+    },
+    {
+      "name": "脚夫卸货",
+      "file": "04-where.m4a",
+      "offset_samples": 0,
+      "correlation": 0.99997
+    },
+    {
+      "name": "靠河这桌",
+      "file": "05-cups.m4a",
+      "offset_samples": 0,
+      "correlation": 0.99997
+    },
+    {
+      "name": "岸上应声",
+      "file": "06-line.m4a",
+      "offset_samples": 0,
+      "correlation": 0.99999
+    },
+    {
+      "name": "一齐使劲",
+      "file": "07-heave.m4a",
+      "offset_samples": 0,
+      "correlation": 0.99999
+    },
+    {
+      "name": "隔水递绳",
+      "file": "08-mast.m4a",
+      "offset_samples": 0,
+      "correlation": 0.99994
+    },
+    {
+      "name": "放桅绞绳",
+      "file": "09-furl.m4a",
+      "offset_samples": 0,
+      "correlation": 0.99998
+    },
+    {
+      "name": "过桥低头",
+      "file": "10-down.m4a",
+      "offset_samples": 0,
+      "correlation": 0.99999
+    },
+    {
+      "name": "挥手道别",
+      "file": "11-thanks.m4a",
+      "offset_samples": 0,
+      "correlation": 0.99998
+    },
+    {
+      "name": "小心车轮",
+      "file": "12-wheel.m4a",
+      "offset_samples": 0,
+      "correlation": 0.99996
+    },
+    {
+      "name": "茶还烫着",
+      "file": "13-rush.m4a",
+      "offset_samples": 0,
+      "correlation": 0.99998
+    },
+    {
+      "name": "平桥看水",
+      "file": "14-watch.m4a",
+      "offset_samples": 0,
+      "correlation": 0.99995
+    },
+    {
+      "name": "驼队借道",
+      "file": "15-camel.m4a",
+      "offset_samples": 0,
+      "correlation": 0.99996
+    },
+    {
+      "name": "店家斟茶",
+      "file": "16-order.m4a",
+      "offset_samples": 0,
+      "correlation": 0.99995
+    },
+    {
+      "name": "街口让路",
+      "file": "17-makeway.m4a",
+      "offset_samples": 0,
+      "correlation": 0.99999
+    },
+    {
+      "name": "井边汲水",
+      "file": "18-help.m4a",
+      "offset_samples": 0,
+      "correlation": 0.99995
+    }
+  ],
+  "levels": {
+    "LUFS": -17.7,
+    "LRA": 3.6,
+    "dBTP": -2.1
+  }
+}

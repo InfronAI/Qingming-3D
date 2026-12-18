@@ -1,0 +1,3858 @@
+{
+  "metric": "Full-frame BT.709 Y, edge threshold 40. Includes occluded and off-camera events.",
+  "angles": "da72f192f480ed776404c5a1c8b7af3c6e6a16b463c9f6df41c567123aeea16b",
+  "short": {
+    "source": "4fd6e323a3f7841cf0373fa94b28a6df9bf913ae388cbc502159aea0b2a4d74e",
+    "frames": 101,
+    "minimum_psnr": 41.6022,
+    "worst_ratio": 0.056368,
+    "checks": [
+      {
+        "shot": "reach",
+        "plate": 28,
+        "frame": 28,
+        "sweep": 1,
+        "psnr": 43.4991,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 47194,
+            "ratio": 0.054816
+          },
+          {
+            "delta": 1,
+            "pixels": 46839,
+            "ratio": 0.053914
+          }
+        ]
+      },
+      {
+        "shot": "reach",
+        "plate": 34,
+        "frame": 34,
+        "sweep": 2,
+        "psnr": 43.4941,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 46772,
+            "ratio": 0.053919
+          },
+          {
+            "delta": 1,
+            "pixels": 46443,
+            "ratio": 0.053184
+          }
+        ]
+      },
+      {
+        "shot": "reach",
+        "plate": 46,
+        "frame": 46,
+        "sweep": 1,
+        "psnr": 43.3349,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 49754,
+            "ratio": 0.052574
+          },
+          {
+            "delta": 1,
+            "pixels": 49977,
+            "ratio": 0.05222
+          }
+        ]
+      },
+      {
+        "shot": "reach",
+        "plate": 52,
+        "frame": 52,
+        "sweep": 2,
+        "psnr": 43.4471,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 51126,
+            "ratio": 0.052841
+          },
+          {
+            "delta": 1,
+            "pixels": 51137,
+            "ratio": 0.053322
+          }
+        ]
+      },
+      {
+        "shot": "reach",
+        "plate": 94,
+        "frame": 94,
+        "sweep": 1,
+        "psnr": 43.1738,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 63554,
+            "ratio": 0.052266
+          },
+          {
+            "delta": 1,
+            "pixels": 63660,
+            "ratio": 0.051416
+          }
+        ]
+      },
+      {
+        "shot": "reach",
+        "plate": 100,
+        "frame": 100,
+        "sweep": 2,
+        "psnr": 43.265,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 64908,
+            "ratio": 0.052384
+          },
+          {
+            "delta": 1,
+            "pixels": 65372,
+            "ratio": 0.051865
+          }
+        ]
+      },
+      {
+        "shot": "reach",
+        "plate": 112,
+        "frame": 112,
+        "sweep": 1,
+        "psnr": 43.2422,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 60936,
+            "ratio": 0.054121
+          },
+          {
+            "delta": 1,
+            "pixels": 60971,
+            "ratio": 0.052781
+          }
+        ]
+      },
+      {
+        "shot": "reach",
+        "plate": 118,
+        "frame": 118,
+        "sweep": 2,
+        "psnr": 43.2666,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 57957,
+            "ratio": 0.055518
+          },
+          {
+            "delta": 1,
+            "pixels": 56782,
+            "ratio": 0.05377
+          }
+        ]
+      },
+      {
+        "shot": "tow",
+        "plate": 160,
+        "frame": 160,
+        "sweep": 1,
+        "psnr": 45.1287,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 199088,
+            "ratio": 0.030146
+          },
+          {
+            "delta": 1,
+            "pixels": 202252,
+            "ratio": 0.029989
+          }
+        ]
+      },
+      {
+        "shot": "tow",
+        "plate": 166,
+        "frame": 166,
+        "sweep": 2,
+        "psnr": 45.205,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 207833,
+            "ratio": 0.028917
+          },
+          {
+            "delta": 1,
+            "pixels": 209019,
+            "ratio": 0.029439
+          }
+        ]
+      },
+      {
+        "shot": "tow",
+        "plate": 178,
+        "frame": 178,
+        "sweep": 1,
+        "psnr": 45.3235,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 208460,
+            "ratio": 0.028548
+          },
+          {
+            "delta": 1,
+            "pixels": 209105,
+            "ratio": 0.028905
+          }
+        ]
+      },
+      {
+        "shot": "tow",
+        "plate": 184,
+        "frame": 184,
+        "sweep": 2,
+        "psnr": 45.206,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 211697,
+            "ratio": 0.029273
+          },
+          {
+            "delta": 1,
+            "pixels": 219676,
+            "ratio": 0.029411
+          }
+        ]
+      },
+      {
+        "shot": "tow",
+        "plate": 226,
+        "frame": 226,
+        "sweep": 1,
+        "psnr": 45.6069,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 195345,
+            "ratio": 0.030882
+          },
+          {
+            "delta": 1,
+            "pixels": 178601,
+            "ratio": 0.030971
+          }
+        ]
+      },
+      {
+        "shot": "tow",
+        "plate": 232,
+        "frame": 232,
+        "sweep": 2,
+        "psnr": 45.5598,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 174990,
+            "ratio": 0.03176
+          },
+          {
+            "delta": 1,
+            "pixels": 171236,
+            "ratio": 0.031719
+          }
+        ]
+      },
+      {
+        "shot": "hull",
+        "plate": 244,
+        "frame": 244,
+        "sweep": 1,
+        "psnr": 43.1911,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 207535,
+            "ratio": 0.038913
+          },
+          {
+            "delta": 1,
+            "pixels": 209575,
+            "ratio": 0.039092
+          }
+        ]
+      },
+      {
+        "shot": "hull",
+        "plate": 250,
+        "frame": 250,
+        "sweep": 2,
+        "psnr": 43.055,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 221407,
+            "ratio": 0.038261
+          },
+          {
+            "delta": 1,
+            "pixels": 222556,
+            "ratio": 0.038348
+          }
+        ]
+      },
+      {
+        "shot": "hull",
+        "plate": 292,
+        "frame": 292,
+        "sweep": 1,
+        "psnr": 43.3726,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 235249,
+            "ratio": 0.035704
+          },
+          {
+            "delta": 1,
+            "pixels": 235387,
+            "ratio": 0.036123
+          }
+        ]
+      },
+      {
+        "shot": "hull",
+        "plate": 298,
+        "frame": 298,
+        "sweep": 2,
+        "psnr": 43.4153,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 251019,
+            "ratio": 0.034847
+          },
+          {
+            "delta": 1,
+            "pixels": 257243,
+            "ratio": 0.034791
+          }
+        ]
+      },
+      {
+        "shot": "hull",
+        "plate": 310,
+        "frame": 310,
+        "sweep": 1,
+        "psnr": 43.2735,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 280985,
+            "ratio": 0.034094
+          },
+          {
+            "delta": 1,
+            "pixels": 278868,
+            "ratio": 0.034292
+          }
+        ]
+      },
+      {
+        "shot": "hull",
+        "plate": 316,
+        "frame": 316,
+        "sweep": 2,
+        "psnr": 43.249,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 273594,
+            "ratio": 0.033756
+          },
+          {
+            "delta": 1,
+            "pixels": 272167,
+            "ratio": 0.033741
+          }
+        ]
+      },
+      {
+        "shot": "street",
+        "plate": 358,
+        "frame": 358,
+        "sweep": 1,
+        "psnr": 43.492,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 253415,
+            "ratio": 0.035084
+          },
+          {
+            "delta": 1,
+            "pixels": 254364,
+            "ratio": 0.035271
+          }
+        ]
+      },
+      {
+        "shot": "street",
+        "plate": 364,
+        "frame": 364,
+        "sweep": 2,
+        "psnr": 43.4818,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 242211,
+            "ratio": 0.034767
+          },
+          {
+            "delta": 1,
+            "pixels": 244251,
+            "ratio": 0.035031
+          }
+        ]
+      },
+      {
+        "shot": "street",
+        "plate": 376,
+        "frame": 376,
+        "sweep": 1,
+        "psnr": 43.6867,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 241920,
+            "ratio": 0.034385
+          },
+          {
+            "delta": 1,
+            "pixels": 245730,
+            "ratio": 0.034177
+          }
+        ]
+      },
+      {
+        "shot": "street",
+        "plate": 382,
+        "frame": 382,
+        "sweep": 2,
+        "psnr": 43.6145,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 242413,
+            "ratio": 0.034607
+          },
+          {
+            "delta": 1,
+            "pixels": 241751,
+            "ratio": 0.034508
+          }
+        ]
+      },
+      {
+        "shot": "street",
+        "plate": 424,
+        "frame": 424,
+        "sweep": 1,
+        "psnr": 44.5031,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 190946,
+            "ratio": 0.032357
+          },
+          {
+            "delta": 1,
+            "pixels": 194532,
+            "ratio": 0.032092
+          }
+        ]
+      },
+      {
+        "shot": "street",
+        "plate": 430,
+        "frame": 430,
+        "sweep": 2,
+        "psnr": 44.4852,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 207595,
+            "ratio": 0.031799
+          },
+          {
+            "delta": 1,
+            "pixels": 206026,
+            "ratio": 0.031551
+          }
+        ]
+      },
+      {
+        "shot": "street",
+        "plate": 442,
+        "frame": 442,
+        "sweep": 1,
+        "psnr": 44.8421,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 197338,
+            "ratio": 0.030005
+          },
+          {
+            "delta": 1,
+            "pixels": 205343,
+            "ratio": 0.029631
+          }
+        ]
+      },
+      {
+        "shot": "street",
+        "plate": 448,
+        "frame": 448,
+        "sweep": 2,
+        "psnr": 44.9595,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 217692,
+            "ratio": 0.028508
+          },
+          {
+            "delta": 1,
+            "pixels": 206929,
+            "ratio": 0.029658
+          }
+        ]
+      },
+      {
+        "shot": "look",
+        "plate": 490,
+        "frame": 490,
+        "sweep": 1,
+        "psnr": 46.0092,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 141674,
+            "ratio": 0.027821
+          },
+          {
+            "delta": 1,
+            "pixels": 141543,
+            "ratio": 0.027785
+          }
+        ]
+      },
+      {
+        "shot": "look",
+        "plate": 496,
+        "frame": 496,
+        "sweep": 2,
+        "psnr": 45.962,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 151907,
+            "ratio": 0.027277
+          },
+          {
+            "delta": 1,
+            "pixels": 155932,
+            "ratio": 0.027048
+          }
+        ]
+      },
+      {
+        "shot": "look",
+        "plate": 508,
+        "frame": 508,
+        "sweep": 1,
+        "psnr": 46.1889,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 157333,
+            "ratio": 0.026422
+          },
+          {
+            "delta": 1,
+            "pixels": 155708,
+            "ratio": 0.026433
+          }
+        ]
+      },
+      {
+        "shot": "look",
+        "plate": 514,
+        "frame": 514,
+        "sweep": 2,
+        "psnr": 46.0482,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 153700,
+            "ratio": 0.02726
+          },
+          {
+            "delta": 1,
+            "pixels": 153428,
+            "ratio": 0.027547
+          }
+        ]
+      },
+      {
+        "shot": "bow",
+        "plate": 556,
+        "frame": 556,
+        "sweep": 1,
+        "psnr": 41.6337,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 448160,
+            "ratio": 0.036294
+          },
+          {
+            "delta": 1,
+            "pixels": 451104,
+            "ratio": 0.036298
+          }
+        ]
+      },
+      {
+        "shot": "bow",
+        "plate": 562,
+        "frame": 562,
+        "sweep": 2,
+        "psnr": 41.6022,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 459207,
+            "ratio": 0.036389
+          },
+          {
+            "delta": 1,
+            "pixels": 459842,
+            "ratio": 0.036137
+          }
+        ]
+      },
+      {
+        "shot": "bow",
+        "plate": 574,
+        "frame": 574,
+        "sweep": 1,
+        "psnr": 41.8408,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 458926,
+            "ratio": 0.035616
+          },
+          {
+            "delta": 1,
+            "pixels": 457812,
+            "ratio": 0.03585
+          }
+        ]
+      },
+      {
+        "shot": "bow",
+        "plate": 580,
+        "frame": 580,
+        "sweep": 2,
+        "psnr": 41.9029,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 457602,
+            "ratio": 0.035632
+          },
+          {
+            "delta": 1,
+            "pixels": 464629,
+            "ratio": 0.035394
+          }
+        ]
+      },
+      {
+        "shot": "bow",
+        "plate": 622,
+        "frame": 622,
+        "sweep": 1,
+        "psnr": 42.5179,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 412172,
+            "ratio": 0.03454
+          },
+          {
+            "delta": 1,
+            "pixels": 409902,
+            "ratio": 0.034616
+          }
+        ]
+      },
+      {
+        "shot": "bow",
+        "plate": 628,
+        "frame": 628,
+        "sweep": 2,
+        "psnr": 42.5245,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 395296,
+            "ratio": 0.03503
+          },
+          {
+            "delta": 1,
+            "pixels": 392323,
+            "ratio": 0.035068
+          }
+        ]
+      },
+      {
+        "shot": "bow",
+        "plate": 640,
+        "frame": 640,
+        "sweep": 1,
+        "psnr": 42.6235,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 369992,
+            "ratio": 0.035422
+          },
+          {
+            "delta": 1,
+            "pixels": 370110,
+            "ratio": 0.035381
+          }
+        ]
+      },
+      {
+        "shot": "bow",
+        "plate": 646,
+        "frame": 646,
+        "sweep": 2,
+        "psnr": 43.0195,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 353711,
+            "ratio": 0.033647
+          },
+          {
+            "delta": 1,
+            "pixels": 348387,
+            "ratio": 0.033591
+          }
+        ]
+      },
+      {
+        "shot": "coil",
+        "plate": 688,
+        "frame": 688,
+        "sweep": 1,
+        "psnr": 46.5402,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 501389,
+            "ratio": 0.019068
+          },
+          {
+            "delta": 1,
+            "pixels": 493863,
+            "ratio": 0.019301
+          }
+        ]
+      },
+      {
+        "shot": "coil",
+        "plate": 694,
+        "frame": 694,
+        "sweep": 2,
+        "psnr": 46.5341,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 515269,
+            "ratio": 0.019356
+          },
+          {
+            "delta": 1,
+            "pixels": 518111,
+            "ratio": 0.019775
+          }
+        ]
+      },
+      {
+        "shot": "coil",
+        "plate": 706,
+        "frame": 706,
+        "sweep": 1,
+        "psnr": 45.2448,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 411007,
+            "ratio": 0.025812
+          },
+          {
+            "delta": 1,
+            "pixels": 393572,
+            "ratio": 0.026279
+          }
+        ]
+      },
+      {
+        "shot": "coil",
+        "plate": 712,
+        "frame": 712,
+        "sweep": 2,
+        "psnr": 45.2041,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 256788,
+            "ratio": 0.029454
+          },
+          {
+            "delta": 1,
+            "pixels": 161920,
+            "ratio": 0.033015
+          }
+        ]
+      },
+      {
+        "shot": "scroll",
+        "plate": 754,
+        "frame": 754,
+        "sweep": 1,
+        "psnr": 42.1624,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 70009,
+            "ratio": 0.055041
+          },
+          {
+            "delta": 1,
+            "pixels": 70276,
+            "ratio": 0.054862
+          }
+        ]
+      },
+      {
+        "shot": "scroll",
+        "plate": 760,
+        "frame": 760,
+        "sweep": 2,
+        "psnr": 42.0777,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 72195,
+            "ratio": 0.055172
+          },
+          {
+            "delta": 1,
+            "pixels": 73052,
+            "ratio": 0.055413
+          }
+        ]
+      },
+      {
+        "shot": "scroll",
+        "plate": 772,
+        "frame": 772,
+        "sweep": 1,
+        "psnr": 42.1296,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 77211,
+            "ratio": 0.054899
+          },
+          {
+            "delta": 1,
+            "pixels": 77124,
+            "ratio": 0.054817
+          }
+        ]
+      },
+      {
+        "shot": "scroll",
+        "plate": 778,
+        "frame": 778,
+        "sweep": 2,
+        "psnr": 42.1765,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 77655,
+            "ratio": 0.055539
+          },
+          {
+            "delta": 1,
+            "pixels": 78284,
+            "ratio": 0.05514
+          }
+        ]
+      },
+      {
+        "shot": "scroll",
+        "plate": 820,
+        "frame": 820,
+        "sweep": 1,
+        "psnr": 42.0838,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 73973,
+            "ratio": 0.056368
+          },
+          {
+            "delta": 1,
+            "pixels": 74537,
+            "ratio": 0.055431
+          }
+        ]
+      },
+      {
+        "shot": "scroll",
+        "plate": 826,
+        "frame": 826,
+        "sweep": 2,
+        "psnr": 42.0453,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 74617,
+            "ratio": 0.056204
+          },
+          {
+            "delta": 1,
+            "pixels": 74491,
+            "ratio": 0.054389
+          }
+        ]
+      },
+      {
+        "shot": "scroll",
+        "plate": 838,
+        "frame": 838,
+        "sweep": 1,
+        "psnr": 42.3468,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 66626,
+            "ratio": 0.051644
+          },
+          {
+            "delta": 1,
+            "pixels": 66489,
+            "ratio": 0.050107
+          }
+        ]
+      },
+      {
+        "shot": "haul",
+        "plate": 844,
+        "frame": 844,
+        "sweep": 2,
+        "psnr": 46.0257,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 137610,
+            "ratio": 0.029696
+          },
+          {
+            "delta": 1,
+            "pixels": 138875,
+            "ratio": 0.029696
+          }
+        ]
+      },
+      {
+        "shot": "haul",
+        "plate": 886,
+        "frame": 886,
+        "sweep": 1,
+        "psnr": 46.0398,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 113251,
+            "ratio": 0.031959
+          },
+          {
+            "delta": 1,
+            "pixels": 112981,
+            "ratio": 0.031928
+          }
+        ]
+      },
+      {
+        "shot": "haul",
+        "plate": 892,
+        "frame": 892,
+        "sweep": 2,
+        "psnr": 46.3981,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 113337,
+            "ratio": 0.029545
+          },
+          {
+            "delta": 1,
+            "pixels": 114563,
+            "ratio": 0.029777
+          }
+        ]
+      },
+      {
+        "shot": "haul",
+        "plate": 904,
+        "frame": 904,
+        "sweep": 1,
+        "psnr": 46.3282,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 108977,
+            "ratio": 0.032417
+          },
+          {
+            "delta": 1,
+            "pixels": 109591,
+            "ratio": 0.032057
+          }
+        ]
+      },
+      {
+        "shot": "haul",
+        "plate": 910,
+        "frame": 910,
+        "sweep": 2,
+        "psnr": 46.2717,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 139577,
+            "ratio": 0.028795
+          },
+          {
+            "delta": 1,
+            "pixels": 156523,
+            "ratio": 0.029351
+          }
+        ]
+      },
+      {
+        "shot": "step",
+        "plate": 952,
+        "frame": 952,
+        "sweep": 1,
+        "psnr": 41.9278,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 479678,
+            "ratio": 0.035637
+          },
+          {
+            "delta": 1,
+            "pixels": 481393,
+            "ratio": 0.035453
+          }
+        ]
+      },
+      {
+        "shot": "step",
+        "plate": 958,
+        "frame": 958,
+        "sweep": 2,
+        "psnr": 41.7528,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 494271,
+            "ratio": 0.035953
+          },
+          {
+            "delta": 1,
+            "pixels": 495317,
+            "ratio": 0.035752
+          }
+        ]
+      },
+      {
+        "shot": "step",
+        "plate": 970,
+        "frame": 970,
+        "sweep": 1,
+        "psnr": 41.9107,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 508075,
+            "ratio": 0.034863
+          },
+          {
+            "delta": 1,
+            "pixels": 508731,
+            "ratio": 0.034667
+          }
+        ]
+      },
+      {
+        "shot": "step",
+        "plate": 976,
+        "frame": 976,
+        "sweep": 2,
+        "psnr": 41.9867,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 506110,
+            "ratio": 0.034974
+          },
+          {
+            "delta": 1,
+            "pixels": 502488,
+            "ratio": 0.0348
+          }
+        ]
+      },
+      {
+        "shot": "step",
+        "plate": 1018,
+        "frame": 1018,
+        "sweep": 1,
+        "psnr": 43.1858,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 250276,
+            "ratio": 0.03838
+          },
+          {
+            "delta": 1,
+            "pixels": 201677,
+            "ratio": 0.041113
+          }
+        ]
+      },
+      {
+        "shot": "step",
+        "plate": 1024,
+        "frame": 1024,
+        "sweep": 2,
+        "psnr": 43.1048,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 77272,
+            "ratio": 0.051103
+          },
+          {
+            "delta": 1,
+            "pixels": 73594,
+            "ratio": 0.050141
+          }
+        ]
+      },
+      {
+        "shot": "align",
+        "plate": 1036,
+        "frame": 1036,
+        "sweep": 1,
+        "psnr": 44.4753,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 105162,
+            "ratio": 0.045837
+          },
+          {
+            "delta": 1,
+            "pixels": 104565,
+            "ratio": 0.046872
+          }
+        ]
+      },
+      {
+        "shot": "align",
+        "plate": 1042,
+        "frame": 1042,
+        "sweep": 2,
+        "psnr": 44.464,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 104607,
+            "ratio": 0.04582
+          },
+          {
+            "delta": 1,
+            "pixels": 104222,
+            "ratio": 0.046471
+          }
+        ]
+      },
+      {
+        "shot": "align",
+        "plate": 1084,
+        "frame": 1084,
+        "sweep": 1,
+        "psnr": 44.4127,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 132557,
+            "ratio": 0.042765
+          },
+          {
+            "delta": 1,
+            "pixels": 134037,
+            "ratio": 0.044168
+          }
+        ]
+      },
+      {
+        "shot": "align",
+        "plate": 1090,
+        "frame": 1090,
+        "sweep": 2,
+        "psnr": 44.128,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 142540,
+            "ratio": 0.043743
+          },
+          {
+            "delta": 1,
+            "pixels": 142909,
+            "ratio": 0.044229
+          }
+        ]
+      },
+      {
+        "shot": "align",
+        "plate": 1102,
+        "frame": 1102,
+        "sweep": 1,
+        "psnr": 44.0678,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 165038,
+            "ratio": 0.042006
+          },
+          {
+            "delta": 1,
+            "pixels": 166896,
+            "ratio": 0.042738
+          }
+        ]
+      },
+      {
+        "shot": "align",
+        "plate": 1108,
+        "frame": 1108,
+        "sweep": 2,
+        "psnr": 43.9689,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 181937,
+            "ratio": 0.041317
+          },
+          {
+            "delta": 1,
+            "pixels": 185315,
+            "ratio": 0.041787
+          }
+        ]
+      },
+      {
+        "shot": "belly",
+        "plate": 1150,
+        "frame": 1150,
+        "sweep": 1,
+        "psnr": 49.0308,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 21893,
+            "ratio": 0.028932
+          },
+          {
+            "delta": 1,
+            "pixels": 23190,
+            "ratio": 0.029207
+          }
+        ]
+      },
+      {
+        "shot": "belly",
+        "plate": 1156,
+        "frame": 1156,
+        "sweep": 2,
+        "psnr": 49.0236,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 26171,
+            "ratio": 0.02681
+          },
+          {
+            "delta": 1,
+            "pixels": 26655,
+            "ratio": 0.026955
+          }
+        ]
+      },
+      {
+        "shot": "belly",
+        "plate": 1168,
+        "frame": 1168,
+        "sweep": 1,
+        "psnr": 48.8561,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 29308,
+            "ratio": 0.025108
+          },
+          {
+            "delta": 1,
+            "pixels": 29483,
+            "ratio": 0.026994
+          }
+        ]
+      },
+      {
+        "shot": "belly",
+        "plate": 1174,
+        "frame": 1174,
+        "sweep": 2,
+        "psnr": 48.7583,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 33095,
+            "ratio": 0.02536
+          },
+          {
+            "delta": 1,
+            "pixels": 33702,
+            "ratio": 0.026689
+          }
+        ]
+      },
+      {
+        "shot": "belly",
+        "plate": 1216,
+        "frame": 1216,
+        "sweep": 1,
+        "psnr": 47.3992,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 59937,
+            "ratio": 0.031786
+          },
+          {
+            "delta": 1,
+            "pixels": 60215,
+            "ratio": 0.032004
+          }
+        ]
+      },
+      {
+        "shot": "belly",
+        "plate": 1222,
+        "frame": 1222,
+        "sweep": 2,
+        "psnr": 47.2559,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 58981,
+            "ratio": 0.032373
+          },
+          {
+            "delta": 1,
+            "pixels": 58815,
+            "ratio": 0.032762
+          }
+        ]
+      },
+      {
+        "shot": "belly",
+        "plate": 1234,
+        "frame": 1234,
+        "sweep": 1,
+        "psnr": 47.1162,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 72086,
+            "ratio": 0.032298
+          },
+          {
+            "delta": 1,
+            "pixels": 71943,
+            "ratio": 0.032907
+          }
+        ]
+      },
+      {
+        "shot": "belly",
+        "plate": 1240,
+        "frame": 1240,
+        "sweep": 2,
+        "psnr": 46.895,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 75283,
+            "ratio": 0.032991
+          },
+          {
+            "delta": 1,
+            "pixels": 77846,
+            "ratio": 0.033286
+          }
+        ]
+      },
+      {
+        "shot": "out",
+        "plate": 1282,
+        "frame": 1282,
+        "sweep": 1,
+        "psnr": 45.1133,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 104791,
+            "ratio": 0.037412
+          },
+          {
+            "delta": 1,
+            "pixels": 105121,
+            "ratio": 0.036701
+          }
+        ]
+      },
+      {
+        "shot": "out",
+        "plate": 1288,
+        "frame": 1288,
+        "sweep": 2,
+        "psnr": 45.0205,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 107940,
+            "ratio": 0.03787
+          },
+          {
+            "delta": 1,
+            "pixels": 108237,
+            "ratio": 0.037398
+          }
+        ]
+      },
+      {
+        "shot": "out",
+        "plate": 1300,
+        "frame": 1300,
+        "sweep": 1,
+        "psnr": 44.8177,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 157284,
+            "ratio": 0.034839
+          },
+          {
+            "delta": 1,
+            "pixels": 164417,
+            "ratio": 0.034089
+          }
+        ]
+      },
+      {
+        "shot": "out",
+        "plate": 1306,
+        "frame": 1306,
+        "sweep": 2,
+        "psnr": 44.5706,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 173712,
+            "ratio": 0.035052
+          },
+          {
+            "delta": 1,
+            "pixels": 171975,
+            "ratio": 0.034543
+          }
+        ]
+      },
+      {
+        "shot": "out",
+        "plate": 1348,
+        "frame": 1348,
+        "sweep": 1,
+        "psnr": 43.7179,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 178634,
+            "ratio": 0.037557
+          },
+          {
+            "delta": 1,
+            "pixels": 180841,
+            "ratio": 0.03702
+          }
+        ]
+      },
+      {
+        "shot": "out",
+        "plate": 1354,
+        "frame": 1354,
+        "sweep": 2,
+        "psnr": 43.477,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 190941,
+            "ratio": 0.037659
+          },
+          {
+            "delta": 1,
+            "pixels": 192236,
+            "ratio": 0.037004
+          }
+        ]
+      },
+      {
+        "shot": "out",
+        "plate": 1366,
+        "frame": 1366,
+        "sweep": 1,
+        "psnr": 43.3929,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 214422,
+            "ratio": 0.035766
+          },
+          {
+            "delta": 1,
+            "pixels": 217411,
+            "ratio": 0.035446
+          }
+        ]
+      },
+      {
+        "shot": "relief",
+        "plate": 1372,
+        "frame": 1372,
+        "sweep": 2,
+        "psnr": 47.4615,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 184309,
+            "ratio": 0.02125
+          },
+          {
+            "delta": 1,
+            "pixels": 184813,
+            "ratio": 0.021009
+          }
+        ]
+      },
+      {
+        "shot": "relief",
+        "plate": 1414,
+        "frame": 1414,
+        "sweep": 1,
+        "psnr": 46.8015,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 243133,
+            "ratio": 0.02092
+          },
+          {
+            "delta": 1,
+            "pixels": 240642,
+            "ratio": 0.020925
+          }
+        ]
+      },
+      {
+        "shot": "relief",
+        "plate": 1420,
+        "frame": 1420,
+        "sweep": 2,
+        "psnr": 46.9174,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 245301,
+            "ratio": 0.020447
+          },
+          {
+            "delta": 1,
+            "pixels": 247688,
+            "ratio": 0.020363
+          }
+        ]
+      },
+      {
+        "shot": "relief",
+        "plate": 1432,
+        "frame": 1432,
+        "sweep": 1,
+        "psnr": 46.8579,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 223019,
+            "ratio": 0.02127
+          },
+          {
+            "delta": 1,
+            "pixels": 222708,
+            "ratio": 0.021352
+          }
+        ]
+      },
+      {
+        "shot": "relief",
+        "plate": 1438,
+        "frame": 1438,
+        "sweep": 2,
+        "psnr": 46.8606,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 227103,
+            "ratio": 0.02103
+          },
+          {
+            "delta": 1,
+            "pixels": 226585,
+            "ratio": 0.020999
+          }
+        ]
+      },
+      {
+        "shot": "wake",
+        "plate": 1480,
+        "frame": 1480,
+        "sweep": 1,
+        "psnr": 48.5788,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 23409,
+            "ratio": 0.028797
+          },
+          {
+            "delta": 1,
+            "pixels": 23579,
+            "ratio": 0.028748
+          }
+        ]
+      },
+      {
+        "shot": "wake",
+        "plate": 1486,
+        "frame": 1486,
+        "sweep": 2,
+        "psnr": 48.6178,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 21316,
+            "ratio": 0.029086
+          },
+          {
+            "delta": 1,
+            "pixels": 22260,
+            "ratio": 0.028805
+          }
+        ]
+      },
+      {
+        "shot": "wake",
+        "plate": 1498,
+        "frame": 1498,
+        "sweep": 1,
+        "psnr": 48.3848,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 15942,
+            "ratio": 0.031726
+          },
+          {
+            "delta": 1,
+            "pixels": 16022,
+            "ratio": 0.030931
+          }
+        ]
+      },
+      {
+        "shot": "wake",
+        "plate": 1504,
+        "frame": 1504,
+        "sweep": 2,
+        "psnr": 48.2344,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 20446,
+            "ratio": 0.031795
+          },
+          {
+            "delta": 1,
+            "pixels": 21152,
+            "ratio": 0.032019
+          }
+        ]
+      },
+      {
+        "shot": "wake",
+        "plate": 1546,
+        "frame": 1546,
+        "sweep": 1,
+        "psnr": 47.5899,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 31114,
+            "ratio": 0.03563
+          },
+          {
+            "delta": 1,
+            "pixels": 31432,
+            "ratio": 0.035958
+          }
+        ]
+      },
+      {
+        "shot": "wake",
+        "plate": 1552,
+        "frame": 1552,
+        "sweep": 2,
+        "psnr": 47.4956,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 31550,
+            "ratio": 0.035036
+          },
+          {
+            "delta": 1,
+            "pixels": 31507,
+            "ratio": 0.035826
+          }
+        ]
+      },
+      {
+        "shot": "part",
+        "plate": 1564,
+        "frame": 1564,
+        "sweep": 1,
+        "psnr": 43.6188,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 219131,
+            "ratio": 0.036369
+          },
+          {
+            "delta": 1,
+            "pixels": 219758,
+            "ratio": 0.036533
+          }
+        ]
+      },
+      {
+        "shot": "part",
+        "plate": 1570,
+        "frame": 1570,
+        "sweep": 2,
+        "psnr": 43.6547,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 240363,
+            "ratio": 0.035037
+          },
+          {
+            "delta": 1,
+            "pixels": 243919,
+            "ratio": 0.034967
+          }
+        ]
+      },
+      {
+        "shot": "part",
+        "plate": 1612,
+        "frame": 1612,
+        "sweep": 1,
+        "psnr": 42.972,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 280243,
+            "ratio": 0.036794
+          },
+          {
+            "delta": 1,
+            "pixels": 281108,
+            "ratio": 0.036981
+          }
+        ]
+      },
+      {
+        "shot": "part",
+        "plate": 1618,
+        "frame": 1618,
+        "sweep": 2,
+        "psnr": 42.884,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 282085,
+            "ratio": 0.037015
+          },
+          {
+            "delta": 1,
+            "pixels": 281406,
+            "ratio": 0.037077
+          }
+        ]
+      },
+      {
+        "shot": "part",
+        "plate": 1630,
+        "frame": 1630,
+        "sweep": 1,
+        "psnr": 42.7175,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 281154,
+            "ratio": 0.037816
+          },
+          {
+            "delta": 1,
+            "pixels": 281023,
+            "ratio": 0.037912
+          }
+        ]
+      },
+      {
+        "shot": "part",
+        "plate": 1636,
+        "frame": 1636,
+        "sweep": 2,
+        "psnr": 42.7151,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 276612,
+            "ratio": 0.038094
+          },
+          {
+            "delta": 1,
+            "pixels": 275469,
+            "ratio": 0.038304
+          }
+        ]
+      },
+      {
+        "shot": "part",
+        "plate": 1678,
+        "frame": 1678,
+        "sweep": 1,
+        "psnr": 42.8357,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 235784,
+            "ratio": 0.039237
+          },
+          {
+            "delta": 1,
+            "pixels": 233463,
+            "ratio": 0.039678
+          }
+        ]
+      }
+    ]
+  },
+  "feature": {
+    "source": "5bf4ef5bbfc02238284a5aa36c23a208947df5581f883542180b17d98d8e7a53",
+    "frames": 101,
+    "minimum_psnr": 41.5936,
+    "worst_ratio": 0.056368,
+    "checks": [
+      {
+        "shot": "reach",
+        "plate": 28,
+        "frame": 2668,
+        "sweep": 1,
+        "psnr": 43.5282,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 47194,
+            "ratio": 0.054492
+          },
+          {
+            "delta": 1,
+            "pixels": 46839,
+            "ratio": 0.053774
+          }
+        ]
+      },
+      {
+        "shot": "reach",
+        "plate": 34,
+        "frame": 2674,
+        "sweep": 2,
+        "psnr": 43.5053,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 46772,
+            "ratio": 0.053571
+          },
+          {
+            "delta": 1,
+            "pixels": 46443,
+            "ratio": 0.052915
+          }
+        ]
+      },
+      {
+        "shot": "reach",
+        "plate": 46,
+        "frame": 2686,
+        "sweep": 1,
+        "psnr": 43.334,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 49754,
+            "ratio": 0.052467
+          },
+          {
+            "delta": 1,
+            "pixels": 49977,
+            "ratio": 0.052134
+          }
+        ]
+      },
+      {
+        "shot": "reach",
+        "plate": 52,
+        "frame": 2692,
+        "sweep": 2,
+        "psnr": 43.4375,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 51126,
+            "ratio": 0.053012
+          },
+          {
+            "delta": 1,
+            "pixels": 51137,
+            "ratio": 0.053321
+          }
+        ]
+      },
+      {
+        "shot": "reach",
+        "plate": 94,
+        "frame": 2734,
+        "sweep": 1,
+        "psnr": 43.1587,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 63554,
+            "ratio": 0.052289
+          },
+          {
+            "delta": 1,
+            "pixels": 63660,
+            "ratio": 0.051475
+          }
+        ]
+      },
+      {
+        "shot": "reach",
+        "plate": 100,
+        "frame": 2740,
+        "sweep": 2,
+        "psnr": 43.2781,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 64908,
+            "ratio": 0.05251
+          },
+          {
+            "delta": 1,
+            "pixels": 65372,
+            "ratio": 0.051973
+          }
+        ]
+      },
+      {
+        "shot": "reach",
+        "plate": 112,
+        "frame": 2752,
+        "sweep": 1,
+        "psnr": 43.2394,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 60936,
+            "ratio": 0.05442
+          },
+          {
+            "delta": 1,
+            "pixels": 60971,
+            "ratio": 0.052705
+          }
+        ]
+      },
+      {
+        "shot": "reach",
+        "plate": 118,
+        "frame": 2758,
+        "sweep": 2,
+        "psnr": 43.2639,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 57957,
+            "ratio": 0.054869
+          },
+          {
+            "delta": 1,
+            "pixels": 56782,
+            "ratio": 0.053095
+          }
+        ]
+      },
+      {
+        "shot": "tow",
+        "plate": 160,
+        "frame": 2800,
+        "sweep": 1,
+        "psnr": 45.1234,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 199088,
+            "ratio": 0.03023
+          },
+          {
+            "delta": 1,
+            "pixels": 202252,
+            "ratio": 0.030026
+          }
+        ]
+      },
+      {
+        "shot": "tow",
+        "plate": 166,
+        "frame": 2806,
+        "sweep": 2,
+        "psnr": 45.2144,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 207833,
+            "ratio": 0.028947
+          },
+          {
+            "delta": 1,
+            "pixels": 209019,
+            "ratio": 0.029446
+          }
+        ]
+      },
+      {
+        "shot": "tow",
+        "plate": 178,
+        "frame": 2818,
+        "sweep": 1,
+        "psnr": 45.3369,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 208460,
+            "ratio": 0.028404
+          },
+          {
+            "delta": 1,
+            "pixels": 209105,
+            "ratio": 0.028759
+          }
+        ]
+      },
+      {
+        "shot": "tow",
+        "plate": 184,
+        "frame": 2824,
+        "sweep": 2,
+        "psnr": 45.2254,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 211697,
+            "ratio": 0.029135
+          },
+          {
+            "delta": 1,
+            "pixels": 219676,
+            "ratio": 0.029249
+          }
+        ]
+      },
+      {
+        "shot": "tow",
+        "plate": 226,
+        "frame": 2866,
+        "sweep": 1,
+        "psnr": 45.5966,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 195345,
+            "ratio": 0.030874
+          },
+          {
+            "delta": 1,
+            "pixels": 178601,
+            "ratio": 0.031115
+          }
+        ]
+      },
+      {
+        "shot": "tow",
+        "plate": 232,
+        "frame": 2872,
+        "sweep": 2,
+        "psnr": 45.5549,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 174990,
+            "ratio": 0.031938
+          },
+          {
+            "delta": 1,
+            "pixels": 171236,
+            "ratio": 0.03181
+          }
+        ]
+      },
+      {
+        "shot": "hull",
+        "plate": 244,
+        "frame": 2884,
+        "sweep": 1,
+        "psnr": 43.1911,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 207535,
+            "ratio": 0.038913
+          },
+          {
+            "delta": 1,
+            "pixels": 209575,
+            "ratio": 0.039092
+          }
+        ]
+      },
+      {
+        "shot": "hull",
+        "plate": 250,
+        "frame": 2890,
+        "sweep": 2,
+        "psnr": 43.055,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 221407,
+            "ratio": 0.038261
+          },
+          {
+            "delta": 1,
+            "pixels": 222556,
+            "ratio": 0.038348
+          }
+        ]
+      },
+      {
+        "shot": "hull",
+        "plate": 292,
+        "frame": 2932,
+        "sweep": 1,
+        "psnr": 43.3717,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 235249,
+            "ratio": 0.035696
+          },
+          {
+            "delta": 1,
+            "pixels": 235387,
+            "ratio": 0.036177
+          }
+        ]
+      },
+      {
+        "shot": "hull",
+        "plate": 298,
+        "frame": 2938,
+        "sweep": 2,
+        "psnr": 43.4025,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 251019,
+            "ratio": 0.03496
+          },
+          {
+            "delta": 1,
+            "pixels": 257243,
+            "ratio": 0.034943
+          }
+        ]
+      },
+      {
+        "shot": "hull",
+        "plate": 310,
+        "frame": 2950,
+        "sweep": 1,
+        "psnr": 43.2832,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 280985,
+            "ratio": 0.03405
+          },
+          {
+            "delta": 1,
+            "pixels": 278868,
+            "ratio": 0.034286
+          }
+        ]
+      },
+      {
+        "shot": "hull",
+        "plate": 316,
+        "frame": 2956,
+        "sweep": 2,
+        "psnr": 43.2492,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 273594,
+            "ratio": 0.03389
+          },
+          {
+            "delta": 1,
+            "pixels": 272167,
+            "ratio": 0.033852
+          }
+        ]
+      },
+      {
+        "shot": "street",
+        "plate": 358,
+        "frame": 2998,
+        "sweep": 1,
+        "psnr": 43.4963,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 253415,
+            "ratio": 0.0351
+          },
+          {
+            "delta": 1,
+            "pixels": 254364,
+            "ratio": 0.0352
+          }
+        ]
+      },
+      {
+        "shot": "street",
+        "plate": 364,
+        "frame": 3004,
+        "sweep": 2,
+        "psnr": 43.4859,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 242211,
+            "ratio": 0.034771
+          },
+          {
+            "delta": 1,
+            "pixels": 244251,
+            "ratio": 0.035084
+          }
+        ]
+      },
+      {
+        "shot": "street",
+        "plate": 376,
+        "frame": 3016,
+        "sweep": 1,
+        "psnr": 43.6772,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 241920,
+            "ratio": 0.03439
+          },
+          {
+            "delta": 1,
+            "pixels": 245730,
+            "ratio": 0.034281
+          }
+        ]
+      },
+      {
+        "shot": "street",
+        "plate": 382,
+        "frame": 3022,
+        "sweep": 2,
+        "psnr": 43.6153,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 242413,
+            "ratio": 0.034471
+          },
+          {
+            "delta": 1,
+            "pixels": 241751,
+            "ratio": 0.034466
+          }
+        ]
+      },
+      {
+        "shot": "street",
+        "plate": 424,
+        "frame": 3064,
+        "sweep": 1,
+        "psnr": 44.5031,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 190946,
+            "ratio": 0.032357
+          },
+          {
+            "delta": 1,
+            "pixels": 194532,
+            "ratio": 0.032092
+          }
+        ]
+      },
+      {
+        "shot": "street",
+        "plate": 430,
+        "frame": 3070,
+        "sweep": 2,
+        "psnr": 44.4852,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 207595,
+            "ratio": 0.031799
+          },
+          {
+            "delta": 1,
+            "pixels": 206026,
+            "ratio": 0.031551
+          }
+        ]
+      },
+      {
+        "shot": "street",
+        "plate": 442,
+        "frame": 3082,
+        "sweep": 1,
+        "psnr": 44.846,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 197338,
+            "ratio": 0.029943
+          },
+          {
+            "delta": 1,
+            "pixels": 205343,
+            "ratio": 0.02963
+          }
+        ]
+      },
+      {
+        "shot": "street",
+        "plate": 448,
+        "frame": 3088,
+        "sweep": 2,
+        "psnr": 44.9767,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 217692,
+            "ratio": 0.028474
+          },
+          {
+            "delta": 1,
+            "pixels": 206929,
+            "ratio": 0.029545
+          }
+        ]
+      },
+      {
+        "shot": "look",
+        "plate": 490,
+        "frame": 3130,
+        "sweep": 1,
+        "psnr": 46.0335,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 141674,
+            "ratio": 0.02788
+          },
+          {
+            "delta": 1,
+            "pixels": 141543,
+            "ratio": 0.027711
+          }
+        ]
+      },
+      {
+        "shot": "look",
+        "plate": 496,
+        "frame": 3136,
+        "sweep": 2,
+        "psnr": 45.9233,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 151907,
+            "ratio": 0.02754
+          },
+          {
+            "delta": 1,
+            "pixels": 155932,
+            "ratio": 0.027339
+          }
+        ]
+      },
+      {
+        "shot": "look",
+        "plate": 508,
+        "frame": 3148,
+        "sweep": 1,
+        "psnr": 46.1889,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 157333,
+            "ratio": 0.026422
+          },
+          {
+            "delta": 1,
+            "pixels": 155708,
+            "ratio": 0.026433
+          }
+        ]
+      },
+      {
+        "shot": "look",
+        "plate": 514,
+        "frame": 3154,
+        "sweep": 2,
+        "psnr": 46.0527,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 153700,
+            "ratio": 0.027317
+          },
+          {
+            "delta": 1,
+            "pixels": 153428,
+            "ratio": 0.027352
+          }
+        ]
+      },
+      {
+        "shot": "bow",
+        "plate": 556,
+        "frame": 3196,
+        "sweep": 1,
+        "psnr": 41.6337,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 448160,
+            "ratio": 0.036294
+          },
+          {
+            "delta": 1,
+            "pixels": 451104,
+            "ratio": 0.036298
+          }
+        ]
+      },
+      {
+        "shot": "bow",
+        "plate": 562,
+        "frame": 3202,
+        "sweep": 2,
+        "psnr": 41.5936,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 459207,
+            "ratio": 0.036417
+          },
+          {
+            "delta": 1,
+            "pixels": 459842,
+            "ratio": 0.036209
+          }
+        ]
+      },
+      {
+        "shot": "bow",
+        "plate": 574,
+        "frame": 3214,
+        "sweep": 1,
+        "psnr": 41.8608,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 458926,
+            "ratio": 0.035653
+          },
+          {
+            "delta": 1,
+            "pixels": 457812,
+            "ratio": 0.035741
+          }
+        ]
+      },
+      {
+        "shot": "bow",
+        "plate": 580,
+        "frame": 3220,
+        "sweep": 2,
+        "psnr": 41.8848,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 457602,
+            "ratio": 0.03565
+          },
+          {
+            "delta": 1,
+            "pixels": 464629,
+            "ratio": 0.035464
+          }
+        ]
+      },
+      {
+        "shot": "bow",
+        "plate": 622,
+        "frame": 3262,
+        "sweep": 1,
+        "psnr": 42.5064,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 412172,
+            "ratio": 0.034489
+          },
+          {
+            "delta": 1,
+            "pixels": 409902,
+            "ratio": 0.034511
+          }
+        ]
+      },
+      {
+        "shot": "bow",
+        "plate": 628,
+        "frame": 3268,
+        "sweep": 2,
+        "psnr": 42.521,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 395296,
+            "ratio": 0.035109
+          },
+          {
+            "delta": 1,
+            "pixels": 392323,
+            "ratio": 0.035123
+          }
+        ]
+      },
+      {
+        "shot": "bow",
+        "plate": 640,
+        "frame": 3280,
+        "sweep": 1,
+        "psnr": 42.6239,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 369992,
+            "ratio": 0.035359
+          },
+          {
+            "delta": 1,
+            "pixels": 370110,
+            "ratio": 0.035317
+          }
+        ]
+      },
+      {
+        "shot": "bow",
+        "plate": 646,
+        "frame": 3286,
+        "sweep": 2,
+        "psnr": 42.9855,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 353711,
+            "ratio": 0.033687
+          },
+          {
+            "delta": 1,
+            "pixels": 348387,
+            "ratio": 0.033661
+          }
+        ]
+      },
+      {
+        "shot": "coil",
+        "plate": 688,
+        "frame": 3328,
+        "sweep": 1,
+        "psnr": 46.5386,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 501389,
+            "ratio": 0.019108
+          },
+          {
+            "delta": 1,
+            "pixels": 493863,
+            "ratio": 0.019273
+          }
+        ]
+      },
+      {
+        "shot": "coil",
+        "plate": 694,
+        "frame": 3334,
+        "sweep": 2,
+        "psnr": 46.5489,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 515269,
+            "ratio": 0.019297
+          },
+          {
+            "delta": 1,
+            "pixels": 518111,
+            "ratio": 0.019732
+          }
+        ]
+      },
+      {
+        "shot": "coil",
+        "plate": 706,
+        "frame": 3346,
+        "sweep": 1,
+        "psnr": 45.2448,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 411007,
+            "ratio": 0.025812
+          },
+          {
+            "delta": 1,
+            "pixels": 393572,
+            "ratio": 0.026195
+          }
+        ]
+      },
+      {
+        "shot": "coil",
+        "plate": 712,
+        "frame": 3352,
+        "sweep": 2,
+        "psnr": 45.2184,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 256788,
+            "ratio": 0.029373
+          },
+          {
+            "delta": 1,
+            "pixels": 161920,
+            "ratio": 0.032883
+          }
+        ]
+      },
+      {
+        "shot": "scroll",
+        "plate": 754,
+        "frame": 3394,
+        "sweep": 1,
+        "psnr": 42.1624,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 70009,
+            "ratio": 0.055041
+          },
+          {
+            "delta": 1,
+            "pixels": 70276,
+            "ratio": 0.054862
+          }
+        ]
+      },
+      {
+        "shot": "scroll",
+        "plate": 760,
+        "frame": 3400,
+        "sweep": 2,
+        "psnr": 42.0777,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 72195,
+            "ratio": 0.055172
+          },
+          {
+            "delta": 1,
+            "pixels": 73052,
+            "ratio": 0.055413
+          }
+        ]
+      },
+      {
+        "shot": "scroll",
+        "plate": 772,
+        "frame": 3412,
+        "sweep": 1,
+        "psnr": 42.1296,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 77211,
+            "ratio": 0.054899
+          },
+          {
+            "delta": 1,
+            "pixels": 77124,
+            "ratio": 0.054817
+          }
+        ]
+      },
+      {
+        "shot": "scroll",
+        "plate": 778,
+        "frame": 3418,
+        "sweep": 2,
+        "psnr": 42.1765,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 77655,
+            "ratio": 0.055539
+          },
+          {
+            "delta": 1,
+            "pixels": 78284,
+            "ratio": 0.05514
+          }
+        ]
+      },
+      {
+        "shot": "scroll",
+        "plate": 820,
+        "frame": 3460,
+        "sweep": 1,
+        "psnr": 42.0838,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 73973,
+            "ratio": 0.056368
+          },
+          {
+            "delta": 1,
+            "pixels": 74537,
+            "ratio": 0.055431
+          }
+        ]
+      },
+      {
+        "shot": "scroll",
+        "plate": 826,
+        "frame": 3466,
+        "sweep": 2,
+        "psnr": 42.0453,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 74617,
+            "ratio": 0.056204
+          },
+          {
+            "delta": 1,
+            "pixels": 74491,
+            "ratio": 0.054389
+          }
+        ]
+      },
+      {
+        "shot": "scroll",
+        "plate": 838,
+        "frame": 3478,
+        "sweep": 1,
+        "psnr": 42.3468,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 66626,
+            "ratio": 0.051644
+          },
+          {
+            "delta": 1,
+            "pixels": 66489,
+            "ratio": 0.050107
+          }
+        ]
+      },
+      {
+        "shot": "haul",
+        "plate": 844,
+        "frame": 3484,
+        "sweep": 2,
+        "psnr": 46.0257,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 137610,
+            "ratio": 0.029696
+          },
+          {
+            "delta": 1,
+            "pixels": 138875,
+            "ratio": 0.029696
+          }
+        ]
+      },
+      {
+        "shot": "haul",
+        "plate": 886,
+        "frame": 3526,
+        "sweep": 1,
+        "psnr": 46.0406,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 113251,
+            "ratio": 0.03198
+          },
+          {
+            "delta": 1,
+            "pixels": 112981,
+            "ratio": 0.031864
+          }
+        ]
+      },
+      {
+        "shot": "haul",
+        "plate": 892,
+        "frame": 3532,
+        "sweep": 2,
+        "psnr": 46.3981,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 113337,
+            "ratio": 0.029545
+          },
+          {
+            "delta": 1,
+            "pixels": 114563,
+            "ratio": 0.029777
+          }
+        ]
+      },
+      {
+        "shot": "haul",
+        "plate": 904,
+        "frame": 3544,
+        "sweep": 1,
+        "psnr": 46.3282,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 108977,
+            "ratio": 0.032417
+          },
+          {
+            "delta": 1,
+            "pixels": 109591,
+            "ratio": 0.032057
+          }
+        ]
+      },
+      {
+        "shot": "haul",
+        "plate": 910,
+        "frame": 3550,
+        "sweep": 2,
+        "psnr": 46.2717,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 139577,
+            "ratio": 0.028795
+          },
+          {
+            "delta": 1,
+            "pixels": 156523,
+            "ratio": 0.029351
+          }
+        ]
+      },
+      {
+        "shot": "step",
+        "plate": 952,
+        "frame": 3592,
+        "sweep": 1,
+        "psnr": 41.927,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 479678,
+            "ratio": 0.035656
+          },
+          {
+            "delta": 1,
+            "pixels": 481393,
+            "ratio": 0.035463
+          }
+        ]
+      },
+      {
+        "shot": "step",
+        "plate": 958,
+        "frame": 3598,
+        "sweep": 2,
+        "psnr": 41.7492,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 494271,
+            "ratio": 0.035972
+          },
+          {
+            "delta": 1,
+            "pixels": 495317,
+            "ratio": 0.035737
+          }
+        ]
+      },
+      {
+        "shot": "step",
+        "plate": 970,
+        "frame": 3610,
+        "sweep": 1,
+        "psnr": 41.9102,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 508075,
+            "ratio": 0.034877
+          },
+          {
+            "delta": 1,
+            "pixels": 508731,
+            "ratio": 0.034672
+          }
+        ]
+      },
+      {
+        "shot": "step",
+        "plate": 976,
+        "frame": 3616,
+        "sweep": 2,
+        "psnr": 41.9764,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 506110,
+            "ratio": 0.034897
+          },
+          {
+            "delta": 1,
+            "pixels": 502488,
+            "ratio": 0.034868
+          }
+        ]
+      },
+      {
+        "shot": "step",
+        "plate": 1018,
+        "frame": 3658,
+        "sweep": 1,
+        "psnr": 43.1858,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 250276,
+            "ratio": 0.03838
+          },
+          {
+            "delta": 1,
+            "pixels": 201677,
+            "ratio": 0.041113
+          }
+        ]
+      },
+      {
+        "shot": "step",
+        "plate": 1024,
+        "frame": 3664,
+        "sweep": 2,
+        "psnr": 43.1048,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 77272,
+            "ratio": 0.051103
+          },
+          {
+            "delta": 1,
+            "pixels": 73594,
+            "ratio": 0.050141
+          }
+        ]
+      },
+      {
+        "shot": "align",
+        "plate": 1036,
+        "frame": 3676,
+        "sweep": 1,
+        "psnr": 44.4753,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 105162,
+            "ratio": 0.045837
+          },
+          {
+            "delta": 1,
+            "pixels": 104565,
+            "ratio": 0.046872
+          }
+        ]
+      },
+      {
+        "shot": "align",
+        "plate": 1042,
+        "frame": 3682,
+        "sweep": 2,
+        "psnr": 44.464,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 104607,
+            "ratio": 0.04582
+          },
+          {
+            "delta": 1,
+            "pixels": 104222,
+            "ratio": 0.046471
+          }
+        ]
+      },
+      {
+        "shot": "align",
+        "plate": 1084,
+        "frame": 3724,
+        "sweep": 1,
+        "psnr": 44.4127,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 132557,
+            "ratio": 0.042765
+          },
+          {
+            "delta": 1,
+            "pixels": 134037,
+            "ratio": 0.044168
+          }
+        ]
+      },
+      {
+        "shot": "align",
+        "plate": 1090,
+        "frame": 3730,
+        "sweep": 2,
+        "psnr": 44.1188,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 142540,
+            "ratio": 0.043984
+          },
+          {
+            "delta": 1,
+            "pixels": 142909,
+            "ratio": 0.044293
+          }
+        ]
+      },
+      {
+        "shot": "align",
+        "plate": 1102,
+        "frame": 3742,
+        "sweep": 1,
+        "psnr": 44.06,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 165038,
+            "ratio": 0.042065
+          },
+          {
+            "delta": 1,
+            "pixels": 166896,
+            "ratio": 0.042712
+          }
+        ]
+      },
+      {
+        "shot": "align",
+        "plate": 1108,
+        "frame": 3748,
+        "sweep": 2,
+        "psnr": 43.9746,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 181937,
+            "ratio": 0.041303
+          },
+          {
+            "delta": 1,
+            "pixels": 185315,
+            "ratio": 0.041642
+          }
+        ]
+      },
+      {
+        "shot": "belly",
+        "plate": 1150,
+        "frame": 3790,
+        "sweep": 1,
+        "psnr": 49.027,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 21893,
+            "ratio": 0.028975
+          },
+          {
+            "delta": 1,
+            "pixels": 23190,
+            "ratio": 0.029508
+          }
+        ]
+      },
+      {
+        "shot": "belly",
+        "plate": 1156,
+        "frame": 3796,
+        "sweep": 2,
+        "psnr": 49.0195,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 26171,
+            "ratio": 0.026793
+          },
+          {
+            "delta": 1,
+            "pixels": 26655,
+            "ratio": 0.027771
+          }
+        ]
+      },
+      {
+        "shot": "belly",
+        "plate": 1168,
+        "frame": 3808,
+        "sweep": 1,
+        "psnr": 48.8659,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 29308,
+            "ratio": 0.025274
+          },
+          {
+            "delta": 1,
+            "pixels": 29483,
+            "ratio": 0.026978
+          }
+        ]
+      },
+      {
+        "shot": "belly",
+        "plate": 1174,
+        "frame": 3814,
+        "sweep": 2,
+        "psnr": 48.7567,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 33095,
+            "ratio": 0.025759
+          },
+          {
+            "delta": 1,
+            "pixels": 33702,
+            "ratio": 0.026889
+          }
+        ]
+      },
+      {
+        "shot": "belly",
+        "plate": 1216,
+        "frame": 3856,
+        "sweep": 1,
+        "psnr": 47.3955,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 59937,
+            "ratio": 0.031669
+          },
+          {
+            "delta": 1,
+            "pixels": 60215,
+            "ratio": 0.031826
+          }
+        ]
+      },
+      {
+        "shot": "belly",
+        "plate": 1222,
+        "frame": 3862,
+        "sweep": 2,
+        "psnr": 47.2527,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 58981,
+            "ratio": 0.032505
+          },
+          {
+            "delta": 1,
+            "pixels": 58815,
+            "ratio": 0.032604
+          }
+        ]
+      },
+      {
+        "shot": "belly",
+        "plate": 1234,
+        "frame": 3874,
+        "sweep": 1,
+        "psnr": 47.1162,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 72086,
+            "ratio": 0.032298
+          },
+          {
+            "delta": 1,
+            "pixels": 71943,
+            "ratio": 0.032907
+          }
+        ]
+      },
+      {
+        "shot": "belly",
+        "plate": 1240,
+        "frame": 3880,
+        "sweep": 2,
+        "psnr": 46.9123,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 75283,
+            "ratio": 0.032849
+          },
+          {
+            "delta": 1,
+            "pixels": 77846,
+            "ratio": 0.033205
+          }
+        ]
+      },
+      {
+        "shot": "out",
+        "plate": 1282,
+        "frame": 3922,
+        "sweep": 1,
+        "psnr": 45.1411,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 104791,
+            "ratio": 0.037142
+          },
+          {
+            "delta": 1,
+            "pixels": 105121,
+            "ratio": 0.036556
+          }
+        ]
+      },
+      {
+        "shot": "out",
+        "plate": 1288,
+        "frame": 3928,
+        "sweep": 2,
+        "psnr": 45.0271,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 107940,
+            "ratio": 0.037813
+          },
+          {
+            "delta": 1,
+            "pixels": 108237,
+            "ratio": 0.037398
+          }
+        ]
+      },
+      {
+        "shot": "out",
+        "plate": 1300,
+        "frame": 3940,
+        "sweep": 1,
+        "psnr": 44.7974,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 157284,
+            "ratio": 0.034985
+          },
+          {
+            "delta": 1,
+            "pixels": 164417,
+            "ratio": 0.034185
+          }
+        ]
+      },
+      {
+        "shot": "out",
+        "plate": 1306,
+        "frame": 3946,
+        "sweep": 2,
+        "psnr": 44.5684,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 173712,
+            "ratio": 0.035107
+          },
+          {
+            "delta": 1,
+            "pixels": 171975,
+            "ratio": 0.034707
+          }
+        ]
+      },
+      {
+        "shot": "out",
+        "plate": 1348,
+        "frame": 3988,
+        "sweep": 1,
+        "psnr": 43.7179,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 178634,
+            "ratio": 0.037557
+          },
+          {
+            "delta": 1,
+            "pixels": 180841,
+            "ratio": 0.03702
+          }
+        ]
+      },
+      {
+        "shot": "out",
+        "plate": 1354,
+        "frame": 3994,
+        "sweep": 2,
+        "psnr": 43.477,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 190941,
+            "ratio": 0.037659
+          },
+          {
+            "delta": 1,
+            "pixels": 192236,
+            "ratio": 0.037004
+          }
+        ]
+      },
+      {
+        "shot": "out",
+        "plate": 1366,
+        "frame": 4006,
+        "sweep": 1,
+        "psnr": 43.387,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 214422,
+            "ratio": 0.035853
+          },
+          {
+            "delta": 1,
+            "pixels": 217411,
+            "ratio": 0.035509
+          }
+        ]
+      },
+      {
+        "shot": "relief",
+        "plate": 1372,
+        "frame": 4012,
+        "sweep": 2,
+        "psnr": 47.4615,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 184309,
+            "ratio": 0.02125
+          },
+          {
+            "delta": 1,
+            "pixels": 184813,
+            "ratio": 0.021009
+          }
+        ]
+      },
+      {
+        "shot": "relief",
+        "plate": 1414,
+        "frame": 4054,
+        "sweep": 1,
+        "psnr": 46.8006,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 243133,
+            "ratio": 0.020851
+          },
+          {
+            "delta": 1,
+            "pixels": 240642,
+            "ratio": 0.020801
+          }
+        ]
+      },
+      {
+        "shot": "relief",
+        "plate": 1420,
+        "frame": 4060,
+        "sweep": 2,
+        "psnr": 46.9174,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 245301,
+            "ratio": 0.020447
+          },
+          {
+            "delta": 1,
+            "pixels": 247688,
+            "ratio": 0.020363
+          }
+        ]
+      },
+      {
+        "shot": "relief",
+        "plate": 1432,
+        "frame": 4072,
+        "sweep": 1,
+        "psnr": 46.8693,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 223019,
+            "ratio": 0.021292
+          },
+          {
+            "delta": 1,
+            "pixels": 222708,
+            "ratio": 0.021434
+          }
+        ]
+      },
+      {
+        "shot": "relief",
+        "plate": 1438,
+        "frame": 4078,
+        "sweep": 2,
+        "psnr": 46.87,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 227103,
+            "ratio": 0.021033
+          },
+          {
+            "delta": 1,
+            "pixels": 226585,
+            "ratio": 0.020946
+          }
+        ]
+      },
+      {
+        "shot": "wake",
+        "plate": 1480,
+        "frame": 4120,
+        "sweep": 1,
+        "psnr": 48.5825,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 23409,
+            "ratio": 0.02845
+          },
+          {
+            "delta": 1,
+            "pixels": 23579,
+            "ratio": 0.028865
+          }
+        ]
+      },
+      {
+        "shot": "wake",
+        "plate": 1486,
+        "frame": 4126,
+        "sweep": 2,
+        "psnr": 48.624,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 21316,
+            "ratio": 0.029122
+          },
+          {
+            "delta": 1,
+            "pixels": 22260,
+            "ratio": 0.028753
+          }
+        ]
+      },
+      {
+        "shot": "wake",
+        "plate": 1498,
+        "frame": 4138,
+        "sweep": 1,
+        "psnr": 48.3637,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 15942,
+            "ratio": 0.031652
+          },
+          {
+            "delta": 1,
+            "pixels": 16022,
+            "ratio": 0.030825
+          }
+        ]
+      },
+      {
+        "shot": "wake",
+        "plate": 1504,
+        "frame": 4144,
+        "sweep": 2,
+        "psnr": 48.2345,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 20446,
+            "ratio": 0.032092
+          },
+          {
+            "delta": 1,
+            "pixels": 21152,
+            "ratio": 0.031804
+          }
+        ]
+      },
+      {
+        "shot": "wake",
+        "plate": 1546,
+        "frame": 4186,
+        "sweep": 1,
+        "psnr": 47.6101,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 31114,
+            "ratio": 0.035514
+          },
+          {
+            "delta": 1,
+            "pixels": 31432,
+            "ratio": 0.035384
+          }
+        ]
+      },
+      {
+        "shot": "wake",
+        "plate": 1552,
+        "frame": 4192,
+        "sweep": 2,
+        "psnr": 47.4914,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 31550,
+            "ratio": 0.035132
+          },
+          {
+            "delta": 1,
+            "pixels": 31507,
+            "ratio": 0.035458
+          }
+        ]
+      },
+      {
+        "shot": "part",
+        "plate": 1564,
+        "frame": 4204,
+        "sweep": 1,
+        "psnr": 43.6188,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 219131,
+            "ratio": 0.036369
+          },
+          {
+            "delta": 1,
+            "pixels": 219758,
+            "ratio": 0.036533
+          }
+        ]
+      },
+      {
+        "shot": "part",
+        "plate": 1570,
+        "frame": 4210,
+        "sweep": 2,
+        "psnr": 43.6544,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 240363,
+            "ratio": 0.035035
+          },
+          {
+            "delta": 1,
+            "pixels": 243919,
+            "ratio": 0.034952
+          }
+        ]
+      },
+      {
+        "shot": "part",
+        "plate": 1612,
+        "frame": 4252,
+        "sweep": 1,
+        "psnr": 42.9771,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 280243,
+            "ratio": 0.036756
+          },
+          {
+            "delta": 1,
+            "pixels": 281108,
+            "ratio": 0.036932
+          }
+        ]
+      },
+      {
+        "shot": "part",
+        "plate": 1618,
+        "frame": 4258,
+        "sweep": 2,
+        "psnr": 42.8875,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 282085,
+            "ratio": 0.036934
+          },
+          {
+            "delta": 1,
+            "pixels": 281406,
+            "ratio": 0.037013
+          }
+        ]
+      },
+      {
+        "shot": "part",
+        "plate": 1630,
+        "frame": 4270,
+        "sweep": 1,
+        "psnr": 42.7286,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 281154,
+            "ratio": 0.03773
+          },
+          {
+            "delta": 1,
+            "pixels": 281023,
+            "ratio": 0.037875
+          }
+        ]
+      },
+      {
+        "shot": "part",
+        "plate": 1636,
+        "frame": 4276,
+        "sweep": 2,
+        "psnr": 42.7186,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 276612,
+            "ratio": 0.038088
+          },
+          {
+            "delta": 1,
+            "pixels": 275469,
+            "ratio": 0.03824
+          }
+        ]
+      },
+      {
+        "shot": "part",
+        "plate": 1678,
+        "frame": 4318,
+        "sweep": 1,
+        "psnr": 42.8524,
+        "neighbours": [
+          {
+            "delta": -1,
+            "pixels": 235784,
+            "ratio": 0.039216
+          },
+          {
+            "delta": 1,
+            "pixels": 233463,
+            "ratio": 0.039673
+          }
+        ]
+      }
+    ]
+  }
+}

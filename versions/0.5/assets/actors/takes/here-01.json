@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "ryan",
+    "text": "这边！往船头扔！",
+    "instruct": "有力的成年男声，水上干活，朝头顶桥上大声回应，前两字干脆，后面四个字响亮。",
+    "seed": 18583222,
+    "temperature": 0.89
+  },
+  "seconds": 1.76,
+  "rate": 24000,
+  "elapsed": 0.836,
+  "hash": "5f2f87032d285a72da107589ef620c7d2b1912094cd0005b9197be9bda3e96fa"
+}

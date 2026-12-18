@@ -1,0 +1,272 @@
+{
+  "title": "第三声 · 两声鼓，一声哨",
+  "frames": 408,
+  "fps": 24,
+  "hz": 48000,
+  "cuts": [
+    0,
+    110,
+    172,
+    213,
+    265,
+    339
+  ],
+  "lines": [
+    {
+      "id": "crowd",
+      "role": "阿川",
+      "start": 12,
+      "stop": 99,
+      "zh": "桥上人多。走散了，就在原地等我。",
+      "en": "If we get split up on the bridge, stay put.",
+      "clip_frame": 12,
+      "first_sample": 25152,
+      "samples": 164636
+    },
+    {
+      "id": "two",
+      "role": "阿梨",
+      "start": 112,
+      "stop": 149,
+      "zh": "那我敲两下。",
+      "en": "Then I’ll beat my drum twice.",
+      "clip_frame": 102,
+      "first_sample": 223872,
+      "samples": 65662
+    },
+    {
+      "id": "three",
+      "role": "阿川",
+      "start": 242,
+      "stop": 291,
+      "zh": "第三声，归我。",
+      "en": "The third note’s mine.",
+      "clip_frame": 242,
+      "first_sample": 484992,
+      "samples": 88962
+    },
+    {
+      "id": "wind",
+      "role": "阿梨",
+      "start": 304,
+      "stop": 349,
+      "zh": "要是听不见呢？",
+      "en": "What if I can’t hear it?",
+      "clip_frame": 295,
+      "first_sample": 609312,
+      "samples": 79543
+    },
+    {
+      "id": "againthen",
+      "role": "阿川",
+      "start": 355,
+      "stop": 392,
+      "zh": "那就再来一回！",
+      "en": "We do it again!",
+      "clip_frame": 349,
+      "first_sample": 711072,
+      "samples": 63513
+    }
+  ],
+  "cc": [
+    {
+      "start": 12,
+      "stop": 99,
+      "id": "crowd"
+    },
+    {
+      "start": 112,
+      "stop": 149,
+      "id": "two"
+    },
+    {
+      "start": 183,
+      "stop": 210,
+      "text": "［咚，咚］"
+    },
+    {
+      "start": 224,
+      "stop": 242,
+      "text": "［阿川吹了一声口哨］"
+    },
+    {
+      "start": 242,
+      "stop": 291,
+      "id": "three"
+    },
+    {
+      "start": 304,
+      "stop": 349,
+      "id": "wind"
+    },
+    {
+      "start": 355,
+      "stop": 392,
+      "id": "againthen"
+    }
+  ],
+  "events": [
+    {
+      "frame": 3,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 7,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 7,
+      "name": "麻绳",
+      "seconds": 0.325
+    },
+    {
+      "frame": 15,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 19,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 26,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 31,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 38,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 42,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 50,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 54,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 62,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 66,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 73,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 78,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 85,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 89,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 97,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 97,
+      "name": "麻绳",
+      "seconds": 0.568
+    },
+    {
+      "frame": 101,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 108,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 113,
+      "name": "脚步",
+      "seconds": 0.182
+    },
+    {
+      "frame": 138,
+      "name": "衣袖",
+      "seconds": 0.391
+    },
+    {
+      "frame": 179,
+      "name": "挥槌",
+      "seconds": 0.151
+    },
+    {
+      "frame": 183,
+      "name": "鱼纹鼓",
+      "seconds": 0.897
+    },
+    {
+      "frame": 190,
+      "name": "挥槌",
+      "seconds": 0.151
+    },
+    {
+      "frame": 194,
+      "name": "鱼纹鼓",
+      "seconds": 0.897
+    },
+    {
+      "frame": 209,
+      "name": "衣袖",
+      "seconds": 0.391
+    },
+    {
+      "frame": 219,
+      "name": "吸气",
+      "seconds": 0.204
+    },
+    {
+      "frame": 224,
+      "name": "口哨",
+      "seconds": 0.551
+    },
+    {
+      "frame": 268,
+      "name": "衣袖",
+      "seconds": 0.391
+    },
+    {
+      "frame": 367,
+      "name": "衣袖",
+      "seconds": 0.391
+    }
+  ],
+  "mix_pcm_sha256": "37328c16b294506b8e70a20883b91bee82fe2fcca1a1e7ca2220965e4060de01",
+  "dialogue_pcm_sha256": "6f027bd6a8166605438cfbd932e508024daabde68a1a27207590b1fb5b92a587"
+}

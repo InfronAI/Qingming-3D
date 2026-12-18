@@ -1,0 +1,21 @@
+{
+  "shot": "recognize",
+  "name": "纸燕过虹桥  ·  51  认结",
+  "order": 51,
+  "frames": 120,
+  "objects": 111,
+  "actors": 5,
+  "meshes": 85,
+  "vertices": 303254,
+  "deformations": 26,
+  "limbs": {
+    "船工  ·  爹  ·  024": [
+      0.5854,
+      4.9583,
+      0.7447,
+      3.4583
+    ]
+  },
+  "external": [],
+  "sha256": "a9a88d5b93d9f459ac282ff4bdbe27482c90fe87678002e09448381b9d0e5fab"
+}

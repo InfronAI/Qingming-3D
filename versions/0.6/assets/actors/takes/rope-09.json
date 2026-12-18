@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "绳扔哪边？",
+    "instruct": "男青年朝远处大声喊话。急促响亮，最后是问句。",
+    "seed": 18809037,
+    "temperature": 0.89
+  },
+  "seconds": 1.12,
+  "rate": 24000,
+  "elapsed": 0.616,
+  "hash": "8d581d1cb5b1972812a41d053ad0e937a3492f2b5d21dcd3c5d914eba96477d4"
+}

@@ -1,0 +1,21 @@
+{
+  "shot": "willow",
+  "name": "纸燕过虹桥  ·  02  柳下等船",
+  "order": 2,
+  "frames": 144,
+  "objects": 241,
+  "actors": 16,
+  "meshes": 153,
+  "vertices": 602292,
+  "deformations": 37,
+  "limbs": {
+    "小满  ·  915": [
+      0.4079,
+      4.125,
+      0.7641,
+      3.25
+    ]
+  },
+  "external": [],
+  "sha256": "233ec49abff801cd3ff519315576070e762d139d2f3e8608543389640e433ff1"
+}

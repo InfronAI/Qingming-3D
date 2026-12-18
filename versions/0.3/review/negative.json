@@ -1,0 +1,638 @@
+{
+  "rate": 24,
+  "feature": 7200,
+  "short": 1680,
+  "distinct": 7200,
+  "takes": {
+    "reach": {
+      "slug": "reach",
+      "take": "review/takes/reach.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 144,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "44b81b20d27a8be3da39e7a55dbac0cea2f7cf70d2ccdb42d332eee1735c0d1f",
+      "pixels": "4abbb35c4cf1af93e19c03d99a460a5e462849da9f979fc2804157b3c73cc403"
+    },
+    "tow": {
+      "slug": "tow",
+      "take": "review/takes/tow.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 96,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "6e51377db823784f36536c0103581b5b222b12754864b1501ca4d0965c9d5c3c",
+      "pixels": "fe0dbfaf2f4d05ff0710a32ab3e0525a975e2b03d30d6809ff46560ea2305961"
+    },
+    "hull": {
+      "slug": "hull",
+      "take": "review/takes/hull.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 96,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "1823775bfff6aec7b89791eccd088852034d891963ec14cb940e9c19f9279f97",
+      "pixels": "ee178057a1339f337ecf43adf826a5bd2b83f985aa29429f5ee7737c5f7a4423"
+    },
+    "street": {
+      "slug": "street",
+      "take": "review/takes/street.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 120,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "0e3e01ec61a74e92fcbaeda8e00d917e50e611adfcc03b87f96a869787d588f3",
+      "pixels": "043a15a3a5ce268990bec2e355f77ad5467df7f5828fdcff1122edd30e718ee4"
+    },
+    "look": {
+      "slug": "look",
+      "take": "review/takes/look.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 96,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "ce750fe7edbc8dcda55af8e12a6e7d8bb21bb648a1dba6b65131b14aa575ee3a",
+      "pixels": "3c63803c70ed494cacd985081b450188e34e99cb0ae7313166b032fb4ef14cf6"
+    },
+    "bow": {
+      "slug": "bow",
+      "take": "review/takes/bow.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 96,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "2f6b238da37f23df7cc925f0af1a5d07b5684dc183a5d9f4002d9b0374e5bc47",
+      "pixels": "5fe174e9f9e94af895fd6678bcdd0765f53ddaf8524215fa9fa40a8ab8dc3da6"
+    },
+    "coil": {
+      "slug": "coil",
+      "take": "review/takes/coil.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 72,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "e143f3c59b0c60637dcfb04a1155aac33b127ac997a37d5824d70b056a15ac70",
+      "pixels": "b05fd044067fa9b3e944b1cc9d18888989736cd64f03b335b30e215536a7fc95"
+    },
+    "scroll": {
+      "slug": "scroll",
+      "take": "review/takes/scroll.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 120,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "73cf6f8192c3e8bf267439ff259d119da4e7d183d548d0486918529fc2ca9a2e",
+      "pixels": "79c0a2216c520cf4cfd5962b86d49364aa76e02ea891eb83abad2748487dbe80"
+    },
+    "haul": {
+      "slug": "haul",
+      "take": "review/takes/haul.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 96,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "01e8a010eb0f1a0d4b5541710e41802e50524dbf1ea02051b2904cab5fd380b4",
+      "pixels": "c154317850726070f61f16f956ec4049191fb6119be0e6705a5007d2954014fb"
+    },
+    "step": {
+      "slug": "step",
+      "take": "review/takes/step.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 96,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "7fc127e30f52d4d81a51a3b7db11fd1e1f5b01d9307526178e530b30616dbe2f",
+      "pixels": "dc01501c8077153a70e1ba61047fc81484a24f0afce4840ac4297eef1e820b24"
+    },
+    "align": {
+      "slug": "align",
+      "take": "review/takes/align.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 96,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "f03db10b96fb595e78766f1573cb35b81ca66df3304b819b94c8e32b955487c1",
+      "pixels": "6447523dfa6bb2d3dcce36fdd7e2d125400cba315ccae380995956cb0f36ca3a"
+    },
+    "belly": {
+      "slug": "belly",
+      "take": "review/takes/belly.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 120,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "353cab20a9b445a9cc6d2eee47a2d3dcbbe430c29330d6701e182bee233b8980",
+      "pixels": "693c65bfc6d52aef00096a446ccc966995a9a07e089da57f6ead8de3f65f0ce6"
+    },
+    "out": {
+      "slug": "out",
+      "take": "review/takes/out.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 120,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "1169f74a029dd98b1284b4db0e88628b14112262f2755ef6874cb42f8d44e257",
+      "pixels": "c664933763156caecb3005978417bb6b9927a4740f2dc76a56f4413aadde463e"
+    },
+    "relief": {
+      "slug": "relief",
+      "take": "review/takes/relief.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 96,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "b5b43aab84443f941d70e025795ccc4e1dc9b76d5d9d54b7479b858bbbe621ea",
+      "pixels": "1ae4ca7d8ba0606a54926640c496a0a17538518650445bfc1c9f70101c91a6be"
+    },
+    "wake": {
+      "slug": "wake",
+      "take": "review/takes/wake.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 96,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "f1287097a43cbd2c2f4d14115dbb7738dc71dd440958e8b18cd29c45446fb4d0",
+      "pixels": "598d521e061a745c27903f2adc55cc4111e227ffbda09afb5e4fe8bfc07e9f63"
+    },
+    "part": {
+      "slug": "part",
+      "take": "review/takes/part.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 120,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "a6a3c7198f48681c442305fefda3fe3dd1ed68521340dffa822e65a74a1730a0",
+      "pixels": "53a315b07415ae0811926aa81d541ffa13360f12562cc21e91b7ebee90f286f4"
+    },
+    "skim": {
+      "slug": "skim",
+      "take": "review/takes/skim.json",
+      "path": "scenes/01-skim.blend",
+      "frames": 144,
+      "source_sha": "ea995e3d7ef5b4327e2f45a9a8c674d8210dc031157d35f2725301e92a837c93",
+      "sha256": "af4ecc8d783aef6cc0f9e4388e07970b2767739d5cb12e67cfa810deb6fb61a3",
+      "pixels": "e3b40943fbd26de169f5924673ac61b7b78dc453d29c198ce250fe95fe34cf6f"
+    },
+    "willow": {
+      "slug": "willow",
+      "take": "review/takes/willow.json",
+      "path": "scenes/02-willow.blend",
+      "frames": 144,
+      "source_sha": "233ec49abff801cd3ff519315576070e762d139d2f3e8608543389640e433ff1",
+      "sha256": "09b356f9aedd63ab22f6e8affddbd435562fedeca9358f622913c9754fcb5c77",
+      "pixels": "8bb5c1b3247b1e2985c0d3f4741abeb111282cb4e9d31abdb06652e5b6934a7d"
+    },
+    "knock": {
+      "slug": "knock",
+      "take": "review/takes/knock.json",
+      "path": "scenes/03-knock.blend",
+      "frames": 96,
+      "source_sha": "681fe89ad077e18499d5a862dadbf0e15a4fc9f0e6a3b8ac47f091c8fa8fcf13",
+      "sha256": "495490ee4cdc661e5a3aeedd4d589efb3ee2df16ef71e0a22ed9150da57dd385",
+      "pixels": "25ef2fa8dfd6d13a413c046877eea96f2a1cd5cafda1a5f6a676f07450f161af"
+    },
+    "promise": {
+      "slug": "promise",
+      "take": "review/takes/promise.json",
+      "path": "scenes/04-promise.blend",
+      "frames": 144,
+      "source_sha": "f42f608f27b31050c22d50771b545fffa849cc621c4f72f77cdf31621be29851",
+      "sha256": "691ad5f8b096fd47fdf906aa5acb4b08fbad4d9e535e40750fd5be07a379bec8",
+      "pixels": "3d9ac88adacd2191a27e7d8af0adee81e2160ce2af281ecec5dbf3668a76771c"
+    },
+    "sign": {
+      "slug": "sign",
+      "take": "review/takes/sign.json",
+      "path": "scenes/05-sign.blend",
+      "frames": 120,
+      "source_sha": "19e29c53ab3748e4fbb0e7cc566a4b207c3ae0c476d3e113081a6e8d59ad4f34",
+      "sha256": "8f414d302fc6982196968ba9957acb2692b6b4cab8a842e3996a47729a6489c9",
+      "pixels": "8956745ca10b7601e62158a41672e9038110005d524072a3b499f6af095e9925"
+    },
+    "rush": {
+      "slug": "rush",
+      "take": "review/takes/rush.json",
+      "path": "scenes/06-rush.blend",
+      "frames": 120,
+      "source_sha": "a44e14ca9c7134b6fe311ec0e08daaa9c6e67472bb39099b4eda07909692ad7e",
+      "sha256": "4e5203d7cadde608b23ad8c4e5d472cbe0df2b8794bde14f0c7cf87f6109e19c",
+      "pixels": "7fb503a50cc7a60f2da37730d2b2b95c869bef2afc18f045bac92ddcbc287d51"
+    },
+    "shop": {
+      "slug": "shop",
+      "take": "review/takes/shop.json",
+      "path": "scenes/07-shop.blend",
+      "frames": 144,
+      "source_sha": "0638ac2ca91bb1b53ba5e1f2af70becd2109aff517259926faca7e29c9807ae0",
+      "sha256": "c785224370aa58c3bc5dc40e25d609c90c77224de67ade8be12f4e8c40111c72",
+      "pixels": "65af1ad5b38c2d9a16781f1839ba98d28171717eaa5deccd924f536aac6f1852"
+    },
+    "ribs": {
+      "slug": "ribs",
+      "take": "review/takes/ribs.json",
+      "path": "scenes/08-ribs.blend",
+      "frames": 120,
+      "source_sha": "bad51dd3d0f2c6af3aff7e699488a5647d0fa4de2ff706054bc748c01addc034",
+      "sha256": "0a2e9ec8fce7eb193fba9063d4739a2fdcd37c31d550e1161be53765cec96c0e",
+      "pixels": "426b6177a5bc5fde6d4d4ac0b34c4f46c5ecdb91c9b1c0111605274123305262"
+    },
+    "brush": {
+      "slug": "brush",
+      "take": "review/takes/brush.json",
+      "path": "scenes/09-brush.blend",
+      "frames": 168,
+      "source_sha": "ad3eef21390b02f2af7615840a0535c35838a1927bd5cd3aacae183f87c15d14",
+      "sha256": "8ff58c4846129cefb44b11a90b5918d4e21b9dcf27069a4af94ee8d811e72de4",
+      "pixels": "68b21a18b82f06b5bfe43993766f545feaa8f1417d98e463840fec755e9b2342"
+    },
+    "tails": {
+      "slug": "tails",
+      "take": "review/takes/tails.json",
+      "path": "scenes/10-tails.blend",
+      "frames": 120,
+      "source_sha": "e9b5d5e362c218020f360e7616a383c67b7f7755a9b2df8a5066b8ad43c2efef",
+      "sha256": "75339a483264ec930b991148f2ed438d8a90ba6c92a0f5220ab32b4d4ee09471",
+      "pixels": "79af11e514744140e52efa4891f33e6308f1ea0a78c36eb45fedd178166327ae"
+    },
+    "reveal": {
+      "slug": "reveal",
+      "take": "review/takes/reveal.json",
+      "path": "scenes/11-reveal.blend",
+      "frames": 120,
+      "source_sha": "7e6a2691c2b77884f75a74f1e3010097448683688fbcb7ecbc92ad7ec5331915",
+      "sha256": "95e9334992177e923bd362c71f7f40b9c3f48037de0fa7a78144f01d83e55baf",
+      "pixels": "721dda07e7337b5fd199633b9171940dd0d11090185604a0bbafb2969a71ed79"
+    },
+    "carry": {
+      "slug": "carry",
+      "take": "review/takes/carry.json",
+      "path": "scenes/12-carry.blend",
+      "frames": 120,
+      "source_sha": "aac42cb501217e4278a19209a53e90b2cbb28c9aba73b4170f1dbe98f38ec345",
+      "sha256": "b44a597d9309abd8631a1702f924f38626b3ee76928708ba584e3fcef06e8cc7",
+      "pixels": "5528259c332ea0a451bea7ddcf02b3267358f3fe857276ac1c8b90c5a7460c54"
+    },
+    "launch": {
+      "slug": "launch",
+      "take": "review/takes/launch.json",
+      "path": "scenes/13-launch.blend",
+      "frames": 144,
+      "source_sha": "da67c252094faa09e33795c116d7f8f3dee407721cc4699e6050e2f03f5a9469",
+      "sha256": "98490181cc991c9f7b56d46513a24f3b41646f20746d768ec3608cee43e78534",
+      "pixels": "a12599a9b78523d63c6e8e0e4d92f429534a55e9ab69bbca81dbf21bc89c0955"
+    },
+    "reel": {
+      "slug": "reel",
+      "take": "review/takes/reel.json",
+      "path": "scenes/14-reel.blend",
+      "frames": 96,
+      "source_sha": "d3eaabfc17df1dc69feeb75a836b4565f9debbc320e7d70d9b6824b8f2708785",
+      "sha256": "94deae462d2211f5bc2e3418caa6dd46bf86587d07d4e52120c8bfe35a4b3864",
+      "pixels": "144e6b5fc60b705ebd8eb7f13ed410f21958da062da886339678faaceb930e3a"
+    },
+    "wind": {
+      "slug": "wind",
+      "take": "review/takes/wind.json",
+      "path": "scenes/15-wind.blend",
+      "frames": 120,
+      "source_sha": "6fb3579ad12ac302146b9784f91704d3f83e8288175a5ffb4874429b80c2a63c",
+      "sha256": "7dfa4b89c805610b52ff43d2e551675febf480e5a08200ded381e8253a184fd4",
+      "pixels": "455bc39c482f1d968de74e253a43243572745f97327c1d0846de6f694e751f37"
+    },
+    "aloft": {
+      "slug": "aloft",
+      "take": "review/takes/aloft.json",
+      "path": "scenes/16-aloft.blend",
+      "frames": 144,
+      "source_sha": "25fc604c3c528406ba88cfcdf337b660d1cb83ef46d1b3aba4df6e62116ca711",
+      "sha256": "a3478cb13ad2764c9516b2311589e669939a1a0757bc12b1328e6dc382bdd710",
+      "pixels": "9b0a28fd5ee453ead45c05dca852545b486906b556bdc75aa6ce878734beb808"
+    },
+    "scan": {
+      "slug": "scan",
+      "take": "review/takes/scan.json",
+      "path": "scenes/17-scan.blend",
+      "frames": 120,
+      "source_sha": "58f84d5f47c5d40fa7b0a3ec867af755d14b3e616cb379b1098fe18bc8ca45be",
+      "sha256": "e6080b15464e8537d989ecbd90f67eba2767206e7d11c9c57d9c9f2e26600d91",
+      "pixels": "597ded80e3cabe968295a693dea42d5fd7c3d38aff2d559cb7c5fdfa4076b35f"
+    },
+    "higher": {
+      "slug": "higher",
+      "take": "review/takes/higher.json",
+      "path": "scenes/18-higher.blend",
+      "frames": 96,
+      "source_sha": "4839d8f06151e7f972658a3ee6d12bdccad4e9a97fc60eaa9d97c1fcaa1c4bb4",
+      "sha256": "7a941427fdcc9d062f329e278cdbcccb61c4ed2aa3a520e272f4cd76e99b09f3",
+      "pixels": "0c647d52f1a2738c233e484f91b74195e1766463bea3c3c1af060f37b8ccb9a8"
+    },
+    "gust": {
+      "slug": "gust",
+      "take": "review/takes/gust.json",
+      "path": "scenes/19-gust.blend",
+      "frames": 96,
+      "source_sha": "b090d3fd69169e655ecb1884e0eedb8d625aae4bd39a718a827f9004fbd0ef95",
+      "sha256": "49250079cd9d03759c8e44d54e7daf581f3f5c8d52f833600f27cbc35f661f84",
+      "pixels": "022ec78f12d79aba84f5c97c46a5d2b92de60ac761401c8aeb2ee12807394239"
+    },
+    "strain": {
+      "slug": "strain",
+      "take": "review/takes/strain.json",
+      "path": "scenes/20-strain.blend",
+      "frames": 120,
+      "source_sha": "ba35cb6212b1542fcf625bfaefd7fdf076a2e7f8d6a233508cf12be4e1eab6a0",
+      "sha256": "3de39b153f881e5b0ddef93de5de361122736d44da117feb469b209f513e53d5",
+      "pixels": "164d46b74c1b27fec9c96cdded876c2e17db41774544a67d00272b2fa32bb552"
+    },
+    "snap": {
+      "slug": "snap",
+      "take": "review/takes/snap.json",
+      "path": "scenes/21-snap.blend",
+      "frames": 72,
+      "source_sha": "1fa9d9bbec810c264f0f8e651e5862300e6a8c3d0d5b5ff61ccf4b95dfa6be2a",
+      "sha256": "ff76c0f4b503c326b16479dbabf9f0067ea9f23c9a179d8115f72a8bc4c44347",
+      "pixels": "1235e5b33b0895346d31380785257de987c68d25a103bf947cf94e0473b2a4da"
+    },
+    "escape": {
+      "slug": "escape",
+      "take": "review/takes/escape.json",
+      "path": "scenes/22-escape.blend",
+      "frames": 120,
+      "source_sha": "d2c0ceb8d98c12e4a16348fa63babd3a5236fc011c9b004ea64952c25cad7df3",
+      "sha256": "b481049082eb450decb4f783eb04dc91331b57171a562c1594c6b6781b4d68ad",
+      "pixels": "d0740c1352ac8b24ae04ab3713b306ec67d33f15e640cf18d4cec69647dd6c5b"
+    },
+    "pursuit": {
+      "slug": "pursuit",
+      "take": "review/takes/pursuit.json",
+      "path": "scenes/23-pursuit.blend",
+      "frames": 120,
+      "source_sha": "a83c8b44044bfaefb224c1d07781f43ff376e6a6c7ea335794cd39a725114809",
+      "sha256": "f6d60b403c0ca4762c17bd61932122864b15abd4f879d96ce3b87b4657593758",
+      "pixels": "fe335f76c75bc492e6407680bc8e63d6984444bbecb8978633239cf1224fe4f9"
+    },
+    "spill": {
+      "slug": "spill",
+      "take": "review/takes/spill.json",
+      "path": "scenes/24-spill.blend",
+      "frames": 96,
+      "source_sha": "0d4c474291e5db71159b9ac3bb0fd7c21300d2f2e802663dd31b357803662152",
+      "sha256": "3561612226b81b419735e092655420574885b274d093057bf583fbd3ca22dfb7",
+      "pixels": "7bb1d8123f2856f096e6d891d2aa69a2f2fbe7af4dce14af7fcf792f6307bdbc"
+    },
+    "choice": {
+      "slug": "choice",
+      "take": "review/takes/choice.json",
+      "path": "scenes/25-choice.blend",
+      "frames": 120,
+      "source_sha": "0b3f3dc7d11d5c12eb49d05fea1316b217091b7d1d893b496c157a6c2f6f6e95",
+      "sha256": "40f469212dba056ac1076586798105cbf78e29b39192390a82fdb356066ce864",
+      "pixels": "16c01c2939dbf8db42adae96fce4be32307343de8b2e92b7ca942db07916b207"
+    },
+    "caught": {
+      "slug": "caught",
+      "take": "review/takes/caught.json",
+      "path": "scenes/26-caught.blend",
+      "frames": 120,
+      "source_sha": "18f8a5c33a16d3907c4db68b4affd51895acd8fc429f180c1a0a789bfd56b5c9",
+      "sha256": "ca7fd9b60030f4ffa2f7238231943155573bed130e3256214c39d1d0159b31a5",
+      "pixels": "b4a4bcc145ba09b19b9815e73b8e82e5a01ffe3846d6727fa10328324d9f37b6"
+    },
+    "find": {
+      "slug": "find",
+      "take": "review/takes/find.json",
+      "path": "scenes/27-find.blend",
+      "frames": 144,
+      "source_sha": "8584ea76778861660cae3c9e5246ecd436fb73cb4e44db71e5a6ddd33d600fcb",
+      "sha256": "cf4ad94b2ce52cfd2036c091a4c605d6adf1620035474c48f487b4519b7bd890",
+      "pixels": "5dfd98468eba16a0163aaaad44625ec7f10fbff9589495d210e7ff06f3e2ce4f"
+    },
+    "street-story": {
+      "slug": "street",
+      "take": "review/feature-takes/street.json",
+      "path": "scenes/Continuity.blend",
+      "frames": 120,
+      "source_sha": "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+      "sha256": "db0eb4d0ce45e2ad2aebddba7de9dbbae2cf66a45440332e1c8f02add9092b5a",
+      "pixels": "059c6d59333ef2e5e6e2d026c3ee8e9fce6c0dad6dd81ebb36a10c34d87c75a5"
+    },
+    "call": {
+      "slug": "call",
+      "take": "review/takes/call.json",
+      "path": "scenes/32-call.blend",
+      "frames": 96,
+      "source_sha": "fc259172815f8fa56a09b431e7b2b9cc84ab717934b2af19fd6480c123d188c3",
+      "sha256": "f6533134f56d342c094dc720c19c91b2ffc689d3bbed41b8757f0fde124bf3d4",
+      "pixels": "926a8e298a40458457e0284083a5d2e6b0b35263ce03284a99118d34a17ec3a3"
+    },
+    "look-story": {
+      "slug": "look",
+      "take": "review/feature-takes/look.json",
+      "path": "scenes/Continuity.blend",
+      "frames": 96,
+      "source_sha": "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+      "sha256": "e6c699b574cf9d3648bf56912b4df1a28020cbee4393b79773fdfe9f767e70dc",
+      "pixels": "c2e8b8fd318d59653a1fee620dc1eb191b1da13d7c0aaa3a944970809954b4dd"
+    },
+    "bow-story": {
+      "slug": "bow",
+      "take": "review/feature-takes/bow.json",
+      "path": "scenes/Continuity.blend",
+      "frames": 96,
+      "source_sha": "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+      "sha256": "bebd981031e28b67575a88bb6710cc9899462217c7332b2be3c08b1d17e678da",
+      "pixels": "80274bf4a8f61f26a0bdf6cd60fa879402a094284ad6d11005b6b486f4e5f014"
+    },
+    "scroll-story": {
+      "slug": "scroll",
+      "take": "review/feature-takes/scroll.json",
+      "path": "scenes/Continuity.blend",
+      "frames": 120,
+      "source_sha": "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+      "sha256": "be9810611d69e8904bfd5755e6f946cf8b2e4ee9147f7024a5d8ff7ea745bb89",
+      "pixels": "a1d79b29703d20ce4c73274fa16b403139d3da31e90a484ab2b5f469e94bb1b8"
+    },
+    "purchase": {
+      "slug": "purchase",
+      "take": "review/takes/purchase.json",
+      "path": "scenes/37-purchase.blend",
+      "frames": 96,
+      "source_sha": "25f7eacecfec20a2ce6c1f12de0c7bd83681ce1436ac4a3a6c4590c001fddd51",
+      "sha256": "77f90b2ad3040fe2b5443491e96d9ae3beb03e35ee4c00839a54a0aa6e7a305b",
+      "pixels": "a797683fbd2a108205608ddf421a021091bc74f50ab9b1cb268da178c9d03149"
+    },
+    "haul-story": {
+      "slug": "haul",
+      "take": "review/feature-takes/haul.json",
+      "path": "scenes/Continuity.blend",
+      "frames": 96,
+      "source_sha": "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+      "sha256": "6fd4792c959e5abe12d530d37c99bf9cf7737552bbf8d99f00cdbe596775fa77",
+      "pixels": "8ad76e9d9759792c04c506d5de648ccaf23c116932a613d4cbb6fac3ab9cd913"
+    },
+    "step-story": {
+      "slug": "step",
+      "take": "review/feature-takes/step.json",
+      "path": "scenes/Continuity.blend",
+      "frames": 96,
+      "source_sha": "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+      "sha256": "08908bf313c73bf7df3914e664fd69cb70b8525ba977e201ac4258469b969f48",
+      "pixels": "25b72437129ea0bf73a480268b03dd8173fb525fd25fc5288e15cfa66b55d46c"
+    },
+    "belly-story": {
+      "slug": "belly",
+      "take": "review/feature-takes/belly.json",
+      "path": "scenes/Continuity.blend",
+      "frames": 120,
+      "source_sha": "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+      "sha256": "a8fe7401a1b940b5b6e33b1d26905be0c21d7d72edac2dad59afbd9794a92061",
+      "pixels": "ce8d71784463ae8aeee47a84d90e9936815d481e141db37aa0da4b3f5dcc53f6"
+    },
+    "listen": {
+      "slug": "listen",
+      "take": "review/takes/listen.json",
+      "path": "scenes/42-listen.blend",
+      "frames": 96,
+      "source_sha": "24b67011b90c3ccd108485bd5332f8f8a762d9ac2f1d1ecc0b88d9455bc69d89",
+      "sha256": "5d3c7bb8a18b36156d554aaa6cc1b2a7222d41a6482c935c343cbc5b49a0446f",
+      "pixels": "da2374b12fc31d9dd658b1a6fc2131c668a96a4c98ab7dcb43dd13925436564a"
+    },
+    "out-story": {
+      "slug": "out",
+      "take": "review/feature-takes/out.json",
+      "path": "scenes/Continuity.blend",
+      "frames": 120,
+      "source_sha": "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+      "sha256": "bb6a193013afa0c145249bd107b2e51589da5daba63b33daa1ba8697c7abd562",
+      "pixels": "1584e894007e54de670ea7d1f703fa83380c4968ad82bf22959be19fb62f8637"
+    },
+    "part-story": {
+      "slug": "part",
+      "take": "review/feature-takes/part.json",
+      "path": "scenes/Continuity.blend",
+      "frames": 120,
+      "source_sha": "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+      "sha256": "3b0fc6b60cbe7b4a5fc9587162ed860cca8d2f131c8b0484327a79a510f6b462",
+      "pixels": "a34c085739180d5718f3b6e4ec6f6f38ea41376ffe0a215c0501d8b7c1a0b954"
+    },
+    "loose": {
+      "slug": "loose",
+      "take": "review/takes/loose.json",
+      "path": "scenes/47-loose.blend",
+      "frames": 120,
+      "source_sha": "65964bd92e23564753287e04aed006a54830a78afe01fe642088772cfe165f5a",
+      "sha256": "fdb9efe8ecfe9fc7046ad8c23d7f563659876460cd91719338fb36e0c6075024",
+      "pixels": "a2232a3ef2b063c32bfbc5104a07780ce041be6d321f32382df4b5efdbd76cbe"
+    },
+    "fall": {
+      "slug": "fall",
+      "take": "review/takes/fall.json",
+      "path": "scenes/48-fall.blend",
+      "frames": 120,
+      "source_sha": "877c978a10a5bcf38d450963e8a1743e49033e59222cfd9ff4380fb37e24ca0a",
+      "sha256": "53f0c6dd6043d965d00eeb1ddcddacf0df0a8ab7c65bb1ee34e5b86fba59ed88",
+      "pixels": "a10bd3c914a95256e6818de145d0ef7d6611bcf8616a391f1ec1b309e6e6ac39"
+    },
+    "spot": {
+      "slug": "spot",
+      "take": "review/takes/spot.json",
+      "path": "scenes/49-spot.blend",
+      "frames": 96,
+      "source_sha": "8ea80f9b1d1a29d2a8271c49ee564379b08e63636cd65ed8efacdc67c5bcffe6",
+      "sha256": "cb91885cfb836e4e6f7fbfbff045da619d42d2191a7d5070883550d668466a39",
+      "pixels": "37f15ceffd4243fccbad6f063236bf9f5eb0970ba7e0e044fe3b3054bedbd175"
+    },
+    "rescue": {
+      "slug": "rescue",
+      "take": "review/takes/rescue.json",
+      "path": "scenes/50-rescue.blend",
+      "frames": 144,
+      "source_sha": "50fab02e4a61079c8a856121a0edfd220f05ceedf5259e42d9951b9d6ee28717",
+      "sha256": "337bf54a190f1f2477911cc884ae353fb0b15d5ca1ff993612c4cd06eb27a21d",
+      "pixels": "9ea4531feff7ed215206c64019cff5bac8a9309d54b69174f24c4938da42729c"
+    },
+    "recognize": {
+      "slug": "recognize",
+      "take": "review/takes/recognize.json",
+      "path": "scenes/51-recognize.blend",
+      "frames": 120,
+      "source_sha": "a9a88d5b93d9f459ac282ff4bdbe27482c90fe87678002e09448381b9d0e5fab",
+      "sha256": "aa3602c67ec8bdee2598629f93bb7a1d6a00fb222d5cbe1a02551604be394a63",
+      "pixels": "ce3daf44376e70295eb85d1a60b40471f58a6a2a95e4586b0bbd212cb97e87f2"
+    },
+    "patch": {
+      "slug": "patch",
+      "take": "review/takes/patch.json",
+      "path": "scenes/52-patch.blend",
+      "frames": 144,
+      "source_sha": "2ac08e09a433075b0e442b35cdb82b7942c5ba9e64f5e49116c43f12dd1bbc98",
+      "sha256": "06d2f01671478cb4f76930d5988dcb717a4a0c34cb5804b2bdee83cfd6de0bb6",
+      "pixels": "091eb4136f7d339a8e7797e3badb6c7580121c6a20218f480420ef569e205497"
+    },
+    "sew": {
+      "slug": "sew",
+      "take": "review/takes/sew.json",
+      "path": "scenes/53-sew.blend",
+      "frames": 120,
+      "source_sha": "3cf9f58f48e953d67cff659dd11662675be28c68c27cca09d3799e982aad3f17",
+      "sha256": "5fbe635e0f71cfb0920d9a3c2bd255c20aee517d33f2f5bb5ae3b4d29bda16f5",
+      "pixels": "beab60a9b660bf3ae73b5f0decf6750597795ef3cf6cf7d9a3e59107e4a7b718"
+    },
+    "answer": {
+      "slug": "answer",
+      "take": "review/takes/answer.json",
+      "path": "scenes/54-answer.blend",
+      "frames": 168,
+      "source_sha": "f67485f1c9131c9a953e1f4d611f55b0fd63da34ccadfdc638174ca651536642",
+      "sha256": "d52f08489dd3c0cbe21f82d5570224149389befae2a70e5e8be4e2e2002a9fb0",
+      "pixels": "98b751c35134047175feb4a09a9424d6a901670b20605fb7ad858f9791ed33a9"
+    },
+    "echo": {
+      "slug": "echo",
+      "take": "review/takes/echo.json",
+      "path": "scenes/55-echo.blend",
+      "frames": 120,
+      "source_sha": "f723de55a69340f22186bbf35831e0b32d3c96479f16a99493caa78e41d26772",
+      "sha256": "02d85fb9346d4aaa2bd3d5654ba0cf0debd9c70f94088b6cd96fa12ad3d78ed7",
+      "pixels": "e964dd3407be6ad0eea4f1d62936c972aef6ae26c83847d0009c33a48f8b6d03"
+    },
+    "runhome": {
+      "slug": "runhome",
+      "take": "review/takes/runhome.json",
+      "path": "scenes/56-runhome.blend",
+      "frames": 120,
+      "source_sha": "98c0725afe6dc4eb74ea44aea97e3987a5db5caf2ba48bae5a5b2fc0326e6164",
+      "sha256": "cf304c3c9db5e21ea94c797a5073d8b592521635a36eafc020bd8328f3dbaa17",
+      "pixels": "5cdc496dca37946fee78b968b183ab10665bc2fa867c2a0e5c67e378bdf05d85"
+    },
+    "return": {
+      "slug": "return",
+      "take": "review/takes/return.json",
+      "path": "scenes/57-return.blend",
+      "frames": 144,
+      "source_sha": "bc6b229e0ca226d2c7e2ec6b82ba6711324e32ba0e5c3661526a0d5e7188f41f",
+      "sha256": "7d456676b43870bed6c43f8ffd30975f102f8fa4099bdd5ef800043093ffdac5",
+      "pixels": "baa852284b257aa892d84ad0c8e751e7c8f2ffb2fe521697df2d7dbdd474bd56"
+    },
+    "embrace": {
+      "slug": "embrace",
+      "take": "review/takes/embrace.json",
+      "path": "scenes/58-embrace.blend",
+      "frames": 144,
+      "source_sha": "bd6db8b1f8e2f983050f917e954a29450a541f649ab0fa82a98e77f588e92221",
+      "sha256": "ed2c0829793224f8c4538374c638d2064f17af8a58057aae3ed82488a668a6d1",
+      "pixels": "d95b6999ec3b3f33a456b5d3be9f7329e8d4ba9d09158254d575ad3c5d52b4a5"
+    },
+    "blue": {
+      "slug": "blue",
+      "take": "review/takes/blue.json",
+      "path": "scenes/59-blue.blend",
+      "frames": 96,
+      "source_sha": "9e25cd628a79aa835bdefafed1e3f5b4ebb83008c1ce21a208e694cc920d2ad4",
+      "sha256": "50184fbec1013483fba14e3d9908adce91732658a30f88116b60b40d6938d443",
+      "pixels": "85dfddc50325bf24c721ff02d220831faf2ac0a1f6d6fc18a63e398df9316ac7"
+    },
+    "together": {
+      "slug": "together",
+      "take": "review/takes/together.json",
+      "path": "scenes/60-together.blend",
+      "frames": 144,
+      "source_sha": "1be7e9d3de9b7a2489ba37d9e886dafa46b63dc6c0e23997a817d14d0302b145",
+      "sha256": "fca1c7bc88c226f154e10fc81b0859dbc6ce5d041726d5886393f7eda4bc0e4c",
+      "pixels": "31f3d573a8fb6044ca2d885e4fef026983e38daa5432e38c2f36db33f40b32bf"
+    },
+    "home": {
+      "slug": "home",
+      "take": "review/takes/home.json",
+      "path": "scenes/61-home.blend",
+      "frames": 144,
+      "source_sha": "6db1b900258b15dc45a1a28c8058d6f79ba80ddeb9f9496d3b849830e20136dd",
+      "sha256": "605af93ff708bb2b394bfb7a9b7efb8565c63a30e8516f71006221d2ef406a66",
+      "pixels": "15fa0331f87e1147c309665a4e6aa63839df25ed75cf33ebb45bdd7294689f26"
+    }
+  }
+}

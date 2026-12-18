@@ -1,0 +1,619 @@
+[
+  {
+    "n": 1,
+    "id": "brook",
+    "name": "野水疏林",
+    "start": 0,
+    "duration": 9,
+    "chapter": 1,
+    "stop": 9,
+    "first": 1,
+    "last": 216,
+    "story": "野水上一座小桥。隔着疏林，一行驮畜沿田埂走来。",
+    "version": "0.5",
+    "lines": [],
+    "cuts": [
+      0
+    ],
+    "master": 0
+  },
+  {
+    "n": 2,
+    "id": "ant",
+    "name": "蚂蚁听见了",
+    "start": 9,
+    "duration": 15,
+    "chapter": 1,
+    "stop": 24,
+    "first": 217,
+    "last": 576,
+    "story": "一面新鼓，鼓上画着红鱼。阿梨只肯喊给哥哥一个人听。",
+    "version": "0.6",
+    "lines": [
+      "mine",
+      "try",
+      "tiny",
+      "ants",
+      "tease"
+    ],
+    "cuts": [
+      0,
+      50,
+      126,
+      188,
+      252,
+      286,
+      311
+    ],
+    "master": 9
+  },
+  {
+    "n": 3,
+    "id": "train",
+    "name": "五驴上路",
+    "start": 24,
+    "duration": 6,
+    "chapter": 1,
+    "stop": 30,
+    "first": 577,
+    "last": 720,
+    "story": "五头驴一头跟一头，赶脚人跟在队尾。",
+    "version": "0.5",
+    "lines": [
+      "easy"
+    ],
+    "cuts": [
+      0,
+      69
+    ],
+    "master": 24
+  },
+  {
+    "n": 4,
+    "id": "pact",
+    "name": "两声鼓，一声哨",
+    "start": 30,
+    "duration": 17,
+    "chapter": 1,
+    "stop": 47,
+    "first": 721,
+    "last": 1128,
+    "story": "柳树下，兄妹试了一回走散时的暗号。",
+    "version": "0.6",
+    "lines": [
+      "crowd",
+      "two",
+      "three",
+      "wind",
+      "againthen"
+    ],
+    "cuts": [
+      0,
+      110,
+      172,
+      213,
+      265,
+      339
+    ],
+    "master": 60
+  },
+  {
+    "n": 5,
+    "id": "tables",
+    "name": "棚下歇脚",
+    "start": 47,
+    "duration": 5,
+    "chapter": 2,
+    "stop": 52,
+    "first": 1129,
+    "last": 1248,
+    "story": "方桌、条凳一字排开。有人端着两只盏从棚边走来。",
+    "version": "0.5",
+    "lines": [
+      "cups",
+      "window"
+    ],
+    "cuts": [
+      0,
+      63
+    ],
+    "master": 113
+  },
+  {
+    "n": 6,
+    "id": "buyer",
+    "name": "茶棚里的小客人",
+    "start": 52,
+    "duration": 17,
+    "chapter": 2,
+    "stop": 69,
+    "first": 1249,
+    "last": 1656,
+    "story": "靠河这桌有人看中了小鼓。一句话还没问完，爹就催着赶路。",
+    "version": "0.6",
+    "lines": [
+      "fish",
+      "jump",
+      "ask",
+      "murmur",
+      "pardon",
+      "late",
+      "unsold"
+    ],
+    "cuts": [
+      0,
+      67,
+      122,
+      178,
+      222,
+      297,
+      357
+    ],
+    "master": 118
+  },
+  {
+    "n": 7,
+    "id": "reach",
+    "name": "汴水来舟",
+    "start": 69,
+    "duration": 6,
+    "chapter": 3,
+    "stop": 75,
+    "first": 1657,
+    "last": 1800,
+    "story": "汴水入画，篷船沿岸驶来。",
+    "version": "0.5",
+    "lines": [],
+    "cuts": [
+      0
+    ],
+    "master": 159
+  },
+  {
+    "n": 8,
+    "id": "street",
+    "name": "赶集",
+    "start": 75,
+    "duration": 5,
+    "chapter": 3,
+    "stop": 80,
+    "first": 1801,
+    "last": 1920,
+    "story": "桥头，挑担、货摊和驮畜挤在一处。",
+    "version": "0.5",
+    "lines": [],
+    "cuts": [
+      0
+    ],
+    "master": 173
+  },
+  {
+    "n": 9,
+    "id": "lane",
+    "name": "把路让开",
+    "start": 80,
+    "duration": 14,
+    "chapter": 3,
+    "stop": 94,
+    "first": 1921,
+    "last": 2256,
+    "story": "阿川要把绳子送上桥。人群挤在一处，阿梨替他喊开一条路。",
+    "version": "0.6",
+    "lines": [
+      "danger",
+      "coil",
+      "excuse",
+      "shout",
+      "move"
+    ],
+    "cuts": [
+      0,
+      66,
+      131,
+      168,
+      191,
+      256,
+      284
+    ],
+    "master": 178
+  },
+  {
+    "n": 10,
+    "id": "look",
+    "name": "望水",
+    "start": 94,
+    "duration": 4,
+    "chapter": 3,
+    "stop": 98,
+    "first": 2257,
+    "last": 2352,
+    "story": "有人停在桥边，抬臂示意船工。",
+    "version": "0.5",
+    "lines": [
+      "mast",
+      "rope"
+    ],
+    "cuts": [
+      0
+    ],
+    "master": 192
+  },
+  {
+    "n": 11,
+    "id": "bow",
+    "name": "抵篙",
+    "start": 98,
+    "duration": 4,
+    "chapter": 3,
+    "stop": 102,
+    "first": 2353,
+    "last": 2448,
+    "story": "漕船斜向桥孔，舱顶的人举起长篙。",
+    "version": "0.5",
+    "lines": [
+      "here",
+      "catch"
+    ],
+    "cuts": [
+      0,
+      60
+    ],
+    "master": 196
+  },
+  {
+    "n": 12,
+    "id": "coil",
+    "name": "绳下",
+    "start": 102,
+    "duration": 3,
+    "chapter": 3,
+    "stop": 105,
+    "first": 2449,
+    "last": 2520,
+    "story": "桥上的绳圈向水面垂落。",
+    "version": "0.5",
+    "lines": [],
+    "cuts": [
+      0
+    ],
+    "master": 200
+  },
+  {
+    "n": 13,
+    "id": "scroll",
+    "name": "虹桥一霎",
+    "start": 105,
+    "duration": 5,
+    "chapter": 3,
+    "stop": 110,
+    "first": 2521,
+    "last": 2640,
+    "story": "行人俯身，橹手低头，桅杆斜指河岸。",
+    "version": "0.5",
+    "lines": [
+      "furl"
+    ],
+    "cuts": [
+      0
+    ],
+    "master": 203
+  },
+  {
+    "n": 14,
+    "id": "haul",
+    "name": "合力",
+    "start": 110,
+    "duration": 4,
+    "chapter": 3,
+    "stop": 114,
+    "first": 2641,
+    "last": 2736,
+    "story": "船工收放帆索，长桅继续落下。",
+    "version": "0.5",
+    "lines": [
+      "brace",
+      "hold"
+    ],
+    "cuts": [
+      0,
+      51
+    ],
+    "master": 208
+  },
+  {
+    "n": 15,
+    "id": "step",
+    "name": "桅落",
+    "start": 114,
+    "duration": 4,
+    "chapter": 3,
+    "stop": 118,
+    "first": 2737,
+    "last": 2832,
+    "story": "桅梢掠过船尾，轻轻颤了一下。",
+    "version": "0.5",
+    "lines": [],
+    "cuts": [
+      0
+    ],
+    "master": 212
+  },
+  {
+    "n": 16,
+    "id": "align",
+    "name": "转舵",
+    "start": 118,
+    "duration": 4,
+    "chapter": 3,
+    "stop": 122,
+    "first": 2833,
+    "last": 2928,
+    "story": "船身渐渐顺直，进入拱影。",
+    "version": "0.5",
+    "lines": [
+      "down"
+    ],
+    "cuts": [
+      0
+    ],
+    "master": 216
+  },
+  {
+    "n": 17,
+    "id": "belly",
+    "name": "过梁",
+    "start": 122,
+    "duration": 5,
+    "chapter": 3,
+    "stop": 127,
+    "first": 2929,
+    "last": 3048,
+    "story": "船上仰望，长短交替的梁木从头顶掠过。",
+    "version": "0.5",
+    "lines": [],
+    "cuts": [
+      0
+    ],
+    "master": 220
+  },
+  {
+    "n": 18,
+    "id": "out",
+    "name": "见光",
+    "start": 127,
+    "duration": 5,
+    "chapter": 3,
+    "stop": 132,
+    "first": 3049,
+    "last": 3168,
+    "story": "船头从桥下出来，日光重新照到舱篷上。",
+    "version": "0.5",
+    "lines": [
+      "thanks"
+    ],
+    "cuts": [
+      0,
+      27
+    ],
+    "master": 225
+  },
+  {
+    "n": 19,
+    "id": "relief",
+    "name": "回头",
+    "start": 132,
+    "duration": 4,
+    "chapter": 3,
+    "stop": 136,
+    "first": 3169,
+    "last": 3264,
+    "story": "有人从栏边起身，桥上的买卖又热闹起来。",
+    "version": "0.5",
+    "lines": [
+      "farewell",
+      "safe"
+    ],
+    "cuts": [
+      0
+    ],
+    "master": 230
+  },
+  {
+    "n": 20,
+    "id": "listen",
+    "name": "等不到的第三声",
+    "start": 136,
+    "duration": 14,
+    "chapter": 4,
+    "stop": 150,
+    "first": 3265,
+    "last": 3600,
+    "story": "红伞还在，阿梨站在原地，连过路的车也听成了哥哥的回音。",
+    "version": "0.6",
+    "lines": [
+      "through",
+      "brother",
+      "onlycart",
+      "wait"
+    ],
+    "cuts": [
+      0,
+      79,
+      127,
+      161,
+      205,
+      275
+    ],
+    "master": 243
+  },
+  {
+    "n": 21,
+    "id": "other",
+    "name": "隔着一条街",
+    "start": 150,
+    "duration": 10,
+    "chapter": 4,
+    "stop": 160,
+    "first": 3601,
+    "last": 3840,
+    "story": "车轮盖住哨声。阿川认错了伞，茶婶认出了他。",
+    "version": "0.6",
+    "lines": [
+      "wrong",
+      "yellow",
+      "there"
+    ],
+    "cuts": [
+      0,
+      67,
+      133,
+      198
+    ],
+    "master": 268
+  },
+  {
+    "n": 22,
+    "id": "answer",
+    "name": "借一会儿清静",
+    "start": 160,
+    "duration": 24,
+    "chapter": 4,
+    "stop": 184,
+    "first": 3841,
+    "last": 4416,
+    "story": "阿梨鼓足勇气向满街的人开口。茶婶抬起手，四周渐渐安静下来。",
+    "version": "0.6",
+    "lines": [
+      "quiet",
+      "just",
+      "hear",
+      "found",
+      "ran",
+      "iheard",
+      "ants2",
+      "laugh"
+    ],
+    "cuts": [
+      0,
+      87,
+      118,
+      149,
+      200,
+      242,
+      284,
+      310,
+      346,
+      421,
+      488,
+      536
+    ],
+    "master": 284
+  },
+  {
+    "n": 23,
+    "id": "tower",
+    "name": "城门楼",
+    "start": 184,
+    "duration": 8,
+    "chapter": 5,
+    "stop": 192,
+    "first": 4417,
+    "last": 4608,
+    "story": "高墙上露出飞檐。敞开的门洞里，一头骆驼探出头来。",
+    "version": "0.5",
+    "lines": [],
+    "cuts": [
+      0
+    ],
+    "master": 348
+  },
+  {
+    "n": 24,
+    "id": "sale",
+    "name": "一文钱的买卖",
+    "start": 192,
+    "duration": 24,
+    "chapter": 5,
+    "stop": 216,
+    "first": 4609,
+    "last": 5184,
+    "story": "隔了两条街，小七听见了她。铜钱落在案上，鼓换了主人。",
+    "version": "0.6",
+    "lines": [
+      "hawker",
+      "same",
+      "streets",
+      "coin",
+      "reluctant",
+      "missing",
+      "voice",
+      "give",
+      "thanksqi"
+    ],
+    "cuts": [
+      0,
+      91,
+      157,
+      223,
+      242,
+      266,
+      286,
+      342,
+      416,
+      478,
+      503,
+      535
+    ],
+    "master": 381
+  },
+  {
+    "n": 25,
+    "id": "again",
+    "name": "爹，再来一回",
+    "start": 216,
+    "duration": 15,
+    "chapter": 5,
+    "stop": 231,
+    "first": 5185,
+    "last": 5544,
+    "story": "换小七敲两声。这回轮到爹学吹哨了。",
+    "version": "0.6",
+    "lines": [
+      "yourturn",
+      "air",
+      "retry",
+      "call",
+      "yes"
+    ],
+    "cuts": [
+      0,
+      33,
+      59,
+      95,
+      140,
+      189,
+      238,
+      291,
+      322
+    ],
+    "master": 426
+  },
+  {
+    "n": 26,
+    "id": "avenue",
+    "name": "街巷未尽",
+    "start": 231,
+    "duration": 9,
+    "chapter": 5,
+    "stop": 240,
+    "first": 5545,
+    "last": 5760,
+    "story": "树影掠过屋檐，肩挑背负的人还在往来。",
+    "version": "0.5",
+    "lines": [],
+    "cuts": [
+      0
+    ],
+    "master": 441
+  }
+]

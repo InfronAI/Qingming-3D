@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "vivian",
+    "text": "这儿，靠河这桌！",
+    "instruct": "开朗女子转身招呼小二，语速中等，带笑，自然明亮。",
+    "seed": 199559577,
+    "temperature": 0.95
+  },
+  "seconds": 1.52,
+  "rate": 24000,
+  "elapsed": 0.853,
+  "hash": "bc678e202ab49bdeb364320c324c132908a9c5441a2ffa186c710b215aff1532"
+}

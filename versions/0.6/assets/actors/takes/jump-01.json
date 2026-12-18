@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "serena",
+    "text": "一敲，它就跳。",
+    "instruct": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。带一点神秘感，轻松逗小孩子。",
+    "seed": 129174836,
+    "temperature": 0.89
+  },
+  "seconds": 1.6,
+  "rate": 24000,
+  "elapsed": 0.838,
+  "hash": "9841f91867f9d6c941149b0de16cb3ade13dd62c72a26cfacd84f0c7f4ae5ff5"
+}

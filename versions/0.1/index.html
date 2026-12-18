@@ -1,0 +1,2177 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0e1b19">
+<title>汴水一日 · 三维短片</title>
+<style>* {
+  box-sizing: border-box;
+}
+:root {
+  color-scheme: dark;
+  --bg: #0e1b19;
+  --ink: #f8efdd;
+  --gold: #e7c48b;
+  --dim: #aebdb1;
+  --rule: #33453f;
+  --bar: #182824;
+  --serif: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --rail: clamp(273px, 22vw, 344px);
+  --gutter: clamp(20px, 2.25vw, 38px);
+  --pad: clamp(20px, 4.2vw, 86px);
+}
+html {
+  scrollbar-gutter: stable;
+  background: var(--bg);
+  color: var(--ink);
+}
+body {
+  margin: 0;
+  min-width: 300px;
+  font:
+    15px/1.55 -apple-system,
+    BlinkMacSystemFont,
+    "PingFang SC",
+    "Microsoft YaHei",
+    sans-serif;
+}
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+button,
+input,
+a {
+  touch-action: manipulation;
+}
+button,
+a {
+  color: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  transition:
+    background 0.18s,
+    color 0.18s,
+    border-color 0.18s;
+}
+button {
+  font: inherit;
+  border: 0;
+  padding: 0;
+  background: none;
+  letter-spacing: inherit;
+}
+a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+button:disabled {
+  opacity: 0.37;
+  cursor: default;
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+svg:not(.seal):not(.symbols) {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+.symbols {
+  position: absolute;
+  height: 0;
+  width: 0;
+  overflow: hidden;
+}
+.flip {
+  transform: scaleX(-1);
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+h1,
+h2 {
+  font-family: var(--serif);
+  font-weight: 600;
+}
+h2 {
+  font-size: 21px;
+  letter-spacing: 0.08em;
+}
+.flex {
+  flex: auto;
+}
+.icon,
+.save,
+.splash {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+.icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 4px;
+}
+.icon[aria-pressed="true"] {
+  background: #e7c48b20;
+  color: var(--gold);
+}
+main {
+  max-width: min(1780px, calc(177.78svh - 410px + var(--rail) + var(--gutter)));
+  min-width: min(calc(100% - 2 * var(--pad)), 1110px);
+  width: calc(100% - 2 * var(--pad));
+  margin: auto;
+}
+header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  min-height: clamp(74px, 9.2svh, 105px);
+  gap: 15px;
+}
+.brand,
+.links,
+nav,
+.heading,
+.bar,
+.aside-head,
+.section-label,
+.dialog-head,
+.switch,
+.tracks,
+.keys div {
+  display: flex;
+  align-items: center;
+}
+.brand {
+  gap: 14px;
+}
+.seal {
+  width: 39px;
+  height: 39px;
+}
+h1 {
+  font-size: clamp(27px, 2.13vw, 40px);
+  letter-spacing: 0.14em;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+nav {
+  padding: 3px;
+  background: #081513;
+  border: 1px solid var(--rule);
+  border-radius: 7px;
+}
+nav button {
+  border-radius: 4px;
+  font-size: 14px;
+  letter-spacing: 0.035em;
+  min-width: 89px;
+  padding: 7px 15px;
+  color: var(--dim);
+}
+nav button[aria-pressed="true"] {
+  color: #212719;
+  background: var(--gold);
+  font-weight: 600;
+}
+.links {
+  gap: 13px;
+  justify-content: flex-end;
+}
+#help {
+  color: var(--dim);
+}
+.save {
+  font-size: 14px;
+  border: 1px solid #566159;
+  border-radius: 5px;
+  padding: 8px 14px;
+}
+.save svg:not(.symbols),
+#photo svg:not(.symbols),
+#gallery svg:not(.symbols) {
+  width: 17px;
+  height: 17px;
+}
+.cinema {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--rail);
+  column-gap: var(--gutter);
+}
+.watch {
+  min-width: 0;
+}
+#player,
+#picture {
+  position: relative;
+  background: #000;
+}
+#player {
+  border-radius: 6px;
+  overflow: hidden;
+}
+#picture {
+  aspect-ratio: 16/9;
+  width: 100%;
+  isolation: isolate;
+  cursor: pointer;
+}
+video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+}
+#hold {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+video::cue {
+  background: #081613d9;
+  font-size: 80%;
+  color: #fff7e8;
+}
+.splash {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: clamp(62px, 5.3vw, 82px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  color: var(--ink);
+  background: #0e211eb0;
+  box-shadow: 0 1px 20px #060d081d;
+  backdrop-filter: blur(8px);
+  border: 1.5px solid #fcf5debd;
+}
+.splash svg:not(.symbols) {
+  width: 39%;
+  height: 39%;
+}
+#message {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 90%;
+  padding: 10px 20px;
+  background: #192b26;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  cursor: default;
+}
+.controls {
+  position: relative;
+  background: var(--bar);
+  padding: 0 12px 6px;
+}
+.seek {
+  position: relative;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  margin: 0 8px;
+}
+.rail,
+#filled,
+#cuts {
+  position: absolute;
+  width: 100%;
+  height: 4px;
+  border-radius: 3px;
+  background: #5a665e;
+}
+#filled {
+  background: var(--gold);
+  width: 0;
+}
+#cuts {
+  background: none;
+  pointer-events: none;
+}
+#cuts i {
+  background: var(--bar);
+  width: 2px;
+  height: 100%;
+  position: absolute;
+}
+#scrub {
+  appearance: none;
+  -webkit-appearance: none;
+  position: absolute;
+  top: 0;
+  left: -6px;
+  cursor: pointer;
+  width: calc(100% + 12px);
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  touch-action: pan-y;
+}
+#scrub::-webkit-slider-thumb {
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  background: var(--gold);
+  border-radius: 50%;
+  border: none;
+}
+#scrub::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  background: var(--gold);
+  border-radius: 50%;
+  border: none;
+}
+#scrub:focus-visible {
+  border-radius: 4px;
+  outline-offset: 0;
+}
+.tooltip {
+  position: absolute;
+  bottom: 26px;
+  transform: translateX(-50%);
+  padding: 6px 10px;
+  border-radius: 3px;
+  background: #0c1c19e8;
+  color: #fff4e1;
+  font: 13px/1.5 var(--mono);
+  white-space: nowrap;
+  pointer-events: none;
+}
+.bar {
+  gap: clamp(0px, 0.46vw, 8px);
+}
+#play svg:not(.symbols) {
+  width: 23px;
+  height: 23px;
+}
+#rate {
+  font: 600 14px var(--mono);
+  min-width: 51px;
+  font-variant-numeric: tabular-nums;
+}
+.time {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: 14px var(--mono);
+  margin-left: 10px;
+  color: var(--ink);
+}
+.total {
+  color: var(--dim);
+}
+#player:fullscreen,
+#player.theater {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #000;
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  width: 100%;
+  height: 100dvh;
+  border-radius: 0;
+}
+#player:fullscreen #picture,
+#player.theater #picture {
+  min-height: 0;
+  flex: auto;
+  aspect-ratio: auto;
+}
+#player:fullscreen video,
+#player.theater video {
+  position: absolute;
+  inset: 0;
+}
+#player:fullscreen .controls,
+#player.theater .controls {
+  flex: none;
+  width: 100%;
+  padding-bottom: max(6px, env(safe-area-inset-bottom));
+}
+.note {
+  padding-top: 18px;
+}
+.heading {
+  gap: 14px;
+}
+#shotNo {
+  font: 18px var(--mono);
+  color: var(--gold);
+  border-right: 1px solid #53635d;
+  padding-right: 14px;
+}
+#local,
+.aside-head span,
+.entry time,
+.entry .number,
+footer,
+#stillFrame,
+.switch {
+  color: var(--dim);
+  font-size: 13px;
+}
+#local,
+.aside-head span,
+.entry time,
+.entry .number,
+.switch,
+#stillFrame {
+  font-family: var(--mono);
+}
+#photo,
+#gallery {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--gold);
+  font-size: 14px;
+  min-height: 34px;
+}
+#photo {
+  margin-left: auto;
+}
+#desc {
+  color: #c4cfc4;
+  margin: 6px 0 11px;
+  line-height: 1.7;
+  letter-spacing: 0.025em;
+}
+#moments {
+  display: flex;
+  align-items: center;
+  gap: 6px 9px;
+  flex-wrap: wrap;
+}
+#moments button {
+  font-size: 13px;
+  color: #d1dbd0;
+  border: 1px solid #40514b;
+  border-radius: 4px;
+  padding: 4px 10px;
+  line-height: 20px;
+}
+#moments button[aria-current="true"] {
+  color: var(--gold);
+  border-color: var(--gold);
+}
+#moments span {
+  font: 12px var(--mono);
+  margin-left: 0.6em;
+  color: var(--dim);
+}
+aside {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.aside-head {
+  padding: 0 2px 15px 0;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--rule);
+}
+.aside-head h2,
+.section-label h2 {
+  font-size: 20px;
+}
+.aside-head span {
+  font-size: 14px;
+}
+#entries {
+  position: absolute;
+  top: 54px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #476057 transparent;
+  padding-right: 5px;
+}
+.entry {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 35% 1fr auto;
+  width: 100%;
+  text-align: left;
+  gap: 10px;
+  padding: 10px 9px;
+  border-left: 2px solid transparent;
+  border-bottom: 1px solid #2b3d38;
+  position: relative;
+}
+.entry:focus-visible {
+  outline-offset: -2px;
+}
+.entry img {
+  display: block;
+  border-radius: 3px;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+.entry .number {
+  display: block;
+  font-size: 12px;
+  padding-bottom: 1px;
+}
+.entry time {
+  font-size: 12px;
+  align-self: end;
+  margin-bottom: 3px;
+}
+.entry[aria-current="true"] {
+  border-left-color: var(--gold);
+  background: #273831;
+  color: var(--gold);
+}
+.entry[aria-current="true"] time,
+.entry[aria-current="true"] .number {
+  color: var(--gold);
+}
+.studies {
+  margin-top: 36px;
+}
+.section-label {
+  gap: 20px;
+  margin-bottom: 16px;
+}
+.section-label span {
+  height: 1px;
+  flex: auto;
+  background: var(--rule);
+}
+#reels {
+  display: grid;
+  gap: var(--gutter);
+  grid-template-columns: repeat(3, 1fr);
+}
+#reels button {
+  position: relative;
+  overflow: hidden;
+  border-radius: 5px;
+  background: #0d1814;
+}
+#reels img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  transition: transform 0.6s;
+}
+#reels span {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 48px 18px 15px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(transparent, #071711e8);
+  font: 600 21px var(--serif);
+  letter-spacing: 0.07em;
+}
+#reels time {
+  margin-left: auto;
+  font: 14px var(--mono);
+  letter-spacing: 0;
+}
+#reels small {
+  font: 12px/1.5 sans-serif;
+  color: #ffedc6;
+  padding: 1px 6px;
+  border-radius: 2px;
+  background: #a44429;
+}
+#reels [aria-pressed="true"] {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 33px 0 0;
+  border-top: 1px solid var(--rule);
+  padding: 20px 0 35px;
+}
+dialog {
+  color: var(--ink);
+  background: #152722;
+  border-radius: 8px;
+  border: 1px solid #485751;
+  padding: 0;
+  max-width: 94%;
+  max-height: 95dvh;
+}
+dialog::backdrop {
+  background: #06100eeb;
+  backdrop-filter: blur(8px);
+}
+.dialog-head {
+  gap: 12px;
+}
+#guide {
+  width: 526px;
+  padding: 23px 30px 28px;
+}
+#guide .dialog-head {
+  justify-content: space-between;
+}
+#guide p {
+  margin: 15px 0;
+  line-height: 1.8;
+  color: #d0dbd0;
+}
+.keys {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 1fr 1fr;
+  padding: 20px 0;
+  border-block: 1px solid var(--rule);
+  font-size: 14px;
+  color: var(--dim);
+}
+kbd {
+  display: inline-block;
+  min-width: 29px;
+  text-align: center;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: #0b1815;
+  color: var(--ink);
+  font: 13px/20px var(--mono);
+  margin-right: 6px;
+}
+.tracks {
+  gap: 17px;
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+.tracks a {
+  color: var(--gold);
+}
+#lightbox {
+  width: 96vw;
+  max-width: min(96vw, 2100px);
+  height: 94dvh;
+  background: #0b1614;
+}
+#lightbox[open] {
+  display: flex;
+  flex-direction: column;
+}
+#lightbox .dialog-head {
+  height: 61px;
+  flex: none;
+  padding: 0 14px 0 24px;
+}
+#zoom {
+  width: 60px;
+  color: var(--gold);
+  font-size: 14px;
+  height: 40px;
+}
+#pan {
+  min-height: 0;
+  flex: auto;
+  overflow: auto;
+  position: relative;
+  overscroll-behavior: contain;
+  background: #080e0d;
+}
+#large {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  cursor: zoom-in;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+#pan.enlarged #large {
+  width: auto;
+  height: auto;
+  max-width: none;
+  margin: auto;
+  cursor: grab;
+}
+#pan.drag #large {
+  cursor: grabbing;
+}
+.switch {
+  height: 54px;
+  flex: none;
+  justify-content: center;
+  gap: 24px;
+}
+[hidden] {
+  display: none !important;
+}
+@media (hover: hover) {
+  button:not(:disabled):hover,
+  a:hover,
+  #help:hover,
+  #photo:hover,
+  #gallery:hover {
+    color: #ffdaa2;
+  }
+  .icon:not(:disabled):hover,
+  nav button[aria-pressed="false"]:hover,
+  .entry:not([aria-current="true"]):hover {
+    background: #d6c99714;
+  }
+  nav button[aria-pressed="true"]:hover {
+    color: #172621;
+  }
+  #reels button:hover img {
+    transform: scale(1.03);
+  }
+  .save:hover,
+  #moments button:hover {
+    border-color: var(--gold);
+  }
+  .splash:hover {
+    background: #142820e5;
+  }
+}
+@media (max-width: 1120px) {
+  :root {
+    --pad: 24px;
+    --gutter: 18px;
+    --rail: 251px;
+  }
+  .entry {
+    font-size: 14px;
+    padding: 9px 7px;
+    gap: 8px;
+  }
+  #reels span {
+    font-size: 18px;
+  }
+  .heading {
+    gap: 10px;
+  }
+  .bar {
+    gap: 1px;
+  }
+}
+@media (max-width: 915px) {
+  main {
+    max-width: 100%;
+  }
+  :root {
+    --pad: 21px;
+  }
+  .cinema {
+    grid-template-columns: 1fr;
+    row-gap: 23px;
+  }
+  .entry {
+    flex: 0 0 164px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 5px 0;
+    padding: 7px;
+    border: 0;
+    border-bottom: 2px solid transparent;
+  }
+  .entry[aria-current="true"] {
+    border-bottom-color: var(--gold);
+  }
+  .entry span {
+    white-space: nowrap;
+  }
+  .entry .number {
+    display: inline-block;
+    margin-right: 6px;
+  }
+  .entry img {
+    grid-column: 1/-1;
+  }
+  .entry time {
+    justify-self: end;
+  }
+  #entries {
+    display: flex;
+    width: 100%;
+    position: relative;
+    top: auto;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x proximity;
+    padding: 9px 0;
+    gap: 3px;
+  }
+  aside {
+    min-width: 0;
+  }
+  .aside-head {
+    padding-bottom: 10px;
+  }
+  .studies {
+    margin-top: 20px;
+  }
+  .brand {
+    gap: 10px;
+  }
+  .links {
+    gap: 4px;
+  }
+  nav button {
+    min-width: 72px;
+    padding-inline: 11px;
+  }
+  .save {
+    padding: 7px 10px;
+  }
+  #reels {
+    gap: 12px;
+  }
+  #reels span {
+    gap: 6px;
+    font-size: 16px;
+    padding: 36px 9px 9px;
+  }
+  #reels time {
+    font-size: 12px;
+  }
+  #reels span svg:not(.symbols) {
+    width: 16px;
+  }
+  footer {
+    flex-direction: column;
+  }
+}
+@media (max-width: 735px) {
+  :root {
+    --pad: 16px;
+  }
+  header {
+    grid-template-columns: 1fr auto;
+    gap: 13px;
+    padding: 15px 0;
+  }
+  nav {
+    grid-row: 2;
+    grid-column: 1/-1;
+  }
+  nav button {
+    flex: 1;
+    font-size: 14px;
+    padding-inline: 4px;
+  }
+  .seal {
+    width: 32px;
+    height: 32px;
+  }
+  h1 {
+    font-size: 25px;
+  }
+  .brand {
+    gap: 9px;
+  }
+  .links {
+    gap: 6px;
+  }
+  #player {
+    border-radius: 4px;
+  }
+  .controls {
+    padding: 0 4px 5px;
+  }
+  .seek {
+    margin: 0 10px;
+  }
+  .total {
+    display: none;
+  }
+  .bar {
+    justify-content: space-around;
+    gap: 0;
+  }
+  .bar .icon {
+    width: 36px;
+    height: 39px;
+  }
+  .bar svg:not(.symbols) {
+    width: 19px;
+    height: 19px;
+  }
+  .time {
+    font-size: 13px;
+    margin-left: 5px;
+  }
+  #rate {
+    min-width: 42px;
+    font-size: 13px;
+  }
+  #reels {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  #reels span {
+    font-size: 20px;
+    padding: 50px 16px 14px;
+    gap: 10px;
+  }
+  #reels span svg:not(.symbols) {
+    width: 19px;
+  }
+  .note {
+    padding-top: 13px;
+  }
+  h2,
+  .section-label h2,
+  .aside-head h2 {
+    font-size: 19px;
+  }
+  #shotNo {
+    font-size: 15px;
+    padding-right: 9px;
+  }
+  #local {
+    font-size: 12px;
+  }
+  #desc {
+    font-size: 14px;
+  }
+  #moments {
+    gap: 6px;
+  }
+  #moments button {
+    padding: 6px 9px;
+  }
+  #lightbox .dialog-head {
+    padding: 0 5px 0 12px;
+    gap: 4px;
+  }
+  #stillFrame {
+    display: none;
+  }
+  #guide {
+    padding: 18px;
+  }
+  .tracks {
+    gap: 12px;
+  }
+}
+@media (max-width: 510px) {
+  .watch #player:not(:fullscreen):not(.theater) {
+    margin-inline: calc(-1 * var(--pad));
+    border-radius: 0;
+  }
+  .time {
+    font-size: 12px;
+    margin: 0 3px;
+  }
+  .bar .icon {
+    width: 34px;
+  }
+  .keys {
+    gap: 10px;
+    font-size: 13px;
+  }
+  .splash {
+    width: 53px;
+  }
+}
+@media (max-width: 390px) {
+  .bar .icon {
+    width: 30px;
+  }
+  .time {
+    margin: 0 2px;
+  }
+  #rate {
+    min-width: 38px;
+    font-size: 12px;
+  }
+  #local {
+    font-size: 11px;
+  }
+  #photo {
+    font-size: 13px;
+  }
+  .heading {
+    gap: 8px;
+  }
+}
+@media (max-width: 350px) {
+  .brand {
+    gap: 6px;
+  }
+  .seal {
+    width: 27px;
+    height: 27px;
+  }
+  h1 {
+    font-size: 21px;
+  }
+  .links {
+    gap: 2px;
+  }
+  #loop {
+    display: none;
+  }
+  #local {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+#takes button {
+  min-width: 65px;
+}
+#takes #returnFilm {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+}
+#returnFilm svg:not(.symbols) {
+  width: 15px;
+  height: 15px;
+}
+.take-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 7px;
+  font-size: 13px;
+}
+.take-bar span {
+  margin-right: 5px;
+  color: var(--dim);
+}
+.take-bar button,
+.jumpRiver {
+  border: 1px solid var(--rule);
+  padding: 5px 17px;
+  border-radius: 4px;
+}
+.take-bar button[aria-pressed="true"] {
+  background: #38473a;
+  color: var(--gold);
+  border-color: #ac935f;
+}
+#moments .jumpRiver {
+  color: var(--gold);
+}
+#mapView,
+#beats {
+  position: absolute;
+  inset: 62px 0 0;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #40524c transparent;
+}
+#mapView {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: center;
+}
+#riverMap {
+  flex: none;
+  width: 100%;
+  aspect-ratio: 2/3;
+  position: relative;
+  border-radius: 5px;
+  overflow: hidden;
+  cursor: crosshair;
+  touch-action: pan-x pinch-zoom;
+}
+#riverMap img,
+#riverMap .routeSvg,
+#stops {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  user-select: none;
+}
+#riverMap .routeSvg {
+  stroke: none;
+  pointer-events: none;
+}
+#riverMap #sensor {
+  filter: drop-shadow(0px 1px 3px #12201b99);
+}
+#stops button {
+  position: absolute;
+  font: 12px var(--mono);
+  background: #0e1b19da;
+  min-height: 24px;
+  min-width: 40px;
+  padding: 4px 8px;
+  transform: translate(0, -50%);
+  border: 1px solid #fff0c44d;
+  color: var(--ink);
+  border-radius: 4px;
+}
+#stops button:is(:hover, [aria-current="true"]) {
+  color: #162920;
+  background: var(--gold);
+}
+#beats .entry {
+  grid-template-columns: 41% 1fr auto;
+}
+#beats .entry time {
+  align-self: center;
+}
+.mapNote {
+  align-self: flex-start;
+  font-size: 13px;
+  color: var(--dim);
+  line-height: 1.8;
+}
+.mapNote p:first-child {
+  color: var(--ink);
+}
+#moments .jumpRiver {
+  font-size: 13px;
+}
+@media (max-width: 915px) {
+  #mapView,
+  #beats {
+    position: static;
+    inset: auto;
+    overflow-y: hidden;
+  }
+  #beats {
+    display: flex;
+    gap: 4px;
+    padding-top: 10px;
+  }
+  #beats .entry {
+    grid-template-columns: auto auto;
+    gap: 7px;
+    flex-basis: 162px;
+  }
+  #beats .entry time {
+    margin-bottom: 0;
+  }
+  #mapView {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 14px;
+  }
+  #riverMap {
+    width: clamp(185px, 51%, 300px);
+  }
+  .mapNote {
+    align-self: center;
+    max-width: 175px;
+    font-size: 13px;
+  }
+  .mapNote p + p {
+    margin-top: 12px;
+  }
+}
+@media (max-width: 510px) {
+  .take-bar {
+    gap: 5px;
+    margin-top: 11px;
+  }
+  .take-bar button {
+    flex: 1;
+    padding: 6px 8px;
+  }
+  #takes button {
+    min-width: 0;
+    padding-inline: 0;
+  }
+  #stops button {
+    font-size: 11px;
+    min-width: 31px;
+    min-height: 19px;
+    padding: 3px 4px;
+  }
+  #mapView {
+    gap: 13px;
+  }
+  .mapNote {
+    font-size: 12px;
+  }
+}
+@media (max-width: 350px) {
+  #riverMap {
+    width: 174px;
+  }
+  #stops button {
+    font-size: 10px;
+    min-height: 16px;
+  }
+}
+
+/* Keep a local movie, its captions and every print reachable without JavaScript. */
+.interactive .direct,
+html:not(.interactive) :is(#modes, #help, #start, .controls, aside, .studies, .note) {
+  display: none;
+}
+html:not(.interactive) header {
+  display: flex;
+  justify-content: space-between;
+}
+html:not(.interactive) .cinema {
+  display: block;
+  max-width: 1100px;
+  margin: auto;
+}
+.direct {
+  margin: 20px auto;
+  max-width: 1100px;
+}
+.direct-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+.direct-links a {
+  color: var(--gold);
+  border: 1px solid var(--rule);
+  padding: 8px 14px;
+  border-radius: 4px;
+}
+.direct-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 23px 14px;
+  margin-top: 18px;
+}
+.direct-grid a:hover,
+.direct-links a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+.direct-grid a {
+  display: block;
+  min-width: 0;
+}
+.direct-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  margin-bottom: 6px;
+}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4Q6 2 8 3L21 11Q22.5 12 21 13L8 21Q6 22 6 20Z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3h5v18H5zm9 0h5v18h-5z"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8a6 6 0 010 8M19 5a10 10 0 010 14"/></symbol>
+  <symbol id="i-mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6l-6 6"/></symbol>
+  <symbol id="i-frame" viewBox="0 0 24 24"><path d="M5 4l11 8-11 8zM20 4v16"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5l5 5 5-5M4 16v4h16v-4"/></symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></symbol>
+  <symbol id="i-contract" viewBox="0 0 24 24"><path d="M9 4v5H4m11-5v5h5m-5 11v-5h5M9 20v-5H4"/></symbol>
+  <symbol id="i-photo" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><circle cx="9" cy="9.5" r="1.5"/><path d="M3 18l5-5 3 3 5-6 6 7"/></symbol>
+  <symbol id="i-loop" viewBox="0 0 24 24"><path d="M17 2l4 4-4 4m4-4H7a4 4 0 00-4 4v1m4 11l-4-4 4-4m-4 4h14a4 4 0 004-4v-1"/></symbol>
+  <symbol id="i-cc" viewBox="0 0 24 24"><rect x="1.5" y="4" width="21" height="16" rx="2.5"/><path d="M10 10a2.5 2.5 0 00-4.5 1.5v1A2.5 2.5 0 0010 14m8-4a2.5 2.5 0 00-4.5 1.5v1A2.5 2.5 0 0018 14"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4"/><path d="M9 9a3 3 0 116 0c0 2-3 2-3 4m0 3.5v.2"/></symbol>
+</svg>
+<main>
+  <header>
+    <div class="brand">
+      <svg class="seal" aria-hidden="true" viewBox="0 0 44 44">
+        <rect x="1" y="1" width="42" height="42" rx="4" fill="#b15136"/>
+        <g fill="none" stroke="#ffedc6" stroke-width="1.65" stroke-linecap="round">
+          <path d="M6 26Q22 8 38 26M6 31Q22 12 38 31M10 25v-7m6 3v-7m6 6v-8m6 9v-7m6 11v-7"/>
+          <path d="M11 32q4 1 7 0t7 0 7 0m-16 4q4-1 7 0t5 0"/>
+        </g>
+        <circle cx="13" cy="9.5" r="2.2" fill="#ffedc6"/>
+      </svg>
+      <h1>汴水一日</h1>
+    </div>
+    <nav id="modes" aria-label="全片版本">
+      <button data-mode="master" aria-pressed="true">精修版</button>
+      <button data-mode="old" aria-pressed="false">初版</button>
+      <button data-mode="pair" aria-pressed="false">两版对照</button>
+    </nav>
+    <nav id="takes" aria-label="独立短镜" hidden>
+      <button id="returnFilm"><svg class="flip"><use href="#i-arrow"/></svg>全片</button>
+      <button data-take="city">虹桥</button>
+      <button data-take="coin">铜钱</button>
+      <button data-take="ducks">双鸭</button>
+    </nav>
+    <div class="links">
+      <button id="help" class="icon" title="操作说明" aria-label="操作说明"><svg><use href="#i-help"/></svg></button>
+      <a class="save" id="save" href="output/Bian-River.mp4" download><svg><use href="#i-download"/></svg>保存影片</a>
+    </div>
+  </header>
+  <div class="cinema" id="cinema">
+    <div class="watch">
+      <div id="player" aria-label="影片播放器" role="region">
+        <div id="picture">
+          <video id="film" controls playsinline preload="metadata" poster="output/gallery/cover.jpg" src="output/Bian-River.mp4" aria-label="汴水一日 精修版"></video>
+          <canvas id="hold" aria-hidden="true" hidden></canvas>
+          <button class="splash" id="start" aria-label="开始播放"><svg><use href="#i-play"/></svg></button>
+          <p role="alert" id="message" hidden>影片未能载入。请完整解压文件夹，或用本机播放器打开 MP4。</p>
+        </div>
+        <div class="controls">
+          <div class="seek" id="seek">
+            <div class="rail"><div id="filled"></div><div id="cuts"></div></div>
+            <input type="range" id="scrub" value="0" min="0" max="1439" step="1" aria-label="影片进度">
+            <span class="tooltip" id="hover" hidden></span>
+          </div>
+          <div class="bar">
+            <button class="icon" id="play" aria-label="播放" title="播放（空格）"><svg><use href="#i-play"/></svg></button>
+            <button class="icon" id="prev" aria-label="上一帧" title="上一帧（←）"><svg class="flip"><use href="#i-frame"/></svg></button>
+            <button class="icon" id="next" aria-label="下一帧" title="下一帧（→）"><svg><use href="#i-frame"/></svg></button>
+            <div class="time"><span id="clock">00:00:00</span><span class="total"> / <span id="end">01:00:00</span></span></div>
+            <span class="flex"></span>
+            <button class="icon" id="rate" title="更改播放速度" aria-label="播放速度 1 倍">1×</button>
+            <button class="icon" id="loop" aria-label="循环当前镜头" aria-pressed="false" title="循环当前镜头（L）"><svg><use href="#i-loop"/></svg></button>
+            <button class="icon" id="cc" aria-label="画面与声音说明" aria-pressed="false" title="画面与声音说明（C）"><svg><use href="#i-cc"/></svg></button>
+            <button class="icon" id="sound" aria-label="静音" title="静音（M）"><svg><use href="#i-sound"/></svg></button>
+            <button class="icon" id="full" aria-label="全屏" title="全屏（F）"><svg><use href="#i-expand"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <section class="note" aria-label="镜头细节">
+        <div class="heading"><span id="shotNo">01</span><h2 id="title">柳湾初醒</h2><span id="local">001 / 120 帧</span>
+          <button id="photo"><svg><use href="#i-photo"/></svg>4K 剧照</button>
+        </div>
+        <div class="take-bar" id="stageBar" role="group" aria-label="虹桥搭景阶段" hidden>
+          <span>同帧对照</span>
+          <button data-stage="gray">灰模</button>
+          <button data-stage="environment">空景</button>
+          <button data-stage="city">成片</button>
+        </div>
+        <div class="take-bar" id="coinBar" role="group" aria-label="递钱机位" hidden>
+          <span>第 43 帧落掌</span>
+          <button data-stage="coin">原速</button>
+          <button data-stage="slowcoin">1/12 速特写</button>
+        </div>
+        <p id="desc"></p>
+        <div id="moments" role="group" aria-label="定位到动作帧"></div>
+      </section>
+    </div>
+    <aside aria-labelledby="listTitle">
+      <div class="aside-head"><h2 id="listTitle">镜头目录</h2><span id="position">01 / 14</span></div>
+      <div id="entries"><button class="entry" data-shot="creek" aria-label="01 柳湾初醒"><img src="output/gallery/creek.jpg" width="192" height="108" alt=""><span><span class="number">01</span>柳湾初醒</span><time>00:00</time></button>
+<button class="entry" data-shot="city" aria-label="02 舟过虹桥"><img src="output/gallery/city.jpg" width="192" height="108" alt=""><span><span class="number">02</span>舟过虹桥</span><time>00:05</time></button>
+<button class="entry" data-shot="market" aria-label="03 桥头赶集"><img src="output/gallery/market.jpg" width="192" height="108" alt=""><span><span class="number">03</span>桥头赶集</span><time>00:15</time></button>
+<button class="entry" data-shot="fruit" aria-label="04 青果"><img src="output/gallery/fruit.jpg" width="192" height="108" alt=""><span><span class="number">04</span>青果</span><time>00:21</time></button>
+<button class="entry" data-shot="flour" aria-label="05 撒粉"><img src="output/gallery/flour.jpg" width="192" height="108" alt=""><span><span class="number">05</span>撒粉</span><time>00:24</time></button>
+<button class="entry" data-shot="steam" aria-label="06 出笼"><img src="output/gallery/steam.jpg" width="192" height="108" alt=""><span><span class="number">06</span>出笼</span><time>00:26</time></button>
+<button class="entry" data-shot="coin" aria-label="07 掌中钱"><img src="output/gallery/coin.jpg" width="192" height="108" alt=""><span><span class="number">07</span>掌中钱</span><time>00:28</time></button>
+<button class="entry" data-shot="soup" aria-label="08 茶汤"><img src="output/gallery/soup.jpg" width="192" height="108" alt=""><span><span class="number">08</span>茶汤</span><time>00:31</time></button>
+<button class="entry" data-shot="shop" aria-label="09 临街酒肆"><img src="output/gallery/shop.jpg" width="192" height="108" alt=""><span><span class="number">09</span>临街酒肆</span><time>00:34</time></button>
+<button class="entry" data-shot="gate" aria-label="10 入城"><img src="output/gallery/gate.jpg" width="192" height="108" alt=""><span><span class="number">10</span>入城</span><time>00:39</time></button>
+<button class="entry" data-shot="street" aria-label="11 瓦舍街巷"><img src="output/gallery/street.jpg" width="192" height="108" alt=""><span><span class="number">11</span>瓦舍街巷</span><time>00:44</time></button>
+<button class="entry" data-shot="toast" aria-label="12 故人相逢"><img src="output/gallery/toast.jpg" width="192" height="108" alt=""><span><span class="number">12</span>故人相逢</span><time>00:50</time></button>
+<button class="entry" data-shot="cups" aria-label="13 举杯"><img src="output/gallery/cups.jpg" width="192" height="108" alt=""><span><span class="number">13</span>举杯</span><time>00:53</time></button>
+<button class="entry" data-shot="return" aria-label="14 柳梢回望"><img src="output/gallery/return.jpg" width="192" height="108" alt=""><span><span class="number">14</span>柳梢回望</span><time>00:56</time></button></div>
+      <div id="beats" hidden></div>
+      <div id="mapView" hidden>
+        <div id="riverMap">
+          <img src="output/gallery/plan.jpg" width="768" height="1152" draggable="false" alt="从下方近舟经过木拱桥到达上游的摄影机路径">
+          <svg class="routeSvg" viewBox="0 0 1000 1500" aria-hidden="true">
+            <polyline id="trackShadow" stroke="#122520" stroke-width="16" fill="none"/>
+            <polyline id="track" stroke="#fff7dc" stroke-width="7" stroke-dasharray="11 14" fill="none"/>
+            <polyline id="covered" stroke="#ffe093" stroke-width="9" fill="none"/>
+            <g id="sensor">
+              <path d="M0 0L-101-129Q0-191 101-129Z" fill="#fff1bd66" stroke="#ffefbc" stroke-width="3"/>
+              <circle r="23" fill="#ae482e" stroke="#fff7dc" stroke-width="6"/>
+            </g>
+          </svg>
+          <div id="stops" role="group" aria-label="定位摄影机"></div>
+        </div>
+        <div class="mapNote">
+          <p>从下游往上看，点图定位到对应帧。</p>
+          <p>俯视底图定格于第 120 帧。</p>
+        </div>
+      </div>
+    </aside>
+  </div>
+  <section class="direct" aria-label="影片和剧照">
+    <div class="direct-links"><a href="output/Bian-River.mp4">精修版</a>
+<a href="versions/edition-01/output/Bian-River.mp4">初版</a>
+<a href="output/Bian-River-comparison.mp4">两版对照</a>
+<a href="output/city.mp4">舟过虹桥</a>
+<a href="output/coin.mp4">掌中钱</a>
+<a href="output/slowcoin.mp4">铜钱慢镜</a>
+<a href="output/ducks.mp4">双鸭戏水</a>
+<a href="output/gray.mp4">虹桥灰模</a>
+<a href="output/environment.mp4">虹桥空景</a>
+<a href="output/Bian-River.zh-Hans.vtt" download>中文字幕</a></div>
+    <h2>4K 剧照</h2>
+    <div class="direct-grid"><a href="output/stills/01-creek.png"><img loading="lazy" width="720" height="405" src="output/gallery/creek.jpg" alt="">柳湾初醒</a>
+<a href="output/stills/02-city.png"><img loading="lazy" width="720" height="405" src="output/gallery/city.jpg" alt="">舟过虹桥</a>
+<a href="output/stills/03-market.png"><img loading="lazy" width="720" height="405" src="output/gallery/market.jpg" alt="">桥头赶集</a>
+<a href="output/stills/04-fruit.png"><img loading="lazy" width="720" height="405" src="output/gallery/fruit.jpg" alt="">青果</a>
+<a href="output/stills/05-flour.png"><img loading="lazy" width="720" height="405" src="output/gallery/flour.jpg" alt="">撒粉</a>
+<a href="output/stills/06-steam.png"><img loading="lazy" width="720" height="405" src="output/gallery/steam.jpg" alt="">出笼</a>
+<a href="output/stills/07-coin.png"><img loading="lazy" width="720" height="405" src="output/gallery/coin.jpg" alt="">掌中钱</a>
+<a href="output/stills/08-soup.png"><img loading="lazy" width="720" height="405" src="output/gallery/soup.jpg" alt="">茶汤</a>
+<a href="output/stills/09-shop.png"><img loading="lazy" width="720" height="405" src="output/gallery/shop.jpg" alt="">临街酒肆</a>
+<a href="output/stills/10-gate.png"><img loading="lazy" width="720" height="405" src="output/gallery/gate.jpg" alt="">入城</a>
+<a href="output/stills/11-street.png"><img loading="lazy" width="720" height="405" src="output/gallery/street.jpg" alt="">瓦舍街巷</a>
+<a href="output/stills/12-toast.png"><img loading="lazy" width="720" height="405" src="output/gallery/toast.jpg" alt="">故人相逢</a>
+<a href="output/stills/13-cups.png"><img loading="lazy" width="720" height="405" src="output/gallery/cups.jpg" alt="">举杯</a>
+<a href="output/stills/14-return.png"><img loading="lazy" width="720" height="405" src="output/gallery/return.jpg" alt="">柳梢回望</a>
+<a href="output/stills/15-ducks.png"><img loading="lazy" width="720" height="405" src="output/gallery/ducks.jpg" alt="">双鸭戏水</a>
+<a href="output/stills/16-slowcoin.png"><img loading="lazy" width="720" height="405" src="output/gallery/slowcoin.jpg" alt="">铜钱慢镜</a></div>
+  </section>
+  <section class="studies" aria-labelledby="studio">
+    <div class="section-label"><h2 id="studio">独立短镜</h2><span></span><button id="gallery">全部剧照 <svg><use href="#i-arrow"/></svg></button></div>
+    <div id="reels">
+      <button data-mode="city" aria-pressed="false"><img src="output/gallery/city.jpg" alt=""><span><svg><use href="#i-play"/></svg>舟过虹桥<time>00:10</time></span></button>
+      <button data-mode="coin" aria-pressed="false"><img src="output/gallery/coin.jpg" alt=""><span><svg><use href="#i-play"/></svg>掌中钱<small>含慢镜</small><time>00:03</time></span></button>
+      <button data-mode="ducks" aria-pressed="false"><img src="output/gallery/ducks.jpg" alt=""><span><svg><use href="#i-play"/></svg>双鸭戏水<small>番外</small><time>00:05</time></span></button>
+    </div>
+  </section>
+  <footer>
+    <p>取意于《清明上河图》的河桥段，沿汴水入市，与故人举杯。</p>
+    <p>1920 × 1080　·　24 帧 / 秒　·　立体声</p>
+  </footer>
+</main>
+<dialog id="guide" aria-labelledby="guideTitle">
+  <div class="dialog-head"><h2 id="guideTitle">放映说明</h2><button class="icon close" aria-label="关闭说明" autofocus><svg><use href="#i-close"/></svg></button></div>
+  <p>切换全片版本时会保留当前帧。点按镜头标题跳到开头，点按动作名称可暂停在动作发生的那一帧。</p>
+  <p>独立短镜「虹桥」可以切换灰模、空景和成片。点俯视图跳到沿河的任一机位。灰模和空景为无声预览。</p>
+  <p>在「铜钱」中切换原速和 1/12 速特写。两段都在第 43 帧落掌，切换时保留帧号。慢镜头由三维场景另行渲染，只有画面。</p>
+  <p>播放器显示分、秒、帧，从零计时。标题旁是镜头内的帧号，从 1 开始，与 Blender 一致。</p>
+  <div class="keys">
+    <div><kbd>空格</kbd>播放或暂停</div><div><kbd>←</kbd><kbd>→</kbd>逐帧查看</div>
+    <div><kbd>L</kbd>循环本镜</div><div><kbd>F</kbd>全屏</div>
+    <div><kbd>C</kbd>画面与声音说明</div><div><kbd>M</kbd>静音</div>
+  </div>
+  <p>精修版和三段短镜附中文字幕。所有 4K 剧照均由精修版的三维场景单独渲染，点图可按原尺寸查看。</p>
+  <div class="tracks">下载字幕 <a href="output/Bian-River.zh-Hans.vtt" download>全片</a><a href="output/city.zh-Hans.vtt" download>虹桥</a><a href="output/coin.zh-Hans.vtt" download>铜钱</a><a href="output/ducks.zh-Hans.vtt" download>双鸭</a></div>
+</dialog>
+<dialog id="lightbox" aria-labelledby="stillName">
+  <div class="dialog-head">
+    <h2 id="stillName"></h2><span id="stillFrame"></span><span class="flex"></span>
+    <button id="zoom" aria-pressed="false">原尺寸</button>
+    <a id="stillSave" class="icon" href="output/stills/01-creek.png" download title="保存 PNG" aria-label="保存剧照"><svg><use href="#i-download"/></svg></a>
+    <button class="icon close" aria-label="关闭剧照" autofocus><svg><use href="#i-close"/></svg></button>
+  </div>
+  <div id="pan"><img id="large" alt="" draggable="false"></div>
+  <div class="switch">
+    <button id="back" class="icon" aria-label="上一张"><svg class="flip"><use href="#i-arrow"/></svg></button>
+    <span id="page"></span>
+    <button id="forth" class="icon" aria-label="下一张"><svg><use href="#i-arrow"/></svg></button>
+  </div>
+</dialog>
+<script type="application/json" id="data">{"chapters":[{"id":"creek","name":"柳湾初醒","start":0,"length":120,"file":"output/stills/01-creek.png","thumb":"output/gallery/creek.jpg","pick":60,"note":"鸭喙点水，涟漪在两只水鸭身后慢慢散开。","moments":[[37,"初探水"],[66,"再探水"]]},{"id":"city","name":"舟过虹桥","start":120,"length":240,"file":"output/stills/02-city.png","thumb":"output/gallery/city.jpg","pick":6,"note":"从灯笼下穿过木拱，水里能看见层塔和船篷的倒影。","moments":[[45,"望桥"],[120,"拱下望塔"],[158,"过桥心"],[221,"出桥"]]},{"id":"market","name":"桥头赶集","start":360,"length":144,"file":"output/stills/03-market.png","thumb":"output/gallery/market.jpg","pick":39,"note":"看脚夫落脚时的衣摆，再看伞下摊主手里的梨。","moments":[[46,"临摊"],[102,"擦肩"]]},{"id":"fruit","name":"青果","start":504,"length":72,"file":"output/stills/04-fruit.png","thumb":"output/gallery/fruit.jpg","pick":33,"note":"藤条交错编成篮沿，梨皮上留着果点和露珠。","moments":[[33,"掌中青梨"],[60,"看露珠"]]},{"id":"flour","name":"撒粉","start":576,"length":48,"file":"output/stills/05-flour.png","thumb":"output/gallery/flour.jpg","pick":23,"note":"指尖分六次松开，面粉落在面团、粉碗和案板上。","moments":[[4,"初撒"],[23,"落粉"],[47,"粉落定"]]},{"id":"steam","name":"出笼","start":624,"length":48,"file":"output/stills/06-steam.png","thumb":"output/gallery/steam.jpg","pick":37,"note":"竹盖抬起，热气从笼里逸出，筷尖夹住包子。","moments":[[6,"揭盖"],[17,"夹住"],[37,"起箸"]]},{"id":"coin","name":"掌中钱","start":672,"length":72,"file":"output/stills/07-coin.png","thumb":"output/gallery/coin.jpg","pick":49,"note":"铜钱离开指腹，落入掌心，接钱的手随之微沉。","moments":[[12,"递出"],[36,"靠近"],[41,"松指"],[43,"接住"],[52,"收手"]]},{"id":"soup","name":"茶汤","start":744,"length":72,"file":"output/stills/08-soup.png","thumb":"output/gallery/soup.jpg","pick":29,"note":"窗棂映在茶面上，青瓷碗沿嵌着一圈细金边。","moments":[[29,"看热气"],[59,"看窗影"]]},{"id":"shop","name":"临街酒肆","start":816,"length":120,"file":"output/stills/09-shop.png","thumb":"output/gallery/shop.jpg","pick":45,"note":"沿着柳梢抬眼，能看见酒坛封口、布幌和瓦当。","moments":[[22,"近酒坛"],[62,"看匾额"],[106,"过屋檐"]]},{"id":"gate","name":"入城","start":936,"length":120,"file":"output/stills/10-gate.png","thumb":"output/gallery/gate.jpg","pick":5,"note":"檐下的斗拱与匾额逐渐靠近，门内的行人接着往前走。","moments":[[5,"望门楼"],[73,"近城门"],[120,"过门槛"]]},{"id":"street","name":"瓦舍街巷","start":1056,"length":144,"file":"output/stills/11-street.png","thumb":"output/gallery/street.jpg","pick":82,"note":"越过街边的人群和柳叶，屋脊下还能看到小摊和推车。","moments":[[1,"接城门"],[77,"穿街"],[136,"俯看瓦舍"]]},{"id":"toast","name":"故人相逢","start":1200,"length":72,"file":"output/stills/12-toast.png","thumb":"output/gallery/toast.jpg","pick":62,"note":"桌上又见青梨和包子，壁上小画也画着来时的桥。","moments":[[18,"对坐"],[63,"举杯"]]},{"id":"cups","name":"举杯","start":1272,"length":72,"file":"output/stills/13-cups.png","thumb":"output/gallery/cups.jpg","pick":33,"note":"小指托住杯底，金边轻碰，茶面荡开一圈细波。","moments":[[1,"接前镜"],[33,"碰盏"],[46,"看茶面"],[66,"相视"]]},{"id":"return","name":"柳梢回望","start":1344,"length":96,"file":"output/stills/14-return.png","thumb":"output/gallery/return.jpg","pick":73,"note":"回望木桥，船尾的水纹渐远，近处柳枝掠过。","moments":[[19,"回望"],[71,"隔柳看桥"]]},{"id":"ducks","name":"双鸭戏水","start":0,"length":120,"file":"output/stills/15-ducks.png","thumb":"output/gallery/ducks.jpg","pick":68,"note":"贴近水面，听两声鸭鸣，看喙尖的水珠落下，涟漪散开。","moments":[[37,"探水"],[49,"水珠悬空"],[53,"落水"],[66,"再探水"],[77,"第二滴"],[80,"起涟漪"]]},{"id":"slowcoin","name":"铜钱慢镜","start":0,"length":72,"file":"output/stills/16-slowcoin.png","thumb":"output/gallery/slowcoin.jpg","pick":30,"note":"105 毫米镜头拍下落掌前后四分之一秒。约第 15 帧离手，第 43 帧落掌。此段无声。","moments":[[1,"指间"],[15,"离手"],[30,"腾空"],[43,"接住"],[52,"缓冲"],[71,"回升"]]}],"mainCount":14,"movies":{"master":"output/Bian-River.mp4","old":"versions/edition-01/output/Bian-River.mp4","pair":"output/Bian-River-comparison.mp4","slowcoin":"output/slowcoin.mp4","gray":"output/gray.mp4","environment":"output/environment.mp4","city":"output/city.mp4","coin":"output/coin.mp4","ducks":"output/ducks.mp4"},"captions":{"master":[[0,61,"〔水声、鸟鸣〕柳下，两只鸭子游向木桥。"],[63,117,"一前一后，低头探水。"],[120,208,"〔船篙划水〕两岸的店铺向身后退去。"],[210,285,"桥上的脚步声从头顶经过。"],[288,355,"〔鸟鸣〕出了桥洞，远处一座层塔。"],[360,430,"〔人声渐密〕沿木桥走进集市。"],[433,500,"伞下摆着果摊，行人擦肩而过。"],[504,573,"〔衣袖窸窣〕摊主托出一枚青梨。"],[576,622,"指间的面粉簌簌落下。"],[624,670,"〔竹盖轻响〕筷子夹起热包子。"],[672,712,"两指捏着铜钱，伸向摊开的手。"],[714,744,"〔轻响〕钱落入掌心。"],[744,812,"〔瓷器声〕一碗热茶，茶面映出窗棂。"],[816,871,"〔街声渐近〕柳树掩着酒肆。"],[873,933,"越过匾额，望向屋脊。"],[936,998,"前方是东门，门下两盏红灯笼。"],[1001,1053,"〔脚步回响〕从门下穿过。"],[1056,1124,"〔市声、脚步声〕一条长街伸向远处。"],[1127,1196,"视线越过行人，瓦顶连成一片。"],[1200,1268,"〔街声渐远〕故人对坐，端起茶盏。"],[1272,1302,"两盏茶渐渐靠近。"],[1304,1342,"〔叮〕金边轻碰，茶面起波。"],[1345,1428,"〔水声再起〕隔着柳梢，回望虹桥。"]],"city":[[0,88,"〔船篙划水〕两岸的店铺向身后退去。"],[90,165,"桥上的脚步声从头顶经过。"],[168,235,"〔鸟鸣〕出了桥洞，远处一座层塔。"]],"coin":[[0,40,"两指捏着铜钱，伸向摊开的手。"],[42,72,"〔轻响〕钱落入掌心。"]],"ducks":[[0,31,"〔鸟鸣、鸭叫〕双鸭并游。"],[32,57,"绿头鸭探水，抬喙。"],[59,84,"〔鸭叫〕褐鸭探水。"],[85,118,"涟漪一圈圈散开。"]]},"route":[[437.5,1375.0,5.45,5.71],[437.98,1370.99,5.415,5.7],[438.47,1366.98,5.379,5.69],[438.95,1362.97,5.344,5.68],[439.43,1358.96,5.308,5.66],[439.91,1354.96,5.272,5.65],[440.4,1350.95,5.237,5.64],[440.88,1346.94,5.201,5.63],[441.36,1342.94,5.165,5.62],[441.84,1338.93,5.129,5.61],[442.32,1334.93,5.093,5.6],[442.81,1330.93,5.056,5.6],[443.29,1326.92,5.02,5.59],[443.77,1322.92,4.984,5.58],[444.25,1318.92,4.948,5.57],[444.73,1314.91,4.911,5.56],[445.21,1310.91,4.875,5.55],[445.7,1306.91,4.839,5.54],[446.18,1302.91,4.802,5.53],[446.66,1298.91,4.766,5.53],[447.14,1294.9,4.729,5.52],[447.62,1290.9,4.693,5.51],[448.1,1286.9,4.657,5.5],[448.58,1282.9,4.62,5.49],[449.07,1278.9,4.584,5.48],[449.55,1274.89,4.547,5.48],[450.03,1270.89,4.511,5.47],[450.51,1266.89,4.475,5.46],[450.99,1262.89,4.438,5.45],[451.47,1258.88,4.402,5.44],[451.96,1254.88,4.366,5.43],[452.44,1250.88,4.33,5.42],[452.92,1246.87,4.294,5.41],[453.4,1242.87,4.258,5.4],[453.88,1238.86,4.222,5.39],[454.37,1234.85,4.186,5.38],[454.85,1230.85,4.15,5.37],[455.33,1226.84,4.114,5.36],[455.81,1222.83,4.079,5.35],[456.3,1218.82,4.043,5.34],[456.78,1214.81,4.008,5.33],[457.26,1210.8,3.973,5.32],[457.74,1206.79,3.938,5.3],[458.23,1202.78,3.903,5.29],[458.71,1198.77,3.868,5.28],[459.2,1194.75,3.833,5.26],[459.68,1190.74,3.798,5.25],[460.16,1186.72,3.764,5.23],[460.65,1182.7,3.729,5.22],[461.13,1178.69,3.695,5.2],[461.62,1174.67,3.661,5.19],[462.1,1170.64,3.628,5.17],[462.59,1166.62,3.594,5.15],[463.07,1162.6,3.56,5.13],[463.56,1158.57,3.527,5.11],[464.04,1154.55,3.494,5.1],[464.53,1150.52,3.461,5.08],[465.02,1146.49,3.429,5.05],[465.5,1142.46,3.396,5.03],[465.99,1138.43,3.364,5.01],[466.48,1134.39,3.332,4.99],[466.96,1130.36,3.3,4.96],[467.45,1126.32,3.268,4.94],[467.95,1122.28,3.237,4.91],[468.44,1118.24,3.205,4.89],[468.94,1114.2,3.173,4.86],[469.43,1110.16,3.142,4.83],[469.94,1106.11,3.11,4.8],[470.44,1102.06,3.078,4.77],[470.94,1098.02,3.047,4.74],[471.45,1093.97,3.015,4.71],[471.96,1089.92,2.984,4.68],[472.47,1085.87,2.952,4.65],[472.98,1081.81,2.921,4.61],[473.49,1077.76,2.889,4.58],[474.0,1073.71,2.858,4.54],[474.52,1069.65,2.827,4.51],[475.03,1065.59,2.796,4.47],[475.54,1061.54,2.765,4.44],[476.06,1057.48,2.734,4.4],[476.58,1053.42,2.703,4.36],[477.09,1049.36,2.673,4.32],[477.61,1045.29,2.642,4.29],[478.12,1041.23,2.612,4.25],[478.64,1037.17,2.582,4.21],[479.16,1033.1,2.552,4.17],[479.67,1029.04,2.522,4.13],[480.19,1024.97,2.492,4.09],[480.7,1020.9,2.463,4.05],[481.21,1016.84,2.434,4.01],[481.72,1012.77,2.405,3.97],[482.24,1008.7,2.376,3.93],[482.74,1004.63,2.347,3.89],[483.25,1000.56,2.319,3.85],[483.76,996.49,2.29,3.81],[484.26,992.42,2.262,3.76],[484.77,988.35,2.234,3.72],[485.27,984.28,2.207,3.68],[485.77,980.2,2.18,3.64],[486.27,976.13,2.153,3.6],[486.76,972.06,2.126,3.56],[487.25,967.98,2.1,3.52],[487.74,963.91,2.073,3.48],[488.23,959.84,2.047,3.44],[488.71,955.76,2.022,3.4],[489.19,951.69,1.997,3.36],[489.67,947.61,1.972,3.32],[490.15,943.54,1.947,3.28],[490.62,939.46,1.923,3.24],[491.08,935.39,1.899,3.2],[491.55,931.31,1.875,3.17],[492.01,927.24,1.852,3.13],[492.46,923.16,1.829,3.09],[492.92,919.09,1.807,3.05],[493.36,915.01,1.785,3.02],[493.81,910.94,1.763,2.98],[494.25,906.86,1.742,2.95],[494.68,902.79,1.721,2.91],[495.11,898.72,1.7,2.88],[495.54,894.64,1.68,2.85],[495.96,890.57,1.66,2.81],[496.38,886.49,1.641,2.78],[496.8,882.4,1.622,2.74],[497.23,878.31,1.603,2.7],[497.65,874.22,1.584,2.66],[498.07,870.13,1.567,2.62],[498.48,866.03,1.549,2.57],[498.9,861.93,1.532,2.53],[499.31,857.83,1.515,2.49],[499.72,853.72,1.499,2.44],[500.12,849.62,1.484,2.4],[500.52,845.51,1.469,2.35],[500.91,841.4,1.455,2.31],[501.3,837.29,1.441,2.27],[501.68,833.18,1.428,2.22],[502.05,829.08,1.416,2.18],[502.42,824.97,1.405,2.14],[502.78,820.86,1.394,2.1],[503.13,816.75,1.384,2.06],[503.47,812.64,1.375,2.02],[503.8,808.54,1.367,1.98],[504.13,804.44,1.36,1.95],[504.44,800.34,1.354,1.92],[504.74,796.24,1.348,1.89],[505.03,792.14,1.344,1.86],[505.3,788.05,1.34,1.83],[505.57,783.96,1.338,1.81],[505.82,779.87,1.337,1.79],[506.06,775.79,1.337,1.78],[506.28,771.71,1.338,1.76],[506.49,767.64,1.34,1.75],[506.68,763.57,1.343,1.75],[506.86,759.51,1.348,1.75],[507.02,755.45,1.354,1.75],[507.17,751.4,1.361,1.76],[507.3,747.36,1.369,1.77],[507.41,743.32,1.379,1.78],[507.5,739.29,1.39,1.81],[507.58,735.25,1.403,1.83],[507.64,731.19,1.417,1.86],[507.69,727.13,1.432,1.89],[507.73,723.04,1.449,1.93],[507.76,718.95,1.467,1.97],[507.77,714.84,1.487,2.01],[507.78,710.73,1.507,2.06],[507.77,706.61,1.529,2.1],[507.75,702.48,1.552,2.15],[507.72,698.34,1.576,2.21],[507.68,694.2,1.601,2.26],[507.63,690.06,1.627,2.32],[507.58,685.92,1.653,2.38],[507.51,681.77,1.681,2.45],[507.43,677.63,1.71,2.51],[507.34,673.49,1.739,2.58],[507.25,669.36,1.769,2.65],[507.14,665.23,1.799,2.72],[507.03,661.1,1.83,2.79],[506.91,656.99,1.862,2.87],[506.78,652.88,1.894,2.94],[506.65,648.79,1.927,3.02],[506.5,644.71,1.96,3.1],[506.36,640.64,1.993,3.18],[506.2,636.59,2.027,3.25],[506.04,632.55,2.061,3.33],[505.87,628.54,2.095,3.42],[505.69,624.54,2.129,3.5],[505.51,620.56,2.163,3.58],[505.33,616.6,2.197,3.66],[505.14,612.67,2.231,3.74],[504.94,608.76,2.265,3.83],[504.74,604.88,2.299,3.91],[504.54,601.02,2.333,3.99],[504.33,597.2,2.367,4.07],[504.12,593.4,2.4,4.15],[503.9,589.64,2.433,4.23],[503.69,585.91,2.466,4.31],[503.46,582.21,2.498,4.39],[503.24,578.55,2.529,4.47],[503.01,574.92,2.561,4.55],[502.78,571.34,2.591,4.63],[502.55,567.79,2.621,4.7],[502.32,564.29,2.65,4.77],[502.07,560.76,2.68,4.85],[501.79,557.14,2.71,4.93],[501.48,553.46,2.743,5.01],[501.14,549.71,2.776,5.1],[500.78,545.9,2.811,5.19],[500.4,542.05,2.846,5.29],[499.99,538.17,2.882,5.38],[499.57,534.26,2.919,5.48],[499.13,530.33,2.957,5.58],[498.67,526.4,2.995,5.68],[498.2,522.48,3.033,5.79],[497.72,518.56,3.071,5.89],[497.24,514.67,3.11,6.0],[496.74,510.82,3.149,6.1],[496.24,507.0,3.187,6.21],[495.74,503.24,3.225,6.31],[495.24,499.55,3.263,6.42],[494.74,495.92,3.3,6.52],[494.25,492.38,3.337,6.62],[493.76,488.93,3.373,6.72],[493.28,485.58,3.407,6.82],[492.81,482.34,3.441,6.91],[492.36,479.22,3.474,7.0],[491.91,476.23,3.506,7.09],[491.49,473.38,3.536,7.18],[491.08,470.69,3.565,7.26],[490.69,468.15,3.592,7.33],[490.33,465.78,3.617,7.4],[489.99,463.59,3.641,7.47],[489.68,461.59,3.663,7.53],[489.39,459.79,3.682,7.59],[489.14,458.2,3.699,7.64],[488.92,456.83,3.714,7.68],[488.74,455.68,3.727,7.71],[488.59,454.77,3.737,7.74],[488.48,454.11,3.744,7.76],[488.42,453.71,3.748,7.77],[488.39,453.57,3.75,7.78]],"stops":[1,62,120,158,202,240]}</script>
+<script>"use strict";
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const { chapters, mainCount, movies, captions, route, stops } = JSON.parse($("data").textContent);
+  const main = chapters.slice(0, mainCount);
+  const editions = ["master", "old", "pair"];
+  const v = $("film"),
+    range = $("scrub"),
+    player = $("player");
+  const entries = Array.from($("entries").children);
+  const toggles = [...document.querySelectorAll("button[data-mode]")];
+  const pad = (n, length = 2) => String(n).padStart(length, "0");
+  const code = (n) =>
+    [Math.floor(n / 1440), Math.floor(n / 24) % 60, n % 24].map((x) => pad(x)).join(":");
+  const clamp = (n, hi) => Math.min(hi, Math.max(0, n));
+  const pressed = (id, on) => $(id).setAttribute("aria-pressed", String(on));
+  const icon = (id, ref, name, key) => {
+    $(id)
+      .querySelector("use")
+      .setAttribute("href", "#i-" + ref);
+    $(id).setAttribute("aria-label", name);
+    $(id).title = name + "（" + key + "）";
+  };
+  const bridge = (id) => ["gray", "environment", "city"].includes(id);
+  const subject = (id) => (bridge(id) ? "city" : id === "slowcoin" ? "coin" : id);
+  const coinTake = (id) => subject(id) === "coin";
+  const clipTitles = {
+    gray: "虹桥灰模",
+    environment: "虹桥空景",
+    city: "舟过虹桥",
+    coin: "掌中钱",
+    slowcoin: "铜钱慢镜",
+    ducks: "双鸭戏水",
+  };
+  const nameOf = (mode) =>
+    clipTitles[mode] || toggles.find((b) => b.dataset.mode === mode).textContent.trim();
+  let mode = "master",
+    frame = 0,
+    length = 1440,
+    shot = null;
+  let loop = null,
+    pending = null,
+    settling = 0,
+    follow = 0,
+    version = 0,
+    dragging = false,
+    resume = false;
+  let cc = false,
+    speed = 1,
+    armed = false,
+    savedFrame = 0,
+    savedMode = "master";
+  const minute = () => editions.includes(mode);
+  const current = (i) =>
+    minute()
+      ? main.find((q) => i < q.start + q.length)
+      : chapters.find((q) => q.id === (bridge(mode) ? "city" : mode));
+  const base = (q) => (minute() ? q.start : 0);
+  const full = () =>
+    Boolean(
+      document.fullscreenElement ||
+      document.webkitFullscreenElement ||
+      player.classList.contains("theater"),
+    );
+  const captionTrack =
+    typeof VTTCue === "function" ? v.addTextTrack("captions", "画面与声音说明", "zh-Hans") : null;
+
+  function loadCaptions() {
+    const cues = captions[mode];
+    $("cc").disabled = !captionTrack || !cues;
+    $("cc").title = !cues ? "字幕随精修版和独立短镜提供" : "画面与声音说明（C）";
+    pressed("cc", cc && !$("cc").disabled);
+    if (!captionTrack) return;
+    captionTrack.mode = "hidden";
+    for (const cue of Array.from(captionTrack.cues || [])) captionTrack.removeCue(cue);
+    for (const [a, b, text] of cues || []) captionTrack.addCue(new VTTCue(a / 24, b / 24, text));
+    captionTrack.mode = cc && cues ? "showing" : "hidden";
+  }
+
+  function reveal(el) {
+    const list = el.parentElement;
+    const b = el.getBoundingClientRect(),
+      area = list.getBoundingClientRect();
+    if (b.bottom > area.bottom + 1) list.scrollTop += b.bottom - area.bottom;
+    else if (b.top < area.top - 1) list.scrollTop -= area.top - b.top;
+    if (b.right > area.right + 1) list.scrollLeft += b.right - area.right;
+    else if (b.left < area.left - 1) list.scrollLeft -= area.left - b.left;
+  }
+  // A vertical list becomes a horizontal rail when the display rotates.
+  // Move only the rail, leaving the viewer's scroll position untouched.
+  let reflow;
+  window.addEventListener("resize", () => {
+    cancelAnimationFrame(reflow);
+    reflow = requestAnimationFrame(() => {
+      const selected = document.querySelector(
+        '#entries:not([hidden]) [aria-current="true"], #beats:not([hidden]) [aria-current="true"]',
+      );
+      if (selected) reveal(selected);
+    });
+  });
+  function revealPicture() {
+    const rect = player.getBoundingClientRect();
+    if (rect.top < -1 || rect.bottom > innerHeight + 1) player.scrollIntoView({ block: "nearest" });
+  }
+  function goto(i) {
+    seek(i, true);
+    revealPicture();
+  }
+  // Hold the last decoded picture until the matching view from the new
+  // print is ready. The canvas only displays pixels and is never read back.
+  let videoFrame = 0,
+    fallback = 0;
+  function stopWatching() {
+    clearTimeout(fallback);
+    if (videoFrame) v.cancelVideoFrameCallback(videoFrame);
+    videoFrame = 0;
+  }
+  function freezeView(keep) {
+    stopWatching();
+    const overlay = $("hold");
+    if (!keep) {
+      overlay.hidden = true;
+      return;
+    }
+    if (v.readyState < 2 || !armed || !v.videoWidth) return;
+    try {
+      overlay.width = v.videoWidth;
+      overlay.height = v.videoHeight;
+      overlay.getContext("2d").drawImage(v, 0, 0);
+      overlay.hidden = false;
+    } catch {
+      overlay.hidden = true;
+    }
+  }
+  // A seeked event can arrive while the compositor is still showing frame 0.
+  // Observe the picture submitted for display, not just the playback clock.
+  function watchView() {
+    if ($("hold").hidden || !v.requestVideoFrameCallback) return;
+    const token = version;
+    function presented(_, meta) {
+      if (token !== version) return;
+      const target = v.paused ? frame : Math.floor(v.currentTime * 24);
+      const delta = Math.abs(Math.round(meta.mediaTime * 24) - target);
+      if (pending === null && !v.seeking && delta <= (v.paused ? 0 : 2)) {
+        stopWatching();
+        $("hold").hidden = true;
+      } else {
+        videoFrame = v.requestVideoFrameCallback(presented);
+      }
+    }
+    videoFrame = v.requestVideoFrameCallback(presented);
+  }
+  function unfreeze() {
+    if ($("hold").hidden) return;
+    const token = version;
+    const revealReady = () => {
+      if (token === version && !v.seeking && v.readyState >= 2 && pending === null) {
+        stopWatching();
+        $("hold").hidden = true;
+      }
+    };
+    if (videoFrame) {
+      // Paused or background players may suppress frame callbacks.
+      clearTimeout(fallback);
+      fallback = setTimeout(revealReady, 800);
+    } else requestAnimationFrame(() => requestAnimationFrame(revealReady));
+  }
+
+  const path = route.map(([x, y]) => x + "," + y);
+  for (const id of ["track", "trackShadow"]) $(id).setAttribute("points", path.join(" "));
+  for (const n of stops) {
+    const [x, y] = route[n - 1];
+    const b = document.createElement("button");
+    b.style.left = (x + 63) / 10 + "%";
+    b.style.top = y / 15 + "%";
+    b.textContent = pad(n, 3);
+    b.setAttribute("aria-label", "第 " + n + " 帧");
+    b.dataset.frame = n;
+    b.onclick = () => goto(n - 1);
+    $("stops").append(b);
+  }
+  function locate(e) {
+    const rect = $("riverMap").getBoundingClientRect();
+    const y = ((e.clientY - rect.top) / rect.height) * 1500;
+    let best = 0;
+    for (let i = 1; i < route.length; i++) {
+      if (Math.abs(route[i][1] - y) < Math.abs(route[best][1] - y)) best = i;
+    }
+    seek(best, true);
+  }
+  const map = $("riverMap");
+  map.addEventListener("pointerdown", (e) => {
+    if (e.target.closest("button") || !e.isPrimary || e.button !== 0) return;
+    map.setPointerCapture(e.pointerId);
+    locate(e);
+  });
+  map.addEventListener("pointermove", (e) => {
+    if (map.hasPointerCapture(e.pointerId)) locate(e);
+  });
+  map.addEventListener("pointerup", (e) => {
+    if (map.hasPointerCapture(e.pointerId)) revealPicture();
+  });
+  function drawRoute(i) {
+    const [x, y, z, angle] = route[i];
+    $("sensor").setAttribute("transform", "translate(" + x + " " + y + ") rotate(" + angle + ")");
+    $("covered").setAttribute("points", path.slice(0, i + 1).join(" "));
+    $("position").textContent = "高度 " + z.toFixed(2) + " m";
+    for (const el of $("stops").children)
+      el.setAttribute("aria-current", String(+el.dataset.frame === i + 1));
+  }
+
+  function guide(q) {
+    const river = bridge(mode);
+    $("entries").hidden = !minute();
+    $("modes").hidden = !minute();
+    $("takes").hidden = minute();
+    $("stageBar").hidden = !river;
+    $("coinBar").hidden = !coinTake(mode);
+    $("mapView").hidden = !river;
+    $("beats").hidden = minute() || river;
+    $("sound").disabled = mode === "gray" || mode === "environment" || mode === "slowcoin";
+    $("sound").title = $("sound").disabled ? "无声预览" : v.muted ? "开启声音（M）" : "静音（M）";
+    $("listTitle").textContent = river ? "摄影机位置" : minute() ? "镜头目录" : "动作分解";
+    document
+      .querySelectorAll("[data-stage]")
+      .forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.stage === mode)));
+    document
+      .querySelectorAll("[data-take]")
+      .forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.take === subject(mode))));
+    if ($("beats").hidden) return;
+    $("position").textContent = q.length + " 帧";
+    const rail = $("beats");
+    rail.replaceChildren();
+    for (const [n, label] of q.moments) {
+      const b = document.createElement("button");
+      b.className = "entry";
+      b.dataset.frame = n;
+      const im = document.createElement("img");
+      im.src = "output/gallery/" + q.id + "-" + n + ".jpg";
+      im.alt = "";
+      const name = document.createElement("span"),
+        time = document.createElement("time");
+      name.textContent = label;
+      time.textContent = pad(n, 3) + " 帧";
+      b.append(im, name, time);
+      b.onclick = () => goto(n - 1);
+      rail.append(b);
+    }
+    rail.scrollLeft = rail.scrollTop = 0;
+  }
+
+  function showShot(q) {
+    shot = q;
+    const index = main.indexOf(q);
+    $("shotNo").textContent = mode === "slowcoin" ? "慢镜" : index < 0 ? "番外" : pad(index + 1);
+    $("title").textContent = mode === "slowcoin" ? "掌中钱" : q.name;
+    $("position").textContent = index < 0 ? "番外" : pad(index + 1) + " / " + main.length;
+    const label = mode === "old" ? "精修版细节　" : "";
+    const notes = {
+      gray: "灰模只保留体块，方便检查船的位置、过桥高度和运镜节奏。此段无声。",
+      environment: "先看桥的结构、店铺和河道，桥上的摊位与人群留到成片。此段无声。",
+    };
+    $("desc").textContent = notes[mode] || label + q.note;
+    guide(q);
+    $("photo").title = "精修版 · " + q.name + " · 第 " + q.pick + " 帧";
+    entries.forEach((el, i) => {
+      if (i === index) el.setAttribute("aria-current", "true");
+      else el.removeAttribute("aria-current");
+    });
+    if (minute() && index >= 0) reveal(entries[index]);
+    const group = $("moments");
+    group.replaceChildren();
+    for (const [n, name] of q.moments) {
+      const b = document.createElement("button"),
+        c = document.createElement("span");
+      b.textContent = name;
+      c.textContent = pad(n, 3);
+      b.append(c);
+      b.dataset.frame = n;
+      b.title = "第 " + n + " 帧 · " + code(base(q) + n - 1);
+      b.addEventListener("click", () => goto(base(q) + n - 1));
+      group.append(b);
+    }
+    if (minute() && (q.id === "city" || q.id === "coin")) {
+      const b = document.createElement("button");
+      b.className = "jumpRiver";
+      b.textContent = q.id === "coin" ? "慢镜细看" : "搭景对照";
+      b.onclick = () => {
+        switchTo(q.id === "coin" ? "slowcoin" : "city", frame - q.start, false);
+        revealPicture();
+      };
+      group.append(b);
+    }
+  }
+
+  function render(i, force = false) {
+    i = clamp(i, length - 1);
+    if (!force && i === frame && shot) return;
+    frame = i;
+    const q = current(i);
+    if (q !== shot || force) showShot(q);
+    const n = i - base(q) + 1;
+    if (bridge(mode)) drawRoute(i);
+    if (!minute() && !bridge(mode)) {
+      const list = Array.from($("beats").children);
+      const active = list.filter((b) => Number(b.dataset.frame) <= n).at(-1);
+      for (const b of list) {
+        const was = b.getAttribute("aria-current") === "true";
+        b.setAttribute("aria-current", String(b === active));
+        if (b === active && !was) reveal(b);
+      }
+    }
+    $("clock").textContent = code(i);
+    range.value = i;
+    range.setAttribute("aria-valuetext", q.name + "，第 " + n + " 帧");
+    $("filled").style.width = (100 * i) / (length - 1) + "%";
+    $("local").textContent = pad(n, 3) + " / " + pad(q.length, 3) + " 帧";
+    for (const b of $("moments").children) {
+      if (Number(b.dataset.frame) === n) b.setAttribute("aria-current", "true");
+      else b.removeAttribute("aria-current");
+    }
+  }
+
+  function cuts() {
+    range.max = length - 1;
+    $("end").textContent = code(length);
+    $("cuts").replaceChildren();
+    if (minute())
+      for (const q of main.slice(1)) {
+        const mark = document.createElement("i");
+        mark.style.left = (100 * q.start) / (length - 1) + "%";
+        $("cuts").append(mark);
+      }
+  }
+
+  function sync() {
+    if (pending !== null || v.seeking || dragging || !armed || !v.readyState) return;
+    const i = Math.floor(v.currentTime * 24 + 0.00001);
+    if (!v.paused && loop && i >= base(loop) + loop.length) {
+      seek(base(loop));
+      return;
+    }
+    render(i);
+  }
+  function tick() {
+    sync();
+    if (!v.paused) follow = requestAnimationFrame(tick);
+  }
+  function showMovie() {
+    armed = true;
+    $("start").hidden = true;
+    v.removeAttribute("poster");
+  }
+  // In WebKit an immediate seek can update currentTime while the decoder
+  // presents the last playing frame. Give the pause a paint before seeking.
+  // Several key presses during that paint keep just the latest destination.
+  function finishPause() {
+    cancelAnimationFrame(settling);
+    settling = 0;
+    applySeek();
+  }
+  function pauseMovie() {
+    if (v.paused) return;
+    v.pause();
+    cancelAnimationFrame(settling);
+    settling = requestAnimationFrame(() => {
+      settling = requestAnimationFrame(finishPause);
+    });
+  }
+  function applySeek() {
+    if (pending === null || settling || v.readyState < 1) return;
+    const i = pending;
+    pending = null;
+    // A fraction of a frame avoids seeking to the previous picture on
+    // decoders whose presentation timestamps are rounded to milliseconds.
+    v.currentTime = i === 0 ? 0 : (i + 0.18) / 24;
+  }
+  function seek(i, pause = false) {
+    if (pause) pauseMovie();
+    showMovie();
+    pending = clamp(i, length - 1);
+    if (loop) loop = current(pending);
+    render(pending);
+    applySeek();
+  }
+  function play() {
+    if (v.ended || (frame === length - 1 && v.paused)) seek(loop ? base(loop) : 0);
+    if (settling) finishPause();
+    showMovie();
+    const token = version;
+    v.play().catch((e) => {
+      if (token === version && e.name !== "AbortError" && !v.error) $("start").hidden = false;
+    });
+  }
+  function toggle() {
+    if (v.paused) play();
+    else pauseMovie();
+  }
+  function switchTo(id, target, run) {
+    const wasMovie = minute();
+    const newMovie = editions.includes(id);
+    if (wasMovie) {
+      savedFrame = frame;
+      savedMode = mode;
+    }
+    const next = target ?? (newMovie ? savedFrame : 0);
+    const playing = run ?? (!v.paused && !v.ended);
+    if (id === mode) {
+      if (target !== undefined) seek(next);
+      if (playing) play();
+      return;
+    }
+    const sameStudy = (bridge(id) && bridge(mode)) || (coinTake(id) && coinTake(mode));
+    freezeView(sameStudy || (newMovie && wasMovie));
+    version++;
+    cancelAnimationFrame(settling);
+    settling = 0;
+    v.pause();
+    mode = id;
+    length = newMovie ? 1440 : current(0).length;
+    if ((!newMovie || !wasMovie) && !sameStudy) {
+      loop = null;
+      pressed("loop", false);
+    }
+    toggles.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.mode === subject(id))));
+    $("save").href = movies[id];
+    $("message").hidden = true;
+    cuts();
+    v.src = movies[id];
+    v.setAttribute("aria-label", "汴水一日 · " + nameOf(id));
+    v.load();
+    watchView();
+    v.playbackRate = speed;
+    loadCaptions();
+    render(next, true);
+    seek(next);
+    if (playing) play();
+  }
+
+  v.addEventListener("loadedmetadata", () => {
+    applySeek();
+    v.playbackRate = speed;
+    loadCaptions();
+  });
+  v.addEventListener("error", () => {
+    if (v.error) {
+      stopWatching();
+      $("hold").hidden = true;
+      $("message").hidden = false;
+      $("start").hidden = true;
+    }
+  });
+  v.addEventListener("play", () => {
+    showMovie();
+    icon("play", "pause", "暂停", "空格");
+    cancelAnimationFrame(follow);
+    follow = requestAnimationFrame(tick);
+  });
+  v.addEventListener("pause", () => {
+    cancelAnimationFrame(follow);
+    icon("play", "play", "播放", "空格");
+    sync();
+  });
+  v.addEventListener("ended", () => {
+    if (loop) {
+      seek(base(loop));
+      play();
+    } else {
+      render(length - 1);
+      $("start").hidden = false;
+      $("start").setAttribute("aria-label", "重新播放");
+    }
+  });
+  for (const e of ["timeupdate", "seeked"]) v.addEventListener(e, sync);
+  for (const e of ["canplay", "loadeddata", "seeked", "playing"]) v.addEventListener(e, unfreeze);
+  for (const b of toggles)
+    b.addEventListener("click", () => {
+      const id = b.dataset.mode;
+      if (editions.includes(id)) switchTo(id);
+      else {
+        switchTo(id, 0, true);
+        document.querySelector("header").scrollIntoView({ block: "start" });
+      }
+    });
+  $("returnFilm").onclick = () => switchTo(savedMode, savedFrame);
+  for (const b of document.querySelectorAll("[data-stage]"))
+    b.onclick = () => {
+      switchTo(b.dataset.stage, frame);
+      revealPicture();
+    };
+  for (const b of document.querySelectorAll("[data-take]"))
+    b.onclick = () => {
+      if (b.dataset.take !== subject(mode)) switchTo(b.dataset.take, 0);
+    };
+  entries.forEach((el, i) =>
+    el.addEventListener("click", () => {
+      const first = main[i].start;
+      if (minute()) seek(first);
+      else switchTo("master", first);
+      revealPicture();
+    }),
+  );
+
+  $("picture").addEventListener("click", (e) => {
+    if (e.target !== $("message")) toggle();
+  });
+  $("play").onclick = toggle;
+  $("prev").onclick = () => seek(frame - 1, true);
+  $("next").onclick = () => seek(frame + 1, true);
+  $("loop").onclick = () => {
+    loop = loop ? null : shot;
+    pressed("loop", !!loop);
+  };
+  $("rate").onclick = () => {
+    speed = speed === 1 ? 0.5 : speed === 0.5 ? 0.25 : 1;
+    v.playbackRate = speed;
+    $("rate").textContent = speed + "×";
+    $("rate").setAttribute("aria-label", "播放速度 " + speed + " 倍");
+  };
+  $("sound").onclick = () => {
+    v.muted = !v.muted;
+  };
+  v.addEventListener("volumechange", () =>
+    icon("sound", v.muted ? "mute" : "sound", v.muted ? "开启声音" : "静音", "M"),
+  );
+  $("cc").onclick = () => {
+    cc = !cc;
+    loadCaptions();
+  };
+  range.addEventListener("pointerdown", () => {
+    resume = !v.paused;
+    dragging = true;
+    pauseMovie();
+  });
+  for (const event of ["pointerup", "pointercancel"])
+    window.addEventListener(event, () => {
+      if (!dragging) return;
+      dragging = false;
+      if (resume) play();
+    });
+  range.addEventListener("input", () => seek(+range.value, !dragging));
+  range.addEventListener("pointermove", (e) => {
+    if (e.pointerType !== "mouse") return;
+    const rect = $("seek").getBoundingClientRect();
+    const x = clamp(e.clientX - rect.left, rect.width);
+    const i = Math.round((x / rect.width) * (length - 1));
+    const hint = $("hover");
+    hint.textContent = current(i).name + "  " + code(i);
+    hint.hidden = false;
+    hint.style.left =
+      Math.max(hint.offsetWidth / 2, Math.min(rect.width - hint.offsetWidth / 2, x)) + "px";
+  });
+  range.addEventListener("pointerleave", () => {
+    $("hover").hidden = true;
+  });
+
+  function reflectFull() {
+    icon("full", full() ? "contract" : "expand", full() ? "退出全屏" : "全屏", "F");
+  }
+  $("full").onclick = async () => {
+    if (document.fullscreenElement) await document.exitFullscreen();
+    else if (document.webkitFullscreenElement) document.webkitExitFullscreen();
+    else if (player.classList.contains("theater")) player.classList.remove("theater");
+    else {
+      try {
+        if (player.requestFullscreen) await player.requestFullscreen();
+        else if (player.webkitRequestFullscreen) player.webkitRequestFullscreen();
+        else player.classList.add("theater");
+      } catch {
+        player.classList.add("theater");
+      }
+    }
+    reflectFull();
+  };
+  document.addEventListener("fullscreenchange", reflectFull);
+  document.addEventListener("webkitfullscreenchange", reflectFull);
+
+  const box = $("lightbox"),
+    pan = $("pan"),
+    img = $("large");
+  let page = 0,
+    drag = null,
+    moved = false;
+  function zoom(enlarge, pointer) {
+    const ratio = img.naturalWidth / img.naturalHeight || 16 / 9;
+    const rect = pan.getBoundingClientRect();
+    const width = Math.min(rect.width, rect.height * ratio);
+    const height = width / ratio;
+    const x = pointer ? (pointer.clientX - rect.left - rect.width / 2) / width + 0.5 : 0.5;
+    const y = pointer ? (pointer.clientY - rect.top - rect.height / 2) / height + 0.5 : 0.5;
+    pan.classList.toggle("enlarged", enlarge);
+    pan.scrollLeft = enlarge ? x * img.naturalWidth - pan.clientWidth / 2 : 0;
+    pan.scrollTop = enlarge ? y * img.naturalHeight - pan.clientHeight / 2 : 0;
+    $("zoom").textContent = enlarge ? "适屏" : "原尺寸";
+    pressed("zoom", enlarge);
+  }
+  function showPhoto(i) {
+    pauseMovie();
+    page = (i + chapters.length) % chapters.length;
+    const q = chapters[page];
+    $("stillName").textContent = q.name;
+    $("page").textContent = pad(page + 1) + " / " + chapters.length;
+    $("stillFrame").textContent = "第 " + q.pick + " 帧　·　3840 × 2160";
+    $("stillSave").href = q.file;
+    img.alt = q.note;
+    img.src = q.file;
+    if (!box.open) box.showModal();
+    zoom(false);
+  }
+  $("gallery").onclick = () => showPhoto(0);
+  $("photo").onclick = () => showPhoto(chapters.indexOf(shot));
+  $("back").onclick = () => showPhoto(page - 1);
+  $("forth").onclick = () => showPhoto(page + 1);
+  $("zoom").onclick = () => zoom(!pan.classList.contains("enlarged"));
+  img.addEventListener("click", (e) => {
+    if (!moved) zoom(!pan.classList.contains("enlarged"), e);
+  });
+  img.addEventListener("pointerdown", (e) => {
+    moved = false;
+    if (!pan.classList.contains("enlarged") || e.pointerType === "touch") return;
+    img.setPointerCapture(e.pointerId);
+    drag = { x: e.clientX, y: e.clientY, left: pan.scrollLeft, top: pan.scrollTop };
+    pan.classList.add("drag");
+  });
+  img.addEventListener("pointermove", (e) => {
+    if (!drag) return;
+    const dx = drag.x - e.clientX,
+      dy = drag.y - e.clientY;
+    if (Math.hypot(dx, dy) > 3) moved = true;
+    pan.scrollLeft = drag.left + dx;
+    pan.scrollTop = drag.top + dy;
+  });
+  img.addEventListener("lostpointercapture", () => {
+    drag = null;
+    pan.classList.remove("drag");
+  });
+  $("help").onclick = () => {
+    pauseMovie();
+    $("guide").showModal();
+  };
+  document.querySelectorAll(".close").forEach((b) => (b.onclick = () => b.closest("dialog").close()));
+  document.addEventListener("keydown", (e) => {
+    if (e.shiftKey || e.altKey || e.ctrlKey || e.metaKey || e.isComposing) return;
+    const k = e.key.toLowerCase();
+    if (box.open) {
+      if (k === "arrowleft" || k === "arrowright") {
+        e.preventDefault();
+        showPhoto(page + (k === "arrowleft" ? -1 : 1));
+      }
+      return;
+    }
+    if ($("guide").open) return;
+    if (e.target === range && k.startsWith("arrow")) return;
+    const keys = {
+      arrowleft: "prev",
+      arrowright: "next",
+      " ": "play",
+      m: "sound",
+      l: "loop",
+      f: "full",
+      c: "cc",
+    };
+    if (k === "escape" && player.classList.contains("theater")) $("full").click();
+    if (!Object.hasOwn(keys, k)) return;
+    if (k === " " && e.target.matches("button:focus-visible,a:focus-visible")) return;
+    e.preventDefault();
+    if (!e.repeat || k.startsWith("arrow")) $(keys[k]).click();
+  });
+
+  loadCaptions();
+  cuts();
+  render(0, true);
+  v.controls = false;
+  document.documentElement.classList.add("interactive");
+})();
+</script>
+</body>
+</html>

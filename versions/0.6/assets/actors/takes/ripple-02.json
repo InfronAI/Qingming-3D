@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "uncle_fu",
+    "text": "瞧，那圈水纹。",
+    "instruct": "中年男子热心地提醒人往水里看，说得简短，语气自然轻快。",
+    "seed": 139750738,
+    "temperature": 0.69
+  },
+  "seconds": 1.92,
+  "rate": 24000,
+  "elapsed": 1.613,
+  "hash": "41ac9b6dc3cab2182abb7719d1942e36e3fe1563f573250cc1e933fd88e8beec"
+}

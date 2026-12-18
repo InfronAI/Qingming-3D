@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "来，这边走！",
+    "instruct": "年轻男声，给别人让路，热情地招呼一声。",
+    "seed": 249717883,
+    "temperature": 0.95
+  },
+  "seconds": 1.2,
+  "rate": 24000,
+  "elapsed": 1.068,
+  "hash": "ed754f959f870639cb7036aa6e3beb7961fb52e8325b730d48891929850ad61a"
+}

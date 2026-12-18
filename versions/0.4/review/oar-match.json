@@ -1,0 +1,14 @@
+{
+  "left": "99a1e6d8807c8ca2a5c9722769b506bfc861feaa4b509b3317a5e62c3bc8a136",
+  "right": "5bf4ef5bbfc02238284a5aa36c23a208947df5581f883542180b17d98d8e7a53",
+  "proof": "7d643d11569a95a4cc821780c9ec1397efb4905691d651d2221090c80e9ba28c",
+  "frames": 528,
+  "rate": 24,
+  "study": false,
+  "from_second": 120,
+  "feature": [
+    2881,
+    2976
+  ],
+  "freeze": 2938
+}

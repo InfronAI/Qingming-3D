@@ -1,0 +1,21 @@
+{
+  "shot": "sew",
+  "name": "纸燕过虹桥  ·  53  补翅",
+  "order": 53,
+  "frames": 120,
+  "objects": 23,
+  "actors": 1,
+  "meshes": 17,
+  "vertices": 65529,
+  "deformations": 6,
+  "limbs": {
+    "船工  ·  爹  ·  024": [
+      0.3931,
+      1.7917,
+      0.7452,
+      3.25
+    ]
+  },
+  "external": [],
+  "sha256": "3cf9f58f48e953d67cff659dd11662675be28c68c27cca09d3799e982aad3f17"
+}

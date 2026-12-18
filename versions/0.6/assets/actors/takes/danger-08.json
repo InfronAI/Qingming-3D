@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "vivian",
+    "text": "哎呀，那船冲着桥来了！",
+    "instruct": "普通话，女人忽然紧张地大喊，喊得很急很快，一口气说完。",
+    "seed": 102073788,
+    "temperature": 0.78
+  },
+  "seconds": 2.4,
+  "rate": 24000,
+  "elapsed": 1.338,
+  "hash": "d2da694be233b9fa9434c53a0b9a9d74e78bf90622a157a4f5db0131f5afe2df"
+}

@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "serena",
+    "text": "哥！",
+    "instruct": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。清脆响亮地叫住前头的哥哥，很有自信。",
+    "seed": 210646620,
+    "temperature": 0.89
+  },
+  "seconds": 0.64,
+  "rate": 24000,
+  "elapsed": 0.403,
+  "hash": "dd89200304ce6f2ab6f008c1f2d5ea4b27e202d1124736df92ac1fc15bc09e9d"
+}

@@ -1,0 +1,27 @@
+{
+  "shot": "blue",
+  "name": "纸燕过虹桥  ·  59  新翅尖",
+  "order": 59,
+  "frames": 96,
+  "objects": 135,
+  "actors": 7,
+  "meshes": 82,
+  "vertices": 433860,
+  "deformations": 19,
+  "limbs": {
+    "小满  ·  915": [
+      0.5765,
+      3.7917,
+      0.7502,
+      3.25
+    ],
+    "船工  ·  爹  ·  024": [
+      0.5552,
+      3.9583,
+      0.4681,
+      0.0
+    ]
+  },
+  "external": [],
+  "sha256": "9e25cd628a79aa835bdefafed1e3f5b4ebb83008c1ce21a208e694cc920d2ad4"
+}

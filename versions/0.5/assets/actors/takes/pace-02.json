@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "前头的，慢半步！",
+    "instruct": "抬着轿子出力的年轻男人，向前边同伴大声招呼，略喘，清楚自然。",
+    "seed": 6717073,
+    "temperature": 0.69
+  },
+  "seconds": 2.16,
+  "rate": 24000,
+  "elapsed": 1.021,
+  "hash": "7e6b87192ef341f07709bbcd1f51f6633726fb9a91b98344852ddeafac709915"
+}

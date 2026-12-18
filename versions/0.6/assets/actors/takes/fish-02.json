@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "vivian",
+    "text": "爹，鼓上有条鱼！",
+    "instruct": "小男孩，童声清脆，好奇，普通话自然。兴奋地叫爸爸，指给他看。",
+    "seed": 259280800,
+    "temperature": 0.69
+  },
+  "seconds": 2.32,
+  "rate": 24000,
+  "elapsed": 1.927,
+  "hash": "d502c89cecc6c22dbf9c50d751c2f3de173cfa016b80539de727327db66a9862"
+}

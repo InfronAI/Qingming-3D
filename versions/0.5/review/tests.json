@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "count": 38,
+  "files": {
+    "test_audibility.py": "ae729acd9dc576fc77ae8e4b9d29079b2f9a106b973d61e20f5ec2dd39effe48",
+    "test_dialogue.py": "a4c4878fc7998b0d93a62ed09a8655ae2702dacaefb11d99daa433a3cd16dad5",
+    "test_edges.py": "5039697bf42cdfef4eac73c12a19cea96e298360ddc130d8b7fc5b4940f2277f",
+    "test_oar_pixels.py": "e6ab739f60f2b0ca015c8d38e8778e84f3f742362f492481e1e5ed923205d713",
+    "test_reading.py": "a3c7ce30e9d64fc7eab36d2a3118cb1ee94ce157d6a26ca6426a43f58df7b99a",
+    "test_screening.py": "f27c6f51f6129b2f8adbec9d2e8139884072cbe968b83d4fcb88321ad233fd73",
+    "test_store.py": "d9719dc0663654ff1fe2c0f1952990815f332e80055baeda45e58365980c5683"
+  }
+}

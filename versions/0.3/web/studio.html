@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>桥船工坊 · {{title}} {{edition}}</title>
+<meta name="description" content="拆开一座贯木拱桥。移动桅杆，转动视角，看看一条漕船怎样穿过桥孔。">
+<style>{{common.css}}
+{{studio.css}}</style>
+</head>
+<body id="top">
+<header class="mast wrap"><a class="mark" href="../index.html"><span class="stamp" aria-hidden="true">汴<br>河</span><strong>{{title}}</strong><span class="sub">桥船工坊</span></a>
+ <nav aria-label="页面"><a href="../index.html">观片</a><a href="../research/index.html">读卷</a><a href="#work" aria-current="page">模型</a><a href="#get">下载</a></nav></header>
+<main>
+<section id="work" class="dark">
+ <div class="bench">
+ <div class="modes">
+  <nav aria-label="查看的模型" id="tabs"><button data-mode="bridge" aria-pressed="true"><span>壹</span>拆虹桥</button><button data-mode="ship" aria-pressed="false"><span>贰</span>看漕船</button><button data-mode="pass" aria-pressed="false"><span>叁</span>过桥孔</button></nav>
+  <div class="switches"><button id="tint">构件分色</button><button id="grid">标尺</button><button id="expand">大图</button></div>
+ </div>
+ <div class="viewport">
+  <div class="area">
+   <div class="drawing">
+    <canvas aria-label="交互三维模型，可拖动旋转，滚轮缩放，按方向键转动" tabindex="0" id="model"></canvas>
+    <button id="none" hidden>已隐藏所有构件，点此恢复</button>
+    <div id="loading" role="status">正在展开模型…</div>
+    <div id="problem" hidden><p></p><p>可以用三维软件打开下面的 GLB 文件。</p><a href="Weave.glb" download>下载虹桥</a>　<a href="Barge.glb" download>下载漕船</a></div>
+    <div class="hud">
+     <div id="viewName" class="mono"></div>
+     <div id="meter"></div>
+    </div>
+    <div class="views" id="presets"></div>
+    <div id="measure"><span id="ruler"></span><small class="mono">5 m</small></div>
+    <div class="handle">
+      <button id="closer" aria-label="放大" title="放大">＋</button><button id="farther" aria-label="缩小" title="缩小">−</button><button id="reset" aria-label="复位当前模型视角">复位</button>
+    </div>
+    <div class="picked" id="picked" hidden><button id="clear" aria-label="取消高亮"><span id="pickedText"></span>　×</button></div>
+   </div>
+   <div class="transport">
+    <div class="belt">
+     <button id="play" aria-label="播放动作"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M6 3L22 12L6 21Z"/></svg></button>
+     <output id="tc" class="mono">00.0</output>
+     <label class="sr" for="moment">动作时间</label><input type="range" id="moment" min="0" max="18" step="0.001" value="0">
+     <button id="speed" aria-label="切换播放速度" class="mono">1×</button>
+    </div>
+    <div class="markers" id="keys"></div>
+   </div>
+  </div>
+  <aside class="side">
+   <p class="kicker" id="pageNum">01 / 03</p>
+   <h1 id="title">贯木成拱</h1>
+   <p id="caption"></p>
+   <div id="charts"></div>
+   <div class="set"><span>可见构件</span><button id="all">全部显示</button></div>
+   <div id="parts"></div>
+   <div class="refline" id="links"></div>
+  </aside>
+ </div>
+ <div class="hint"><p>拖动旋转，双指捏合或滚轮缩放。按住 Shift 拖动平移。点选构件查看名称。</p><a href="../index.html#shot-scroll" id="watch-in-film">看过桥一镜 ↗</a><a href="#more">模型说明 ↓</a></div>
+ </div>
+</section>
+<div class="wrap">
+<section id="more">
+ <div class="headline">
+  <div><div class="kicker">01　/　读结构</div><h2>拱是直木搭出的</h2></div>
+  <p>沿河望去，三折、四折两组纵向木拱在同一片轮廓中交叠。把它们从桥面下分开，再看五根横木怎样从两套架子之间穿过。</p>
+ </div>
+ <div id="construction"></div>
+ <div class="explain">
+ <article>
+   <h3>从卷上的梁头到桥下</h3>
+   <p>桥没有水中墩柱。打开构件分色，先关掉栏杆和铺面，再从侧面看拱线。四折组每道四段，三折组每道三段。五根横木的位置按两套木梁的中心线和半径推算。</p>
+   <div class="refs"><a href="../research/index.html#S02">桥船原图 ↗</a><a href="../research/index.html#R07">论文图 2 ↗</a><a href="../research/index.html#V07">搭拱影像 ↗</a></div>
+ </article>
+ <article>
+   <h3>把桅杆倒向船尾</h3>
+   <p>在桅脚旁找一根横轴。长桅绕它转向后舱上方，索具相继松弛，尾端由承架接住。片中桅长 9.54 米、桅脚高 2.74 米。角度以直立为零，动画与正片共用一套运动记录。</p>
+   <div class="refs"><a href="../research/index.html#S05">泊船与索具 ↗</a><a href="../research/index.html#R10">馆藏船模 ↗</a><a href="../research/index.html#V01">画中行船 ↗</a></div>
+ </article>
+ <article>
+   <h3>尺度和动作从何而来</h3>
+   <p>模型参考福州大学论文对跨度、桥宽和构件数量的估算。桥面线形、梁径、船体尺寸、落桅时机和航迹按镜头需要设定。分层动画仅说明构件位置，不代表施工顺序。所有尺寸均为影片模型数据。</p>
+   <div class="refs"><a href="../research/index.html#R04">故宫讲座 ↗</a><a href="../research/index.html#R05">不同解释 ↗</a></div>
+ </article>
+ </div>
+</section>
+<section id="get">
+ <div class="headline">
+  <div><div class="kicker">02　/　模型文件</div><h2>带走模型</h2></div>
+  <p>两个 GLB 文件各有一条动画，可以在支持 glTF 2.0 的软件里打开。模型使用顶点颜色。片中船工、船岸互动、环境光和材质纹理保留在完整的 Blender 工程里。</p>
+ </div>
+ <div id="downloads">
+   <a href="Weave.glb" download><div class="kicker">GLB　·　<span id="gsize"></span></div><h3>虹桥分解　↓</h3><p>18 秒 · 33 个桥体对象和 2 块展示用岸堤断面。</p></a>
+   <a href="Barge.glb" download><div class="kicker">GLB　·　<span id="ssize"></span></div><h3>漕船动作　↓</h3><p>70 秒 · 原地播放桅、舵、四柄木橹与十三根索具的动作。</p></a>
+   <a href="../scenes/Crossing.blend" download><div class="kicker">Blender　·　4.5 LTS</div><h3>过桥片场　↓</h3><p>含城岸、桥市、人物、漕船运动和过桥短片的十六个机位。</p></a>
+ </div>
+ <p class="note" id="tech">浏览器以桥心为原点，格线每小格为一米，标尺在视图中心处测量。过桥视图将船模放回影片的运动轨迹。船模为便于观察，省略船工、手持工具和外部牵缆。岸堤断面是为独立展示添加的两件衬托模型。</p>
+</section>
+<footer class="foot"><span>{{title}}　<span class="mono">{{edition}}</span>　桥船工坊</span><nav><a href="../index.html">回到影片</a><a href="#top">回到模型 ↑</a></nav></footer>
+</div>
+</main>
+<script>const STUDY={{data}};
+{{models.js}}
+{{view.js}}
+{{studio.js}}</script>
+</body>
+</html>

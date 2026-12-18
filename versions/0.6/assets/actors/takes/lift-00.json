@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "ryan",
+    "text": "不用，提上来啦！",
+    "instruct": "年轻男人正提重物，先简单地回答，停一下，使劲把东西提起来时声音明亮，带气息。",
+    "seed": 58532059,
+    "temperature": 0.78
+  },
+  "seconds": 1.6,
+  "rate": 24000,
+  "elapsed": 1.381,
+  "hash": "82a7bf7127f524e57d1560c3e599283698dbc9e849b76509ad325cab3bc2e09e"
+}

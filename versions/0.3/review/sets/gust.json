@@ -1,0 +1,14 @@
+{
+  "shot": "gust",
+  "name": "纸燕过虹桥  ·  19  风转",
+  "order": 19,
+  "frames": 96,
+  "objects": 304,
+  "actors": 11,
+  "meshes": 103,
+  "vertices": 379020,
+  "deformations": 26,
+  "limbs": {},
+  "external": [],
+  "sha256": "b090d3fd69169e655ecb1884e0eedb8d625aae4bd39a718a827f9004fbd0ef95"
+}

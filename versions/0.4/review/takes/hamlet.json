@@ -1,0 +1,903 @@
+{
+  "uid": "9ab0f0d5270a7e955b52dad5108d200e0985960f397cb3f63b8d86943483b98c",
+  "slug": "hamlet",
+  "source": {
+    "file": "04-hamlet.blend",
+    "scene_sha256": "f095190d4c925319c5093307772d5718cad69c9fd7684602e0cb35772bd3e7a3",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1,
+  "last": 144,
+  "frames": 144,
+  "seconds": 231.419,
+  "bytes": 740294073,
+  "sha256": "431a341bda0083ce989a648c8c937f07224886e9789b11a1d8ad3d50000943cb",
+  "decoded_sha256": "2eb3144b15d75262840dae1a02b94631b77f11946b956b6126bd9b3eb984787a",
+  "exposures": [
+    {
+      "frame": 1,
+      "hash": "fa2c6f64c3ae9914eb0a742f1bc8fc2bb2204b5f9971a731f857d48ff6606bbf",
+      "time": 1.631,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 2,
+      "hash": "7ff8794595e655e288c819d244924b27c7e174064d026b66b15316fb80daccdd",
+      "time": 1.367,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 3,
+      "hash": "51010f33c2cf0f83c6dcb470dcca3cce32f59e3e7e1910b16ce6648f273b316b",
+      "time": 1.447,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 4,
+      "hash": "0509ffd7860137ab3237059b0655295f9013193a72a46e5c2ed42847ddda9f25",
+      "time": 1.358,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 5,
+      "hash": "ba13c14ff91815cabdd9ceeaeb87b81ef14eb7adbab06aa0150f6d131d36cc3b",
+      "time": 1.388,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 6,
+      "hash": "4b6a09d26ab72af143ed7dac807141e9ac61c4c7647ac763ce65feb04f085cd8",
+      "time": 1.39,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 7,
+      "hash": "72763dbb43df587d23478b2f48a16f4b6869273251a6e22fca10e2103dd12a95",
+      "time": 1.428,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 8,
+      "hash": "168fe63bed2de3925b6272bf99036cc82d5ceaadb2fac3c63e6006a57bdaae88",
+      "time": 1.358,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 9,
+      "hash": "45d552cd8f4e7b73254630545fa793ff85f29b7ec60cec971c6f04f2799a5136",
+      "time": 1.31,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 10,
+      "hash": "1a0d92fdb6f89e0913a19a7ad9ef42e12f1271f39074e6e9bf0439703dfde0aa",
+      "time": 1.36,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 11,
+      "hash": "a4a86a4a527ade486d253733f033366cf92c54b108b4dee708f99aadef770b0c",
+      "time": 1.567,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 12,
+      "hash": "e9d5ec26fda2c56d37a48eaedd214c028b0ba67032c04c3888987176c8fe1ada",
+      "time": 1.332,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 13,
+      "hash": "2b14abc8dff33e6f97179187c164c37372555140e19a04734c88e454fee89c1f",
+      "time": 1.308,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 14,
+      "hash": "7d0de9f8333248d6db9a8879b9078ab5eaccd2e00c24932873e613b07a8064e9",
+      "time": 1.349,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 15,
+      "hash": "3d3305ca00c8ee2185f27110f23e7c4188cbf901e05d8eb39fae60c627113ad2",
+      "time": 1.416,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 16,
+      "hash": "a62a34e33eb48171985ef094f34c23ca3f5d788dcfefb5c66fe46699db8899dd",
+      "time": 1.343,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 17,
+      "hash": "bcd48c085bf26163fb18c990bba0fffc505a96206a82e435e3a31710ca7273e3",
+      "time": 1.347,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 18,
+      "hash": "0a467733b07e774424d1502ba9d0ae131c007a895ae4ef749666b82ac655045a",
+      "time": 1.402,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 19,
+      "hash": "dada992ae2691061a012503bac20436b399c9673d6bbadf0a0d4f729d331eaa5",
+      "time": 1.411,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 20,
+      "hash": "85eea9ab127ecb85ef3c6a688ea65e4451675f19ad5ca1e1ea9eb46fdd52b01b",
+      "time": 1.482,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 21,
+      "hash": "dd55e6a945196a2e2a7962073a322769e80165d4c312f522cf7778444238ea1d",
+      "time": 1.431,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 22,
+      "hash": "91a3b14af8e2376a6a3c9e0c3680e52d0dd84bfbb6118de6f7b08c212eb6f443",
+      "time": 1.341,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 23,
+      "hash": "bff2d26f66a2f4ed0a45530bb61578ecdff57956ec4a33ce9b99d519f53273cc",
+      "time": 1.33,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 24,
+      "hash": "eb7b7bd5a1662916e1c29df886d4b0f49ce79fc2f05acd38ce9128d0ad29bf2f",
+      "time": 1.345,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 25,
+      "hash": "6620558e0b2b5c462e3abfe55c8a37027309943731bf46b9919b54fc65d3bdd0",
+      "time": 1.47,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 26,
+      "hash": "51e975c9038fee196f262b453fb77a6e5c8c347ac9619ec477a0174217442a7a",
+      "time": 1.425,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 27,
+      "hash": "97d3a8337595256882e67da967bbc05f332d78ac6dd213f86e7b7089755ab691",
+      "time": 1.493,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 28,
+      "hash": "b72a8d77f17cda8a45cbae8cef58ef3c4bba4562c812a843ffed76d0392d9daa",
+      "time": 1.394,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 29,
+      "hash": "913db5021cef5e08d3264a35a29c36947879d1166a8a99f6db606c17fd2e2093",
+      "time": 1.349,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 30,
+      "hash": "1d75b7418c466e37424ca7ec362255b866d9e1d93741cab28ae2bbf12a8d4f0b",
+      "time": 1.382,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 31,
+      "hash": "c8aa8398762e0ab1f95b600c124101508a10e50189be51833debd9848b2889f2",
+      "time": 1.356,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 32,
+      "hash": "dc5bc3f5648a3528e4aa9fea9f88220178807217a19ec47a5817426fb3ff0cd9",
+      "time": 1.328,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 33,
+      "hash": "352c8aec175759ff6ee16b3c569adc25a165fa228d78c657a1c1ec4b8ea209c6",
+      "time": 1.326,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 34,
+      "hash": "85214a89fd78b097e9c57b6fba1a6baf513a4bddb9552b359ea27e213759467c",
+      "time": 1.337,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 35,
+      "hash": "f5313c446921d5caf4d3e2e13b3228ad45ceb714d606c09fafadc6c0aa81a283",
+      "time": 1.375,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 36,
+      "hash": "194dba21d6895f181eb5ba04677a30aba07d5b3d929723894f3d6530087cb1f7",
+      "time": 1.296,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 37,
+      "hash": "ad828d59c5ecbc8a48afd73f5715914ab5c9f3687e7387f09e55badffa2f23d7",
+      "time": 1.332,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 38,
+      "hash": "00bafd6f42edc19b2b0e56d8edd6510d3957142d0af5647ffafa66fb55bf0cb7",
+      "time": 1.311,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 39,
+      "hash": "94c7fcc0b915b310cba5673bb10eb53a5d8619909ddaca76213e7d53b58e5305",
+      "time": 1.321,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 40,
+      "hash": "0ed275b40c0e213c7d28ebb2bbd513f370fc420791913dbc7e2aa3f685dfe55a",
+      "time": 1.331,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 41,
+      "hash": "6240d336b6c4654f7f20994b64f4abeff54362a5f72823f51dd72775f8d6d0f2",
+      "time": 1.305,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 42,
+      "hash": "09e7d11e926529319e0b2bba83fd7ccacf3a77b5fcf3b9fe258c2e00399f52d5",
+      "time": 1.302,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 43,
+      "hash": "a0eb6d2cd2f7e1c3c5dcc11f5697ec1438c213042f3f3ccd93514562217d2102",
+      "time": 1.358,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 44,
+      "hash": "8a05c39e228e30d8995b36ba3ed0db6bb5be7e5bc63f551e81558cf0074aaeec",
+      "time": 1.324,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 45,
+      "hash": "7556667de736a0320870df29f108aa90acbd37d27e85fc0019c6aa5bf77afbc6",
+      "time": 1.346,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 46,
+      "hash": "cf08d36b48bc6b768acd4e9294c7f2c2756886f9038e51e9dac8744623c3d7a3",
+      "time": 1.369,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 47,
+      "hash": "510cedc0f353ed551f1a621d34d974887c2ad33257d693bd29239e0e8f04714d",
+      "time": 1.411,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 48,
+      "hash": "ac59fc722d05e0b6e009c9a695487a3750196c4734f1d4a9630a8567c64c5e2a",
+      "time": 1.331,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 49,
+      "hash": "88b05c50e4dc69d594385cce56581b1747bb89cee7290fedf2f33b09860b9194",
+      "time": 1.307,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 50,
+      "hash": "af6fb5dfde4e1c4df11c8df283c6c78d6dcfeab7c99d26131b252ac97a43ecdb",
+      "time": 1.316,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 51,
+      "hash": "6819b6983193a536fb40d51272aad86f624cabd463090b6541c16bba7a546cae",
+      "time": 1.298,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 52,
+      "hash": "6c3201636c9b69efb02dc13a4aef9c456498ec4a7ed94e58ca8b5b7147d60209",
+      "time": 1.315,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 53,
+      "hash": "ee7bdcdf5dd242d643227249aa793950b2c87489f2ff476222e10b2d3e3aaebc",
+      "time": 1.335,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 54,
+      "hash": "c0ac0c73708bb5c2e166de37d1b07e3b1f5aa0d200c76c8814ef01d8253671bd",
+      "time": 1.47,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 55,
+      "hash": "b05e49bd08af905e3f8055878961e29a5c66aacee3ab507bb9b15bba835bc7e0",
+      "time": 1.29,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 56,
+      "hash": "d713a6bcebf2ca85835400f8444d296ea2aa6e8d59f4e9c4debd341199fd1ca0",
+      "time": 1.319,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 57,
+      "hash": "f04e317fe939ef11bb118e98bec7bac9f6d17456cd6b2eafe995935d0a0488a6",
+      "time": 1.289,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 58,
+      "hash": "c0e4e28b21da5d0bcb0e547cb1697f3ba0abb00cf71e5cb4bf045990fbd88b10",
+      "time": 1.273,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 59,
+      "hash": "3b8149f80c0deabe8b2b92b1fbb9347cd8ec81e593252121ca1e2e3f52c1da9e",
+      "time": 1.286,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 60,
+      "hash": "b0b5f505bb904ae8687d84881e140098b0aa364b1991628d10c93d912b3c67f0",
+      "time": 1.331,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 61,
+      "hash": "8d5e8cc8d0e14edbb928e125e37d6e208d163a4bb4ae5cc8cd1587c6ee42b77a",
+      "time": 1.29,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 62,
+      "hash": "3d7e92ae7f767f28a7e2acc0bde146bc1b9724be065250fdfda706cc6eb76318",
+      "time": 1.285,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 63,
+      "hash": "62d57041e313ccc068bddb430f1425ceba08ad5357c5c3170933e41bd7557243",
+      "time": 1.304,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 64,
+      "hash": "689c640fab433818ebab9081b94f7c958ecaf915cede96196eee6f93267ba483",
+      "time": 1.382,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 65,
+      "hash": "c5c0d20198a0459fd7bc3bd49a2b717d0ee82f10f9cab27f7bd7fabb4ba170dc",
+      "time": 1.323,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 66,
+      "hash": "39de471257981040e658d571efdb015c7005ce91d5d84b2e8c21c00aae7ef7ec",
+      "time": 1.31,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 67,
+      "hash": "8ea2ea740aa8f43833ecad527b5e7e91ade09bba2a2b29224db444910729f9d7",
+      "time": 1.333,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 68,
+      "hash": "99d09b2110f73bc7d61ca901a6198af7e327995c0e119e3b926d89165be97b0e",
+      "time": 1.405,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 69,
+      "hash": "4aeba3b8f0148cf008652584f8ae933e9f438ef0d3f0b1e59e6331915b60599f",
+      "time": 1.363,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 70,
+      "hash": "02391ee6dbff60d6b297ee868e4e8e7cac4f2b7a1693a9f485a6bab0f78d1b69",
+      "time": 1.33,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 71,
+      "hash": "7565a2908421d775818470fbb3f9d65496406cd6cd199614ca8a6d5ae76eaf38",
+      "time": 1.306,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 72,
+      "hash": "727fec4e2a4ac06512aeb8e8adbb8c759da82445ab9c93bd4dc2057788c681f1",
+      "time": 1.326,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 73,
+      "hash": "23aa5bd756713e6299d25e7d570632326bd233fc43fa056fe6f1d8a711d63e7f",
+      "time": 1.303,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 74,
+      "hash": "dc8f5afedfd6eeb6611965b14f865f41aa464d08c9dd2ac8f7ef9a21581e0705",
+      "time": 1.297,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 75,
+      "hash": "c3de168f6eaa6fbded700b3ceb5267c5054ed1c227f3021fa7204afa2824c39b",
+      "time": 1.374,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 76,
+      "hash": "3df9998284c89856fa4d2983ad8dd04ffb99e0718361fb78f58280b4bef625d6",
+      "time": 1.261,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 77,
+      "hash": "31851d8e5f389b1108d2b3a3221797065a4605e2028c60af85b3d04e0b807fc6",
+      "time": 1.328,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 78,
+      "hash": "8930a78e6643dd314de577cd7fdb63fa3692448fb183cfd143ea6064bdade30f",
+      "time": 1.305,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 79,
+      "hash": "73f3ae8fed0573f0decca1940b207c426ae40b4814b903eda8258f4d0e488aef",
+      "time": 1.302,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 80,
+      "hash": "eee4750cb024eb74d312eb3a1d9eae1ca27e7830cb216634223ea6a896a00407",
+      "time": 1.301,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 81,
+      "hash": "f0cb98dd556e5561526c4828854b673663d6e9e010d8458daee129cacb6e9bb3",
+      "time": 1.307,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 82,
+      "hash": "fc4caadc0822e58f3a4a13d4ef8b6b88b161f95d2d3093c60bf2a0398cedf0c3",
+      "time": 1.275,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 83,
+      "hash": "8a8acad1218a61b2ff814fb4f65d33a3c8875a0a39b83a6c7d7d86109bc5c9cb",
+      "time": 1.299,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 84,
+      "hash": "6b49bce85c95ae8030ff9450c0ca5d1ee391f5dfefa91d5483d9c7e888b3c509",
+      "time": 1.272,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 85,
+      "hash": "856cb22869a903c318207c70f64d4a033c8a5d6146ca44d24a44043904174b14",
+      "time": 1.319,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 86,
+      "hash": "e7015d209c6ce803a0be0ab7dd0a311fd5396c08bf77abcf817a735b4b923029",
+      "time": 1.342,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 87,
+      "hash": "d85b820f6d6cebd04c5b77dda7952260952386254f59091fc2cdc1b6358def72",
+      "time": 1.317,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 88,
+      "hash": "8e3bfbe2ec8f3277aa25046b1be9f1b8d27acf1ede82e4044f9623c09dceaa7c",
+      "time": 1.339,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 89,
+      "hash": "29fdb191551dd911c3f80785bd58ea6a5c5fc08fb73c1e47878d25cbfc988e3f",
+      "time": 1.334,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 90,
+      "hash": "cfa207081b8820d814a1356ea5799ca4f3f5ca74c2f3652ceb4b85640b5169e0",
+      "time": 1.345,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 91,
+      "hash": "7ed7abf2336b9d5347500e751fd630c0f69356250e437c78c85de5fb3ac9857a",
+      "time": 1.293,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 92,
+      "hash": "7b9cfd16c4e811ed8d3b2179cd1e46b9259e22b0638fee9640efb02090979f8e",
+      "time": 1.329,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 93,
+      "hash": "f6bc5bd351d3e17b498c783ff0028f688728b3bb29637078de0586a3d7fc18dc",
+      "time": 1.335,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 94,
+      "hash": "38192e1febcd0ab46691c7157c7a19ad9d1d0b35c2b91453cee60e9e62770c9c",
+      "time": 1.299,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 95,
+      "hash": "b6fc774a9a11c38556bc0ad304c5d7c782b23c61e26de6850f421bd76954c948",
+      "time": 1.293,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 96,
+      "hash": "bc4e29fa18cfa9abbecdea176f391566e52ccf0cb09a02026ac48b1b8c44d0bc",
+      "time": 1.276,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 97,
+      "hash": "fbcc3d356d47b08453024cec619cb499c5cb8106cb6f8ac86a40a1027e199080",
+      "time": 1.283,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 98,
+      "hash": "129a79df6cc0f114c5edf383c9e5cb4be3b7ee7a2317dcf5cf4d4c7a8e7bd7a0",
+      "time": 1.291,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 99,
+      "hash": "6aacfa24dd36fca2f7eb2b8467b9f17459df7b3432f1d60406fe575376a50b7e",
+      "time": 1.288,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 100,
+      "hash": "20d9c565b2a552c74e23d1be129f00740b1fd2598221ad00525d19b1dc9c6691",
+      "time": 1.29,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 101,
+      "hash": "fdd337d18a72801e8f8fb830dc1153a031d09a28f3e0cddca46f9bd4621c1fe1",
+      "time": 1.265,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 102,
+      "hash": "032eb98468c5637cf0df0af7e23e198060e45d23b2a9115ff00652033417c688",
+      "time": 1.253,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 103,
+      "hash": "241718a220eab63f28ecbcfd2b325f74bacfd1a07527276a835182e456a21d49",
+      "time": 1.276,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 104,
+      "hash": "a3aaaf2c71ec34e0e0b2cfc1ce34b689a54946e63088bb4df0653509db8fdddd",
+      "time": 1.314,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 105,
+      "hash": "49dfcedf15c4c0d80eec988827f4a356de92d71d1cd4d56b8c0c9acc1f1cd0a8",
+      "time": 1.372,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 106,
+      "hash": "276f59721865dac6cff478a323be73329f8dac509e83931a1b7e2921f06156c2",
+      "time": 1.28,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 107,
+      "hash": "f999e0865d30d311287c603431802f8f087d89be98d24c754bc2c2e6c40951f2",
+      "time": 1.276,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 108,
+      "hash": "4f33a41a5c92e394661e1c7acaaaac1da6cec67fb2007b5622f34be54f5b1e37",
+      "time": 1.32,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 109,
+      "hash": "1325b83a9ca79024aa721b2c9b4a9c21587afdb9902877f70701e829bd64c7d7",
+      "time": 1.268,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 110,
+      "hash": "591b978fd28c7fe6eb033791aa515453bea0dea7526b8d9e7fef9cf93c5ed391",
+      "time": 1.286,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 111,
+      "hash": "b38c96351968e2f0e7e5585b226362a977da473a30afc9e37c1ca6e75b1fd6e3",
+      "time": 1.294,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 112,
+      "hash": "a774986abe2c809596f8ca0f200c85c64f00f481b923ffe6bae6eabfbf4b1d4e",
+      "time": 1.279,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 113,
+      "hash": "7efee9d9db05ca2322a790c6ca614e47d7a2f745d7a3b4e83c628e8fff8f1f67",
+      "time": 1.298,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 114,
+      "hash": "c2204da404da7b604fc658359d11cbb146bb6e0468f477a599950b9d39d9377a",
+      "time": 1.259,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 115,
+      "hash": "63aa37e2786c3f115bad99948f5273822311d2d7fd4354e77e487e91cc027c45",
+      "time": 1.267,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 116,
+      "hash": "425bcb05d465d64fdc637dd61bc0525f0802020259d45f734c5b50617462bd93",
+      "time": 1.297,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 117,
+      "hash": "4b1d151c6229a30dc618d912e7f7242e8b26695eb221d18a970f5a2f38775225",
+      "time": 1.262,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 118,
+      "hash": "07d9d2997f21b57c4506fb8b3fbaa5f014701f7ed58349bc0e1450e0bc378341",
+      "time": 1.269,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 119,
+      "hash": "5c867179dff5ee90b1b791d0736566e93ed367ff99d968f385cd770a428de1e7",
+      "time": 1.26,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 120,
+      "hash": "769d2e129bf0ad13b3364635e668605cdc6be16c97787dedbb2241a918125934",
+      "time": 1.239,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 121,
+      "hash": "2d10faf26c63bea9e78f27020a0bd01e862efdb157cbca6c83c5d0e930230662",
+      "time": 1.256,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 122,
+      "hash": "e9d660241a7bac2dad85b3b6f30463f4b7fc6ea7a578a5fb7357634186e01192",
+      "time": 1.254,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 123,
+      "hash": "a4c6b5504b5f20be8a7faf9c579760222da57bf059f9e89aab04a7d8c4a07603",
+      "time": 1.247,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 124,
+      "hash": "97922edb98b3541c54989fd6c73afb57d0f1bdbdbcbe4f35a3a04a6be4dc7eb0",
+      "time": 1.246,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 125,
+      "hash": "ed53bdef68cef3b36aa90d6e7c59bbaacb1c978dd19a2c5a6009aa0669463ca2",
+      "time": 1.257,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 126,
+      "hash": "bae02cf87af47e5b120ddde37932582b8c0e0411d7199a9b9f7977e46f087913",
+      "time": 1.256,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 127,
+      "hash": "354e19515548bbef4895a7ae3b854c063fbf32b87f533b9124c6d5aeca08404e",
+      "time": 1.255,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 128,
+      "hash": "f8ea2ab3aa212302eca695f66eb7f23aa525253bce41dabe0272d2c6bcddee6e",
+      "time": 1.241,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 129,
+      "hash": "51618edc4b048822ac018787d7fec50004b059b221f908c97e7ad363303ef22c",
+      "time": 1.238,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 130,
+      "hash": "ca825829b7bfe229f1ad28a282127a5bdab13df7bcf7dadd433059087ac8b05e",
+      "time": 1.25,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 131,
+      "hash": "4293753b1c7869c52537d38d8b806eb3ffd4a1122a74c6cfe7313525b5a02daa",
+      "time": 1.251,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 132,
+      "hash": "9f2a58cef94b707469060c810209ded1027b7000a16d07df46fd28894136d275",
+      "time": 1.25,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 133,
+      "hash": "5272ecda06d97456516c08d738e22bb45234b4b819318ec3eeb966d064a948b7",
+      "time": 1.282,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 134,
+      "hash": "1ca8a6a4569e14d771ea3c784f62694019e5b5992105296578ce739ed6e38261",
+      "time": 1.271,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 135,
+      "hash": "24bc953c98e4a61e7a0220352c216eb42f0522876de17d1f7d28cbe60045858f",
+      "time": 1.318,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 136,
+      "hash": "7d993f53c47c3642dfea64cd234d280284589d3cce03f8e2bf13277c3b687df1",
+      "time": 1.262,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 137,
+      "hash": "eecbe8844ad2e1890a54fe6c93d0c22b7ebd169226ca4355cc8a16bef94fe607",
+      "time": 1.269,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 138,
+      "hash": "d551b4a2df4852543b7f3a42f1c3969e1aed72da92d4358a26ca231fe266a530",
+      "time": 1.265,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 139,
+      "hash": "343a0e4835481ad87c027d72bd270ff43a0e43bb38e9a376263293f46e143bc7",
+      "time": 1.251,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 140,
+      "hash": "ca76999d5efdca9ebee27f64fe84ac99262651f1cb6cc85444ec9e318e6430c0",
+      "time": 1.334,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 141,
+      "hash": "10c816da7a17a4cd49cf0184f16bb9f2799423ce8e35e0953ee5f2992139f35c",
+      "time": 1.278,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 142,
+      "hash": "5866a58b8636eb8ec05522d8c5667e79a10a6b9c7d5f6119b73188aedcf93f46",
+      "time": 1.278,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 143,
+      "hash": "79894f47b2732ab206eb5090bf8f2187e206cc85873a19f5d49f4729144d073d",
+      "time": 1.279,
+      "camera": "摄影机  ·  hamlet"
+    },
+    {
+      "frame": 144,
+      "hash": "0c82626d30cc99ef09735be3e97b224c2d158a11a4aa6153b4d436d3aa378cc0",
+      "time": 1.25,
+      "camera": "摄影机  ·  hamlet"
+    }
+  ]
+}

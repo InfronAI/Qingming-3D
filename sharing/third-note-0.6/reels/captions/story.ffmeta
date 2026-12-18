@@ -1,0 +1,30 @@
+;FFMETADATA1
+title=清明上河图 · 第三声 · 故事版
+album=汴河 · 0.6
+comment=取景于张择端《清明上河图》卷。兄妹、小鼓与对白为原创故事，普通话由 AI 合成。
+genre=Animation
+[CHAPTER]
+TIMEBASE=1/24
+START=0
+END=1128
+title=01  蚂蚁听见了
+[CHAPTER]
+TIMEBASE=1/24
+START=1128
+END=1656
+title=02  一文钱
+[CHAPTER]
+TIMEBASE=1/24
+START=1656
+END=3264
+title=03  把路让开
+[CHAPTER]
+TIMEBASE=1/24
+START=3264
+END=4416
+title=04  第三声
+[CHAPTER]
+TIMEBASE=1/24
+START=4416
+END=5760
+title=05  再来一回

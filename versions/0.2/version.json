@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "0.2",
+  "title": "虹桥一霎",
+  "state": "work",
+  "date": "2026-12-16",
+  "parent": "0.1",
+  "description": "桥上人探身投绳，桥下漕船落桅。七十秒，跟一条船穿过虹桥。",
+  "entry": "index.html",
+  "movie": "output/Rainbow-Bridge.mp4",
+  "poster": "review/pages/scroll.jpg",
+  "source": [
+    "src",
+    "assets",
+    "research/images",
+    "research/images.json",
+    "research/films.json",
+    "research/reading.json",
+    "research/guide.json",
+    "docs",
+    "web",
+    "tests",
+    "requirements.txt",
+    "production.json",
+    "edit.json",
+    "blend",
+    "make"
+  ],
+  "specs": "70 秒　·　2160 × 1080　·　24 帧/秒"
+}

@@ -1,0 +1,275 @@
+{
+  "scene": "d3fb4eb636a2500e5af6e117ebe235a44d40671dd90babf8781d66cdb2db754b",
+  "audio": "9bbec26695454efcd33677e6faf2065011dd70e777819e3b360cb9221ff1572b",
+  "sample": "67b983872885be650ab2ee8dd3a510ab0c5404f54c5019b1b828f2cbbc567b41",
+  "sha256": "ffc37d5ac4df09a9c5a547b24c69943edd9f6404ffeda7bfff99d487bfb3d49b",
+  "animated": 144,
+  "stills": [
+    {
+      "shot": "tow",
+      "source": "work/frames/08c7bb6374093808c1/0146.png",
+      "drawing": 146,
+      "first": 145,
+      "count": 96
+    },
+    {
+      "shot": "hull",
+      "source": "work/world02/0241.png",
+      "drawing": 241,
+      "first": 241,
+      "count": 33
+    },
+    {
+      "shot": "hull",
+      "source": "work/world02/0307.png",
+      "drawing": 307,
+      "first": 274,
+      "count": 48
+    },
+    {
+      "shot": "hull",
+      "source": "work/world02/0336.png",
+      "drawing": 336,
+      "first": 322,
+      "count": 15
+    },
+    {
+      "shot": "street",
+      "source": "work/world03/0418.png",
+      "drawing": 418,
+      "first": 337,
+      "count": 100
+    },
+    {
+      "shot": "street",
+      "source": "work/world02/0456.png",
+      "drawing": 456,
+      "first": 437,
+      "count": 20
+    },
+    {
+      "shot": "look",
+      "source": "work/proof/4e6947cb9f0c8b5b43/0480.png",
+      "drawing": 480,
+      "first": 457,
+      "count": 46
+    },
+    {
+      "shot": "look",
+      "source": "work/proof/4e6947cb9f0c8b5b43/0525.png",
+      "drawing": 525,
+      "first": 503,
+      "count": 50
+    },
+    {
+      "shot": "bow",
+      "source": "work/proof/4e6947cb9f0c8b5b43/0580.png",
+      "drawing": 580,
+      "first": 553,
+      "count": 43
+    },
+    {
+      "shot": "bow",
+      "source": "work/proof/4e6947cb9f0c8b5b43/0612.png",
+      "drawing": 612,
+      "first": 596,
+      "count": 31
+    },
+    {
+      "shot": "bow",
+      "source": "work/proof/4e6947cb9f0c8b5b43/0642.png",
+      "drawing": 642,
+      "first": 627,
+      "count": 22
+    },
+    {
+      "shot": "coil",
+      "source": "work/proof/4e6947cb9f0c8b5b43/0661.png",
+      "drawing": 661,
+      "first": 649,
+      "count": 18
+    },
+    {
+      "shot": "coil",
+      "source": "work/action03/0672.png",
+      "drawing": 672,
+      "first": 667,
+      "count": 16
+    },
+    {
+      "shot": "coil",
+      "source": "work/action03/0694.png",
+      "drawing": 694,
+      "first": 683,
+      "count": 38
+    },
+    {
+      "shot": "scroll",
+      "source": "work/proof/4e6947cb9f0c8b5b43/0744.png",
+      "drawing": 744,
+      "first": 721,
+      "count": 44
+    },
+    {
+      "shot": "scroll",
+      "source": "work/proof/4e6947cb9f0c8b5b43/0786.png",
+      "drawing": 786,
+      "first": 765,
+      "count": 48
+    },
+    {
+      "shot": "scroll",
+      "source": "work/proof/4e6947cb9f0c8b5b43/0840.png",
+      "drawing": 840,
+      "first": 813,
+      "count": 28
+    },
+    {
+      "shot": "haul",
+      "source": "work/proof/4e6947cb9f0c8b5b43/0868.png",
+      "drawing": 868,
+      "first": 841,
+      "count": 55
+    },
+    {
+      "shot": "haul",
+      "source": "work/proof/4e6947cb9f0c8b5b43/0923.png",
+      "drawing": 923,
+      "first": 896,
+      "count": 41
+    },
+    {
+      "shot": "step",
+      "source": "work/world02/0937.png",
+      "drawing": 937,
+      "first": 937,
+      "count": 37
+    },
+    {
+      "shot": "step",
+      "source": "work/world02/1011.png",
+      "drawing": 1011,
+      "first": 974,
+      "count": 59
+    },
+    {
+      "shot": "align",
+      "source": "work/world02/1033.png",
+      "drawing": 1033,
+      "first": 1033,
+      "count": 48
+    },
+    {
+      "shot": "align",
+      "source": "work/world02/1128.png",
+      "drawing": 1128,
+      "first": 1081,
+      "count": 48
+    },
+    {
+      "shot": "belly",
+      "source": "work/world02/1129.png",
+      "drawing": 1129,
+      "first": 1129,
+      "count": 38
+    },
+    {
+      "shot": "belly",
+      "source": "work/proof/4e6947cb9f0c8b5b43/1205.png",
+      "drawing": 1205,
+      "first": 1167,
+      "count": 60
+    },
+    {
+      "shot": "belly",
+      "source": "work/world02/1248.png",
+      "drawing": 1248,
+      "first": 1227,
+      "count": 22
+    },
+    {
+      "shot": "out",
+      "source": "work/world03/1288.png",
+      "drawing": 1288,
+      "first": 1249,
+      "count": 59
+    },
+    {
+      "shot": "out",
+      "source": "work/proof/4e6947cb9f0c8b5b43/1327.png",
+      "drawing": 1327,
+      "first": 1308,
+      "count": 61
+    },
+    {
+      "shot": "relief",
+      "source": "work/world02/1369.png",
+      "drawing": 1369,
+      "first": 1369,
+      "count": 16
+    },
+    {
+      "shot": "relief",
+      "source": "work/proof/4e6947cb9f0c8b5b43/1401.png",
+      "drawing": 1401,
+      "first": 1385,
+      "count": 48
+    },
+    {
+      "shot": "relief",
+      "source": "work/world02/1464.png",
+      "drawing": 1464,
+      "first": 1433,
+      "count": 32
+    },
+    {
+      "shot": "wake",
+      "source": "work/world02/1465.png",
+      "drawing": 1465,
+      "first": 1465,
+      "count": 26
+    },
+    {
+      "shot": "wake",
+      "source": "work/world02/1516.png",
+      "drawing": 1516,
+      "first": 1491,
+      "count": 39
+    },
+    {
+      "shot": "wake",
+      "source": "work/proof/4e6947cb9f0c8b5b43/1544.png",
+      "drawing": 1544,
+      "first": 1530,
+      "count": 31
+    },
+    {
+      "shot": "part",
+      "source": "work/world03/1561.png",
+      "drawing": 1561,
+      "first": 1561,
+      "count": 22
+    },
+    {
+      "shot": "part",
+      "source": "work/world03/1604.png",
+      "drawing": 1604,
+      "first": 1583,
+      "count": 35
+    },
+    {
+      "shot": "part",
+      "source": "work/world03/1631.png",
+      "drawing": 1631,
+      "first": 1618,
+      "count": 38
+    },
+    {
+      "shot": "part",
+      "source": "work/world03/1680.png",
+      "drawing": 1680,
+      "first": 1656,
+      "count": 25
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+TITLE: THIRD NOTE THIRD-NOTE-STORY
+FCM: NON-DROP FRAME
+
+001  THIRD    V     C        00:00:00:00 00:00:09:00 00:00:00:00 00:00:09:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: brook / 01
+
+002  THIRD    V     C        00:00:09:00 00:00:11:02 00:00:09:00 00:00:11:02
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: ant / 01
+
+003  THIRD    V     C        00:00:11:02 00:00:14:06 00:00:11:02 00:00:14:06
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: ant / 02
+
+004  THIRD    V     C        00:00:14:06 00:00:16:20 00:00:14:06 00:00:16:20
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: ant / 03
+
+005  THIRD    V     C        00:00:16:20 00:00:19:12 00:00:16:20 00:00:19:12
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: ant / 04
+
+006  THIRD    V     C        00:00:19:12 00:00:20:22 00:00:19:12 00:00:20:22
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: ant / 05
+
+007  THIRD    V     C        00:00:20:22 00:00:21:23 00:00:20:22 00:00:21:23
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: ant / 06
+
+008  THIRD    V     C        00:00:21:23 00:00:24:00 00:00:21:23 00:00:24:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: ant / 07
+
+009  THIRD    V     C        00:00:24:00 00:00:26:21 00:00:24:00 00:00:26:21
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: train / 01
+
+010  THIRD    V     C        00:00:26:21 00:00:30:00 00:00:26:21 00:00:30:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: train / 02
+
+011  THIRD    V     C        00:01:00:00 00:01:04:14 00:00:30:00 00:00:34:14
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: pact / 01
+
+012  THIRD    V     C        00:01:04:14 00:01:07:04 00:00:34:14 00:00:37:04
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: pact / 02
+
+013  THIRD    V     C        00:01:07:04 00:01:08:21 00:00:37:04 00:00:38:21
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: pact / 03
+
+014  THIRD    V     C        00:01:08:21 00:01:11:01 00:00:38:21 00:00:41:01
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: pact / 04
+
+015  THIRD    V     C        00:01:11:01 00:01:14:03 00:00:41:01 00:00:44:03
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: pact / 05
+
+016  THIRD    V     C        00:01:14:03 00:01:17:00 00:00:44:03 00:00:47:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: pact / 06
+
+017  THIRD    V     C        00:01:53:00 00:01:55:15 00:00:47:00 00:00:49:15
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: tables / 01
+
+018  THIRD    V     C        00:01:55:15 00:01:58:00 00:00:49:15 00:00:52:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: tables / 02
+
+019  THIRD    V     C        00:01:58:00 00:02:00:19 00:00:52:00 00:00:54:19
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: buyer / 01
+
+020  THIRD    V     C        00:02:00:19 00:02:03:02 00:00:54:19 00:00:57:02
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: buyer / 02
+
+021  THIRD    V     C        00:02:03:02 00:02:05:10 00:00:57:02 00:00:59:10
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: buyer / 03
+
+022  THIRD    V     C        00:02:05:10 00:02:07:06 00:00:59:10 00:01:01:06
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: buyer / 04
+
+023  THIRD    V     C        00:02:07:06 00:02:10:09 00:01:01:06 00:01:04:09
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: buyer / 05
+
+024  THIRD    V     C        00:02:10:09 00:02:12:21 00:01:04:09 00:01:06:21
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: buyer / 06
+
+025  THIRD    V     C        00:02:12:21 00:02:15:00 00:01:06:21 00:01:09:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: buyer / 07
+
+026  THIRD    V     C        00:02:39:00 00:02:45:00 00:01:09:00 00:01:15:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: reach / 01
+
+027  THIRD    V     C        00:02:53:00 00:02:58:00 00:01:15:00 00:01:20:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: street / 01
+
+028  THIRD    V     C        00:02:58:00 00:03:00:18 00:01:20:00 00:01:22:18
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: lane / 01
+
+029  THIRD    V     C        00:03:00:18 00:03:03:11 00:01:22:18 00:01:25:11
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: lane / 02
+
+030  THIRD    V     C        00:03:03:11 00:03:05:00 00:01:25:11 00:01:27:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: lane / 03
+
+031  THIRD    V     C        00:03:05:00 00:03:05:23 00:01:27:00 00:01:27:23
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: lane / 04
+
+032  THIRD    V     C        00:03:05:23 00:03:08:16 00:01:27:23 00:01:30:16
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: lane / 05
+
+033  THIRD    V     C        00:03:08:16 00:03:09:20 00:01:30:16 00:01:31:20
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: lane / 06
+
+034  THIRD    V     C        00:03:09:20 00:03:12:00 00:01:31:20 00:01:34:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: lane / 07
+
+035  THIRD    V     C        00:03:12:00 00:03:16:00 00:01:34:00 00:01:38:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: look / 01
+
+036  THIRD    V     C        00:03:16:00 00:03:18:12 00:01:38:00 00:01:40:12
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: bow / 01
+
+037  THIRD    V     C        00:03:18:12 00:03:20:00 00:01:40:12 00:01:42:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: bow / 02
+
+038  THIRD    V     C        00:03:20:00 00:03:23:00 00:01:42:00 00:01:45:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: coil / 01
+
+039  THIRD    V     C        00:03:23:00 00:03:28:00 00:01:45:00 00:01:50:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: scroll / 01
+
+040  THIRD    V     C        00:03:28:00 00:03:30:03 00:01:50:00 00:01:52:03
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: haul / 01
+
+041  THIRD    V     C        00:03:30:03 00:03:32:00 00:01:52:03 00:01:54:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: haul / 02
+
+042  THIRD    V     C        00:03:32:00 00:03:36:00 00:01:54:00 00:01:58:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: step / 01
+
+043  THIRD    V     C        00:03:36:00 00:03:40:00 00:01:58:00 00:02:02:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: align / 01
+
+044  THIRD    V     C        00:03:40:00 00:03:45:00 00:02:02:00 00:02:07:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: belly / 01
+
+045  THIRD    V     C        00:03:45:00 00:03:46:03 00:02:07:00 00:02:08:03
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: out / 01
+
+046  THIRD    V     C        00:03:46:03 00:03:50:00 00:02:08:03 00:02:12:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: out / 02
+
+047  THIRD    V     C        00:03:50:00 00:03:54:00 00:02:12:00 00:02:16:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: relief / 01
+
+048  THIRD    V     C        00:04:03:00 00:04:06:07 00:02:16:00 00:02:19:07
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: listen / 01
+
+049  THIRD    V     C        00:04:06:07 00:04:08:07 00:02:19:07 00:02:21:07
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: listen / 02
+
+050  THIRD    V     C        00:04:08:07 00:04:09:17 00:02:21:07 00:02:22:17
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: listen / 03
+
+051  THIRD    V     C        00:04:09:17 00:04:11:13 00:02:22:17 00:02:24:13
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: listen / 04
+
+052  THIRD    V     C        00:04:11:13 00:04:14:11 00:02:24:13 00:02:27:11
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: listen / 05
+
+053  THIRD    V     C        00:04:14:11 00:04:17:00 00:02:27:11 00:02:30:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: listen / 06
+
+054  THIRD    V     C        00:04:28:00 00:04:30:19 00:02:30:00 00:02:32:19
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: other / 01
+
+055  THIRD    V     C        00:04:30:19 00:04:33:13 00:02:32:19 00:02:35:13
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: other / 02
+
+056  THIRD    V     C        00:04:33:13 00:04:36:06 00:02:35:13 00:02:38:06
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: other / 03
+
+057  THIRD    V     C        00:04:36:06 00:04:38:00 00:02:38:06 00:02:40:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: other / 04
+
+058  THIRD    V     C        00:04:44:00 00:04:47:15 00:02:40:00 00:02:43:15
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: answer / 01
+
+059  THIRD    V     C        00:04:47:15 00:04:48:22 00:02:43:15 00:02:44:22
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: answer / 02
+
+060  THIRD    V     C        00:04:48:22 00:04:50:05 00:02:44:22 00:02:46:05
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: answer / 03
+
+061  THIRD    V     C        00:04:50:05 00:04:52:08 00:02:46:05 00:02:48:08
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: answer / 04
+
+062  THIRD    V     C        00:04:52:08 00:04:54:02 00:02:48:08 00:02:50:02
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: answer / 05
+
+063  THIRD    V     C        00:04:54:02 00:04:55:20 00:02:50:02 00:02:51:20
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: answer / 06
+
+064  THIRD    V     C        00:04:55:20 00:04:56:22 00:02:51:20 00:02:52:22
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: answer / 07
+
+065  THIRD    V     C        00:04:56:22 00:04:58:10 00:02:52:22 00:02:54:10
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: answer / 08
+
+066  THIRD    V     C        00:04:58:10 00:05:01:13 00:02:54:10 00:02:57:13
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: answer / 09
+
+067  THIRD    V     C        00:05:01:13 00:05:04:08 00:02:57:13 00:03:00:08
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: answer / 10
+
+068  THIRD    V     C        00:05:04:08 00:05:06:08 00:03:00:08 00:03:02:08
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: answer / 11
+
+069  THIRD    V     C        00:05:06:08 00:05:08:00 00:03:02:08 00:03:04:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: answer / 12
+
+070  THIRD    V     C        00:05:48:00 00:05:56:00 00:03:04:00 00:03:12:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: tower / 01
+
+071  THIRD    V     C        00:06:21:00 00:06:24:19 00:03:12:00 00:03:15:19
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: sale / 01
+
+072  THIRD    V     C        00:06:24:19 00:06:27:13 00:03:15:19 00:03:18:13
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: sale / 02
+
+073  THIRD    V     C        00:06:27:13 00:06:30:07 00:03:18:13 00:03:21:07
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: sale / 03
+
+074  THIRD    V     C        00:06:30:07 00:06:31:02 00:03:21:07 00:03:22:02
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: sale / 04
+
+075  THIRD    V     C        00:06:31:02 00:06:32:02 00:03:22:02 00:03:23:02
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: sale / 05
+
+076  THIRD    V     C        00:06:32:02 00:06:32:22 00:03:23:02 00:03:23:22
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: sale / 06
+
+077  THIRD    V     C        00:06:32:22 00:06:35:06 00:03:23:22 00:03:26:06
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: sale / 07
+
+078  THIRD    V     C        00:06:35:06 00:06:38:08 00:03:26:06 00:03:29:08
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: sale / 08
+
+079  THIRD    V     C        00:06:38:08 00:06:40:22 00:03:29:08 00:03:31:22
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: sale / 09
+
+080  THIRD    V     C        00:06:40:22 00:06:41:23 00:03:31:22 00:03:32:23
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: sale / 10
+
+081  THIRD    V     C        00:06:41:23 00:06:43:07 00:03:32:23 00:03:34:07
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: sale / 11
+
+082  THIRD    V     C        00:06:43:07 00:06:45:00 00:03:34:07 00:03:36:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: sale / 12
+
+083  THIRD    V     C        00:07:06:00 00:07:07:09 00:03:36:00 00:03:37:09
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: again / 01
+
+084  THIRD    V     C        00:07:07:09 00:07:08:11 00:03:37:09 00:03:38:11
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: again / 02
+
+085  THIRD    V     C        00:07:08:11 00:07:09:23 00:03:38:11 00:03:39:23
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: again / 03
+
+086  THIRD    V     C        00:07:09:23 00:07:11:20 00:03:39:23 00:03:41:20
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: again / 04
+
+087  THIRD    V     C        00:07:11:20 00:07:13:21 00:03:41:20 00:03:43:21
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: again / 05
+
+088  THIRD    V     C        00:07:13:21 00:07:15:22 00:03:43:21 00:03:45:22
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: again / 06
+
+089  THIRD    V     C        00:07:15:22 00:07:18:03 00:03:45:22 00:03:48:03
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: again / 07
+
+090  THIRD    V     C        00:07:18:03 00:07:19:10 00:03:48:03 00:03:49:10
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: again / 08
+
+091  THIRD    V     C        00:07:19:10 00:07:21:00 00:03:49:10 00:03:51:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: again / 09
+
+092  THIRD    V     C        00:07:21:00 00:07:30:00 00:03:51:00 00:04:00:00
+* FROM CLIP NAME: Third-Note.mp4
+* COMMENT: avenue / 01

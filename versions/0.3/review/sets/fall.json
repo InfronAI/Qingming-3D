@@ -1,0 +1,21 @@
+{
+  "shot": "fall",
+  "name": "纸燕过虹桥  ·  48  落水",
+  "order": 48,
+  "frames": 120,
+  "objects": 473,
+  "actors": 42,
+  "meshes": 402,
+  "vertices": 687458,
+  "deformations": 102,
+  "limbs": {
+    "船工  ·  爹  ·  024": [
+      0.5007,
+      0.5417,
+      0.7592,
+      3.25
+    ]
+  },
+  "external": [],
+  "sha256": "877c978a10a5bcf38d450963e8a1743e49033e59222cfd9ff4380fb37e24ca0a"
+}

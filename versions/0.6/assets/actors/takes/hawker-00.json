@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "serena",
+    "text": "卖小鼓喽！一文钱一面！",
+    "instruct": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。终于自信地大声吆喝，亮嗓子，尾音悠扬，热情。",
+    "seed": 98321486,
+    "temperature": 0.78
+  },
+  "seconds": 4.4,
+  "rate": 24000,
+  "elapsed": 2.592,
+  "hash": "ef17064eed44b2ba1726e448c7589ec75cf77c04b195afd272c1b9619f292360"
+}

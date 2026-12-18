@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "怎么，舍不得啦？",
+    "instruct": "年轻男子，明朗温和的哥哥，普通话自然亲切。轻轻逗妹妹，但很体贴。",
+    "seed": 140675754,
+    "temperature": 0.89
+  },
+  "seconds": 1.76,
+  "rate": 24000,
+  "elapsed": 0.862,
+  "hash": "21cf8602e4a3feb4d488b0377da093cf6face04178d263a05b7b40dcf92f03a5"
+}

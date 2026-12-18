@@ -1,0 +1,504 @@
+{
+  "frames": 7200,
+  "rate": 24,
+  "key": "4ea26588460bea45bb2bc8474901f686100f6c780783bc00373f7ce6d9d9a208",
+  "web": "output/Paper-Swallow.mp4",
+  "master": null,
+  "web_sha256": "d67fd6644c3fa57f30dc0ec7a58c072c37ecf4b33bd6a78cba7ae2df0b3b6380",
+  "master_sha256": null,
+  "seconds": 300,
+  "soundtrack": "output/Paper-Swallow.wav",
+  "audio_sha256": "93408f6fa33f59da5749950f710c71ec9f7ad89e3fd18420b2bf0576aebffbd6",
+  "previous_frame_weight": 0,
+  "grade": "single-frame, display RGB",
+  "cuts": [
+    {
+      "slug": "skim",
+      "head": 1,
+      "tail": 144,
+      "source": "review/takes/skim.json",
+      "grade_sha256": "e35aac488441ec9366ed0025eea6a6f8ca7aaa95e53212b084df61cb064f81c1",
+      "seconds": 24.263
+    },
+    {
+      "slug": "willow",
+      "head": 145,
+      "tail": 288,
+      "source": "review/takes/willow.json",
+      "grade_sha256": "c85995da5fbc65de46922e125c55f67a18603ab0d461464455acc0bab0ca6aa7",
+      "seconds": 24.247
+    },
+    {
+      "slug": "knock",
+      "head": 289,
+      "tail": 384,
+      "source": "review/takes/knock.json",
+      "grade_sha256": "12e6cec0d8bf0e7cad302cdecdf694cac98d879e9a331a46c2f28fa56553d2c6",
+      "seconds": 17.514
+    },
+    {
+      "slug": "promise",
+      "head": 385,
+      "tail": 528,
+      "source": "review/takes/promise.json",
+      "grade_sha256": "3e775fdc8cf5065ea3110456dd7a4bdb3dbfcfd2329752b1c44a5e2841f66594",
+      "seconds": 25.506
+    },
+    {
+      "slug": "sign",
+      "head": 529,
+      "tail": 648,
+      "source": "review/takes/sign.json",
+      "grade_sha256": "2b89855568d467f0bff51572fa88f02aaf1c5e4b2beff5daccc5763b67560ac6",
+      "seconds": 21.59
+    },
+    {
+      "slug": "rush",
+      "head": 649,
+      "tail": 768,
+      "source": "review/takes/rush.json",
+      "grade_sha256": "e0cf52866fb0dec2b77f29a846333350a53eb64e4ae2660a4255f453e630cb62",
+      "seconds": 24.126
+    },
+    {
+      "slug": "shop",
+      "head": 769,
+      "tail": 912,
+      "source": "review/takes/shop.json",
+      "grade_sha256": "0c9f46878e2451d1b92197c6b97ad62b4b7481d55b37766ff9262170a2145222",
+      "seconds": 28.874
+    },
+    {
+      "slug": "ribs",
+      "head": 913,
+      "tail": 1032,
+      "source": "review/takes/ribs.json",
+      "grade_sha256": "caafa1028ae3d3dc1a4d32bc80a24855ff0e8965147b71426ddc30beffbe5c9e",
+      "seconds": 25.025
+    },
+    {
+      "slug": "brush",
+      "head": 1033,
+      "tail": 1200,
+      "source": "review/takes/brush.json",
+      "grade_sha256": "c0f1aa56b6ec009a4244bae1c16be4f81843182dca2bdc0512a1e3b5d8dd9807",
+      "seconds": 23.538
+    },
+    {
+      "slug": "tails",
+      "head": 1201,
+      "tail": 1320,
+      "source": "review/takes/tails.json",
+      "grade_sha256": "a36d7c6ebd24c0cae46770d3f6d3fc0f88a11e5ffd3e251a66145f2cbaf721c3",
+      "seconds": 15.332
+    },
+    {
+      "slug": "reveal",
+      "head": 1321,
+      "tail": 1440,
+      "source": "review/takes/reveal.json",
+      "grade_sha256": "68ef2fcf3d055d18c8395c9b0acb0f65feca72bd87f1ef785faad238f7068696",
+      "seconds": 17.927
+    },
+    {
+      "slug": "carry",
+      "head": 1441,
+      "tail": 1560,
+      "source": "review/takes/carry.json",
+      "grade_sha256": "c3c4163c8b9994e892c57143415d10d31b449ef987dcabd4631c4a6db4ba54d3",
+      "seconds": 27.799
+    },
+    {
+      "slug": "launch",
+      "head": 1561,
+      "tail": 1704,
+      "source": "review/takes/launch.json",
+      "grade_sha256": "c77a7d0fcd1adb20779f927379e35f361b4251a7c598c59a108dc3ca9745be37",
+      "seconds": 25.455
+    },
+    {
+      "slug": "reel",
+      "head": 1705,
+      "tail": 1800,
+      "source": "review/takes/reel.json",
+      "grade_sha256": "de65b7a544881d35344ea67b16a1f7cd86f2ab1a420e834d3c3e97f6e08510e3",
+      "seconds": 16.38
+    },
+    {
+      "slug": "wind",
+      "head": 1801,
+      "tail": 1920,
+      "source": "review/takes/wind.json",
+      "grade_sha256": "a084319548f4d5e42c3ee0379ac46fbfd8a265fedfaafff3b4d5a871ff846b39",
+      "seconds": 29.777
+    },
+    {
+      "slug": "aloft",
+      "head": 1921,
+      "tail": 2064,
+      "source": "review/takes/aloft.json",
+      "grade_sha256": "e8e5370a0d5a0512f68284f4209dae2684f924e4c862abb8999727d56ebd8f30",
+      "seconds": 29.202
+    },
+    {
+      "slug": "scan",
+      "head": 2065,
+      "tail": 2184,
+      "source": "review/takes/scan.json",
+      "grade_sha256": "289e2437dbf5e145298159fa2906dd64c01d56def1ddc645693d981ad197b105",
+      "seconds": 23.717
+    },
+    {
+      "slug": "higher",
+      "head": 2185,
+      "tail": 2280,
+      "source": "review/takes/higher.json",
+      "grade_sha256": "08530e1a527e29d713ca125d2c7b5ab7497af9e5fdb047d0bf141f4168da7c43",
+      "seconds": 20.803
+    },
+    {
+      "slug": "gust",
+      "head": 2281,
+      "tail": 2376,
+      "source": "review/takes/gust.json",
+      "grade_sha256": "4cf3bf976ce2cfce5cb2ad68ca26b8194a6d8789d7d69a4bf10dd1a7d38ecf9d",
+      "seconds": 21.435
+    },
+    {
+      "slug": "strain",
+      "head": 2377,
+      "tail": 2496,
+      "source": "review/takes/strain.json",
+      "grade_sha256": "92db7168e81df183b0410965410e082ca78526e11117c6711dc9d7c7d43bf635",
+      "seconds": 38.938
+    },
+    {
+      "slug": "snap",
+      "head": 2497,
+      "tail": 2568,
+      "source": "review/takes/snap.json",
+      "grade_sha256": "0f972a39b9579bb08017e589dc74c2fecfe824f34b9215c104f30eab37e64249",
+      "seconds": 24.068
+    },
+    {
+      "slug": "escape",
+      "head": 2569,
+      "tail": 2688,
+      "source": "review/takes/escape.json",
+      "grade_sha256": "e2083775d4b6ab53febe9eaa1b6dbca849b2432920db29aaabbbeeb34ecbb829",
+      "seconds": 30.275
+    },
+    {
+      "slug": "pursuit",
+      "head": 2689,
+      "tail": 2808,
+      "source": "review/takes/pursuit.json",
+      "grade_sha256": "4676b229e7b13e54bc15b6a7d82fc19ac47f33888cc1a4c1e8ef993a0c9ee4a4",
+      "seconds": 32.575
+    },
+    {
+      "slug": "spill",
+      "head": 2809,
+      "tail": 2904,
+      "source": "review/takes/spill.json",
+      "grade_sha256": "8b297387ce34ae38091246637b956a8bb173e9c1485d099cdb5d1992cae7a2a6",
+      "seconds": 18.96
+    },
+    {
+      "slug": "choice",
+      "head": 2905,
+      "tail": 3024,
+      "source": "review/takes/choice.json",
+      "grade_sha256": "6810c3655bf5a6c2cb3dcd5e3cf4508c9ef4bb2c1cfd42c05547a6f3c85bf049",
+      "seconds": 18.228
+    },
+    {
+      "slug": "caught",
+      "head": 3025,
+      "tail": 3144,
+      "source": "review/takes/caught.json",
+      "grade_sha256": "e11e8616feab2b35666b3a1c1df0985c6d6bed7dcc23181be527bc0941b9b1f1",
+      "seconds": 19.075
+    },
+    {
+      "slug": "find",
+      "head": 3145,
+      "tail": 3288,
+      "source": "review/takes/find.json",
+      "grade_sha256": "6496fe6eac2744d68ea01bc9aca53727c9f4d592f997fe91bdca01149a7e6367",
+      "seconds": 29.009
+    },
+    {
+      "slug": "reach",
+      "head": 3289,
+      "tail": 3432,
+      "source": "review/takes/reach.json",
+      "grade_sha256": "26bee8ddaa0026163311f8dd5fee9e90fd29bddd3e40fd0712a22396e87029ce",
+      "seconds": 26.316
+    },
+    {
+      "slug": "tow",
+      "head": 3433,
+      "tail": 3528,
+      "source": "review/takes/tow.json",
+      "grade_sha256": "be00fb3d3bdd9782ee95794ceac8bb7be8ec10b4a23ae3fe4873100c8e541833",
+      "seconds": 15.767
+    },
+    {
+      "slug": "hull",
+      "head": 3529,
+      "tail": 3624,
+      "source": "review/takes/hull.json",
+      "grade_sha256": "69b7508a307a0d850a13dce5562fca200d71b2dc4af53246e2b8a64f52f76dea",
+      "seconds": 20.415
+    },
+    {
+      "slug": "street",
+      "head": 3625,
+      "tail": 3744,
+      "source": "review/feature-takes/street.json",
+      "grade_sha256": "7dad27fbd3125af936b60f32476bb5738c6c9909700597729712bce3ee981bf3",
+      "seconds": 21.1
+    },
+    {
+      "slug": "call",
+      "head": 3745,
+      "tail": 3840,
+      "source": "review/takes/call.json",
+      "grade_sha256": "6386265d6cf76d5e59a55accea047fb773fb9d4994d8f44bf401e6ad533593f4",
+      "seconds": 15.695
+    },
+    {
+      "slug": "look",
+      "head": 3841,
+      "tail": 3936,
+      "source": "review/feature-takes/look.json",
+      "grade_sha256": "ac610ac9a827bedd7777697d9602413dd0bcac6ac6fc4572efcbb494963ffd3e",
+      "seconds": 13.741
+    },
+    {
+      "slug": "bow",
+      "head": 3937,
+      "tail": 4032,
+      "source": "review/feature-takes/bow.json",
+      "grade_sha256": "3447f62661339d25ea73741873a4e699b037850de6276a33c30d513ad251a6be",
+      "seconds": 18.898
+    },
+    {
+      "slug": "coil",
+      "head": 4033,
+      "tail": 4104,
+      "source": "review/takes/coil.json",
+      "grade_sha256": "53422dfcf810e533daa4f3e654a3d488b9a43264d4c50090d936d54d88148451",
+      "seconds": 13.684
+    },
+    {
+      "slug": "scroll",
+      "head": 4105,
+      "tail": 4224,
+      "source": "review/feature-takes/scroll.json",
+      "grade_sha256": "ec68a128565e05711c4eff2c79b98c765dac2b337c01b96115e746e1880ef8f8",
+      "seconds": 27.627
+    },
+    {
+      "slug": "purchase",
+      "head": 4225,
+      "tail": 4320,
+      "source": "review/takes/purchase.json",
+      "grade_sha256": "7939459066a7402cf2a386f7c0ceb22ef043181721521dad299fa9e1ad0ffeae",
+      "seconds": 17.332
+    },
+    {
+      "slug": "haul",
+      "head": 4321,
+      "tail": 4416,
+      "source": "review/feature-takes/haul.json",
+      "grade_sha256": "c85f6337ec35a1378bfdeda2ae72689163faabd3d25cd942745757197d06bd5d",
+      "seconds": 16.491
+    },
+    {
+      "slug": "step",
+      "head": 4417,
+      "tail": 4512,
+      "source": "review/feature-takes/step.json",
+      "grade_sha256": "ba9a1d3a0d9a495d7d9339925640e6ddf2dfb809ff6d64a4b3162416baa9c549",
+      "seconds": 16.253
+    },
+    {
+      "slug": "align",
+      "head": 4513,
+      "tail": 4608,
+      "source": "review/takes/align.json",
+      "grade_sha256": "c835b207c25aad6b2eaa7bd55b0f1866b0cf5ad0d0fb6a895587d522a2b8b325",
+      "seconds": 15.29
+    },
+    {
+      "slug": "belly",
+      "head": 4609,
+      "tail": 4728,
+      "source": "review/feature-takes/belly.json",
+      "grade_sha256": "578b9a21026dd40905fd8bc84d196e27518f1a8067dd623af3b043acdcfa5f87",
+      "seconds": 18.048
+    },
+    {
+      "slug": "listen",
+      "head": 4729,
+      "tail": 4824,
+      "source": "review/takes/listen.json",
+      "grade_sha256": "26ce7b7b3e372914dee4096598e935cb4c286265221fbe53aa9bd0d75b6fb1f0",
+      "seconds": 13.843
+    },
+    {
+      "slug": "out",
+      "head": 4825,
+      "tail": 4944,
+      "source": "review/feature-takes/out.json",
+      "grade_sha256": "863c288e61a1c9e0ae6157abc68b8840bf7a35a213c56ee1be9bfa033f437965",
+      "seconds": 17.753
+    },
+    {
+      "slug": "relief",
+      "head": 4945,
+      "tail": 5040,
+      "source": "review/takes/relief.json",
+      "grade_sha256": "19e769cf8e419752a7fdc3b5b548beab524a7e3d873c0a2abf4552ef4ad39ec1",
+      "seconds": 13.002
+    },
+    {
+      "slug": "wake",
+      "head": 5041,
+      "tail": 5136,
+      "source": "review/takes/wake.json",
+      "grade_sha256": "c6d84305b2595b6f1d4e841c6707c4ace7edc5b49697a697f14480fd3b810f4c",
+      "seconds": 16.493
+    },
+    {
+      "slug": "part",
+      "head": 5137,
+      "tail": 5256,
+      "source": "review/feature-takes/part.json",
+      "grade_sha256": "bbf4e432a3ce9618e208f7da075059cd89f3f9d28486389ab4feaf73b1d46dfa",
+      "seconds": 34.257
+    },
+    {
+      "slug": "loose",
+      "head": 5257,
+      "tail": 5376,
+      "source": "review/takes/loose.json",
+      "grade_sha256": "74a3c3e119613e5f483d2c94bf2627a202c6ccd85b31a1df23029a0e9f0fc3da",
+      "seconds": 23.173
+    },
+    {
+      "slug": "fall",
+      "head": 5377,
+      "tail": 5496,
+      "source": "review/takes/fall.json",
+      "grade_sha256": "9037e3bdf6684af50f8e7352443219c4706e66ded7941f4321df855930c39548",
+      "seconds": 14.592
+    },
+    {
+      "slug": "spot",
+      "head": 5497,
+      "tail": 5592,
+      "source": "review/takes/spot.json",
+      "grade_sha256": "0ec594638649577c01873cfe78a5435a5cd4691ff19d0dfffb3a435c5cf2961c",
+      "seconds": 13.705
+    },
+    {
+      "slug": "rescue",
+      "head": 5593,
+      "tail": 5736,
+      "source": "review/takes/rescue.json",
+      "grade_sha256": "44f5cb09589949a78686a37a16d61ef74f17c542c1efcd36e553f66f8bb43bda",
+      "seconds": 38.186
+    },
+    {
+      "slug": "recognize",
+      "head": 5737,
+      "tail": 5856,
+      "source": "review/takes/recognize.json",
+      "grade_sha256": "28455babb8f81f760604d1f8605a5446e90353115d63a1b5d9d55ca5b0f9fdc3",
+      "seconds": 32.931
+    },
+    {
+      "slug": "patch",
+      "head": 5857,
+      "tail": 6000,
+      "source": "review/takes/patch.json",
+      "grade_sha256": "0e5c2bce2ad00f2fd72735ba55aa728ffce89cfc0ef10c93abe6d3a5e7ef6514",
+      "seconds": 35.145
+    },
+    {
+      "slug": "sew",
+      "head": 6001,
+      "tail": 6120,
+      "source": "review/takes/sew.json",
+      "grade_sha256": "f23eb12fa678adad54600c6272eeafd2bb1db3889bbb53fc5baf7373d2758a17",
+      "seconds": 18.674
+    },
+    {
+      "slug": "answer",
+      "head": 6121,
+      "tail": 6288,
+      "source": "review/takes/answer.json",
+      "grade_sha256": "ed327f5aaf421507ff5662cdef8609c68d4f7d4bf90a0533423de2eb6c43565f",
+      "seconds": 30.093
+    },
+    {
+      "slug": "echo",
+      "head": 6289,
+      "tail": 6408,
+      "source": "review/takes/echo.json",
+      "grade_sha256": "d5e5d7f1a88380f142659469a085e01c250b74752015ac5f4778f4583540b26e",
+      "seconds": 16.437
+    },
+    {
+      "slug": "runhome",
+      "head": 6409,
+      "tail": 6528,
+      "source": "review/takes/runhome.json",
+      "grade_sha256": "212f18a465016842de5f110a7fc5376176a49eaecc2e112548f62409be999d59",
+      "seconds": 27.089
+    },
+    {
+      "slug": "return",
+      "head": 6529,
+      "tail": 6672,
+      "source": "review/takes/return.json",
+      "grade_sha256": "a5d5cfa2c52e91ee3567f3630a95efa48d623abdd699d051c9ae451d461268ec",
+      "seconds": 25.174
+    },
+    {
+      "slug": "embrace",
+      "head": 6673,
+      "tail": 6816,
+      "source": "review/takes/embrace.json",
+      "grade_sha256": "8350876f84e54fb66a0b17ef54e78323d8c4e927f24cd1be001860b67762d220",
+      "seconds": 26.634
+    },
+    {
+      "slug": "blue",
+      "head": 6817,
+      "tail": 6912,
+      "source": "review/takes/blue.json",
+      "grade_sha256": "7caee18de6afbe8053e25e93174f622194320d72bbad0f300fd3b6e77afd9b2b",
+      "seconds": 14.48
+    },
+    {
+      "slug": "together",
+      "head": 6913,
+      "tail": 7056,
+      "source": "review/takes/together.json",
+      "grade_sha256": "30c9fc9870e77b396965071dec105dc96a129ff3b7e2ecd9dcefd0aac4bf3b16",
+      "seconds": 21.403
+    },
+    {
+      "slug": "home",
+      "head": 7057,
+      "tail": 7200,
+      "source": "review/takes/home.json",
+      "grade_sha256": "ae51731abba7c1814e4cb8593aff2169bcb730cb4020649f97e84937ca395c50",
+      "seconds": 20.617
+    }
+  ]
+}

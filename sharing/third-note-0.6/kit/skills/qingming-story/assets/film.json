@@ -1,0 +1,5737 @@
+{
+  "title": "清明上河图 · 第三声",
+  "edition": "0.6",
+  "fps": 24,
+  "hz": 48000,
+  "scenes": [
+    {
+      "id": "brook",
+      "name": "野水疏林",
+      "note": "野水上一座小桥。隔着疏林，一行驮畜沿田埂走来。",
+      "edition": "0.5",
+      "chapter": 1,
+      "frames": 216,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "ant",
+      "name": "蚂蚁听见了",
+      "note": "一面新鼓，鼓上画着红鱼。阿梨只肯喊给哥哥一个人听。",
+      "edition": "0.6",
+      "chapter": 1,
+      "frames": 360,
+      "cuts": [
+        0,
+        50,
+        126,
+        188,
+        252,
+        286,
+        311
+      ],
+      "lines": [
+        {
+          "id": "mine",
+          "role": "阿梨",
+          "text": "哥，今儿这面鼓，我自己卖。",
+          "english": "Brother, I’ll sell this drum myself.",
+          "syllables": [
+            {
+              "glyph": "哥",
+              "pinyin": "ge",
+              "at": 0.12
+            },
+            {
+              "glyph": "今",
+              "pinyin": "jin",
+              "at": 0.96
+            },
+            {
+              "glyph": "儿",
+              "pinyin": "er",
+              "at": 1.08
+            },
+            {
+              "glyph": "这",
+              "pinyin": "zhe",
+              "at": 1.2
+            },
+            {
+              "glyph": "面",
+              "pinyin": "mian",
+              "at": 1.38
+            },
+            {
+              "glyph": "鼓",
+              "pinyin": "gu",
+              "at": 1.56
+            },
+            {
+              "glyph": "我",
+              "pinyin": "wo",
+              "at": 1.98
+            },
+            {
+              "glyph": "自",
+              "pinyin": "zi",
+              "at": 2.22
+            },
+            {
+              "glyph": "己",
+              "pinyin": "ji",
+              "at": 2.4
+            },
+            {
+              "glyph": "卖",
+              "pinyin": "mai",
+              "at": 2.64
+            }
+          ],
+          "delivery": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。向哥哥宣布一件大事，得意又兴奋，强调自己。",
+          "from_sample": 53952,
+          "samples": 136390
+        },
+        {
+          "id": "try",
+          "role": "阿川",
+          "text": "成。先吆喝一声，听听。",
+          "english": "All right. Let’s hear you call out.",
+          "syllables": [
+            {
+              "glyph": "成",
+              "pinyin": "cheng",
+              "at": 0.12
+            },
+            {
+              "glyph": "先",
+              "pinyin": "xian",
+              "at": 0.54
+            },
+            {
+              "glyph": "吆",
+              "pinyin": "yao",
+              "at": 0.9
+            },
+            {
+              "glyph": "喝",
+              "pinyin": "he",
+              "at": 1.02
+            },
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 1.2
+            },
+            {
+              "glyph": "声",
+              "pinyin": "sheng",
+              "at": 1.265
+            },
+            {
+              "glyph": "听",
+              "pinyin": "ting",
+              "at": 1.86
+            },
+            {
+              "glyph": "听",
+              "pinyin": "ting",
+              "at": 2.04
+            }
+          ],
+          "delivery": "年轻男子，明朗温和的哥哥，普通话自然亲切。笑着鼓励妹妹，轻松。",
+          "from_sample": 232032,
+          "samples": 110583
+        },
+        {
+          "id": "tiny",
+          "role": "阿梨",
+          "text": "卖小鼓喽……",
+          "english": "Drums for sale…",
+          "syllables": [
+            {
+              "glyph": "卖",
+              "pinyin": "mai",
+              "at": 0.06
+            },
+            {
+              "glyph": "小",
+              "pinyin": "xiao",
+              "at": 0.36
+            },
+            {
+              "glyph": "鼓",
+              "pinyin": "gu",
+              "at": 0.6
+            },
+            {
+              "glyph": "喽",
+              "pinyin": "lou",
+              "at": 0.96
+            }
+          ],
+          "delivery": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。有点害羞，越说越小声，末尾声音虚下去。",
+          "from_sample": 383712,
+          "samples": 72933
+        },
+        {
+          "id": "ants",
+          "role": "阿川",
+          "text": "蚂蚁听见了。",
+          "english": "The ants heard you.",
+          "syllables": [
+            {
+              "glyph": "蚂",
+              "pinyin": "ma",
+              "at": 0.18
+            },
+            {
+              "glyph": "蚁",
+              "pinyin": "yi",
+              "at": 0.42
+            },
+            {
+              "glyph": "听",
+              "pinyin": "ting",
+              "at": 0.66
+            },
+            {
+              "glyph": "见",
+              "pinyin": "jian",
+              "at": 0.78
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 1.02
+            }
+          ],
+          "delivery": "年轻男子，明朗温和的哥哥，普通话自然亲切。假装一本正经，跟妹妹开个小玩笑，憋着笑。",
+          "from_sample": 507552,
+          "samples": 63738
+        },
+        {
+          "id": "tease",
+          "role": "阿梨",
+          "text": "你才是蚂蚁！",
+          "english": "You’re the ant!",
+          "syllables": [
+            {
+              "glyph": "你",
+              "pinyin": "ni",
+              "at": 0.06
+            },
+            {
+              "glyph": "才",
+              "pinyin": "cai",
+              "at": 0.24
+            },
+            {
+              "glyph": "是",
+              "pinyin": "shi",
+              "at": 0.42
+            },
+            {
+              "glyph": "蚂",
+              "pinyin": "ma",
+              "at": 0.6
+            },
+            {
+              "glyph": "蚁",
+              "pinyin": "yi",
+              "at": 0.78
+            }
+          ],
+          "delivery": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。佯装生气，笑着反驳，又快又俏皮。",
+          "from_sample": 613152,
+          "samples": 55306
+        }
+      ],
+      "events": [
+        {
+          "frame": 16,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 114,
+          "name": "麻绳",
+          "seconds": 0.457
+        },
+        {
+          "frame": 171,
+          "name": "衣袖",
+          "seconds": 0.524
+        },
+        {
+          "frame": 217,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 243,
+          "name": "衣袖",
+          "seconds": 0.53
+        },
+        {
+          "frame": 304,
+          "name": "衣袖",
+          "seconds": 0.454
+        }
+      ]
+    },
+    {
+      "id": "train",
+      "name": "五驴上路",
+      "note": "五头驴一头跟一头，赶脚人跟在队尾。",
+      "edition": "0.5",
+      "chapter": 1,
+      "frames": 144,
+      "cuts": [
+        0,
+        69
+      ],
+      "lines": [
+        {
+          "id": "easy",
+          "role": "赶脚人",
+          "text": "慢点儿，慢点儿！",
+          "english": "Easy, easy!",
+          "syllables": [
+            {
+              "glyph": "慢",
+              "pinyin": "man",
+              "at": 0.12
+            },
+            {
+              "glyph": "点",
+              "pinyin": "dian",
+              "at": 0.36
+            },
+            {
+              "glyph": "儿",
+              "pinyin": "er",
+              "at": 0.6
+            },
+            {
+              "glyph": "慢",
+              "pinyin": "man",
+              "at": 1.2
+            },
+            {
+              "glyph": "点",
+              "pinyin": "dian",
+              "at": 1.44
+            },
+            {
+              "glyph": "儿",
+              "pinyin": "er",
+              "at": 1.74
+            }
+          ],
+          "from_sample": 16512,
+          "samples": 105720
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "hoof",
+      "name": "驮筐",
+      "note": "蹄子踏过土路，驮筐里的货物随步子轻轻颠动。",
+      "edition": "0.5",
+      "chapter": 1,
+      "frames": 120,
+      "cuts": [
+        0
+      ],
+      "lines": [
+        {
+          "id": "road",
+          "role": "行路人",
+          "text": "劳驾，去河边怎么走？",
+          "english": "Excuse me. Which way to the river?",
+          "syllables": [
+            {
+              "glyph": "劳",
+              "pinyin": "lao",
+              "at": 0.12
+            },
+            {
+              "glyph": "驾",
+              "pinyin": "jia",
+              "at": 0.3
+            },
+            {
+              "glyph": "去",
+              "pinyin": "qu",
+              "at": 0.72
+            },
+            {
+              "glyph": "河",
+              "pinyin": "he",
+              "at": 0.96
+            },
+            {
+              "glyph": "边",
+              "pinyin": "bian",
+              "at": 1.14
+            },
+            {
+              "glyph": "怎",
+              "pinyin": "zen",
+              "at": 1.38
+            },
+            {
+              "glyph": "么",
+              "pinyin": "me",
+              "at": 1.5
+            },
+            {
+              "glyph": "走",
+              "pinyin": "zou",
+              "at": 1.62
+            }
+          ],
+          "from_sample": 225792,
+          "samples": 92636
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "hamlet",
+      "name": "茅檐深处",
+      "note": "土路穿过茅屋和篱墙。树干一遮，驴队隐入村后。",
+      "edition": "0.5",
+      "chapter": 1,
+      "frames": 144,
+      "cuts": [
+        0,
+        53
+      ],
+      "lines": [
+        {
+          "id": "willows",
+          "role": "篱边人",
+          "text": "顺着那排柳树走，就到了。",
+          "english": "Just follow the row of willows.",
+          "syllables": [
+            {
+              "glyph": "顺",
+              "pinyin": "shun",
+              "at": 0.12
+            },
+            {
+              "glyph": "着",
+              "pinyin": "zhe",
+              "at": 0.36
+            },
+            {
+              "glyph": "那",
+              "pinyin": "na",
+              "at": 0.54
+            },
+            {
+              "glyph": "排",
+              "pinyin": "pai",
+              "at": 0.72
+            },
+            {
+              "glyph": "柳",
+              "pinyin": "liu",
+              "at": 1.02
+            },
+            {
+              "glyph": "树",
+              "pinyin": "shu",
+              "at": 1.14
+            },
+            {
+              "glyph": "走",
+              "pinyin": "zou",
+              "at": 1.5
+            },
+            {
+              "glyph": "就",
+              "pinyin": "jiu",
+              "at": 1.92
+            },
+            {
+              "glyph": "到",
+              "pinyin": "dao",
+              "at": 2.16
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 2.4
+            }
+          ],
+          "from_sample": 116832,
+          "samples": 124847
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "copse",
+      "name": "截柳",
+      "note": "老柳抽出密密的细枝，树后有行人经过。",
+      "edition": "0.5",
+      "chapter": 1,
+      "frames": 144,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "sedan",
+      "name": "轿前轿后",
+      "note": "小轿上插着枝条，两个轿夫一前一后抬着走。",
+      "edition": "0.5",
+      "chapter": 1,
+      "frames": 168,
+      "cuts": [
+        0,
+        71,
+        139
+      ],
+      "lines": [
+        {
+          "id": "pace",
+          "role": "后轿夫",
+          "text": "前头的，慢半步！",
+          "english": "Half a step slower, up front!",
+          "syllables": [
+            {
+              "glyph": "前",
+              "pinyin": "qian",
+              "at": 0.12
+            },
+            {
+              "glyph": "头",
+              "pinyin": "tou",
+              "at": 0.42
+            },
+            {
+              "glyph": "的",
+              "pinyin": "de",
+              "at": 0.66
+            },
+            {
+              "glyph": "慢",
+              "pinyin": "man",
+              "at": 1.02
+            },
+            {
+              "glyph": "半",
+              "pinyin": "ban",
+              "at": 1.32
+            },
+            {
+              "glyph": "步",
+              "pinyin": "bu",
+              "at": 1.56
+            }
+          ],
+          "from_sample": 40032,
+          "samples": 93754
+        },
+        {
+          "id": "stride",
+          "role": "前轿夫",
+          "text": "好嘞！这回呢？",
+          "english": "All right! How’s that?",
+          "syllables": [
+            {
+              "glyph": "好",
+              "pinyin": "hao",
+              "at": 0.18
+            },
+            {
+              "glyph": "嘞",
+              "pinyin": "lei",
+              "at": 0.48
+            },
+            {
+              "glyph": "这",
+              "pinyin": "zhe",
+              "at": 1.32
+            },
+            {
+              "glyph": "回",
+              "pinyin": "hui",
+              "at": 1.62
+            },
+            {
+              "glyph": "呢",
+              "pinyin": "ne",
+              "at": 1.92
+            }
+          ],
+          "from_sample": 163392,
+          "samples": 108195
+        },
+        {
+          "id": "even",
+          "role": "后轿夫",
+          "text": "齐了！",
+          "english": "In step!",
+          "syllables": [
+            {
+              "glyph": "齐",
+              "pinyin": "qi",
+              "at": 0.18
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 0.42
+            }
+          ],
+          "from_sample": 286752,
+          "samples": 30591
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "retinue",
+      "name": "随行",
+      "note": "挑担的跟上轿子，骑驴的人还在后头。",
+      "edition": "0.5",
+      "chapter": 1,
+      "frames": 144,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "pact",
+      "name": "两声鼓，一声哨",
+      "note": "柳树下，兄妹试了一回走散时的暗号。",
+      "edition": "0.6",
+      "chapter": 1,
+      "frames": 408,
+      "cuts": [
+        0,
+        110,
+        172,
+        213,
+        265,
+        339
+      ],
+      "lines": [
+        {
+          "id": "crowd",
+          "role": "阿川",
+          "text": "桥上人多。走散了，就在原地等我。",
+          "english": "If we get split up on the bridge, stay put.",
+          "syllables": [
+            {
+              "glyph": "桥",
+              "pinyin": "qiao",
+              "at": 0.06
+            },
+            {
+              "glyph": "上",
+              "pinyin": "shang",
+              "at": 0.3
+            },
+            {
+              "glyph": "人",
+              "pinyin": "ren",
+              "at": 0.54
+            },
+            {
+              "glyph": "多",
+              "pinyin": "duo",
+              "at": 0.72
+            },
+            {
+              "glyph": "走",
+              "pinyin": "zou",
+              "at": 1.26
+            },
+            {
+              "glyph": "散",
+              "pinyin": "san",
+              "at": 1.56
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 1.86
+            },
+            {
+              "glyph": "就",
+              "pinyin": "jiu",
+              "at": 2.16
+            },
+            {
+              "glyph": "在",
+              "pinyin": "zai",
+              "at": 2.34
+            },
+            {
+              "glyph": "原",
+              "pinyin": "yuan",
+              "at": 2.52
+            },
+            {
+              "glyph": "地",
+              "pinyin": "di",
+              "at": 2.7
+            },
+            {
+              "glyph": "等",
+              "pinyin": "deng",
+              "at": 2.94
+            },
+            {
+              "glyph": "我",
+              "pinyin": "wo",
+              "at": 3.18
+            }
+          ],
+          "delivery": "年轻男子，明朗温和的哥哥，普通话自然亲切。边走边关照妹妹，认真耐心，语速略快。",
+          "from_sample": 25152,
+          "samples": 164636
+        },
+        {
+          "id": "two",
+          "role": "阿梨",
+          "text": "那我敲两下。",
+          "english": "Then I’ll beat my drum twice.",
+          "syllables": [
+            {
+              "glyph": "那",
+              "pinyin": "na",
+              "at": 0.018
+            },
+            {
+              "glyph": "我",
+              "pinyin": "wo",
+              "at": 0.3
+            },
+            {
+              "glyph": "敲",
+              "pinyin": "qiao",
+              "at": 0.54
+            },
+            {
+              "glyph": "两",
+              "pinyin": "liang",
+              "at": 0.78
+            },
+            {
+              "glyph": "下",
+              "pinyin": "xia",
+              "at": 0.96
+            }
+          ],
+          "delivery": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。想出一个妙计，眼睛一亮，轻快。",
+          "from_sample": 223872,
+          "samples": 65662
+        },
+        {
+          "id": "three",
+          "role": "阿川",
+          "text": "第三声，归我。",
+          "english": "The third note’s mine.",
+          "syllables": [
+            {
+              "glyph": "第",
+              "pinyin": "di",
+              "at": 0.018
+            },
+            {
+              "glyph": "三",
+              "pinyin": "san",
+              "at": 0.24
+            },
+            {
+              "glyph": "声",
+              "pinyin": "sheng",
+              "at": 0.48
+            },
+            {
+              "glyph": "归",
+              "pinyin": "gui",
+              "at": 1.14
+            },
+            {
+              "glyph": "我",
+              "pinyin": "wo",
+              "at": 1.38
+            }
+          ],
+          "delivery": "年轻男子，明朗温和的哥哥，普通话自然亲切。刚刚吹完口哨，压低一点声音，得意地笑。",
+          "from_sample": 484992,
+          "samples": 88962
+        },
+        {
+          "id": "wind",
+          "role": "阿梨",
+          "text": "要是听不见呢？",
+          "english": "What if I can’t hear it?",
+          "syllables": [
+            {
+              "glyph": "要",
+              "pinyin": "yao",
+              "at": 0.06
+            },
+            {
+              "glyph": "是",
+              "pinyin": "shi",
+              "at": 0.24
+            },
+            {
+              "glyph": "听",
+              "pinyin": "ting",
+              "at": 0.42
+            },
+            {
+              "glyph": "不",
+              "pinyin": "bu",
+              "at": 0.6
+            },
+            {
+              "glyph": "见",
+              "pinyin": "jian",
+              "at": 0.78
+            },
+            {
+              "glyph": "呢",
+              "pinyin": "ne",
+              "at": 1.14
+            }
+          ],
+          "delivery": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。歪着脑袋认真地问，尾音轻轻扬起。",
+          "from_sample": 609312,
+          "samples": 79543
+        },
+        {
+          "id": "againthen",
+          "role": "阿川",
+          "text": "那就再来一回！",
+          "english": "We do it again!",
+          "syllables": [
+            {
+              "glyph": "那",
+              "pinyin": "na",
+              "at": 0.018
+            },
+            {
+              "glyph": "就",
+              "pinyin": "jiu",
+              "at": 0.24
+            },
+            {
+              "glyph": "再",
+              "pinyin": "zai",
+              "at": 0.48
+            },
+            {
+              "glyph": "来",
+              "pinyin": "lai",
+              "at": 0.72
+            },
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 0.9
+            },
+            {
+              "glyph": "回",
+              "pinyin": "hui",
+              "at": 1.02
+            }
+          ],
+          "delivery": "年轻男子，明朗温和的哥哥，普通话自然亲切。胸有成竹，笑着说。",
+          "from_sample": 711072,
+          "samples": 63513
+        }
+      ],
+      "events": [
+        {
+          "frame": 3,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 7,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 7,
+          "name": "麻绳",
+          "seconds": 0.325
+        },
+        {
+          "frame": 15,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 19,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 26,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 31,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 38,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 42,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 50,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 54,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 62,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 66,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 73,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 78,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 85,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 89,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 97,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 97,
+          "name": "麻绳",
+          "seconds": 0.568
+        },
+        {
+          "frame": 101,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 108,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 113,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 138,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 179,
+          "name": "挥槌",
+          "seconds": 0.151
+        },
+        {
+          "frame": 183,
+          "name": "鱼纹鼓",
+          "seconds": 0.897
+        },
+        {
+          "frame": 190,
+          "name": "挥槌",
+          "seconds": 0.151
+        },
+        {
+          "frame": 194,
+          "name": "鱼纹鼓",
+          "seconds": 0.897
+        },
+        {
+          "frame": 209,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 219,
+          "name": "吸气",
+          "seconds": 0.204
+        },
+        {
+          "frame": 224,
+          "name": "口哨",
+          "seconds": 0.551
+        },
+        {
+          "frame": 268,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 367,
+          "name": "衣袖",
+          "seconds": 0.391
+        }
+      ]
+    },
+    {
+      "id": "byway",
+      "name": "村路出柳",
+      "note": "树下又一队人牵着牲口迎面而来。路从屋角拐向河岸。",
+      "edition": "0.5",
+      "chapter": 1,
+      "frames": 168,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "inlet",
+      "name": "水口",
+      "note": "岸边的柳枝让开，临河的棚子和几艘篷船露了出来。",
+      "edition": "0.5",
+      "chapter": 2,
+      "frames": 168,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "rope",
+      "name": "系舟",
+      "note": "船身随水起落，缆绳在岸桩上时紧时松。",
+      "edition": "0.5",
+      "chapter": 2,
+      "frames": 120,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "plank",
+      "name": "跳板",
+      "note": "跳板搭上河岸，背着大包的脚夫踏板而上。",
+      "edition": "0.5",
+      "chapter": 2,
+      "frames": 144,
+      "cuts": [
+        0,
+        75
+      ],
+      "lines": [
+        {
+          "id": "where",
+          "role": "脚夫",
+          "text": "大哥，这包搁哪儿？",
+          "english": "Where do you want this one?",
+          "syllables": [
+            {
+              "glyph": "大",
+              "pinyin": "da",
+              "at": 0.06
+            },
+            {
+              "glyph": "哥",
+              "pinyin": "ge",
+              "at": 0.24
+            },
+            {
+              "glyph": "这",
+              "pinyin": "zhe",
+              "at": 0.84
+            },
+            {
+              "glyph": "包",
+              "pinyin": "bao",
+              "at": 1.08
+            },
+            {
+              "glyph": "搁",
+              "pinyin": "ge",
+              "at": 1.32
+            },
+            {
+              "glyph": "哪",
+              "pinyin": "na",
+              "at": 1.44
+            },
+            {
+              "glyph": "儿",
+              "pinyin": "er",
+              "at": 1.56
+            }
+          ],
+          "from_sample": 155712,
+          "samples": 83426
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "stack",
+      "name": "卸包",
+      "note": "岸上已有两排货包。脚夫弯腰，把这一包放在旁边。",
+      "edition": "0.5",
+      "chapter": 2,
+      "frames": 120,
+      "cuts": [
+        0,
+        48
+      ],
+      "lines": [
+        {
+          "id": "stack",
+          "role": "点货人",
+          "text": "就这儿，挨着我放。",
+          "english": "Right here. Set it down beside me.",
+          "syllables": [
+            {
+              "glyph": "就",
+              "pinyin": "jiu",
+              "at": 0.12
+            },
+            {
+              "glyph": "这",
+              "pinyin": "zhe",
+              "at": 0.42
+            },
+            {
+              "glyph": "儿",
+              "pinyin": "er",
+              "at": 0.87
+            },
+            {
+              "glyph": "挨",
+              "pinyin": "ai",
+              "at": 1.32
+            },
+            {
+              "glyph": "着",
+              "pinyin": "zhe",
+              "at": 1.5
+            },
+            {
+              "glyph": "我",
+              "pinyin": "wo",
+              "at": 1.74
+            },
+            {
+              "glyph": "放",
+              "pinyin": "fang",
+              "at": 1.98
+            }
+          ],
+          "from_sample": 3072,
+          "samples": 109436
+        },
+        {
+          "id": "soft",
+          "role": "点货人",
+          "text": "轻点儿。",
+          "english": "Gently.",
+          "syllables": [
+            {
+              "glyph": "轻",
+              "pinyin": "qing",
+              "at": 0.24
+            },
+            {
+              "glyph": "点",
+              "pinyin": "dian",
+              "at": 0.48
+            },
+            {
+              "glyph": "儿",
+              "pinyin": "er",
+              "at": 0.78
+            }
+          ],
+          "from_sample": 126912,
+          "samples": 58800
+        },
+        {
+          "id": "rest",
+          "role": "点货人",
+          "text": "哎，不歇会儿？",
+          "english": "Hey, won’t you take a break?",
+          "syllables": [
+            {
+              "glyph": "哎",
+              "pinyin": "ai",
+              "at": 0.018
+            },
+            {
+              "glyph": "不",
+              "pinyin": "bu",
+              "at": 0.6
+            },
+            {
+              "glyph": "歇",
+              "pinyin": "xie",
+              "at": 0.78
+            },
+            {
+              "glyph": "会",
+              "pinyin": "hui",
+              "at": 0.96
+            },
+            {
+              "glyph": "儿",
+              "pinyin": "er",
+              "at": 1.14
+            }
+          ],
+          "from_sample": 235392,
+          "samples": 65464
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "tally",
+      "name": "点货",
+      "note": "有人坐在货堆上指点，脚夫回身去接下一趟。",
+      "edition": "0.5",
+      "chapter": 2,
+      "frames": 144,
+      "cuts": [
+        0,
+        39,
+        111
+      ],
+      "lines": [
+        {
+          "id": "later",
+          "role": "脚夫",
+          "text": "船上还等着我呢！",
+          "english": "They’re waiting for me on the boat!",
+          "syllables": [
+            {
+              "glyph": "船",
+              "pinyin": "chuan",
+              "at": 0.12
+            },
+            {
+              "glyph": "上",
+              "pinyin": "shang",
+              "at": 0.3
+            },
+            {
+              "glyph": "还",
+              "pinyin": "hai",
+              "at": 0.66
+            },
+            {
+              "glyph": "等",
+              "pinyin": "deng",
+              "at": 0.96
+            },
+            {
+              "glyph": "着",
+              "pinyin": "zhe",
+              "at": 1.14
+            },
+            {
+              "glyph": "我",
+              "pinyin": "wo",
+              "at": 1.32
+            },
+            {
+              "glyph": "呢",
+              "pinyin": "ne",
+              "at": 1.5
+            }
+          ],
+          "from_sample": 110112,
+          "samples": 86644
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "tables",
+      "name": "棚下歇脚",
+      "note": "方桌、条凳一字排开。有人端着两只盏从棚边走来。",
+      "edition": "0.5",
+      "chapter": 2,
+      "frames": 120,
+      "cuts": [
+        0,
+        63
+      ],
+      "lines": [
+        {
+          "id": "cups",
+          "role": "端茶人",
+          "text": "两盏茶，哪桌的？",
+          "english": "Two teas! Which table?",
+          "syllables": [
+            {
+              "glyph": "两",
+              "pinyin": "liang",
+              "at": 0.06
+            },
+            {
+              "glyph": "盏",
+              "pinyin": "zhan",
+              "at": 0.3
+            },
+            {
+              "glyph": "茶",
+              "pinyin": "cha",
+              "at": 0.48
+            },
+            {
+              "glyph": "哪",
+              "pinyin": "na",
+              "at": 0.84
+            },
+            {
+              "glyph": "桌",
+              "pinyin": "zhuo",
+              "at": 1.14
+            },
+            {
+              "glyph": "的",
+              "pinyin": "de",
+              "at": 1.32
+            }
+          ],
+          "from_sample": 28512,
+          "samples": 78973
+        },
+        {
+          "id": "window",
+          "role": "棚下茶客",
+          "text": "这儿，靠河这桌！",
+          "english": "Here! The table by the river.",
+          "syllables": [
+            {
+              "glyph": "这",
+              "pinyin": "zhe",
+              "at": 0.018
+            },
+            {
+              "glyph": "儿",
+              "pinyin": "er",
+              "at": 0.24
+            },
+            {
+              "glyph": "靠",
+              "pinyin": "kao",
+              "at": 0.66
+            },
+            {
+              "glyph": "河",
+              "pinyin": "he",
+              "at": 0.84
+            },
+            {
+              "glyph": "这",
+              "pinyin": "zhe",
+              "at": 1.02
+            },
+            {
+              "glyph": "桌",
+              "pinyin": "zhuo",
+              "at": 1.2
+            }
+          ],
+          "from_sample": 145632,
+          "samples": 71794
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "buyer",
+      "name": "茶棚里的小客人",
+      "note": "靠河这桌有人看中了小鼓。一句话还没问完，爹就催着赶路。",
+      "edition": "0.6",
+      "chapter": 2,
+      "frames": 408,
+      "cuts": [
+        0,
+        67,
+        122,
+        178,
+        222,
+        297,
+        357
+      ],
+      "lines": [
+        {
+          "id": "fish",
+          "role": "小七",
+          "text": "爹，鼓上有条鱼！",
+          "english": "Look, Dad! A fish on that drum!",
+          "syllables": [
+            {
+              "glyph": "爹",
+              "pinyin": "die",
+              "at": 0.06
+            },
+            {
+              "glyph": "鼓",
+              "pinyin": "gu",
+              "at": 0.78
+            },
+            {
+              "glyph": "上",
+              "pinyin": "shang",
+              "at": 0.9
+            },
+            {
+              "glyph": "有",
+              "pinyin": "you",
+              "at": 1.08
+            },
+            {
+              "glyph": "条",
+              "pinyin": "tiao",
+              "at": 1.26
+            },
+            {
+              "glyph": "鱼",
+              "pinyin": "yu",
+              "at": 1.44
+            }
+          ],
+          "delivery": "小男孩，童声清脆，好奇，普通话自然。兴奋地叫爸爸，指给他看。",
+          "from_sample": 20832,
+          "samples": 91500
+        },
+        {
+          "id": "jump",
+          "role": "阿梨",
+          "text": "一敲，它就跳。",
+          "english": "It jumps when I play.",
+          "syllables": [
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 0.06
+            },
+            {
+              "glyph": "敲",
+              "pinyin": "qiao",
+              "at": 0.24
+            },
+            {
+              "glyph": "它",
+              "pinyin": "ta",
+              "at": 0.78
+            },
+            {
+              "glyph": "就",
+              "pinyin": "jiu",
+              "at": 1.02
+            },
+            {
+              "glyph": "跳",
+              "pinyin": "tiao",
+              "at": 1.2
+            }
+          ],
+          "delivery": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。带一点神秘感，轻松逗小孩子。",
+          "from_sample": 139392,
+          "samples": 69407
+        },
+        {
+          "id": "ask",
+          "role": "小七爹",
+          "text": "小娘子，怎么卖呀？",
+          "english": "How much, miss?",
+          "syllables": [
+            {
+              "glyph": "小",
+              "pinyin": "xiao",
+              "at": 0.06
+            },
+            {
+              "glyph": "娘",
+              "pinyin": "niang",
+              "at": 0.36
+            },
+            {
+              "glyph": "子",
+              "pinyin": "zi",
+              "at": 0.54
+            },
+            {
+              "glyph": "怎",
+              "pinyin": "zen",
+              "at": 1.14
+            },
+            {
+              "glyph": "么",
+              "pinyin": "me",
+              "at": 1.38
+            },
+            {
+              "glyph": "卖",
+              "pinyin": "mai",
+              "at": 1.5
+            },
+            {
+              "glyph": "呀",
+              "pinyin": "ya",
+              "at": 1.74
+            }
+          ],
+          "delivery": "疼爱孩子的中年男子，声音略低，口语化的普通话。亲切地询价，语速自然。",
+          "from_sample": 247872,
+          "samples": 98827
+        },
+        {
+          "id": "murmur",
+          "role": "阿梨",
+          "text": "一文钱。",
+          "english": "One copper.",
+          "syllables": [
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 0.12
+            },
+            {
+              "glyph": "文",
+              "pinyin": "wen",
+              "at": 0.3
+            },
+            {
+              "glyph": "钱",
+              "pinyin": "qian",
+              "at": 0.54
+            }
+          ],
+          "delivery": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。声音很小，犹豫，害羞地低声回答。",
+          "from_sample": 379872,
+          "samples": 48255
+        },
+        {
+          "id": "pardon",
+          "role": "小七爹",
+          "text": "多少？没听清。",
+          "english": "Sorry, how much?",
+          "syllables": [
+            {
+              "glyph": "多",
+              "pinyin": "duo",
+              "at": 0.06
+            },
+            {
+              "glyph": "少",
+              "pinyin": "shao",
+              "at": 0.3
+            },
+            {
+              "glyph": "没",
+              "pinyin": "mei",
+              "at": 1.14
+            },
+            {
+              "glyph": "听",
+              "pinyin": "ting",
+              "at": 1.44
+            },
+            {
+              "glyph": "清",
+              "pinyin": "qing",
+              "at": 1.68
+            }
+          ],
+          "delivery": "中年男子，快速追问，语速快，自然连贯。普通话。",
+          "from_sample": 447072,
+          "samples": 96480
+        },
+        {
+          "id": "late",
+          "role": "小七爹",
+          "text": "哎，车来了！小七，快走！",
+          "english": "Our cart’s here! Come on, Qi!",
+          "syllables": [
+            {
+              "glyph": "哎",
+              "pinyin": "ai",
+              "at": 0.018
+            },
+            {
+              "glyph": "车",
+              "pinyin": "che",
+              "at": 0.72
+            },
+            {
+              "glyph": "来",
+              "pinyin": "lai",
+              "at": 1.02
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 1.2
+            },
+            {
+              "glyph": "小",
+              "pinyin": "xiao",
+              "at": 1.62
+            },
+            {
+              "glyph": "七",
+              "pinyin": "qi",
+              "at": 1.86
+            },
+            {
+              "glyph": "快",
+              "pinyin": "kuai",
+              "at": 2.52
+            },
+            {
+              "glyph": "走",
+              "pinyin": "zou",
+              "at": 2.76
+            }
+          ],
+          "delivery": "疼爱孩子的中年男子，声音略低，口语化的普通话。突然看见车了，着急招呼孩子起身，语速稍快。",
+          "from_sample": 556032,
+          "samples": 153360
+        },
+        {
+          "id": "unsold",
+          "role": "阿梨",
+          "text": "一文钱……",
+          "english": "One copper…",
+          "syllables": [
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 0.18
+            },
+            {
+              "glyph": "文",
+              "pinyin": "wen",
+              "at": 0.42
+            },
+            {
+              "glyph": "钱",
+              "pinyin": "qian",
+              "at": 0.78
+            }
+          ],
+          "delivery": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。冲已经走远的人小声重复，有些懊恼，叹着气。",
+          "from_sample": 720192,
+          "samples": 58831
+        }
+      ],
+      "events": [
+        {
+          "frame": 13,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 74,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 85,
+          "name": "挥槌",
+          "seconds": 0.151
+        },
+        {
+          "frame": 89,
+          "name": "鱼纹鼓",
+          "seconds": 0.897
+        },
+        {
+          "frame": 201,
+          "name": "独轮车",
+          "seconds": 7.64
+        },
+        {
+          "frame": 215,
+          "name": "车辐",
+          "seconds": 0.238
+        },
+        {
+          "frame": 255,
+          "name": "车辐",
+          "seconds": 0.238
+        },
+        {
+          "frame": 266,
+          "name": "车来了",
+          "seconds": 0.486
+        },
+        {
+          "frame": 295,
+          "name": "车辐",
+          "seconds": 0.238
+        },
+        {
+          "frame": 327,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 335,
+          "name": "车辐",
+          "seconds": 0.238
+        },
+        {
+          "frame": 338,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 343,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 350,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 354,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 361,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 366,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 373,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 377,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 384,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 389,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 396,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 401,
+          "name": "脚步",
+          "seconds": 0.182
+        }
+      ]
+    },
+    {
+      "id": "moored",
+      "name": "首尾相接",
+      "note": "沿水面看过去，近岸一排船的舱篷高低相间。",
+      "edition": "0.5",
+      "chapter": 2,
+      "frames": 144,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "rigging",
+      "name": "理索",
+      "note": "船边摊着成圈的粗绳。船工俯身将绳索理顺。",
+      "edition": "0.5",
+      "chapter": 2,
+      "frames": 144,
+      "cuts": [
+        0,
+        66
+      ],
+      "lines": [
+        {
+          "id": "line",
+          "role": "理绳人",
+          "text": "岸上的，绳理好了！",
+          "english": "All clear on the line!",
+          "syllables": [
+            {
+              "glyph": "岸",
+              "pinyin": "an",
+              "at": 0.06
+            },
+            {
+              "glyph": "上",
+              "pinyin": "shang",
+              "at": 0.3
+            },
+            {
+              "glyph": "的",
+              "pinyin": "de",
+              "at": 0.54
+            },
+            {
+              "glyph": "绳",
+              "pinyin": "sheng",
+              "at": 1.02
+            },
+            {
+              "glyph": "理",
+              "pinyin": "li",
+              "at": 1.14
+            },
+            {
+              "glyph": "好",
+              "pinyin": "hao",
+              "at": 1.38
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 1.68
+            }
+          ],
+          "from_sample": 149952,
+          "samples": 105600
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "cable",
+      "name": "长纤",
+      "note": "一根纤绳从桅上斜出去，越过旁船的篷顶。",
+      "edition": "0.5",
+      "chapter": 2,
+      "frames": 120,
+      "cuts": [
+        0
+      ],
+      "lines": [
+        {
+          "id": "heard",
+          "role": "领纤人",
+          "text": "听见啦！",
+          "english": "We hear you!",
+          "syllables": [
+            {
+              "glyph": "听",
+              "pinyin": "ting",
+              "at": 0.12
+            },
+            {
+              "glyph": "见",
+              "pinyin": "jian",
+              "at": 0.3
+            },
+            {
+              "glyph": "啦",
+              "pinyin": "la",
+              "at": 0.54
+            }
+          ],
+          "from_sample": 59712,
+          "samples": 37230
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "pull",
+      "name": "柳下行纤",
+      "note": "岸边的人伏低了身子，肩上的绳子绷直了。",
+      "edition": "0.5",
+      "chapter": 2,
+      "frames": 168,
+      "cuts": [
+        0,
+        121
+      ],
+      "lines": [
+        {
+          "id": "heave",
+          "role": "领纤人",
+          "text": "来，一齐使劲！",
+          "english": "Now, all together!",
+          "syllables": [
+            {
+              "glyph": "来",
+              "pinyin": "lai",
+              "at": 0.06
+            },
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 1.02
+            },
+            {
+              "glyph": "齐",
+              "pinyin": "qi",
+              "at": 1.26
+            },
+            {
+              "glyph": "使",
+              "pinyin": "shi",
+              "at": 1.56
+            },
+            {
+              "glyph": "劲",
+              "pinyin": "jin",
+              "at": 1.74
+            }
+          ],
+          "from_sample": 52512,
+          "samples": 97226
+        },
+        {
+          "id": "ho",
+          "role": "纤夫",
+          "text": "嘿哟！",
+          "english": "Heave-ho!",
+          "syllables": [
+            {
+              "glyph": "嘿",
+              "pinyin": "hei",
+              "at": 0.0828
+            },
+            {
+              "glyph": "哟",
+              "pinyin": "yo",
+              "at": 0.54
+            }
+          ],
+          "from_sample": 169152,
+          "samples": 61150
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "reach",
+      "name": "汴水来舟",
+      "note": "汴水入画，篷船沿岸驶来。",
+      "edition": "0.5",
+      "chapter": 3,
+      "frames": 144,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "tow",
+      "name": "牵缆",
+      "note": "一队纤夫在柳下躬身使力。",
+      "edition": "0.5",
+      "chapter": 3,
+      "frames": 96,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "hull",
+      "name": "橹声",
+      "note": "船首分水，木橹一前一后探进河面。",
+      "edition": "0.5",
+      "chapter": 3,
+      "frames": 96,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "street",
+      "name": "赶集",
+      "note": "桥头，挑担、货摊和驮畜挤在一处。",
+      "edition": "0.5",
+      "chapter": 3,
+      "frames": 120,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "lane",
+      "name": "把路让开",
+      "note": "阿川要把绳子送上桥。人群挤在一处，阿梨替他喊开一条路。",
+      "edition": "0.6",
+      "chapter": 3,
+      "frames": 336,
+      "cuts": [
+        0,
+        66,
+        131,
+        168,
+        191,
+        256,
+        284
+      ],
+      "lines": [
+        {
+          "id": "danger",
+          "role": "茶婶",
+          "text": "哎呀，那船冲着桥来了！",
+          "english": "That boat’s headed right for the bridge!",
+          "syllables": [
+            {
+              "glyph": "哎",
+              "pinyin": "ai",
+              "at": 0.018
+            },
+            {
+              "glyph": "呀",
+              "pinyin": "ya",
+              "at": 0.18
+            },
+            {
+              "glyph": "那",
+              "pinyin": "na",
+              "at": 0.96
+            },
+            {
+              "glyph": "船",
+              "pinyin": "chuan",
+              "at": 1.26
+            },
+            {
+              "glyph": "冲",
+              "pinyin": "chong",
+              "at": 1.5
+            },
+            {
+              "glyph": "着",
+              "pinyin": "zhe",
+              "at": 1.68
+            },
+            {
+              "glyph": "桥",
+              "pinyin": "qiao",
+              "at": 1.8
+            },
+            {
+              "glyph": "来",
+              "pinyin": "lai",
+              "at": 2.1
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 2.22
+            }
+          ],
+          "delivery": "普通话，女人忽然紧张地大喊，喊得很急很快，一口气说完。",
+          "from_sample": 12192,
+          "samples": 119280
+        },
+        {
+          "id": "coil",
+          "role": "阿川",
+          "text": "阿梨，在红伞底下等我！",
+          "english": "Li, wait for me under the red parasol!",
+          "syllables": [
+            {
+              "glyph": "阿",
+              "pinyin": "a",
+              "at": 0.06
+            },
+            {
+              "glyph": "梨",
+              "pinyin": "li",
+              "at": 0.18
+            },
+            {
+              "glyph": "在",
+              "pinyin": "zai",
+              "at": 0.6
+            },
+            {
+              "glyph": "红",
+              "pinyin": "hong",
+              "at": 0.84
+            },
+            {
+              "glyph": "伞",
+              "pinyin": "san",
+              "at": 0.96
+            },
+            {
+              "glyph": "底",
+              "pinyin": "di",
+              "at": 1.26
+            },
+            {
+              "glyph": "下",
+              "pinyin": "xia",
+              "at": 1.44
+            },
+            {
+              "glyph": "等",
+              "pinyin": "deng",
+              "at": 1.68
+            },
+            {
+              "glyph": "我",
+              "pinyin": "wo",
+              "at": 1.86
+            }
+          ],
+          "delivery": "年轻男子，明朗温和的哥哥，普通话自然亲切。着急叮嘱妹妹，干脆响亮。",
+          "from_sample": 139872,
+          "samples": 103376
+        },
+        {
+          "id": "excuse",
+          "role": "阿川",
+          "text": "借过！借过！",
+          "english": "Let me through!",
+          "syllables": [
+            {
+              "glyph": "借",
+              "pinyin": "jie",
+              "at": 0.06
+            },
+            {
+              "glyph": "过",
+              "pinyin": "guo",
+              "at": 0.3
+            },
+            {
+              "glyph": "借",
+              "pinyin": "jie",
+              "at": 0.66
+            },
+            {
+              "glyph": "过",
+              "pinyin": "guo",
+              "at": 0.96
+            }
+          ],
+          "delivery": "年轻男子，明朗温和的哥哥，普通话自然亲切。人多挤不过去，急切地向人群喊两遍。",
+          "from_sample": 275232,
+          "samples": 56531
+        },
+        {
+          "id": "shout",
+          "role": "阿梨",
+          "text": "让一让！让拿绳的过去！",
+          "english": "Make way! Let him through with the rope!",
+          "syllables": [
+            {
+              "glyph": "让",
+              "pinyin": "rang",
+              "at": 0.12
+            },
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 0.3
+            },
+            {
+              "glyph": "让",
+              "pinyin": "rang",
+              "at": 0.48
+            },
+            {
+              "glyph": "让",
+              "pinyin": "rang",
+              "at": 0.96
+            },
+            {
+              "glyph": "拿",
+              "pinyin": "na",
+              "at": 1.2
+            },
+            {
+              "glyph": "绳",
+              "pinyin": "sheng",
+              "at": 1.38
+            },
+            {
+              "glyph": "的",
+              "pinyin": "de",
+              "at": 1.56
+            },
+            {
+              "glyph": "过",
+              "pinyin": "guo",
+              "at": 1.74
+            },
+            {
+              "glyph": "去",
+              "pinyin": "qu",
+              "at": 1.92
+            }
+          ],
+          "delivery": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。突然鼓起勇气，朝人群尽全力喊出来，响亮，焦急清楚。",
+          "from_sample": 382752,
+          "samples": 111712
+        },
+        {
+          "id": "move",
+          "role": "茶婶",
+          "text": "都往我这边站！",
+          "english": "Everyone, over here!",
+          "syllables": [
+            {
+              "glyph": "都",
+              "pinyin": "dou",
+              "at": 0.06
+            },
+            {
+              "glyph": "往",
+              "pinyin": "wang",
+              "at": 0.42
+            },
+            {
+              "glyph": "我",
+              "pinyin": "wo",
+              "at": 0.72
+            },
+            {
+              "glyph": "这",
+              "pinyin": "zhe",
+              "at": 0.9
+            },
+            {
+              "glyph": "边",
+              "pinyin": "bian",
+              "at": 1.08
+            },
+            {
+              "glyph": "站",
+              "pinyin": "zhan",
+              "at": 1.32
+            }
+          ],
+          "delivery": "热心直爽的中年女子，亲切的普通话。大声招呼人群，干练有力。",
+          "from_sample": 530112,
+          "samples": 84588
+        }
+      ],
+      "events": [
+        {
+          "frame": 4,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 31,
+          "name": "麻绳",
+          "seconds": 0.56
+        },
+        {
+          "frame": 42,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 74,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 120,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 128,
+          "name": "麻绳",
+          "seconds": 0.719
+        },
+        {
+          "frame": 162,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 169,
+          "name": "挥槌",
+          "seconds": 0.151
+        },
+        {
+          "frame": 173,
+          "name": "鱼纹鼓",
+          "seconds": 0.897
+        },
+        {
+          "frame": 177,
+          "name": "挥槌",
+          "seconds": 0.151
+        },
+        {
+          "frame": 181,
+          "name": "鱼纹鼓",
+          "seconds": 0.897
+        },
+        {
+          "frame": 224,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 228,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 233,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 237,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 243,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 247,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 252,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 254,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 256,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 257,
+          "name": "麻绳",
+          "seconds": 0.633
+        },
+        {
+          "frame": 274,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 281,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 289,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 297,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 305,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 312,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 320,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 328,
+          "name": "脚步",
+          "seconds": 0.182
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "name": "望水",
+      "note": "有人停在桥边，抬臂示意船工。",
+      "edition": "0.5",
+      "chapter": 3,
+      "frames": 96,
+      "cuts": [
+        0
+      ],
+      "lines": [
+        {
+          "id": "mast",
+          "role": "扶栏人",
+          "text": "船家！当心桅杆！",
+          "english": "Boatman! Mind the mast!",
+          "syllables": [
+            {
+              "glyph": "船",
+              "pinyin": "chuan",
+              "at": 0.18
+            },
+            {
+              "glyph": "家",
+              "pinyin": "jia",
+              "at": 0.3
+            },
+            {
+              "glyph": "当",
+              "pinyin": "dang",
+              "at": 1.02
+            },
+            {
+              "glyph": "心",
+              "pinyin": "xin",
+              "at": 1.2
+            },
+            {
+              "glyph": "桅",
+              "pinyin": "wei",
+              "at": 1.56
+            },
+            {
+              "glyph": "杆",
+              "pinyin": "gan",
+              "at": 1.74
+            }
+          ],
+          "from_sample": 3552,
+          "samples": 98160
+        },
+        {
+          "id": "rope",
+          "role": "阿川",
+          "text": "绳扔哪边？",
+          "english": "Which side for the rope?",
+          "syllables": [
+            {
+              "glyph": "绳",
+              "pinyin": "sheng",
+              "at": 0.06
+            },
+            {
+              "glyph": "扔",
+              "pinyin": "reng",
+              "at": 0.3
+            },
+            {
+              "glyph": "哪",
+              "pinyin": "na",
+              "at": 0.54
+            },
+            {
+              "glyph": "边",
+              "pinyin": "bian",
+              "at": 0.72
+            }
+          ],
+          "from_sample": 117312,
+          "samples": 49324
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "bow",
+      "name": "抵篙",
+      "note": "漕船斜向桥孔，舱顶的人举起长篙。",
+      "edition": "0.5",
+      "chapter": 3,
+      "frames": 96,
+      "cuts": [
+        0,
+        60
+      ],
+      "lines": [
+        {
+          "id": "here",
+          "role": "船头领航",
+          "text": "这边！往船头扔！",
+          "english": "Here! Towards the bow!",
+          "syllables": [
+            {
+              "glyph": "这",
+              "pinyin": "zhe",
+              "at": 0.018
+            },
+            {
+              "glyph": "边",
+              "pinyin": "bian",
+              "at": 0.18
+            },
+            {
+              "glyph": "往",
+              "pinyin": "wang",
+              "at": 0.78
+            },
+            {
+              "glyph": "船",
+              "pinyin": "chuan",
+              "at": 1.08
+            },
+            {
+              "glyph": "头",
+              "pinyin": "tou",
+              "at": 1.26
+            },
+            {
+              "glyph": "扔",
+              "pinyin": "reng",
+              "at": 1.56
+            }
+          ],
+          "from_sample": 8832,
+          "samples": 86468
+        },
+        {
+          "id": "catch",
+          "role": "阿川",
+          "text": "接好了！",
+          "english": "Catch!",
+          "syllables": [
+            {
+              "glyph": "接",
+              "pinyin": "jie",
+              "at": 0.06
+            },
+            {
+              "glyph": "好",
+              "pinyin": "hao",
+              "at": 0.24
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 0.42
+            }
+          ],
+          "from_sample": 171072,
+          "samples": 31306
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "coil",
+      "name": "绳下",
+      "note": "桥上的绳圈向水面垂落。",
+      "edition": "0.5",
+      "chapter": 3,
+      "frames": 72,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "scroll",
+      "name": "虹桥一霎",
+      "note": "行人俯身，橹手低头，桅杆斜指河岸。",
+      "edition": "0.5",
+      "chapter": 3,
+      "frames": 120,
+      "cuts": [
+        0
+      ],
+      "lines": [
+        {
+          "id": "furl",
+          "role": "船头领航",
+          "text": "放桅！慢着放！",
+          "english": "Lower the mast! Easy!",
+          "syllables": [
+            {
+              "glyph": "放",
+              "pinyin": "fang",
+              "at": 0.12
+            },
+            {
+              "glyph": "桅",
+              "pinyin": "wei",
+              "at": 0.3
+            },
+            {
+              "glyph": "慢",
+              "pinyin": "man",
+              "at": 1.2
+            },
+            {
+              "glyph": "着",
+              "pinyin": "zhe",
+              "at": 1.38
+            },
+            {
+              "glyph": "放",
+              "pinyin": "fang",
+              "at": 1.62
+            }
+          ],
+          "from_sample": 95232,
+          "samples": 95714
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "haul",
+      "name": "合力",
+      "note": "船工收放帆索，长桅继续落下。",
+      "edition": "0.5",
+      "chapter": 3,
+      "frames": 96,
+      "cuts": [
+        0,
+        51
+      ],
+      "lines": [
+        {
+          "id": "brace",
+          "role": "绞绳人",
+          "text": "稳住，别松手！",
+          "english": "Steady! Hold on tight!",
+          "syllables": [
+            {
+              "glyph": "稳",
+              "pinyin": "wen",
+              "at": 0.06
+            },
+            {
+              "glyph": "住",
+              "pinyin": "zhu",
+              "at": 0.3
+            },
+            {
+              "glyph": "别",
+              "pinyin": "bie",
+              "at": 0.96
+            },
+            {
+              "glyph": "松",
+              "pinyin": "song",
+              "at": 1.32
+            },
+            {
+              "glyph": "手",
+              "pinyin": "shou",
+              "at": 1.5
+            }
+          ],
+          "from_sample": 3072,
+          "samples": 93120
+        },
+        {
+          "id": "hold",
+          "role": "绞绳同伴",
+          "text": "抓牢了！",
+          "english": "I’ve got it!",
+          "syllables": [
+            {
+              "glyph": "抓",
+              "pinyin": "zhua",
+              "at": 0.06
+            },
+            {
+              "glyph": "牢",
+              "pinyin": "lao",
+              "at": 0.24
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 0.42
+            }
+          ],
+          "from_sample": 106272,
+          "samples": 32085
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "step",
+      "name": "桅落",
+      "note": "桅梢掠过船尾，轻轻颤了一下。",
+      "edition": "0.5",
+      "chapter": 3,
+      "frames": 96,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "align",
+      "name": "转舵",
+      "note": "船身渐渐顺直，进入拱影。",
+      "edition": "0.5",
+      "chapter": 3,
+      "frames": 96,
+      "cuts": [
+        0
+      ],
+      "lines": [
+        {
+          "id": "down",
+          "role": "船头领航",
+          "text": "低头！",
+          "english": "Heads down!",
+          "syllables": [
+            {
+              "glyph": "低",
+              "pinyin": "di",
+              "at": 0.018
+            },
+            {
+              "glyph": "头",
+              "pinyin": "tou",
+              "at": 0.24
+            }
+          ],
+          "from_sample": 169632,
+          "samples": 27990
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "belly",
+      "name": "过梁",
+      "note": "船上仰望，长短交替的梁木从头顶掠过。",
+      "edition": "0.5",
+      "chapter": 3,
+      "frames": 120,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "out",
+      "name": "见光",
+      "note": "船头从桥下出来，日光重新照到舱篷上。",
+      "edition": "0.5",
+      "chapter": 3,
+      "frames": 120,
+      "cuts": [
+        0,
+        27
+      ],
+      "lines": [
+        {
+          "id": "thanks",
+          "role": "船头领航",
+          "text": "桥上的，多谢啦！",
+          "english": "Thanks, everyone up there!",
+          "syllables": [
+            {
+              "glyph": "桥",
+              "pinyin": "qiao",
+              "at": 0.12
+            },
+            {
+              "glyph": "上",
+              "pinyin": "shang",
+              "at": 0.36
+            },
+            {
+              "glyph": "的",
+              "pinyin": "de",
+              "at": 0.66
+            },
+            {
+              "glyph": "多",
+              "pinyin": "duo",
+              "at": 1.44
+            },
+            {
+              "glyph": "谢",
+              "pinyin": "xie",
+              "at": 1.74
+            },
+            {
+              "glyph": "啦",
+              "pinyin": "la",
+              "at": 2.1
+            }
+          ],
+          "from_sample": 54432,
+          "samples": 134199
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "relief",
+      "name": "回头",
+      "note": "有人从栏边起身，桥上的买卖又热闹起来。",
+      "edition": "0.5",
+      "chapter": 3,
+      "frames": 96,
+      "cuts": [
+        0
+      ],
+      "lines": [
+        {
+          "id": "farewell",
+          "role": "桥上女子",
+          "text": "一路顺风啊！",
+          "english": "Safe journey!",
+          "syllables": [
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 0.06
+            },
+            {
+              "glyph": "路",
+              "pinyin": "lu",
+              "at": 0.24
+            },
+            {
+              "glyph": "顺",
+              "pinyin": "shun",
+              "at": 0.42
+            },
+            {
+              "glyph": "风",
+              "pinyin": "feng",
+              "at": 0.54
+            },
+            {
+              "glyph": "啊",
+              "pinyin": "a",
+              "at": 0.78
+            }
+          ],
+          "from_sample": 1392,
+          "samples": 93840
+        },
+        {
+          "id": "safe",
+          "role": "目送的老客",
+          "text": "可算过去了。",
+          "english": "They’re through at last.",
+          "syllables": [
+            {
+              "glyph": "可",
+              "pinyin": "ke",
+              "at": 0.12
+            },
+            {
+              "glyph": "算",
+              "pinyin": "suan",
+              "at": 0.48
+            },
+            {
+              "glyph": "过",
+              "pinyin": "guo",
+              "at": 0.9
+            },
+            {
+              "glyph": "去",
+              "pinyin": "qu",
+              "at": 1.08
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 1.26
+            }
+          ],
+          "from_sample": 96912,
+          "samples": 74640
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "wake",
+      "name": "余波",
+      "note": "船尾的桨舵划开水面，弧纹慢慢散开。",
+      "edition": "0.5",
+      "chapter": 3,
+      "frames": 96,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "part",
+      "name": "远行",
+      "note": "越过瓦屋和柳梢，望见漕船继续向城中驶去。",
+      "edition": "0.5",
+      "chapter": 3,
+      "frames": 120,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "listen",
+      "name": "等不到的第三声",
+      "note": "红伞还在，阿梨站在原地，连过路的车也听成了哥哥的回音。",
+      "edition": "0.6",
+      "chapter": 4,
+      "frames": 336,
+      "cuts": [
+        0,
+        79,
+        127,
+        161,
+        205,
+        275
+      ],
+      "lines": [
+        {
+          "id": "through",
+          "role": "茶婶",
+          "text": "过了，船过去了！",
+          "english": "They made it through!",
+          "syllables": [
+            {
+              "glyph": "过",
+              "pinyin": "guo",
+              "at": 0.12
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 0.3
+            },
+            {
+              "glyph": "船",
+              "pinyin": "chuan",
+              "at": 0.84
+            },
+            {
+              "glyph": "过",
+              "pinyin": "guo",
+              "at": 1.08
+            },
+            {
+              "glyph": "去",
+              "pinyin": "qu",
+              "at": 1.32
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 1.56
+            }
+          ],
+          "delivery": "热心直爽的中年女子，亲切的普通话。松了一口气，兴奋地告诉身边的人。",
+          "from_sample": 26112,
+          "samples": 88360
+        },
+        {
+          "id": "brother",
+          "role": "阿梨",
+          "text": "哥？",
+          "english": "Brother?",
+          "syllables": [
+            {
+              "glyph": "哥",
+              "pinyin": "ge",
+              "at": 0.06
+            }
+          ],
+          "delivery": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。犹豫地拖长问句，喊着哥哥的名字。",
+          "from_sample": 268512,
+          "samples": 22916
+        },
+        {
+          "id": "onlycart",
+          "role": "阿梨",
+          "text": "是车轮啊……",
+          "english": "Just a cart wheel…",
+          "syllables": [
+            {
+              "glyph": "是",
+              "pinyin": "shi",
+              "at": 0.06
+            },
+            {
+              "glyph": "车",
+              "pinyin": "che",
+              "at": 0.48
+            },
+            {
+              "glyph": "轮",
+              "pinyin": "lun",
+              "at": 0.78
+            },
+            {
+              "glyph": "啊",
+              "pinyin": "a",
+              "at": 1.08
+            }
+          ],
+          "delivery": "普通话，年轻女孩轻轻叹气，轻声说话，语速中等，自然。",
+          "from_sample": 417792,
+          "samples": 76458
+        },
+        {
+          "id": "wait",
+          "role": "阿梨",
+          "text": "说好了，在这儿等。",
+          "english": "I promised I’d wait right here.",
+          "syllables": [
+            {
+              "glyph": "说",
+              "pinyin": "shuo",
+              "at": 0.12
+            },
+            {
+              "glyph": "好",
+              "pinyin": "hao",
+              "at": 0.48
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 0.66
+            },
+            {
+              "glyph": "在",
+              "pinyin": "zai",
+              "at": 0.84
+            },
+            {
+              "glyph": "这",
+              "pinyin": "zhe",
+              "at": 1.02
+            },
+            {
+              "glyph": "儿",
+              "pinyin": "er",
+              "at": 1.14
+            },
+            {
+              "glyph": "等",
+              "pinyin": "deng",
+              "at": 1.26
+            }
+          ],
+          "delivery": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。坚定地轻声对自己说，声音不抖。",
+          "from_sample": 548832,
+          "samples": 79984
+        }
+      ],
+      "events": [
+        {
+          "frame": 4,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 73,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 92,
+          "name": "挥槌",
+          "seconds": 0.151
+        },
+        {
+          "frame": 96,
+          "name": "鱼纹鼓",
+          "seconds": 0.897
+        },
+        {
+          "frame": 103,
+          "name": "挥槌",
+          "seconds": 0.151
+        },
+        {
+          "frame": 107,
+          "name": "鱼纹鼓",
+          "seconds": 0.897
+        },
+        {
+          "frame": 111,
+          "name": "独轮车",
+          "seconds": 5.661
+        },
+        {
+          "frame": 119,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 125,
+          "name": "车辐",
+          "seconds": 0.238
+        },
+        {
+          "frame": 133,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 147,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 152,
+          "name": "车轴吱响",
+          "seconds": 0.548
+        },
+        {
+          "frame": 161,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 165,
+          "name": "车辐",
+          "seconds": 0.238
+        },
+        {
+          "frame": 175,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 189,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 203,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 205,
+          "name": "车辐",
+          "seconds": 0.238
+        },
+        {
+          "frame": 217,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 230,
+          "name": "衣袖",
+          "seconds": 0.59
+        },
+        {
+          "frame": 231,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 283,
+          "name": "衣袖",
+          "seconds": 0.63
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "name": "桥堍",
+      "note": "镜头回到桥脚。伞下摆开货摊，担子从中间穿过。",
+      "edition": "0.5",
+      "chapter": 4,
+      "frames": 144,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "barrow",
+      "name": "独轮",
+      "note": "驴在前头拉，人扶着车把在后面推。",
+      "edition": "0.5",
+      "chapter": 4,
+      "frames": 120,
+      "cuts": [
+        0,
+        20,
+        66,
+        82
+      ],
+      "lines": [
+        {
+          "id": "wheel",
+          "role": "推车人",
+          "text": "当心车轮！",
+          "english": "Mind the wheel!",
+          "syllables": [
+            {
+              "glyph": "当",
+              "pinyin": "dang",
+              "at": 0.18
+            },
+            {
+              "glyph": "心",
+              "pinyin": "xin",
+              "at": 0.36
+            },
+            {
+              "glyph": "车",
+              "pinyin": "che",
+              "at": 0.66
+            },
+            {
+              "glyph": "轮",
+              "pinyin": "lun",
+              "at": 0.9
+            }
+          ],
+          "from_sample": 55872,
+          "samples": 61150
+        },
+        {
+          "id": "close",
+          "role": "过路人",
+          "text": "嚯，好险！",
+          "english": "Whoa, that was close!",
+          "syllables": [
+            {
+              "glyph": "嚯",
+              "pinyin": "huo",
+              "at": 0.06
+            },
+            {
+              "glyph": "好",
+              "pinyin": "hao",
+              "at": 0.78
+            },
+            {
+              "glyph": "险",
+              "pinyin": "xian",
+              "at": 1.02
+            }
+          ],
+          "from_sample": 149952,
+          "samples": 75810
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "other",
+      "name": "隔着一条街",
+      "note": "车轮盖住哨声。阿川认错了伞，茶婶认出了他。",
+      "edition": "0.6",
+      "chapter": 4,
+      "frames": 240,
+      "cuts": [
+        0,
+        67,
+        133,
+        198
+      ],
+      "lines": [
+        {
+          "id": "wrong",
+          "role": "阿川",
+          "text": "怎么又一把红伞？",
+          "english": "Another red parasol?",
+          "syllables": [
+            {
+              "glyph": "怎",
+              "pinyin": "zen",
+              "at": 0.018
+            },
+            {
+              "glyph": "么",
+              "pinyin": "me",
+              "at": 0.18
+            },
+            {
+              "glyph": "又",
+              "pinyin": "you",
+              "at": 0.36
+            },
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 0.66
+            },
+            {
+              "glyph": "把",
+              "pinyin": "ba",
+              "at": 0.78
+            },
+            {
+              "glyph": "红",
+              "pinyin": "hong",
+              "at": 1.02
+            },
+            {
+              "glyph": "伞",
+              "pinyin": "san",
+              "at": 1.2
+            }
+          ],
+          "delivery": "年轻男子，明朗温和的哥哥，普通话自然亲切。气喘吁吁，懊恼困惑的问句。",
+          "from_sample": 133152,
+          "samples": 85359
+        },
+        {
+          "id": "yellow",
+          "role": "茶婶",
+          "text": "黄衫的！你找阿梨？",
+          "english": "You in yellow! Looking for Li?",
+          "syllables": [
+            {
+              "glyph": "黄",
+              "pinyin": "huang",
+              "at": 0.12
+            },
+            {
+              "glyph": "衫",
+              "pinyin": "shan",
+              "at": 0.3
+            },
+            {
+              "glyph": "的",
+              "pinyin": "de",
+              "at": 0.48
+            },
+            {
+              "glyph": "你",
+              "pinyin": "ni",
+              "at": 1.08
+            },
+            {
+              "glyph": "找",
+              "pinyin": "zhao",
+              "at": 1.26
+            },
+            {
+              "glyph": "阿",
+              "pinyin": "a",
+              "at": 1.5
+            },
+            {
+              "glyph": "梨",
+              "pinyin": "li",
+              "at": 1.62
+            }
+          ],
+          "delivery": "女人大声叫住一个人，快速热心，标准普通话。",
+          "from_sample": 265632,
+          "samples": 93478
+        },
+        {
+          "id": "there",
+          "role": "阿川",
+          "text": "她在哪儿？",
+          "english": "Where is she?",
+          "syllables": [
+            {
+              "glyph": "她",
+              "pinyin": "ta",
+              "at": 0.018
+            },
+            {
+              "glyph": "在",
+              "pinyin": "zai",
+              "at": 0.18
+            },
+            {
+              "glyph": "哪",
+              "pinyin": "na",
+              "at": 0.36
+            },
+            {
+              "glyph": "儿",
+              "pinyin": "er",
+              "at": 0.6
+            }
+          ],
+          "delivery": "年轻男子，明朗温和的哥哥，普通话自然亲切。惊喜，赶紧问路。",
+          "from_sample": 389952,
+          "samples": 45270
+        }
+      ],
+      "events": [
+        {
+          "frame": -35,
+          "name": "独轮车",
+          "seconds": 3.99
+        },
+        {
+          "frame": -21,
+          "name": "车辐",
+          "seconds": 0.238
+        },
+        {
+          "frame": -1,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 8,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 17,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 19,
+          "name": "车辐",
+          "seconds": 0.238
+        },
+        {
+          "frame": 28,
+          "name": "吸气",
+          "seconds": 0.204
+        },
+        {
+          "frame": 33,
+          "name": "口哨",
+          "seconds": 0.551
+        },
+        {
+          "frame": 45,
+          "name": "衣袖",
+          "seconds": 0.731
+        },
+        {
+          "frame": 104,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 117,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 129,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 142,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 155,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 168,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 183,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 224,
+          "name": "脚步",
+          "seconds": 0.182
+        }
+      ]
+    },
+    {
+      "id": "inn",
+      "name": "脚店",
+      "note": "另一辆车从脚店门前经过。彩楼高架，幌子迎风。",
+      "edition": "0.5",
+      "chapter": 4,
+      "frames": 144,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "answer",
+      "name": "借一会儿清静",
+      "note": "阿梨鼓足勇气向满街的人开口。茶婶抬起手，四周渐渐安静下来。",
+      "edition": "0.6",
+      "chapter": 4,
+      "frames": 576,
+      "cuts": [
+        0,
+        87,
+        118,
+        149,
+        200,
+        242,
+        284,
+        310,
+        346,
+        421,
+        488,
+        536
+      ],
+      "lines": [
+        {
+          "id": "quiet",
+          "role": "阿梨",
+          "text": "各位，能不能……静一静？",
+          "english": "Could everyone… be quiet for a moment?",
+          "syllables": [
+            {
+              "glyph": "各",
+              "pinyin": "ge",
+              "at": 0.12
+            },
+            {
+              "glyph": "位",
+              "pinyin": "wei",
+              "at": 0.24
+            },
+            {
+              "glyph": "能",
+              "pinyin": "neng",
+              "at": 1.02
+            },
+            {
+              "glyph": "不",
+              "pinyin": "bu",
+              "at": 1.26
+            },
+            {
+              "glyph": "能",
+              "pinyin": "neng",
+              "at": 1.44
+            },
+            {
+              "glyph": "静",
+              "pinyin": "jing",
+              "at": 2.64
+            },
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 2.88
+            },
+            {
+              "glyph": "静",
+              "pinyin": "jing",
+              "at": 3.0
+            }
+          ],
+          "delivery": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。鼓起勇气喊住众人，先犹豫一下，再放开音量。",
+          "from_sample": 17472,
+          "samples": 162000
+        },
+        {
+          "id": "just",
+          "role": "阿梨",
+          "text": "就一小会儿！",
+          "english": "Just for a moment!",
+          "syllables": [
+            {
+              "glyph": "就",
+              "pinyin": "jiu",
+              "at": 0.06
+            },
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 0.36
+            },
+            {
+              "glyph": "小",
+              "pinyin": "xiao",
+              "at": 0.6
+            },
+            {
+              "glyph": "会",
+              "pinyin": "hui",
+              "at": 0.84
+            },
+            {
+              "glyph": "儿",
+              "pinyin": "er",
+              "at": 1.08
+            }
+          ],
+          "delivery": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。真诚地大声恳求，尾音带点着急。",
+          "from_sample": 191712,
+          "samples": 65882
+        },
+        {
+          "id": "hear",
+          "role": "茶婶",
+          "text": "嘘，听。",
+          "english": "Shh. Listen.",
+          "syllables": [
+            {
+              "glyph": "嘘",
+              "pinyin": "xu",
+              "at": 0.1
+            },
+            {
+              "glyph": "听",
+              "pinyin": "ting",
+              "at": 1.32
+            }
+          ],
+          "delivery": "热心直爽的中年女子，亲切的普通话。轻声提示旁边的人安静，先嘘一声再说听。",
+          "from_sample": 294432,
+          "samples": 83511
+        },
+        {
+          "id": "found",
+          "role": "阿梨",
+          "text": "哥！",
+          "english": "Brother!",
+          "syllables": [
+            {
+              "glyph": "哥",
+              "pinyin": "ge",
+              "at": 0.12
+            }
+          ],
+          "delivery": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。忽然欢喜地大喊，声音清脆。",
+          "from_sample": 586752,
+          "samples": 23577
+        },
+        {
+          "id": "ran",
+          "role": "阿川",
+          "text": "我沿街吹了一路。",
+          "english": "I whistled all the way up the street.",
+          "syllables": [
+            {
+              "glyph": "我",
+              "pinyin": "wo",
+              "at": 0.018
+            },
+            {
+              "glyph": "沿",
+              "pinyin": "yan",
+              "at": 0.24
+            },
+            {
+              "glyph": "街",
+              "pinyin": "jie",
+              "at": 0.42
+            },
+            {
+              "glyph": "吹",
+              "pinyin": "chui",
+              "at": 0.78
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 0.96
+            },
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 1.08
+            },
+            {
+              "glyph": "路",
+              "pinyin": "lu",
+              "at": 1.2
+            }
+          ],
+          "delivery": "年轻男子，明朗温和的哥哥，普通话自然亲切。刚跑过来，喘着气，心里踏实下来。",
+          "from_sample": 694272,
+          "samples": 70269
+        },
+        {
+          "id": "iheard",
+          "role": "阿梨",
+          "text": "这一声，我听见了。",
+          "english": "I heard that one.",
+          "syllables": [
+            {
+              "glyph": "这",
+              "pinyin": "zhe",
+              "at": 0.06
+            },
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 0.18
+            },
+            {
+              "glyph": "声",
+              "pinyin": "sheng",
+              "at": 0.3
+            },
+            {
+              "glyph": "我",
+              "pinyin": "wo",
+              "at": 1.62
+            },
+            {
+              "glyph": "听",
+              "pinyin": "ting",
+              "at": 1.86
+            },
+            {
+              "glyph": "见",
+              "pinyin": "jian",
+              "at": 2.04
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 2.22
+            }
+          ],
+          "delivery": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。笑中带点委屈，重音在这一声，松一口气，温柔自然。",
+          "from_sample": 815712,
+          "samples": 118323
+        },
+        {
+          "id": "ants2",
+          "role": "阿川",
+          "text": "刚才那一嗓子……",
+          "english": "And that shout of yours…",
+          "syllables": [
+            {
+              "glyph": "刚",
+              "pinyin": "gang",
+              "at": 0.06
+            },
+            {
+              "glyph": "才",
+              "pinyin": "cai",
+              "at": 0.3
+            },
+            {
+              "glyph": "那",
+              "pinyin": "na",
+              "at": 0.54
+            },
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 0.72
+            },
+            {
+              "glyph": "嗓",
+              "pinyin": "sang",
+              "at": 0.9
+            },
+            {
+              "glyph": "子",
+              "pinyin": "zi",
+              "at": 1.14
+            }
+          ],
+          "delivery": "年轻男子，明朗温和的哥哥，普通话自然亲切。故意卖个关子，语气里带着笑。",
+          "from_sample": 960192,
+          "samples": 74323
+        },
+        {
+          "id": "laugh",
+          "role": "阿梨",
+          "text": "蚂蚁也听见了！",
+          "english": "Even the ants heard it!",
+          "syllables": [
+            {
+              "glyph": "蚂",
+              "pinyin": "ma",
+              "at": 0.12
+            },
+            {
+              "glyph": "蚁",
+              "pinyin": "yi",
+              "at": 0.3
+            },
+            {
+              "glyph": "也",
+              "pinyin": "ye",
+              "at": 0.48
+            },
+            {
+              "glyph": "听",
+              "pinyin": "ting",
+              "at": 0.66
+            },
+            {
+              "glyph": "见",
+              "pinyin": "jian",
+              "at": 0.78
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 0.96
+            }
+          ],
+          "delivery": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。抢着接话，带着笑，开朗俏皮，语速快。",
+          "from_sample": 1062432,
+          "samples": 58831
+        }
+      ],
+      "events": [
+        {
+          "frame": 55,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 83,
+          "name": "衣袖",
+          "seconds": 0.733
+        },
+        {
+          "frame": 127,
+          "name": "衣袖",
+          "seconds": 0.677
+        },
+        {
+          "frame": 192,
+          "name": "衣袖",
+          "seconds": 0.665
+        },
+        {
+          "frame": 210,
+          "name": "挥槌",
+          "seconds": 0.151
+        },
+        {
+          "frame": 214,
+          "name": "鱼纹鼓",
+          "seconds": 0.897
+        },
+        {
+          "frame": 221,
+          "name": "挥槌",
+          "seconds": 0.151
+        },
+        {
+          "frame": 225,
+          "name": "鱼纹鼓",
+          "seconds": 0.897
+        },
+        {
+          "frame": 264,
+          "name": "吸气",
+          "seconds": 0.204
+        },
+        {
+          "frame": 269,
+          "name": "口哨",
+          "seconds": 0.551
+        },
+        {
+          "frame": 284,
+          "name": "衣袖",
+          "seconds": 0.559
+        },
+        {
+          "frame": 290,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 299,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 308,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 317,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 326,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 335,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 341,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 352,
+          "name": "衣袖",
+          "seconds": 0.807
+        },
+        {
+          "frame": 372,
+          "name": "轻拍肩膀",
+          "seconds": 0.628
+        },
+        {
+          "frame": 372,
+          "name": "衣袖",
+          "seconds": 0.216
+        },
+        {
+          "frame": 385,
+          "name": "轻拍肩膀",
+          "seconds": 0.628
+        },
+        {
+          "frame": 385,
+          "name": "衣袖",
+          "seconds": 0.216
+        },
+        {
+          "frame": 449,
+          "name": "衣袖",
+          "seconds": 0.47
+        }
+      ]
+    },
+    {
+      "id": "balcony",
+      "name": "楼上看河",
+      "note": "楼上有人倚着栏杆。凭栏望出去，又见一带河湾。",
+      "edition": "0.5",
+      "chapter": 4,
+      "frames": 120,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "bend",
+      "name": "河湾",
+      "note": "船头朝向各不相同。沿河的路在树后转了个弯。",
+      "edition": "0.5",
+      "chapter": 4,
+      "frames": 144,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "canopy",
+      "name": "檐下",
+      "note": "临街的铺子敞着门。屋檐下摆着几张桌案，有人坐着歇脚。",
+      "edition": "0.5",
+      "chapter": 4,
+      "frames": 120,
+      "cuts": [
+        0,
+        49,
+        82
+      ],
+      "lines": [
+        {
+          "id": "rush",
+          "role": "邻桌茶客",
+          "text": "这茶还没喝完？",
+          "english": "Still on that cup of tea?",
+          "syllables": [
+            {
+              "glyph": "这",
+              "pinyin": "zhe",
+              "at": 0.018
+            },
+            {
+              "glyph": "茶",
+              "pinyin": "cha",
+              "at": 0.24
+            },
+            {
+              "glyph": "还",
+              "pinyin": "hai",
+              "at": 0.54
+            },
+            {
+              "glyph": "没",
+              "pinyin": "mei",
+              "at": 0.66
+            },
+            {
+              "glyph": "喝",
+              "pinyin": "he",
+              "at": 0.84
+            },
+            {
+              "glyph": "完",
+              "pinyin": "wan",
+              "at": 0.96
+            }
+          ],
+          "from_sample": 6192,
+          "samples": 64307
+        },
+        {
+          "id": "hot",
+          "role": "饮茶人",
+          "text": "你尝尝，烫着呢！",
+          "english": "Try it. It’s scalding!",
+          "syllables": [
+            {
+              "glyph": "你",
+              "pinyin": "ni",
+              "at": 0.018
+            },
+            {
+              "glyph": "尝",
+              "pinyin": "chang",
+              "at": 0.3
+            },
+            {
+              "glyph": "尝",
+              "pinyin": "chang",
+              "at": 0.54
+            },
+            {
+              "glyph": "烫",
+              "pinyin": "tang",
+              "at": 1.08
+            },
+            {
+              "glyph": "着",
+              "pinyin": "zhe",
+              "at": 1.44
+            },
+            {
+              "glyph": "呢",
+              "pinyin": "ne",
+              "at": 1.68
+            }
+          ],
+          "from_sample": 155712,
+          "samples": 91440
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "cartroad",
+      "name": "牛车上街",
+      "note": "盖着篷的大车缓缓转上街，车辕随着牛步一晃一晃。",
+      "edition": "0.5",
+      "chapter": 5,
+      "frames": 168,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "crossroad",
+      "name": "街口",
+      "note": "两路来车在街口错开，行人贴着树下走过。",
+      "edition": "0.5",
+      "chapter": 5,
+      "frames": 144,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "screen",
+      "name": "车帘",
+      "note": "隔着车帘和挑担，前面一座低桥横跨水沟。",
+      "edition": "0.5",
+      "chapter": 5,
+      "frames": 144,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "footbridge",
+      "name": "平桥",
+      "note": "桥栏边几个人俯身望水。挑夫已经走到对岸。",
+      "edition": "0.5",
+      "chapter": 5,
+      "frames": 120,
+      "cuts": [
+        0,
+        37,
+        80
+      ],
+      "lines": [
+        {
+          "id": "watch",
+          "role": "黄衫女子",
+          "text": "瞧什么呢？",
+          "english": "What are you looking at?",
+          "syllables": [
+            {
+              "glyph": "瞧",
+              "pinyin": "qiao",
+              "at": 0.06
+            },
+            {
+              "glyph": "什",
+              "pinyin": "shen",
+              "at": 0.36
+            },
+            {
+              "glyph": "么",
+              "pinyin": "me",
+              "at": 0.54
+            },
+            {
+              "glyph": "呢",
+              "pinyin": "ne",
+              "at": 0.66
+            }
+          ],
+          "from_sample": 5472,
+          "samples": 43986
+        },
+        {
+          "id": "ripple",
+          "role": "平桥指水人",
+          "text": "瞧，那圈水纹。",
+          "english": "Look, those ripples.",
+          "syllables": [
+            {
+              "glyph": "瞧",
+              "pinyin": "qiao",
+              "at": 0.06
+            },
+            {
+              "glyph": "那",
+              "pinyin": "na",
+              "at": 0.66
+            },
+            {
+              "glyph": "圈",
+              "pinyin": "quan",
+              "at": 0.9
+            },
+            {
+              "glyph": "水",
+              "pinyin": "shui",
+              "at": 1.14
+            },
+            {
+              "glyph": "纹",
+              "pinyin": "wen",
+              "at": 1.32
+            }
+          ],
+          "from_sample": 76992,
+          "samples": 84480
+        },
+        {
+          "id": "see",
+          "role": "黄衫女子",
+          "text": "哦，看见了！",
+          "english": "Oh, I see them!",
+          "syllables": [
+            {
+              "glyph": "哦",
+              "pinyin": "o",
+              "at": 0.018
+            },
+            {
+              "glyph": "看",
+              "pinyin": "kan",
+              "at": 0.78
+            },
+            {
+              "glyph": "见",
+              "pinyin": "jian",
+              "at": 1.02
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 1.2
+            }
+          ],
+          "from_sample": 170112,
+          "samples": 70080
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "tower",
+      "name": "城门楼",
+      "note": "高墙上露出飞檐。敞开的门洞里，一头骆驼探出头来。",
+      "edition": "0.5",
+      "chapter": 5,
+      "frames": 192,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "outside",
+      "name": "出城",
+      "note": "驼队向城外走，赶驴的和挑担的从旁经过。",
+      "edition": "0.5",
+      "chapter": 5,
+      "frames": 144,
+      "cuts": [
+        0,
+        60,
+        112
+      ],
+      "lines": [
+        {
+          "id": "camel",
+          "role": "牵驼人",
+          "text": "劳驾，担子让一让！",
+          "english": "Make room for the camels, please!",
+          "syllables": [
+            {
+              "glyph": "劳",
+              "pinyin": "lao",
+              "at": 0.12
+            },
+            {
+              "glyph": "驾",
+              "pinyin": "jia",
+              "at": 0.3
+            },
+            {
+              "glyph": "担",
+              "pinyin": "dan",
+              "at": 0.78
+            },
+            {
+              "glyph": "子",
+              "pinyin": "zi",
+              "at": 1.02
+            },
+            {
+              "glyph": "让",
+              "pinyin": "rang",
+              "at": 1.32
+            },
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 1.44
+            },
+            {
+              "glyph": "让",
+              "pinyin": "rang",
+              "at": 1.62
+            }
+          ],
+          "from_sample": 16512,
+          "samples": 86817
+        },
+        {
+          "id": "pass",
+          "role": "挑担人",
+          "text": "哎，您先过！",
+          "english": "Go ahead!",
+          "syllables": [
+            {
+              "glyph": "哎",
+              "pinyin": "ai",
+              "at": 0.018
+            },
+            {
+              "glyph": "您",
+              "pinyin": "nin",
+              "at": 0.66
+            },
+            {
+              "glyph": "先",
+              "pinyin": "xian",
+              "at": 0.9
+            },
+            {
+              "glyph": "过",
+              "pinyin": "guo",
+              "at": 1.08
+            }
+          ],
+          "from_sample": 129072,
+          "samples": 65239
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "inside",
+      "name": "门里门外",
+      "note": "从门洞往城里望，后面的骆驼驮着货物跟上来。",
+      "edition": "0.5",
+      "chapter": 5,
+      "frames": 168,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "wine",
+      "name": "正店",
+      "note": "穿过门洞，酒楼前的彩楼欢门从人群上方显出来。",
+      "edition": "0.5",
+      "chapter": 6,
+      "frames": 144,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "counter",
+      "name": "案上杯盘",
+      "note": "店前一张小案上摆着杯盘。来客在伞下驻足。",
+      "edition": "0.5",
+      "chapter": 6,
+      "frames": 144,
+      "cuts": [
+        0,
+        35,
+        68
+      ],
+      "lines": [
+        {
+          "id": "order",
+          "role": "伞下客",
+          "text": "店家，来一盏！",
+          "english": "A cup, please!",
+          "syllables": [
+            {
+              "glyph": "店",
+              "pinyin": "dian",
+              "at": 0.12
+            },
+            {
+              "glyph": "家",
+              "pinyin": "jia",
+              "at": 0.24
+            },
+            {
+              "glyph": "来",
+              "pinyin": "lai",
+              "at": 0.78
+            },
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 1.02
+            },
+            {
+              "glyph": "盏",
+              "pinyin": "zhan",
+              "at": 1.14
+            }
+          ],
+          "from_sample": -1248,
+          "samples": 69360
+        },
+        {
+          "id": "serve",
+          "role": "执壶人",
+          "text": "好嘞！",
+          "english": "Coming right up!",
+          "syllables": [
+            {
+              "glyph": "好",
+              "pinyin": "hao",
+              "at": 0.06
+            },
+            {
+              "glyph": "嘞",
+              "pinyin": "lei",
+              "at": 0.3
+            }
+          ],
+          "from_sample": 69792,
+          "samples": 27928
+        },
+        {
+          "id": "enough",
+          "role": "伞下客",
+          "text": "哎，够了够了！",
+          "english": "Oh, that’s plenty!",
+          "syllables": [
+            {
+              "glyph": "哎",
+              "pinyin": "ai",
+              "at": 0.018
+            },
+            {
+              "glyph": "够",
+              "pinyin": "gou",
+              "at": 0.66
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 0.84
+            },
+            {
+              "glyph": "够",
+              "pinyin": "gou",
+              "at": 1.08
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 1.2
+            }
+          ],
+          "from_sample": 129792,
+          "samples": 68880
+        },
+        {
+          "id": "enjoy",
+          "role": "执壶人",
+          "text": "您慢用。",
+          "english": "Here you are.",
+          "syllables": [
+            {
+              "glyph": "您",
+              "pinyin": "nin",
+              "at": 0.018
+            },
+            {
+              "glyph": "慢",
+              "pinyin": "man",
+              "at": 0.36
+            },
+            {
+              "glyph": "用",
+              "pinyin": "yong",
+              "at": 0.6
+            }
+          ],
+          "from_sample": 210432,
+          "samples": 42005
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "sale",
+      "name": "一文钱的买卖",
+      "note": "隔了两条街，小七听见了她。铜钱落在案上，鼓换了主人。",
+      "edition": "0.6",
+      "chapter": 6,
+      "frames": 576,
+      "cuts": [
+        0,
+        91,
+        157,
+        223,
+        242,
+        266,
+        286,
+        342,
+        416,
+        478,
+        503,
+        535
+      ],
+      "lines": [
+        {
+          "id": "hawker",
+          "role": "阿梨",
+          "text": "卖小鼓喽！一文钱一面！",
+          "english": "Drums for sale! One copper each!",
+          "syllables": [
+            {
+              "glyph": "卖",
+              "pinyin": "mai",
+              "at": 0.06
+            },
+            {
+              "glyph": "小",
+              "pinyin": "xiao",
+              "at": 0.36
+            },
+            {
+              "glyph": "鼓",
+              "pinyin": "gu",
+              "at": 0.54
+            },
+            {
+              "glyph": "喽",
+              "pinyin": "lou",
+              "at": 0.84
+            },
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 1.86
+            },
+            {
+              "glyph": "文",
+              "pinyin": "wen",
+              "at": 2.16
+            },
+            {
+              "glyph": "钱",
+              "pinyin": "qian",
+              "at": 2.4
+            },
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 2.7
+            },
+            {
+              "glyph": "面",
+              "pinyin": "mian",
+              "at": 2.88
+            }
+          ],
+          "delivery": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。终于自信地大声吆喝，亮嗓子，尾音悠扬，热情。",
+          "from_sample": 9312,
+          "samples": 170160
+        },
+        {
+          "id": "same",
+          "role": "小七",
+          "text": "爹！是那条鱼！",
+          "english": "Dad! It’s that fish!",
+          "syllables": [
+            {
+              "glyph": "爹",
+              "pinyin": "die",
+              "at": 0.06
+            },
+            {
+              "glyph": "是",
+              "pinyin": "shi",
+              "at": 0.54
+            },
+            {
+              "glyph": "那",
+              "pinyin": "na",
+              "at": 0.84
+            },
+            {
+              "glyph": "条",
+              "pinyin": "tiao",
+              "at": 1.02
+            },
+            {
+              "glyph": "鱼",
+              "pinyin": "yu",
+              "at": 1.2
+            }
+          ],
+          "delivery": "小男孩，童声清脆，好奇，普通话自然。兴奋极了，突然大喊，清晰。",
+          "from_sample": 185952,
+          "samples": 78457
+        },
+        {
+          "id": "streets",
+          "role": "小七爹",
+          "text": "这回，隔两条街都听见了！",
+          "english": "We heard you two streets away this time!",
+          "syllables": [
+            {
+              "glyph": "这",
+              "pinyin": "zhe",
+              "at": 0.018
+            },
+            {
+              "glyph": "回",
+              "pinyin": "hui",
+              "at": 0.24
+            },
+            {
+              "glyph": "隔",
+              "pinyin": "ge",
+              "at": 1.08
+            },
+            {
+              "glyph": "两",
+              "pinyin": "liang",
+              "at": 1.38
+            },
+            {
+              "glyph": "条",
+              "pinyin": "tiao",
+              "at": 1.62
+            },
+            {
+              "glyph": "街",
+              "pinyin": "jie",
+              "at": 1.8
+            },
+            {
+              "glyph": "都",
+              "pinyin": "dou",
+              "at": 2.04
+            },
+            {
+              "glyph": "听",
+              "pinyin": "ting",
+              "at": 2.28
+            },
+            {
+              "glyph": "见",
+              "pinyin": "jian",
+              "at": 2.46
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 2.76
+            }
+          ],
+          "delivery": "疼爱孩子的中年男子，声音略低，口语化的普通话。爽朗地笑着说，像遇上了熟人，调侃。",
+          "from_sample": 300192,
+          "samples": 146864
+        },
+        {
+          "id": "coin",
+          "role": "小七",
+          "text": "姐姐，给你钱！",
+          "english": "Here’s your coin!",
+          "syllables": [
+            {
+              "glyph": "姐",
+              "pinyin": "jie",
+              "at": 0.06
+            },
+            {
+              "glyph": "姐",
+              "pinyin": "jie",
+              "at": 0.24
+            },
+            {
+              "glyph": "给",
+              "pinyin": "gei",
+              "at": 0.66
+            },
+            {
+              "glyph": "你",
+              "pinyin": "ni",
+              "at": 0.84
+            },
+            {
+              "glyph": "钱",
+              "pinyin": "qian",
+              "at": 1.02
+            }
+          ],
+          "delivery": "小男孩，童声清脆，好奇，普通话自然。小孩子急着递钱，开心。",
+          "from_sample": 460032,
+          "samples": 66016
+        },
+        {
+          "id": "reluctant",
+          "role": "阿川",
+          "text": "怎么，舍不得啦？",
+          "english": "Can’t bear to part with it?",
+          "syllables": [
+            {
+              "glyph": "怎",
+              "pinyin": "zen",
+              "at": 0.018
+            },
+            {
+              "glyph": "么",
+              "pinyin": "me",
+              "at": 0.24
+            },
+            {
+              "glyph": "舍",
+              "pinyin": "she",
+              "at": 0.6
+            },
+            {
+              "glyph": "不",
+              "pinyin": "bu",
+              "at": 0.9
+            },
+            {
+              "glyph": "得",
+              "pinyin": "de",
+              "at": 1.08
+            },
+            {
+              "glyph": "啦",
+              "pinyin": "la",
+              "at": 1.26
+            }
+          ],
+          "delivery": "年轻男子，明朗温和的哥哥，普通话自然亲切。轻轻逗妹妹，但很体贴。",
+          "from_sample": 609312,
+          "samples": 78152
+        },
+        {
+          "id": "missing",
+          "role": "阿梨",
+          "text": "那以后，我敲什么呀？",
+          "english": "What will I play if we get lost?",
+          "syllables": [
+            {
+              "glyph": "那",
+              "pinyin": "na",
+              "at": 0.06
+            },
+            {
+              "glyph": "以",
+              "pinyin": "yi",
+              "at": 0.3
+            },
+            {
+              "glyph": "后",
+              "pinyin": "hou",
+              "at": 0.48
+            },
+            {
+              "glyph": "我",
+              "pinyin": "wo",
+              "at": 0.9
+            },
+            {
+              "glyph": "敲",
+              "pinyin": "qiao",
+              "at": 1.32
+            },
+            {
+              "glyph": "什",
+              "pinyin": "shen",
+              "at": 1.56
+            },
+            {
+              "glyph": "么",
+              "pinyin": "me",
+              "at": 1.8
+            },
+            {
+              "glyph": "呀",
+              "pinyin": "ya",
+              "at": 1.92
+            }
+          ],
+          "delivery": "年轻女孩疑惑地提问，语速稍快，普通话，语气自然。",
+          "from_sample": 712512,
+          "samples": 104662
+        },
+        {
+          "id": "voice",
+          "role": "阿川",
+          "text": "傻丫头，喊我一声啊。",
+          "english": "Just call out to me, silly.",
+          "syllables": [
+            {
+              "glyph": "傻",
+              "pinyin": "sha",
+              "at": 0.06
+            },
+            {
+              "glyph": "丫",
+              "pinyin": "ya",
+              "at": 0.42
+            },
+            {
+              "glyph": "头",
+              "pinyin": "tou",
+              "at": 0.6
+            },
+            {
+              "glyph": "喊",
+              "pinyin": "han",
+              "at": 1.08
+            },
+            {
+              "glyph": "我",
+              "pinyin": "wo",
+              "at": 1.26
+            },
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 1.5
+            },
+            {
+              "glyph": "声",
+              "pinyin": "sheng",
+              "at": 1.62
+            },
+            {
+              "glyph": "啊",
+              "pinyin": "a",
+              "at": 1.86
+            }
+          ],
+          "delivery": "年轻男子，明朗温和的哥哥，普通话自然亲切。笑着轻声安慰，温柔真挚，不夸张。",
+          "from_sample": 839712,
+          "samples": 106755
+        },
+        {
+          "id": "give",
+          "role": "阿梨",
+          "text": "小七，接好！",
+          "english": "Here you go, Qi!",
+          "syllables": [
+            {
+              "glyph": "小",
+              "pinyin": "xiao",
+              "at": 0.06
+            },
+            {
+              "glyph": "七",
+              "pinyin": "qi",
+              "at": 0.24
+            },
+            {
+              "glyph": "接",
+              "pinyin": "jie",
+              "at": 0.66
+            },
+            {
+              "glyph": "好",
+              "pinyin": "hao",
+              "at": 0.9
+            }
+          ],
+          "delivery": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。想通了，笑着轻快地说。",
+          "from_sample": 984192,
+          "samples": 55085
+        },
+        {
+          "id": "thanksqi",
+          "role": "小七",
+          "text": "谢谢姐姐！",
+          "english": "Thank you!",
+          "syllables": [
+            {
+              "glyph": "谢",
+              "pinyin": "xie",
+              "at": 0.018
+            },
+            {
+              "glyph": "谢",
+              "pinyin": "xie",
+              "at": 0.24
+            },
+            {
+              "glyph": "姐",
+              "pinyin": "jie",
+              "at": 0.36
+            },
+            {
+              "glyph": "姐",
+              "pinyin": "jie",
+              "at": 0.54
+            }
+          ],
+          "delivery": "小男孩，童声清脆，好奇，普通话自然。开心的小孩拿到礼物，欢快清楚。",
+          "from_sample": 1077312,
+          "samples": 37322
+        }
+      ],
+      "events": [
+        {
+          "frame": 85,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 93,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 95,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 104,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 105,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 113,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 117,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 122,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 129,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 132,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 141,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 141,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 150,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 153,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 159,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 164,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 169,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 176,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 178,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 223,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 254,
+          "name": "钱落案",
+          "seconds": 0.662
+        },
+        {
+          "frame": 258,
+          "name": "钱弹起再落下",
+          "seconds": 0.331
+        },
+        {
+          "frame": 259,
+          "name": "铜钱贴着木纹滑动",
+          "seconds": 0.341
+        },
+        {
+          "frame": 266,
+          "name": "挥槌",
+          "seconds": 0.151
+        },
+        {
+          "frame": 270,
+          "name": "鱼纹鼓",
+          "seconds": 0.897
+        },
+        {
+          "frame": 275,
+          "name": "挥槌",
+          "seconds": 0.151
+        },
+        {
+          "frame": 279,
+          "name": "鱼纹鼓",
+          "seconds": 0.897
+        },
+        {
+          "frame": 284,
+          "name": "吸气",
+          "seconds": 0.204
+        },
+        {
+          "frame": 289,
+          "name": "口哨",
+          "seconds": 0.551
+        },
+        {
+          "frame": 316,
+          "name": "衣袖",
+          "seconds": 0.756
+        },
+        {
+          "frame": 464,
+          "name": "衣袖",
+          "seconds": 0.81
+        },
+        {
+          "frame": 489,
+          "name": "衣袖",
+          "seconds": 0.529
+        },
+        {
+          "frame": 493,
+          "name": "木柄换手",
+          "seconds": 0.401
+        },
+        {
+          "frame": 513,
+          "name": "衣袖",
+          "seconds": 0.529
+        },
+        {
+          "frame": 517,
+          "name": "木柄换手",
+          "seconds": 0.401
+        },
+        {
+          "frame": 533,
+          "name": "衣袖",
+          "seconds": 0.555
+        }
+      ]
+    },
+    {
+      "id": "chairs",
+      "name": "过街",
+      "note": "两乘小轿沿街而过，挑担的人迎面走来。",
+      "edition": "0.5",
+      "chapter": 6,
+      "frames": 120,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    },
+    {
+      "id": "stalls",
+      "name": "伞下人声",
+      "note": "街口围着一圈人，有人回头，又让开一条路。",
+      "edition": "0.5",
+      "chapter": 6,
+      "frames": 144,
+      "cuts": [
+        0,
+        45,
+        96
+      ],
+      "lines": [
+        {
+          "id": "makeway",
+          "role": "伞下招呼人",
+          "text": "后头有担子！",
+          "english": "Mind the pole behind you!",
+          "syllables": [
+            {
+              "glyph": "后",
+              "pinyin": "hou",
+              "at": 0.06
+            },
+            {
+              "glyph": "头",
+              "pinyin": "tou",
+              "at": 0.3
+            },
+            {
+              "glyph": "有",
+              "pinyin": "you",
+              "at": 0.48
+            },
+            {
+              "glyph": "担",
+              "pinyin": "dan",
+              "at": 0.78
+            },
+            {
+              "glyph": "子",
+              "pinyin": "zi",
+              "at": 0.96
+            }
+          ],
+          "from_sample": 6432,
+          "samples": 62726
+        },
+        {
+          "id": "letting",
+          "role": "回首人",
+          "text": "来，这边走！",
+          "english": "Here, this way!",
+          "syllables": [
+            {
+              "glyph": "来",
+              "pinyin": "lai",
+              "at": 0.06
+            },
+            {
+              "glyph": "这",
+              "pinyin": "zhe",
+              "at": 0.6
+            },
+            {
+              "glyph": "边",
+              "pinyin": "bian",
+              "at": 0.84
+            },
+            {
+              "glyph": "走",
+              "pinyin": "zou",
+              "at": 1.08
+            }
+          ],
+          "from_sample": 113952,
+          "samples": 59411
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "well",
+      "name": "井台",
+      "note": "两个人在井边弯下腰去，水桶升到井口。",
+      "edition": "0.5",
+      "chapter": 6,
+      "frames": 120,
+      "cuts": [
+        0,
+        56,
+        98
+      ],
+      "lines": [
+        {
+          "id": "help",
+          "role": "等水人",
+          "text": "要我搭把手吗？",
+          "english": "Need a hand?",
+          "syllables": [
+            {
+              "glyph": "要",
+              "pinyin": "yao",
+              "at": 0.018
+            },
+            {
+              "glyph": "我",
+              "pinyin": "wo",
+              "at": 0.18
+            },
+            {
+              "glyph": "搭",
+              "pinyin": "da",
+              "at": 0.36
+            },
+            {
+              "glyph": "把",
+              "pinyin": "ba",
+              "at": 0.54
+            },
+            {
+              "glyph": "手",
+              "pinyin": "shou",
+              "at": 0.66
+            },
+            {
+              "glyph": "吗",
+              "pinyin": "ma",
+              "at": 0.9
+            }
+          ],
+          "from_sample": 9792,
+          "samples": 60062
+        },
+        {
+          "id": "lift",
+          "role": "右井汲水人",
+          "text": "不用，提上来啦！",
+          "english": "I’ve got it. Here it comes!",
+          "syllables": [
+            {
+              "glyph": "不",
+              "pinyin": "bu",
+              "at": 0.06
+            },
+            {
+              "glyph": "用",
+              "pinyin": "yong",
+              "at": 0.18
+            },
+            {
+              "glyph": "提",
+              "pinyin": "ti",
+              "at": 0.72
+            },
+            {
+              "glyph": "上",
+              "pinyin": "shang",
+              "at": 0.96
+            },
+            {
+              "glyph": "来",
+              "pinyin": "lai",
+              "at": 1.26
+            },
+            {
+              "glyph": "啦",
+              "pinyin": "la",
+              "at": 1.44
+            }
+          ],
+          "from_sample": 120672,
+          "samples": 83499
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "pail",
+      "name": "汲水",
+      "note": "水桶在井台上落稳，旁边还排着几只木桶。",
+      "edition": "0.5",
+      "chapter": 6,
+      "frames": 120,
+      "cuts": [
+        0,
+        52,
+        92
+      ],
+      "lines": [
+        {
+          "id": "place",
+          "role": "左井汲水人",
+          "text": "当心，别洒了！",
+          "english": "Careful, don’t spill it!",
+          "syllables": [
+            {
+              "glyph": "当",
+              "pinyin": "dang",
+              "at": 0.12
+            },
+            {
+              "glyph": "心",
+              "pinyin": "xin",
+              "at": 0.24
+            },
+            {
+              "glyph": "别",
+              "pinyin": "bie",
+              "at": 0.96
+            },
+            {
+              "glyph": "洒",
+              "pinyin": "sa",
+              "at": 1.32
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 1.62
+            }
+          ],
+          "from_sample": 23712,
+          "samples": 93043
+        },
+        {
+          "id": "done",
+          "role": "右井汲水人",
+          "text": "稳当着呢。",
+          "english": "Steady as can be.",
+          "syllables": [
+            {
+              "glyph": "稳",
+              "pinyin": "wen",
+              "at": 0.06
+            },
+            {
+              "glyph": "当",
+              "pinyin": "dang",
+              "at": 0.24
+            },
+            {
+              "glyph": "着",
+              "pinyin": "zhe",
+              "at": 0.48
+            },
+            {
+              "glyph": "呢",
+              "pinyin": "ne",
+              "at": 0.66
+            }
+          ],
+          "from_sample": 182592,
+          "samples": 44268
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "again",
+      "name": "爹，再来一回",
+      "note": "换小七敲两声。这回轮到爹学吹哨了。",
+      "edition": "0.6",
+      "chapter": 6,
+      "frames": 360,
+      "cuts": [
+        0,
+        33,
+        59,
+        95,
+        140,
+        189,
+        238,
+        291,
+        322
+      ],
+      "lines": [
+        {
+          "id": "yourturn",
+          "role": "小七",
+          "text": "爹，该你了！",
+          "english": "Your turn, Dad!",
+          "syllables": [
+            {
+              "glyph": "爹",
+              "pinyin": "die",
+              "at": 0.018
+            },
+            {
+              "glyph": "该",
+              "pinyin": "gai",
+              "at": 0.72
+            },
+            {
+              "glyph": "你",
+              "pinyin": "ni",
+              "at": 0.9
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 1.02
+            }
+          ],
+          "delivery": "小男孩，童声清脆，好奇，普通话自然。等爸爸吹口哨，迫不及待，轻快短促。",
+          "from_sample": 69792,
+          "samples": 57360
+        },
+        {
+          "id": "air",
+          "role": "小七",
+          "text": "爹，你漏气了！",
+          "english": "Dad, you’re leaking air!",
+          "syllables": [
+            {
+              "glyph": "爹",
+              "pinyin": "die",
+              "at": 0.06
+            },
+            {
+              "glyph": "你",
+              "pinyin": "ni",
+              "at": 0.54
+            },
+            {
+              "glyph": "漏",
+              "pinyin": "lou",
+              "at": 0.84
+            },
+            {
+              "glyph": "气",
+              "pinyin": "qi",
+              "at": 1.02
+            },
+            {
+              "glyph": "了",
+              "pinyin": "le",
+              "at": 1.26
+            }
+          ],
+          "delivery": "清脆自然的小男孩，语速稍快，笑着说。",
+          "from_sample": 174432,
+          "samples": 79059
+        },
+        {
+          "id": "retry",
+          "role": "小七爹",
+          "text": "再来一回。",
+          "english": "Let’s try again.",
+          "syllables": [
+            {
+              "glyph": "再",
+              "pinyin": "zai",
+              "at": 0.06
+            },
+            {
+              "glyph": "来",
+              "pinyin": "lai",
+              "at": 0.36
+            },
+            {
+              "glyph": "一",
+              "pinyin": "yi",
+              "at": 0.66
+            },
+            {
+              "glyph": "回",
+              "pinyin": "hui",
+              "at": 0.84
+            }
+          ],
+          "delivery": "疼爱孩子的中年男子，声音略低，口语化的普通话。有点不好意思，笑着请求，语气认真。",
+          "from_sample": 296352,
+          "samples": 66802
+        },
+        {
+          "id": "call",
+          "role": "阿梨",
+          "text": "哥！",
+          "english": "Brother!",
+          "syllables": [
+            {
+              "glyph": "哥",
+              "pinyin": "ge",
+              "at": 0.12
+            }
+          ],
+          "delivery": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。清脆响亮地叫住前头的哥哥，很有自信。",
+          "from_sample": 586752,
+          "samples": 27102
+        },
+        {
+          "id": "yes",
+          "role": "阿川",
+          "text": "哎，在呢！",
+          "english": "Right here!",
+          "syllables": [
+            {
+              "glyph": "哎",
+              "pinyin": "ai",
+              "at": 0.018
+            },
+            {
+              "glyph": "在",
+              "pinyin": "zai",
+              "at": 0.6
+            },
+            {
+              "glyph": "呢",
+              "pinyin": "ne",
+              "at": 0.9
+            }
+          ],
+          "delivery": "年轻男声，爽朗地回应妹妹，语速快，干脆利落。",
+          "from_sample": 647232,
+          "samples": 49098
+        }
+      ],
+      "events": [
+        {
+          "frame": 14,
+          "name": "挥槌",
+          "seconds": 0.151
+        },
+        {
+          "frame": 18,
+          "name": "鱼纹鼓",
+          "seconds": 0.897
+        },
+        {
+          "frame": 25,
+          "name": "挥槌",
+          "seconds": 0.151
+        },
+        {
+          "frame": 29,
+          "name": "鱼纹鼓",
+          "seconds": 0.897
+        },
+        {
+          "frame": 29,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 64,
+          "name": "吸气",
+          "seconds": 0.204
+        },
+        {
+          "frame": 69,
+          "name": "漏气",
+          "seconds": 0.588
+        },
+        {
+          "frame": 92,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 137,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 193,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 205,
+          "name": "挥槌",
+          "seconds": 0.151
+        },
+        {
+          "frame": 209,
+          "name": "鱼纹鼓",
+          "seconds": 0.897
+        },
+        {
+          "frame": 216,
+          "name": "挥槌",
+          "seconds": 0.151
+        },
+        {
+          "frame": 220,
+          "name": "鱼纹鼓",
+          "seconds": 0.897
+        },
+        {
+          "frame": 246,
+          "name": "吸气",
+          "seconds": 0.204
+        },
+        {
+          "frame": 251,
+          "name": "口哨",
+          "seconds": 0.588
+        },
+        {
+          "frame": 272,
+          "name": "衣袖",
+          "seconds": 0.391
+        },
+        {
+          "frame": 294,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 300,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 305,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 310,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 316,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 321,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 328,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 339,
+          "name": "脚步",
+          "seconds": 0.182
+        },
+        {
+          "frame": 350,
+          "name": "脚步",
+          "seconds": 0.182
+        }
+      ]
+    },
+    {
+      "id": "avenue",
+      "name": "街巷未尽",
+      "note": "树影掠过屋檐，肩挑背负的人还在往来。",
+      "edition": "0.5",
+      "chapter": 6,
+      "frames": 216,
+      "cuts": [
+        0
+      ],
+      "lines": [],
+      "events": []
+    }
+  ],
+  "story": [
+    "brook",
+    "ant",
+    "train",
+    "pact",
+    "tables",
+    "buyer",
+    "reach",
+    "street",
+    "lane",
+    "look",
+    "bow",
+    "coil",
+    "scroll",
+    "haul",
+    "step",
+    "align",
+    "belly",
+    "out",
+    "relief",
+    "listen",
+    "other",
+    "answer",
+    "tower",
+    "sale",
+    "again",
+    "avenue"
+  ]
+}

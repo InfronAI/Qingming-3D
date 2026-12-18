@@ -1,0 +1,402 @@
+{
+  "key": "d1ce37f77fc3e73d05a849ac76426297ca54f82c63116f737ce9596154cbf5c3",
+  "source": {
+    "id": "S01",
+    "title": "张择端本 · 长卷",
+    "file": "images/song.jpg",
+    "size": [
+      38414,
+      1800
+    ],
+    "author": "北宋 · 张择端",
+    "publisher": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Alongtheriver_QingMing.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/86/Alongtheriver_QingMing.jpg",
+    "sha256": "ad9ccd836874141c985c8db89589d7f6960719eda8281966646eb41a6ed02950",
+    "mark": "PD-Art",
+    "note": "自右向左读卷。先看河的起弯、船坞与岸线，再定位桥下漕船。"
+  },
+  "windows": {
+    "brook": [
+      35134,
+      330,
+      2460,
+      1230
+    ],
+    "train": [
+      35966,
+      544,
+      1032,
+      516
+    ],
+    "hoof": [
+      36060,
+      632,
+      592,
+      296
+    ],
+    "hamlet": [
+      33050,
+      142,
+      2320,
+      1160
+    ],
+    "copse": [
+      31360,
+      432,
+      1808,
+      904
+    ],
+    "sedan": [
+      30422,
+      236,
+      976,
+      488
+    ],
+    "retinue": [
+      30336,
+      30,
+      1240,
+      620
+    ],
+    "byway": [
+      29344,
+      880,
+      1840,
+      920
+    ],
+    "inlet": [
+      26630,
+      364,
+      2440,
+      1220
+    ],
+    "rope": [
+      27324,
+      796,
+      936,
+      468
+    ],
+    "plank": [
+      27472,
+      740,
+      1312,
+      656
+    ],
+    "stack": [
+      27748,
+      682,
+      728,
+      364
+    ],
+    "tally": [
+      27488,
+      496,
+      1032,
+      516
+    ],
+    "tables": [
+      26916,
+      380,
+      1288,
+      644
+    ],
+    "moored": [
+      24704,
+      102,
+      2352,
+      1176
+    ],
+    "rigging": [
+      23282,
+      382,
+      1480,
+      740
+    ],
+    "cable": [
+      22460,
+      0,
+      1832,
+      916
+    ],
+    "pull": [
+      21276,
+      468,
+      1848,
+      924
+    ],
+    "reach": [
+      22494,
+      72,
+      2712,
+      1356
+    ],
+    "tow": [
+      21612,
+      632,
+      1280,
+      640
+    ],
+    "hull": [
+      19314,
+      402,
+      1344,
+      672
+    ],
+    "street": [
+      17552,
+      214,
+      2020,
+      1010
+    ],
+    "look": [
+      18982,
+      0,
+      1048,
+      524
+    ],
+    "bow": [
+      19380,
+      224,
+      976,
+      488
+    ],
+    "coil": [
+      18968,
+      152,
+      944,
+      472
+    ],
+    "scroll": [
+      18156,
+      0,
+      2592,
+      1296
+    ],
+    "haul": [
+      19284,
+      240,
+      1184,
+      592
+    ],
+    "step": [
+      19366,
+      96,
+      1524,
+      762
+    ],
+    "align": [
+      18714,
+      132,
+      1920,
+      960
+    ],
+    "belly": [
+      18632,
+      44,
+      1368,
+      684
+    ],
+    "out": [
+      17974,
+      24,
+      2140,
+      1070
+    ],
+    "relief": [
+      17934,
+      0,
+      1828,
+      914
+    ],
+    "wake": [
+      19136,
+      354,
+      1288,
+      644
+    ],
+    "part": [
+      17152,
+      0,
+      3352,
+      1676
+    ],
+    "landing": [
+      17432,
+      572,
+      1700,
+      850
+    ],
+    "barrow": [
+      17268,
+      1116,
+      1112,
+      556
+    ],
+    "inn": [
+      16184,
+      896,
+      1792,
+      896
+    ],
+    "balcony": [
+      15512,
+      732,
+      1840,
+      920
+    ],
+    "bend": [
+      13984,
+      0,
+      2636,
+      1318
+    ],
+    "canopy": [
+      13610,
+      672,
+      1400,
+      700
+    ],
+    "cartroad": [
+      12234,
+      864,
+      1580,
+      790
+    ],
+    "crossroad": [
+      9364,
+      432,
+      2224,
+      1112
+    ],
+    "screen": [
+      8278,
+      672,
+      1836,
+      918
+    ],
+    "footbridge": [
+      7980,
+      1020,
+      1560,
+      780
+    ],
+    "tower": [
+      5660,
+      72,
+      2820,
+      1410
+    ],
+    "outside": [
+      6862,
+      810,
+      1312,
+      656
+    ],
+    "inside": [
+      5560,
+      866,
+      1432,
+      716
+    ],
+    "wine": [
+      3774,
+      156,
+      2192,
+      1096
+    ],
+    "counter": [
+      3878,
+      580,
+      1080,
+      540
+    ],
+    "chairs": [
+      3660,
+      830,
+      1780,
+      890
+    ],
+    "stalls": [
+      2276,
+      452,
+      1888,
+      944
+    ],
+    "well": [
+      1602,
+      588,
+      900,
+      450
+    ],
+    "pail": [
+      1604,
+      648,
+      696,
+      348
+    ],
+    "avenue": [
+      826,
+      372,
+      2168,
+      1084
+    ]
+  },
+  "files": {
+    "brook.jpg": "ac897412280c76bbb40cebf572881accec436cbb82fb4925baab4f889b79de5b",
+    "train.jpg": "4761615e15c3ac80f7aea37be9b80f2e5ca00637070b3ff1ee149cf5e7b14661",
+    "hoof.jpg": "d42da1bcd7db8bb745409b9ba8898cf26cff355e17d5bcb75576f699c30fb34b",
+    "hamlet.jpg": "585604adf2bdfbabe48b9a82ff2baeac34f0ebb240e2db82a492001346590e7a",
+    "copse.jpg": "47cec4f460b3fa12992c1004c3a48592e513fb85e65fe5c2bf2d2fa9ae84693a",
+    "sedan.jpg": "0e7fc0b72753f08247906d4342391b6c738e76b478f20edcd1c42983bae866bc",
+    "retinue.jpg": "8518b3909204c2c15e4420bb3b450bbb1762c80f41eee94f331337cf83bfabff",
+    "byway.jpg": "19fb382eaa435524425df108b9da3fef5eaf44405920a8cdfcac4d1d83b05a6b",
+    "inlet.jpg": "20ec3e5806832090dd8db693c3ea8135818914ac691db928c48660b39bea3095",
+    "rope.jpg": "66f8791e2a4b69d513597bd124ebc148c7f0e8c0866e4f45f955b0a1a1edd585",
+    "plank.jpg": "bda7e94f2979b778f624a2df1ebbc50eddcd4a12a584fe1795ea4b8c72b754ed",
+    "stack.jpg": "79dbf60b23ed6f6c958aafdd756f1d2d6645a93bdd4ffb7d84f3576562decbc4",
+    "tally.jpg": "9c42799e0368da271b86b94bf907f4b0f5257dfe0256f6b6ee99236c1716405d",
+    "tables.jpg": "c80b79069ab637bf0611b682cafae63782530d8e1d5bdbdcd3454096b113601d",
+    "moored.jpg": "bdbcd9830991e54d408c6c4b92bd620de8f757728b7fc9fb2b01b5e1af25669a",
+    "rigging.jpg": "272c775724c781e27d9bfe45190c223b3d24766488d4e72e642a8cfe0c877d01",
+    "cable.jpg": "7244658d82a56b6f7305a2a8fd494ab0225be54f2bda327d7c4eec1d153b613f",
+    "pull.jpg": "8492f6baa99530513ddfda49ad3bd8203728ea1e829dea1b073ada2815f0bc89",
+    "reach.jpg": "87eb865d3affbc6fa06cd39e190b58acee8e7eb34dc95f66478e39867145126c",
+    "tow.jpg": "1c9d26e1b30399f3dbf4591cadd9ddcf395e3833f180862131ef3784db21e60c",
+    "hull.jpg": "797fb66c35beba585264095fbe6de338f7533faa089985a61233946deb727711",
+    "street.jpg": "cc68a118a24013e4bae1a18649248c56fdcdfe51335964029b7fa5e53a6588c6",
+    "look.jpg": "02e262811aa6283478f384899563c2676302e42f34a282307311abbd5a882cfe",
+    "bow.jpg": "3c6f48a33fcba69c4f96e7f5e0eb6f47ef8ab1d58a7c4a0cf0556be902a92bcf",
+    "coil.jpg": "1a53ec42b906c2ed5248aad24484d5f73aa494490424e8568c0a9b015ca77ef9",
+    "scroll.jpg": "68f952794b558c8f79458e9a0a9f477f9755cae084e53c2e056225ac25df7af1",
+    "haul.jpg": "df1ad27474dfcb54b5620ec9262b5dc305a6f87a5f534955106dc4b3ba060640",
+    "step.jpg": "69a92481a1377f2e85382c6b210a187b5ed796728aaadd23d2aaddea8f48a391",
+    "align.jpg": "07976107a2528fb5200fc4a4c6ead20369baa2b84007888af96029e24d2493c7",
+    "belly.jpg": "a5ed05edd6876cc420f63f19e2904f33ecf0de664b002dc0f1b5a0e0bd1e095e",
+    "out.jpg": "26e659a2552c4d37ca08a78e4d64620bcce6447eb7769035849ba1110e7f6159",
+    "relief.jpg": "ce970ab42be6cb0252841e2e0a5912b341094180e799c3b24077a58d05372fe1",
+    "wake.jpg": "502434dbba882d9be0476cd515e69f338fbc9a1e73fac74408eb75b0cda2c884",
+    "part.jpg": "af547e0c693e605b48db4c7a7749fcfcc1f0c1845c8aea2a8c93ea4b0122b271",
+    "landing.jpg": "1c76ad6180bf0403c7cfd719aae6e502e3a91758078f394ba80588a4a7497704",
+    "barrow.jpg": "055f37de903a8d97022ed6f1b131f664ee7ed6cd42ca83fa7a9d1f847d0057ee",
+    "inn.jpg": "ba1ea2d232e46c1c2b25d3fdb769756f9214884ddf2cc461efcff97b6aaa5b91",
+    "balcony.jpg": "163c9acab5357076fc9f9993539d9ea8260a1339d5f85ef53b69222e70415f1f",
+    "bend.jpg": "8c46c7851ad3b3cef1079467d2fcca2fed15636880da32cdc376038239454b09",
+    "canopy.jpg": "a9f5778a8883fa8377794d5b8a3fc117f09802e0d26147efa34dd6276df70055",
+    "cartroad.jpg": "f3a8abdf1d3cc991ce671f8fa6ca6137bfc9c2a5c42c5168ba15a351d3671801",
+    "crossroad.jpg": "a5f6a3982115670e36cbfb1d4d95ffe22e63aec2931f1a532a8eecd9443fbfb5",
+    "screen.jpg": "d1743b457aca8d22835b544feba9f97196f1f57319aa44e53480351350be499b",
+    "footbridge.jpg": "f04b0ff90e7e12366e3764bd3afe1e95272edfe70895879e74f4226b02d60558",
+    "tower.jpg": "f2e88f3c278dd25678a75c2ade0bf552d3aa339efe25bc1936d30066e0e1deec",
+    "outside.jpg": "778069173f8e3c1e1ddf162a94714b28d48f1a26648e78649f81b1e755faa85b",
+    "inside.jpg": "516a2eb2e95f279f1a85ba4791ae4b77e84e9aeb998f309b49d4e56027b6513f",
+    "wine.jpg": "267a3596b5bdb1b9abe0ebdfe1e29a8350f51d0c405328b0cc4f7f18e400e0de",
+    "counter.jpg": "df6108bed85fb8693d5dab5b5a5af540392c3786303c1355790b8b354c25ece5",
+    "chairs.jpg": "dcb2362be3ad837319ba64071caaf8849f25645a61a1025b45e0a88a602dd3d9",
+    "stalls.jpg": "265fbf6e398636fa5ef1368d2f80a485e7dbcd1e48b2aaa56a988fe62f2569f4",
+    "well.jpg": "38d8c06652952df54f78a49a4d982018c63e2bcb91fe621318ca0440dbe0909f",
+    "pail.jpg": "50c2534595622f5580722ee83b29b0d1d8092d8e8413db018b0dda429118d674",
+    "avenue.jpg": "a69fe2ec8e1e04b2e5498039e2fde1670ec408b7a17978093d90ac254e9ac1b2",
+    "route.jpg": "a50e7bfa3036ee3fe2742eaeadd8cac1ab5c42d41b4ca2f69d8de91d12a0711d"
+  }
+}

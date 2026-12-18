@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "ryan",
+    "text": "后头有担子！",
+    "instruct": "中年男人扬声提醒对面的人，语气急切。",
+    "seed": 37651761,
+    "temperature": 0.78
+  },
+  "seconds": 1.2,
+  "rate": 24000,
+  "elapsed": 1.114,
+  "hash": "cc417cfd29ce9444f6acac0e1e290005b4b611797848d8e27120605c74164ea6"
+}

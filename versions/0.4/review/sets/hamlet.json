@@ -1,0 +1,14 @@
+{
+  "shot": "hamlet",
+  "name": "清明上河图  ·  04  茅檐深处",
+  "order": 4,
+  "frames": 144,
+  "objects": 143,
+  "actors": 5,
+  "meshes": 115,
+  "vertices": 881979,
+  "deformations": 29,
+  "limbs": {},
+  "external": [],
+  "sha256": "f095190d4c925319c5093307772d5718cad69c9fd7684602e0cb35772bd3e7a3"
+}

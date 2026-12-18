@@ -1,0 +1,903 @@
+{
+  "uid": "9c0d21740fd624d02ad65496e127b737c6a51b2e247c441d4ba8261300af8f22",
+  "slug": "reach",
+  "source": {
+    "file": "Crossing.blend",
+    "scene_sha256": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1,
+  "last": 144,
+  "frames": 144,
+  "seconds": 316.275,
+  "bytes": 656018076,
+  "sha256": "44b81b20d27a8be3da39e7a55dbac0cea2f7cf70d2ccdb42d332eee1735c0d1f",
+  "decoded_sha256": "4abbb35c4cf1af93e19c03d99a460a5e462849da9f979fc2804157b3c73cc403",
+  "exposures": [
+    {
+      "frame": 1,
+      "hash": "4a25d2eaef50f7a110182e58c60d7cd48dfe3f62c457c05abcba37db19971e12",
+      "time": 2.097,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 2,
+      "hash": "fa11f01857f79601674c9a2b085a2394ee94c51507a567f52f89b466c0bf3587",
+      "time": 1.755,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 3,
+      "hash": "932c4ae9a6f8847a855d354625bfe141ac6369bcecd6f87a8959f432f48c894d",
+      "time": 1.748,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 4,
+      "hash": "7bd070092d1f4e969960c081f21ce025cc0805ae7a9538b8041ce7c18a71fa0b",
+      "time": 1.794,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 5,
+      "hash": "08a5b0bde59708f7f2aa42daab64a2cf7d19bdb71fe54e2b0cf219ad469c8897",
+      "time": 1.738,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 6,
+      "hash": "ebe30dfe27ee86947ecec17b7fc0afdd61e7d50a89401ddb3f028849df83e0b1",
+      "time": 1.758,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 7,
+      "hash": "9c26576ece193285791965ecd99dc22402814a8233e8e60200e58deb4637f0c2",
+      "time": 1.778,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 8,
+      "hash": "6facddcb3323aaa373c979379ea2c3b38a4479769561678e264ffcce09f9c308",
+      "time": 1.758,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 9,
+      "hash": "7658907dacaa6c2b783c8b72b4a3c5830b74b211aa54b5970fa330bc9b57351b",
+      "time": 2.003,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 10,
+      "hash": "da952fa2ac6c33db677f75a4192e24f143d51604f4e8b4304d629b1a2658e3a8",
+      "time": 1.911,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 11,
+      "hash": "cb81093f73416b15b055e98f6c37827a9c0b4f12582ee42229ed62d5daf6aeec",
+      "time": 1.804,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 12,
+      "hash": "f3694e923770a495c56864ab6aa7c4beee57b17d83cfc7e3454e84c4e67c762e",
+      "time": 1.798,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 13,
+      "hash": "4e4310f7322e94a6249782b94228576ed38951f1f4de3ba32d457e3b8be9ea2c",
+      "time": 1.77,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 14,
+      "hash": "defac977ccd5c2a3d12143157bb95197a0be9e7c3cf91c1dd355cbd8d2f0f9e1",
+      "time": 1.851,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 15,
+      "hash": "cb3ec95be9eddaea92858a7afd46d48f04fa43ee686346b9e9d705b6ba21f367",
+      "time": 1.851,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 16,
+      "hash": "7f5c9d8f4fec34123351880e05a2706760b894b149dde5abfea6d587ccd84ce6",
+      "time": 1.96,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 17,
+      "hash": "664379641298b67ee72916e9deea488cb7995299951505309208735a301ef05b",
+      "time": 1.89,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 18,
+      "hash": "a247cece0877c946f7e8cfb2e2d4f095cfc24ef2a919b0793a8e781489ba875f",
+      "time": 1.947,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 19,
+      "hash": "875d7ae0702e507ca379f6151a672a04b47ca31c6272d20c399bf533c50962a9",
+      "time": 1.815,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 20,
+      "hash": "89946fc8ff3d3480f9042c4bfbac623b26e1ecfe853f966c4f012c6a9dd63c2e",
+      "time": 2.004,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 21,
+      "hash": "0cd559d644dccc1f9b0681084de6885808effc8791cee8e6e6c620b5dc4731e3",
+      "time": 2.001,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 22,
+      "hash": "1a97df75610cf0638fff06697e932416b317e108781a2533383cf8ad4d470b94",
+      "time": 1.868,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 23,
+      "hash": "b83106e1d19555a6ee1dfb669330854b2991b04416da15bf1ff2016c58aec107",
+      "time": 2.068,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 24,
+      "hash": "8f0d2520ab87a8c02447337bfe9839ab2e40375e071fae2032c9596f38bead61",
+      "time": 1.909,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 25,
+      "hash": "a3e445625914b3b842dc248cbdbe0f7d96e3a2b79f216b36e570b4b47646c393",
+      "time": 2.101,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 26,
+      "hash": "43711df2fdd061221338ea4deedbe1ada394f8b3a5ce63dcc32b4008b3c6c1a6",
+      "time": 2.055,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 27,
+      "hash": "d88e3a8bce6279bfae6053b5562b7588b3d62fdf558fe79c101c28a2127e7710",
+      "time": 2.039,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 28,
+      "hash": "5d2b7876831f76166262fb31ccd6d72bbe2287c5c4285b9c60638e1512cf319f",
+      "time": 2.074,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 29,
+      "hash": "57385d48fb2e5e38ba977ca098ea01adf228dc806a7940d08a5295fceb351959",
+      "time": 1.988,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 30,
+      "hash": "3ef1a225af8ee196aa79f29e59e63160df8382ba54915f80dae7c1a08232f9a6",
+      "time": 1.765,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 31,
+      "hash": "aad8ecc3148920834125cf903ac43bca0a924ff48de7885d3f2517db4f9e7753",
+      "time": 1.966,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 32,
+      "hash": "8d254aae3e2b1c00c724478a4c497e503b01043ee63ab5820fd011a39e012af6",
+      "time": 1.896,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 33,
+      "hash": "b677a1c49fc68422d07191ba2b0e7d52566273bdfbc2b42d9d1f7fec281bbc67",
+      "time": 1.881,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 34,
+      "hash": "0bd3f2dcc3fd3e6a49322edffe284fbd0959870c7f0efd24e69414e55b4ad573",
+      "time": 1.934,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 35,
+      "hash": "23a0a82c500118e6080fa207c32d29fa451aa2bdc428b3d0ed04f1ece805e32c",
+      "time": 1.974,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 36,
+      "hash": "d92a2f6f79056b2a1a3f0cec0299116b2cd16a420254986fc8654ce9cc857bc6",
+      "time": 2.14,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 37,
+      "hash": "ffca8c5233c70e6840f3badc6679157521de3ccf66817cfe2d268e193571ef0d",
+      "time": 1.879,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 38,
+      "hash": "34dbb9fe1213abcf324b073976f9b1926af28d4a8d92d105cf7e42850474bac2",
+      "time": 2.126,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 39,
+      "hash": "cc723a9bef92cd4312eea4ff224638a6b2d504acdc9520bf456b27627c36556c",
+      "time": 2.112,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 40,
+      "hash": "94d26aef34320ed7ef87b400bceb3284a3609963ef566b9d7778528d2f404b7a",
+      "time": 2.066,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 41,
+      "hash": "3480d0363c20a296d02221df4c5cda71029a456213c215c58eef085b3056f805",
+      "time": 2.19,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 42,
+      "hash": "bf665d22389249e0db6dd839abd0412f1bbda7b8ea77db0445428fc5ecea153b",
+      "time": 2.102,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 43,
+      "hash": "55ce3387efc1da68e087f5482d4e051aa855d0323d0181fa42e1fde958f15839",
+      "time": 2.278,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 44,
+      "hash": "ce601b755e9a63ba5759dd8f31dfa82aeddab41df6cbc150b127c2b032d71aa9",
+      "time": 2.131,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 45,
+      "hash": "49d075b73dea16101baa0fe591c0345681469cc76ef597dbc8cdaa5733480ad9",
+      "time": 2.2,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 46,
+      "hash": "ec9e9e4b00f196afbc9a481f27317d8f8e36dc883be2fae7d2ce3df8ffa948e4",
+      "time": 2.29,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 47,
+      "hash": "1fc7c2437cb58238ad4d33e6e609e99dd00870cfe75007c62e9cbde11344f335",
+      "time": 2.373,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 48,
+      "hash": "57d8e526952f0add2e81d53772d5b245026b149e30704f5dcb14ecc1aaf01ed7",
+      "time": 2.079,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 49,
+      "hash": "4f382187410480100820fd60e363b08a23a4f4437c6d2588c0ef4db751fc4355",
+      "time": 2.052,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 50,
+      "hash": "59a59fa3fe7157adae61573335e17df1feaeefec906725c5e572111cd42ea303",
+      "time": 2.246,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 51,
+      "hash": "2869160a7364992bbbc44a7213fd0eed65fa5a0978dc73b8424f6a94d4c57eab",
+      "time": 2.333,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 52,
+      "hash": "bf4ef91d212c209a0256715f7517c5fbba46e3116be24b0c21d2020acff021c3",
+      "time": 2.108,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 53,
+      "hash": "b14fead7136f3f6e904abff43c8e5b26125b149479b321ace36a63bac61584a1",
+      "time": 2.352,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 54,
+      "hash": "10252c3ad417a4b9865a9e6bc07b393a33d176f8008406b58c6fa7b98d10e555",
+      "time": 1.864,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 55,
+      "hash": "5756e679d7c04d3ef253e9fba9cfcfc215736c3b0f837d08b1160e52f7259bd6",
+      "time": 1.766,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 56,
+      "hash": "2ff5c09ede5070fd0384d3c6892fca5f45d47800da7f936f655345d86b3e64f2",
+      "time": 2.17,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 57,
+      "hash": "2bbcdd0a8d6cf744467739dce919627dba98d65c4f6bf6c28744b2cf85bdc464",
+      "time": 1.732,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 58,
+      "hash": "35790788a99f911710060e578c39918f3c953a254d36909054cab15218ccf703",
+      "time": 1.708,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 59,
+      "hash": "e8d0db3334c681c4fe3c514ec7700c5bd6dd75ddb7a655a0a7185fb150da873d",
+      "time": 1.701,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 60,
+      "hash": "3395d884bc837b59438ad855836ad8c697c7cb07fd90b686a51dc3020a3f403b",
+      "time": 1.731,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 61,
+      "hash": "99285a8491368b5ea5a9966911f0260f37e814caaa0005eb8b46550fc09aa2dd",
+      "time": 1.854,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 62,
+      "hash": "36a224c3aa0aefe8aa36d2077143a2a0f6ee9336a45b699fb992b163302dd66c",
+      "time": 1.72,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 63,
+      "hash": "8b031d89c8e3012c73068986321a280c486e93472936c8be036c04a12b44e9a1",
+      "time": 1.74,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 64,
+      "hash": "f943c9d621c906015f3f5a35036072d026783ad016c1e312d834fd7ffd42da85",
+      "time": 1.828,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 65,
+      "hash": "26ee419c8aeb3a9ebad64b40d2af7ce6615cb3d5317f3ccbea02e8b746abfaaa",
+      "time": 1.978,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 66,
+      "hash": "3dffb5baecabfe9774f8ce3308004976d0aac95afeb92b8925e8a5d59edf799f",
+      "time": 1.804,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 67,
+      "hash": "aa6101a1e3a25cc897f2237c67938eac426aef8fc5240a7b9260b25251ba047e",
+      "time": 1.787,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 68,
+      "hash": "cc0336e5dc1db4fd967fbb6165e7627af3f00d7731a1f7524644c98f342f9535",
+      "time": 1.864,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 69,
+      "hash": "8b1fd8a64d77971a52d3dae4fa8c61c21c3ab8cf2d19041d54152c606b3d04e1",
+      "time": 2.137,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 70,
+      "hash": "33885f283087b76606e2cb46b22fac56fb634976ab8c85e165165ef8efd69929",
+      "time": 2.07,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 71,
+      "hash": "f37607cd4c8e84e3627fcfb33ff54b5a44e4bcf7be77c7ad252d1b39c06e0c60",
+      "time": 1.921,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 72,
+      "hash": "989c5397ca9898c82d977ac0de97438d63bf48930d504d0a9ab742af425ceaaa",
+      "time": 1.805,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 73,
+      "hash": "da52e0e8d5001518d35ea455b824c971a243f7e72e01a392eecf7701f9ae1288",
+      "time": 1.934,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 74,
+      "hash": "c939bbd720836caadbdad714451c122a9de736264b179ed0d7bdc310a5090de4",
+      "time": 1.788,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 75,
+      "hash": "bc4535514747d505c176f06160c8aa0bb72e009a72909302166ff706a1cc1497",
+      "time": 1.696,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 76,
+      "hash": "59735f1e81b41d56716904cc859ac7d2a4a0304d0da0917816dba8aa0819dfc2",
+      "time": 1.714,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 77,
+      "hash": "fea0756ae68455070dbf048cdc912cdc32e0627ae3e0dee6ee0393483751aab2",
+      "time": 1.706,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 78,
+      "hash": "bf92fddfb7c474529e28932aaaa85ad32ac8f55fcc9d183d6634b827cb3906e3",
+      "time": 1.757,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 79,
+      "hash": "e63cf0a1968f346d400d3bbe46d7460761ebb5ad97b6d20d524349d6fbe30be8",
+      "time": 2.027,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 80,
+      "hash": "10e73bbe2a485d3b22812b0f2ebac4f82ee7199655f068a82c158e45228f4c95",
+      "time": 1.905,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 81,
+      "hash": "f16569a2ed496e248836912e6b4016c4de28b69f93d507ce3cce059e9b768b53",
+      "time": 1.88,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 82,
+      "hash": "b52590fe56d885213a8bf0b6dc01e91a4a3a54e837ef5c573d0d7943431d833f",
+      "time": 1.761,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 83,
+      "hash": "3aa26e4411a8cf84031b2092ba26f2f3d06f4b5ec1751e43636e1ad41932b8a3",
+      "time": 1.747,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 84,
+      "hash": "45f8317adb7960b2d48866e25710cad6e20e06721c204d822108f4f84d260063",
+      "time": 1.718,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 85,
+      "hash": "cb5902f33e66388e6f05e905c0b85acd7c879572378b76bacc61b091741496e7",
+      "time": 1.711,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 86,
+      "hash": "71f9c8bb455360cbeaf69c40557143dee325f84df0f2209f29b1f1b4c2adbdcc",
+      "time": 1.718,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 87,
+      "hash": "0462ed31ee75a001805792c22d34d182e3a05977564bcab29853c81689a12895",
+      "time": 1.862,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 88,
+      "hash": "45889466a75f699cdfa128a8d9a9c7e7c6339a6522c21737fd51db17e579efd0",
+      "time": 1.846,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 89,
+      "hash": "2f3e394ac3a498c06a40686b2338345351d5ae3fc54fa3b2afc657aefb3d3df2",
+      "time": 2.0,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 90,
+      "hash": "4826328e1f94662a2a09e447a15a05f98a35949ad96f2c294b070e9d3f1b9b75",
+      "time": 1.969,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 91,
+      "hash": "7ba8aff08474a26bd0224e29f64c8afd60ce21a43c58b0ad7ef6ff85aedecc00",
+      "time": 1.834,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 92,
+      "hash": "8c5169836946df7e565b9ea6486855343312782db2c204b042e248c4b35575c6",
+      "time": 1.852,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 93,
+      "hash": "a84ce048181a428defe751008da85eebdccb15be4fa5d0aaca8f6645ad8bbf7d",
+      "time": 1.856,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 94,
+      "hash": "9d8a202e34baa496e5a912cf05a9af903a257d508387e1be244cd9f9c88a34ca",
+      "time": 1.825,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 95,
+      "hash": "2cb983a8b8dea5c4dfe0f2008e8081e022e11d6cc0d074b33f28ded5fad446fe",
+      "time": 1.933,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 96,
+      "hash": "31461b454e14c5c593d2a5cec686d53eebd151e52c6283ee5ddc4149fbac9c46",
+      "time": 1.871,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 97,
+      "hash": "29569cf18066958947a728289aecca688eb31a254e5fa5e25f42808b4040f6ec",
+      "time": 2.04,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 98,
+      "hash": "d5fda93cd6908f1fc072ef95d7b26c253e9964095099ffe8e52d170ec7f54faa",
+      "time": 2.001,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 99,
+      "hash": "5fa47477d8a8c4d396bcebebf35dbaf8428e936951380c90ded1fe1c4372335c",
+      "time": 1.98,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 100,
+      "hash": "4c4588e233af4d5b13f4dcdd1ea30d7c4522c8b81f37cefb8cf19d9285a9739d",
+      "time": 1.782,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 101,
+      "hash": "28fd41a45b961797428baf0c23e253346cea43ddda643a5563767d61cd55905f",
+      "time": 1.832,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 102,
+      "hash": "2df3b9af1bc7cdd181cd7a4e7cf616070a7b4da6298e356acbb658aeca53db98",
+      "time": 2.015,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 103,
+      "hash": "44765fd8c26d8137a5304f7a90b5d8d4c56b69721035608488494d50746aaed4",
+      "time": 1.888,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 104,
+      "hash": "ad7e4f8a714e3ecda764e614603e00714a4491b109406effb45b469214223651",
+      "time": 1.779,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 105,
+      "hash": "e0113315a5b3b0c55df4511abdf8fa73381791306fc10be9ebbae7965578051c",
+      "time": 2.034,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 106,
+      "hash": "996e254b6a6e20ca95a517744973f7c9226d88cf4bd1744b498248431b1eb50e",
+      "time": 2.123,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 107,
+      "hash": "9ed533c73f667b7ea5b73129699b7afb8b08e94eeecd7f36e9ed48a3f9c7438a",
+      "time": 1.928,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 108,
+      "hash": "e0a4c2df60ec9a370ff55a524d89584ec3a3e085135d8229946377778310d599",
+      "time": 1.753,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 109,
+      "hash": "685f9a478cea450492b4ac7c2bf35050d0034c4f3e050729c1935a43ec8004ca",
+      "time": 1.924,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 110,
+      "hash": "23e2a7209536c3d139aa8b61feb9bfb82ca97c345b86f5c210e5f779e2d92263",
+      "time": 1.969,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 111,
+      "hash": "4c66c60d0e542a1005dcf735a7ad0e455b9f223baaf6d3fe32b0edef18b13b6c",
+      "time": 2.115,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 112,
+      "hash": "7ff41f7d85ee9ebc43106f0670ed534ec123bc1cbb41aaf3c89b653140dde946",
+      "time": 2.135,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 113,
+      "hash": "eca815e6d5bc9f6cf22777ce3f50e91ffc4cf70caf16f0bf7563c769c028cf23",
+      "time": 1.986,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 114,
+      "hash": "0552962a55c8e0358a1ed3692981a7f75fd11d8b96a5abbd05580eeb4508e67e",
+      "time": 1.997,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 115,
+      "hash": "e1e1193fd007b612d292e14437e9ad6cd805460d87a979bab6b016929a588c9b",
+      "time": 1.795,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 116,
+      "hash": "b30d24906fcdaf1a77f91d40bebb6e236dccf01fa5b2613bdc695da8ed1dcfb4",
+      "time": 1.914,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 117,
+      "hash": "7219a9cbc8ef8819342f7a23b1858659acd1d9e2dbb4ee320c0fbd8c06016908",
+      "time": 1.881,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 118,
+      "hash": "cd5e28845ade52b247818d4c9ced0fe31d4f371a0727416c5e106c68a23b30e0",
+      "time": 1.872,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 119,
+      "hash": "c635ded26c38930639356f5530e5feaf4281fb625292ce5382fe0ae1729645dd",
+      "time": 2.204,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 120,
+      "hash": "6e2c803b42246355906c8fe4ed1dfd04df1a2c4f814952e0d376979a988a36db",
+      "time": 2.159,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 121,
+      "hash": "7a54b00958fd6d70fb8e441e69a748da3ebc5dbfd22a0b0bbcffa1b5a4b51f65",
+      "time": 1.916,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 122,
+      "hash": "1974145d2cb7965a59cf122cc8e0f59b165545556844232ba68d819b495b95b8",
+      "time": 1.714,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 123,
+      "hash": "1f660e4a07ad6c9fb67649fe23d1d07d9f8eab7d963f43d8da7d807793201935",
+      "time": 1.981,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 124,
+      "hash": "d67f30508a5b2bb837b6f9a1b35a1cf9b495f74872ebb5b63259582eaa78bc90",
+      "time": 1.684,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 125,
+      "hash": "8a23bd62dec354fa7251b67fa10d5f52aab7f4196229b05b53fcd11a4fa08553",
+      "time": 1.687,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 126,
+      "hash": "fb5b64b12f76ed0aba39bb4295f9382caf36d7bc2363d35b7020e2d6612704eb",
+      "time": 1.741,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 127,
+      "hash": "65bab4fada1c793e9075e2f3ee81919a71ac8f33abfa2abfca39858cae139d84",
+      "time": 2.112,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 128,
+      "hash": "8e766d67941cf962b1b647fe66550c07b2342066bbc0b54a4154e63984cc2de3",
+      "time": 1.697,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 129,
+      "hash": "d9033341fa3950f2586f5761edc4eff7ab7b905eff66dd9325f01858811cfa0b",
+      "time": 1.837,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 130,
+      "hash": "55d44424352cb2d40112b4d9dddafd4b42ed75aa07e3a3753a606f48c034bd13",
+      "time": 1.724,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 131,
+      "hash": "76c0dc635a1cc6f368cde6f3374030bf98336c2e480bb45f23335bdc8b1b6a65",
+      "time": 1.888,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 132,
+      "hash": "145636bc3299afc8ea95cc612361d3fab31aa00cba69fd87d035ff6e2c8e58ed",
+      "time": 1.702,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 133,
+      "hash": "643cc29a19edf53ed5f22fafa33075fee8ef526c2303f0e6992d2888caa23404",
+      "time": 1.727,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 134,
+      "hash": "124def1a28ee990beefa10aac825d01e769e04427ebb943570c5e6bf6be3b35a",
+      "time": 1.839,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 135,
+      "hash": "e974483fb0f2e1f9a46ed371d345d5206e026ae3a9d173fdd6c0b8328360a4ed",
+      "time": 1.871,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 136,
+      "hash": "7f4726a1ff1f9f6b3bb4bc99210106734dbd9a434fc3b10820c4e53d5c4cacee",
+      "time": 1.704,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 137,
+      "hash": "23451045a3f9782d8ed1d0c52b90aabb6b0ed87cae9fd78358effde4b9b5015e",
+      "time": 1.693,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 138,
+      "hash": "24dfefa6cae39b3f0361c6cb48173311add6d8c053d48afa9f092d38f3de04d2",
+      "time": 1.738,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 139,
+      "hash": "b25c8174f86fe1540d9438fbdad5b0916cff6c7945c2a4fdd74123cd8b57b322",
+      "time": 1.659,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 140,
+      "hash": "e0a1c53c8ae65b282989b7a142a0c87f3bf47cc26336f17a7d23822eea8fd85b",
+      "time": 1.725,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 141,
+      "hash": "fa2fe1e3f70464e6d1c81cf76f0cea24fc1383685384e31db1fefee66405c1bb",
+      "time": 1.884,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 142,
+      "hash": "32c905d0c0283dffe7503332f8688f87250d20c8e24d9d70c7669f4dce008da9",
+      "time": 1.732,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 143,
+      "hash": "b2b8c9fc8bf9b8b14afac630a55d9762a69840d1b6b56998062c27c9561628ec",
+      "time": 1.835,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    },
+    {
+      "frame": 144,
+      "hash": "585e3a868d8dd516b9d91c8e7fb85ddae4f7624d01588f3906a3874f75fb53ae",
+      "time": 1.699,
+      "camera": "CAM 01  汴水来舟   •   reach"
+    }
+  ]
+}

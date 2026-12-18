@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+if [ "${1:-}" = "export" ]; then
+    shift
+    exec .tools/venv/bin/python scripts/export_cut.py "$@"
+fi
+exec .tools/venv/bin/python scripts/film.py "$@"

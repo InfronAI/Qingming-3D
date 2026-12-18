@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "serena",
+    "text": "你才是蚂蚁！",
+    "instruct": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。佯装生气，笑着反驳，又快又俏皮。",
+    "seed": 106408869,
+    "temperature": 0.78
+  },
+  "seconds": 1.28,
+  "rate": 24000,
+  "elapsed": 1.388,
+  "hash": "c3198bdece4ad5848c56c213e341a7f9b6df2dd4d91e10005f4a74d5cfbe4722"
+}

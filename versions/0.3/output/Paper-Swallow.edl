@@ -1,0 +1,247 @@
+TITLE: PAPER-SWALLOW 0.3
+FCM: NON-DROP FRAME
+
+001  SWALLOW  V     C        00:00:00:00 00:00:06:00 00:00:00:00 00:00:06:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: skim
+
+002  SWALLOW  V     C        00:00:06:00 00:00:12:00 00:00:06:00 00:00:12:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: willow
+
+003  SWALLOW  V     C        00:00:12:00 00:00:16:00 00:00:12:00 00:00:16:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: knock
+
+004  SWALLOW  V     C        00:00:16:00 00:00:22:00 00:00:16:00 00:00:22:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: promise
+
+005  SWALLOW  V     C        00:00:22:00 00:00:27:00 00:00:22:00 00:00:27:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: sign
+
+006  SWALLOW  V     C        00:00:27:00 00:00:32:00 00:00:27:00 00:00:32:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: rush
+
+007  SWALLOW  V     C        00:00:32:00 00:00:38:00 00:00:32:00 00:00:38:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: shop
+
+008  SWALLOW  V     C        00:00:38:00 00:00:43:00 00:00:38:00 00:00:43:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: ribs
+
+009  SWALLOW  V     C        00:00:43:00 00:00:50:00 00:00:43:00 00:00:50:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: brush
+
+010  SWALLOW  V     C        00:00:50:00 00:00:55:00 00:00:50:00 00:00:55:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: tails
+
+011  SWALLOW  V     C        00:00:55:00 00:01:00:00 00:00:55:00 00:01:00:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: reveal
+
+012  SWALLOW  V     C        00:01:00:00 00:01:05:00 00:01:00:00 00:01:05:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: carry
+
+013  SWALLOW  V     C        00:01:05:00 00:01:11:00 00:01:05:00 00:01:11:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: launch
+
+014  SWALLOW  V     C        00:01:11:00 00:01:15:00 00:01:11:00 00:01:15:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: reel
+
+015  SWALLOW  V     C        00:01:15:00 00:01:20:00 00:01:15:00 00:01:20:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: wind
+
+016  SWALLOW  V     C        00:01:20:00 00:01:26:00 00:01:20:00 00:01:26:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: aloft
+
+017  SWALLOW  V     C        00:01:26:00 00:01:31:00 00:01:26:00 00:01:31:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: scan
+
+018  SWALLOW  V     C        00:01:31:00 00:01:35:00 00:01:31:00 00:01:35:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: higher
+
+019  SWALLOW  V     C        00:01:35:00 00:01:39:00 00:01:35:00 00:01:39:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: gust
+
+020  SWALLOW  V     C        00:01:39:00 00:01:44:00 00:01:39:00 00:01:44:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: strain
+
+021  SWALLOW  V     C        00:01:44:00 00:01:47:00 00:01:44:00 00:01:47:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: snap
+
+022  SWALLOW  V     C        00:01:47:00 00:01:52:00 00:01:47:00 00:01:52:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: escape
+
+023  SWALLOW  V     C        00:01:52:00 00:01:57:00 00:01:52:00 00:01:57:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: pursuit
+
+024  SWALLOW  V     C        00:01:57:00 00:02:01:00 00:01:57:00 00:02:01:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: spill
+
+025  SWALLOW  V     C        00:02:01:00 00:02:06:00 00:02:01:00 00:02:06:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: choice
+
+026  SWALLOW  V     C        00:02:06:00 00:02:11:00 00:02:06:00 00:02:11:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: caught
+
+027  SWALLOW  V     C        00:02:11:00 00:02:17:00 00:02:11:00 00:02:17:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: find
+
+028  SWALLOW  V     C        00:02:17:00 00:02:23:00 00:02:17:00 00:02:23:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: reach
+
+029  SWALLOW  V     C        00:02:23:00 00:02:27:00 00:02:23:00 00:02:27:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: tow
+
+030  SWALLOW  V     C        00:02:27:00 00:02:31:00 00:02:27:00 00:02:31:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: hull
+
+031  SWALLOW  V     C        00:02:31:00 00:02:36:00 00:02:31:00 00:02:36:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: street
+
+032  SWALLOW  V     C        00:02:36:00 00:02:40:00 00:02:36:00 00:02:40:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: call
+
+033  SWALLOW  V     C        00:02:40:00 00:02:44:00 00:02:40:00 00:02:44:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: look
+
+034  SWALLOW  V     C        00:02:44:00 00:02:48:00 00:02:44:00 00:02:48:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: bow
+
+035  SWALLOW  V     C        00:02:48:00 00:02:51:00 00:02:48:00 00:02:51:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: coil
+
+036  SWALLOW  V     C        00:02:51:00 00:02:56:00 00:02:51:00 00:02:56:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: scroll
+
+037  SWALLOW  V     C        00:02:56:00 00:03:00:00 00:02:56:00 00:03:00:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: purchase
+
+038  SWALLOW  V     C        00:03:00:00 00:03:04:00 00:03:00:00 00:03:04:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: haul
+
+039  SWALLOW  V     C        00:03:04:00 00:03:08:00 00:03:04:00 00:03:08:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: step
+
+040  SWALLOW  V     C        00:03:08:00 00:03:12:00 00:03:08:00 00:03:12:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: align
+
+041  SWALLOW  V     C        00:03:12:00 00:03:17:00 00:03:12:00 00:03:17:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: belly
+
+042  SWALLOW  V     C        00:03:17:00 00:03:21:00 00:03:17:00 00:03:21:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: listen
+
+043  SWALLOW  V     C        00:03:21:00 00:03:26:00 00:03:21:00 00:03:26:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: out
+
+044  SWALLOW  V     C        00:03:26:00 00:03:30:00 00:03:26:00 00:03:30:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: relief
+
+045  SWALLOW  V     C        00:03:30:00 00:03:34:00 00:03:30:00 00:03:34:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: wake
+
+046  SWALLOW  V     C        00:03:34:00 00:03:39:00 00:03:34:00 00:03:39:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: part
+
+047  SWALLOW  V     C        00:03:39:00 00:03:44:00 00:03:39:00 00:03:44:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: loose
+
+048  SWALLOW  V     C        00:03:44:00 00:03:49:00 00:03:44:00 00:03:49:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: fall
+
+049  SWALLOW  V     C        00:03:49:00 00:03:53:00 00:03:49:00 00:03:53:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: spot
+
+050  SWALLOW  V     C        00:03:53:00 00:03:59:00 00:03:53:00 00:03:59:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: rescue
+
+051  SWALLOW  V     C        00:03:59:00 00:04:04:00 00:03:59:00 00:04:04:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: recognize
+
+052  SWALLOW  V     C        00:04:04:00 00:04:10:00 00:04:04:00 00:04:10:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: patch
+
+053  SWALLOW  V     C        00:04:10:00 00:04:15:00 00:04:10:00 00:04:15:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: sew
+
+054  SWALLOW  V     C        00:04:15:00 00:04:22:00 00:04:15:00 00:04:22:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: answer
+
+055  SWALLOW  V     C        00:04:22:00 00:04:27:00 00:04:22:00 00:04:27:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: echo
+
+056  SWALLOW  V     C        00:04:27:00 00:04:32:00 00:04:27:00 00:04:32:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: runhome
+
+057  SWALLOW  V     C        00:04:32:00 00:04:38:00 00:04:32:00 00:04:38:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: return
+
+058  SWALLOW  V     C        00:04:38:00 00:04:44:00 00:04:38:00 00:04:44:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: embrace
+
+059  SWALLOW  V     C        00:04:44:00 00:04:48:00 00:04:44:00 00:04:48:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: blue
+
+060  SWALLOW  V     C        00:04:48:00 00:04:54:00 00:04:48:00 00:04:54:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: together
+
+061  SWALLOW  V     C        00:04:54:00 00:05:00:00 00:04:54:00 00:05:00:00
+* FROM CLIP NAME: Paper-Swallow.mov
+* COMMENT: home
+

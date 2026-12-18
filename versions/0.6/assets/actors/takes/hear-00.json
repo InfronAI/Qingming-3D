@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "vivian",
+    "text": "嘘，听。",
+    "instruct": "热心直爽的中年女子，亲切的普通话。轻声提示旁边的人安静，先嘘一声再说听。",
+    "seed": 52905628,
+    "temperature": 0.78
+  },
+  "seconds": 1.6,
+  "rate": 24000,
+  "elapsed": 1.873,
+  "hash": "4666083f501460ee5fef316c32fd16407ea635441ba9f4b306904789b4d345f1"
+}

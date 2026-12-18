@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "serena",
+    "text": "瞧什么呢？",
+    "instruct": "年轻女子，好奇地询问身旁的人，语速稍快，亲切清脆。",
+    "seed": 745009,
+    "temperature": 0.78
+  },
+  "seconds": 0.88,
+  "rate": 24000,
+  "elapsed": 1.074,
+  "hash": "d25095511aacc33a1f0fcde309ea19a144f7af2df438f19363a6af0051883506"
+}

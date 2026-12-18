@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "借过！借过！",
+    "instruct": "年轻男子，明朗温和的哥哥，普通话自然亲切。人多挤不过去，急切地向人群喊两遍。",
+    "seed": 37414237,
+    "temperature": 0.69
+  },
+  "seconds": 1.28,
+  "rate": 24000,
+  "elapsed": 0.691,
+  "hash": "9a0900ff038e1728dec61592fbc5e52beafac7c00ebc73f979faaf3c7ddae019"
+}

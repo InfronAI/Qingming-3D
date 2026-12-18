@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "vivian",
+    "text": "过了，船过去了！",
+    "instruct": "热心直爽的中年女子，亲切的普通话。松了一口气，兴奋地告诉身边的人。",
+    "seed": 173299623,
+    "temperature": 0.69
+  },
+  "seconds": 1.68,
+  "rate": 24000,
+  "elapsed": 0.961,
+  "hash": "cca5efbcdd489782248fd8e7d0b92e5f132535325f3d1b722e5d6b988eaf33c5"
+}

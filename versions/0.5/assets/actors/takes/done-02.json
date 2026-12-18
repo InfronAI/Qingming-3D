@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "ryan",
+    "text": "稳当着呢。",
+    "instruct": "年轻汉子终于忙完，压低嗓音，自信地笑着说，语速稍快。",
+    "seed": 3009560,
+    "temperature": 0.69
+  },
+  "seconds": 0.88,
+  "rate": 24000,
+  "elapsed": 0.95,
+  "hash": "5c2c543e74d71bb29b6344931b39fddfd25a4fa3d3ee50d5646b4bfee00ac90a"
+}

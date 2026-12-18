@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "您慢用。",
+    "instruct": "年轻小伙子递给客人东西，亲切地轻声笑着说。",
+    "seed": 49645108,
+    "temperature": 0.89
+  },
+  "seconds": 0.96,
+  "rate": 24000,
+  "elapsed": 1.088,
+  "hash": "efa9e10d2880838ab851b03a81efa49d90d7337af6b9f7491048405b3968e0eb"
+}

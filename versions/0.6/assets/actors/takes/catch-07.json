@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "接好了！",
+    "instruct": "大声招呼远处的同伴，年轻男声，响亮干脆。",
+    "seed": 90938460,
+    "temperature": 0.95
+  },
+  "seconds": 0.72,
+  "rate": 24000,
+  "elapsed": 0.426,
+  "hash": "fc39bac5174e4cb29f2eec02ac9099e4121c0b393b847d458251870bf55b1674"
+}

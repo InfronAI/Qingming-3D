@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "ryan",
+    "text": "来，一齐使劲！",
+    "instruct": "用力的低沉男声，带着节奏吆喝同伴，利落有劲。",
+    "seed": 238040524,
+    "temperature": 0.95
+  },
+  "seconds": 1.84,
+  "rate": 24000,
+  "elapsed": 1.195,
+  "hash": "efa65f37dbbd44e761d9565d12d59149e5a4afcee122aab785d3300df2fba30d"
+}

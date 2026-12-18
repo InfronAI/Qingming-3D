@@ -1,0 +1,21 @@
+{
+  "shot": "rigging",
+  "name": "清明上河图  ·  16  理索",
+  "order": 16,
+  "frames": 144,
+  "objects": 485,
+  "actors": 55,
+  "meshes": 411,
+  "vertices": 1031219,
+  "deformations": 144,
+  "limbs": {
+    "理绳人  ·  4632": [
+      0.576,
+      2.6667,
+      0.7453,
+      5.8333
+    ]
+  },
+  "external": [],
+  "sha256": "65eda8fddcce4b88790d0076f4372f34e6d6d4b90dc8f0ac8bb8ee78ffc72a75"
+}

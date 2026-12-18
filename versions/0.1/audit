@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+if [ "$#" = 0 ]; then
+  set -- creek city market fruit flour steam coin soup shop gate street toast cups return
+fi
+for shot do
+  ./blend "$shot.blend" --python-exit-code 1 -P scripts/audit_scene.py
+done

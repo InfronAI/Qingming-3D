@@ -1,0 +1,2670 @@
+{
+  "bridge": {
+    "key": [
+      "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "bridge",
+    "frames": 1680,
+    "animated": 819,
+    "rotation_tracks": 641,
+    "worst": {
+      "rotation": {
+        "name": "燕 3 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          22.79363,
+          1658
+        ],
+        "shift": [
+          0.42781,
+          1647
+        ],
+        "change": [
+          0.35758,
+          1540
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "燕 4 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          22.57298,
+          1663
+        ],
+        "shift": [
+          0.43787,
+          1676
+        ],
+        "change": [
+          0.30852,
+          1540
+        ],
+        "format": "rotation_euler"
+      },
+      "change": {
+        "name": "燕 1 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          13.38415,
+          33
+        ],
+        "shift": [
+          0.41709,
+          105
+        ],
+        "change": [
+          0.36878,
+          164
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": [
+      {
+        "name": "燕 1 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          13.38415,
+          33
+        ],
+        "shift": [
+          0.41709,
+          105
+        ],
+        "change": [
+          0.36878,
+          164
+        ],
+        "format": "rotation_euler"
+      },
+      {
+        "name": "燕 2 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          17.36653,
+          39
+        ],
+        "shift": [
+          0.42296,
+          56
+        ],
+        "change": [
+          0.36298,
+          164
+        ],
+        "format": "rotation_euler"
+      },
+      {
+        "name": "燕 3 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          22.79363,
+          1658
+        ],
+        "shift": [
+          0.42781,
+          1647
+        ],
+        "change": [
+          0.35758,
+          1540
+        ],
+        "format": "rotation_euler"
+      }
+    ]
+  },
+  "brook": {
+    "key": [
+      "f6c671aa509dc453bdc7471e54d1c0ca7cfdb8d0fea270ec726bdd5deef32465",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "brook",
+    "frames": 216,
+    "animated": 50,
+    "rotation_tracks": 43,
+    "worst": {
+      "rotation": {
+        "name": "驴首 · poll.003",
+        "type": "MESH",
+        "space": "鞍鞯.003",
+        "rotation": [
+          2.74408,
+          50
+        ],
+        "shift": [
+          0.01699,
+          24
+        ],
+        "change": [
+          0.01353,
+          159
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  brook",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.139,
+          216
+        ],
+        "shift": [
+          0.08544,
+          177
+        ],
+        "change": [
+          0.00024,
+          97
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "驴首 · poll.003",
+        "type": "MESH",
+        "space": "鞍鞯.003",
+        "rotation": [
+          2.74408,
+          50
+        ],
+        "shift": [
+          0.01699,
+          24
+        ],
+        "change": [
+          0.01353,
+          159
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "train": {
+    "key": [
+      "5628697b43a63b91032cf4197e8f189c6e122472c27bb7d6a122cf1191f1c45d",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "train",
+    "frames": 144,
+    "animated": 51,
+    "rotation_tracks": 43,
+    "worst": {
+      "rotation": {
+        "name": "驴首 · poll.004",
+        "type": "MESH",
+        "space": "鞍鞯.004",
+        "rotation": [
+          2.68008,
+          46
+        ],
+        "shift": [
+          0.01622,
+          96
+        ],
+        "change": [
+          0.00619,
+          37
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  train",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.37125,
+          111
+        ],
+        "shift": [
+          0.04732,
+          73
+        ],
+        "change": [
+          0.00038,
+          2
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "驴首 · poll.003",
+        "type": "MESH",
+        "space": "鞍鞯.003",
+        "rotation": [
+          2.52324,
+          68
+        ],
+        "shift": [
+          0.01734,
+          144
+        ],
+        "change": [
+          0.01353,
+          89
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "hoof": {
+    "key": [
+      "230035c140aabc5a58759a172c5a838b6724d350ef5c2a67642844515500256e",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "hoof",
+    "frames": 120,
+    "animated": 50,
+    "rotation_tracks": 43,
+    "worst": {
+      "rotation": {
+        "name": "驴首 · poll.001",
+        "type": "MESH",
+        "space": "鞍鞯.001",
+        "rotation": [
+          2.73796,
+          3
+        ],
+        "shift": [
+          0.01665,
+          67
+        ],
+        "change": [
+          0.00652,
+          40
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "驮驴 · 0",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          0.0,
+          2
+        ],
+        "shift": [
+          0.03546,
+          3
+        ],
+        "change": [
+          0.0,
+          38
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  3251",
+        "rotation": [
+          0.91718,
+          13
+        ],
+        "shift": [
+          0.01423,
+          18
+        ],
+        "change": [
+          0.01275,
+          22
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "hamlet": {
+    "key": [
+      "f095190d4c925319c5093307772d5718cad69c9fd7684602e0cb35772bd3e7a3",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "hamlet",
+    "frames": 144,
+    "animated": 50,
+    "rotation_tracks": 43,
+    "worst": {
+      "rotation": {
+        "name": "驴首 · poll.003",
+        "type": "MESH",
+        "space": "鞍鞯.003",
+        "rotation": [
+          2.71802,
+          8
+        ],
+        "shift": [
+          0.01698,
+          40
+        ],
+        "change": [
+          0.01353,
+          73
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  hamlet",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.1926,
+          144
+        ],
+        "shift": [
+          0.09145,
+          74
+        ],
+        "change": [
+          0.00072,
+          2
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "驴首 · poll.003",
+        "type": "MESH",
+        "space": "鞍鞯.003",
+        "rotation": [
+          2.71802,
+          8
+        ],
+        "shift": [
+          0.01698,
+          40
+        ],
+        "change": [
+          0.01353,
+          73
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "copse": {
+    "key": [
+      "c27cee94d0448fdb62b25cb1176c1616294360629a437039b247e5d45b6134e7",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "copse",
+    "frames": 144,
+    "animated": 36,
+    "rotation_tracks": 31,
+    "worst": {
+      "rotation": {
+        "name": "驴首 · poll",
+        "type": "MESH",
+        "space": "鞍鞯",
+        "rotation": [
+          2.37269,
+          102
+        ],
+        "shift": [
+          0.01528,
+          8
+        ],
+        "change": [
+          0.0112,
+          61
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  copse",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.22857,
+          58
+        ],
+        "shift": [
+          0.07444,
+          118
+        ],
+        "change": [
+          0.00065,
+          60
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.001",
+        "type": "MESH",
+        "space": "挑担  ·  3273",
+        "rotation": [
+          1.07826,
+          26
+        ],
+        "shift": [
+          0.0196,
+          12
+        ],
+        "change": [
+          0.01604,
+          16
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "sedan": {
+    "key": [
+      "b97e628f14c7a7d5ec8f7ec57128b5fdae510fb5100c2e4b9874939d4c0a0c79",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "sedan",
+    "frames": 168,
+    "animated": 38,
+    "rotation_tracks": 31,
+    "worst": {
+      "rotation": {
+        "name": "驴首 · poll",
+        "type": "MESH",
+        "space": "鞍鞯",
+        "rotation": [
+          2.50991,
+          86
+        ],
+        "shift": [
+          0.01545,
+          59
+        ],
+        "change": [
+          0.01119,
+          159
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "抬轿",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          0.0,
+          2
+        ],
+        "shift": [
+          0.03704,
+          121
+        ],
+        "change": [
+          0.0,
+          113
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.001",
+        "type": "MESH",
+        "space": "挑担  ·  3273",
+        "rotation": [
+          1.0771,
+          29
+        ],
+        "shift": [
+          0.01883,
+          14
+        ],
+        "change": [
+          0.01631,
+          10
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "retinue": {
+    "key": [
+      "5daf33420afd9107cbbfd8501dd5e85e2cebc9aaf781c1ffd03c4886bb019426",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "retinue",
+    "frames": 144,
+    "animated": 40,
+    "rotation_tracks": 31,
+    "worst": {
+      "rotation": {
+        "name": "驴首 · poll",
+        "type": "MESH",
+        "space": "鞍鞯",
+        "rotation": [
+          2.59509,
+          64
+        ],
+        "shift": [
+          0.01572,
+          84
+        ],
+        "change": [
+          0.00581,
+          7
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "抬轿",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          0.0,
+          2
+        ],
+        "shift": [
+          0.03704,
+          120
+        ],
+        "change": [
+          0.0,
+          119
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "交领与系带 · jacket.007",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  3247",
+        "rotation": [
+          1.07594,
+          28
+        ],
+        "shift": [
+          0.01166,
+          29
+        ],
+        "change": [
+          0.01369,
+          13
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "byway": {
+    "key": [
+      "379e823f416b41392daae874074c9e132b463d2984d6ba41b864598a1d0c5336",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "byway",
+    "frames": 168,
+    "animated": 58,
+    "rotation_tracks": 46,
+    "worst": {
+      "rotation": {
+        "name": "驴首 · poll.002",
+        "type": "MESH",
+        "space": "鞍鞯.002",
+        "rotation": [
+          2.9682,
+          168
+        ],
+        "shift": [
+          0.01869,
+          157
+        ],
+        "change": [
+          0.00821,
+          160
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  byway",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.17291,
+          113
+        ],
+        "shift": [
+          0.09779,
+          143
+        ],
+        "change": [
+          0.00177,
+          91
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.001",
+        "type": "MESH",
+        "space": "挑担  ·  3273",
+        "rotation": [
+          1.0801,
+          22
+        ],
+        "shift": [
+          0.01997,
+          20
+        ],
+        "change": [
+          0.01671,
+          25
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "inlet": {
+    "key": [
+      "f56f94c37e93ecb0aaa858b30f39eb133cf3de2585c9b496ae8f7d8628a32648",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "inlet",
+    "frames": 168,
+    "animated": 112,
+    "rotation_tracks": 96,
+    "worst": {
+      "rotation": {
+        "name": "面 · scarf.001",
+        "type": "MESH",
+        "space": "街坊  ·  4551",
+        "rotation": [
+          1.31178,
+          56
+        ],
+        "shift": [
+          0.00236,
+          29
+        ],
+        "change": [
+          0.00227,
+          19
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  inlet",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.20034,
+          168
+        ],
+        "shift": [
+          0.09155,
+          143
+        ],
+        "change": [
+          0.00112,
+          89
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.001",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  4575",
+        "rotation": [
+          1.23822,
+          23
+        ],
+        "shift": [
+          0.02242,
+          12
+        ],
+        "change": [
+          0.02294,
+          16
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "rope": {
+    "key": [
+      "e1ba1068d83f354ae7089d0c128eb2f380a72f1be803db17877cdc0a8432c955",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "rope",
+    "frames": 120,
+    "animated": 110,
+    "rotation_tracks": 94,
+    "worst": {
+      "rotation": {
+        "name": "摄影机  ·  rope",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          1.63616,
+          55
+        ],
+        "shift": [
+          0.01327,
+          61
+        ],
+        "change": [
+          0.00028,
+          2
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "往来  ·  passerby  ·  4573",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          0.0,
+          0
+        ],
+        "shift": [
+          0.04121,
+          70
+        ],
+        "change": [
+          0.0,
+          69
+        ],
+        "format": null
+      },
+      "change": {
+        "name": "担头 · hanging load.001",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  4575",
+        "rotation": [
+          1.23822,
+          23
+        ],
+        "shift": [
+          0.02242,
+          12
+        ],
+        "change": [
+          0.02294,
+          16
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "plank": {
+    "key": [
+      "32b46c22f0f38f2596ff554a8fc060cf7f8d2713a71dc259cd706a072aad6874",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "plank",
+    "frames": 144,
+    "animated": 117,
+    "rotation_tracks": 100,
+    "worst": {
+      "rotation": {
+        "name": "面 · scarf.001",
+        "type": "MESH",
+        "space": "街坊  ·  4551",
+        "rotation": [
+          1.31178,
+          56
+        ],
+        "shift": [
+          0.00236,
+          29
+        ],
+        "change": [
+          0.00227,
+          19
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "卸下的麻包",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          0.69627,
+          72
+        ],
+        "shift": [
+          0.04535,
+          75
+        ],
+        "change": [
+          0.01023,
+          136
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.001",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  4575",
+        "rotation": [
+          1.23822,
+          23
+        ],
+        "shift": [
+          0.02242,
+          12
+        ],
+        "change": [
+          0.02294,
+          16
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "stack": {
+    "key": [
+      "237ee917f99b1814b92b087e43ec94b63397e29566063a5e75c1b038a9f97931",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "stack",
+    "frames": 120,
+    "animated": 112,
+    "rotation_tracks": 94,
+    "worst": {
+      "rotation": {
+        "name": "交领与系带 · jacket.027",
+        "type": "MESH",
+        "space": "背包脚夫  ·  4473",
+        "rotation": [
+          2.37339,
+          104
+        ],
+        "shift": [
+          0.01664,
+          106
+        ],
+        "change": [
+          0.00481,
+          7
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "往来  ·  passerby  ·  4573",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          0.0,
+          0
+        ],
+        "shift": [
+          0.04121,
+          16
+        ],
+        "change": [
+          0.0,
+          15
+        ],
+        "format": null
+      },
+      "change": {
+        "name": "担头 · hanging load.001",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  4575",
+        "rotation": [
+          1.23822,
+          23
+        ],
+        "shift": [
+          0.02242,
+          12
+        ],
+        "change": [
+          0.02294,
+          16
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "tally": {
+    "key": [
+      "6c2f6b6cc40dbae4fc708c17397a901d92f9282772c512a937fc07eee62e6094",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "tally",
+    "frames": 144,
+    "animated": 112,
+    "rotation_tracks": 94,
+    "worst": {
+      "rotation": {
+        "name": "背包脚夫  ·  4473",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          6.06022,
+          30
+        ],
+        "shift": [
+          0.05221,
+          74
+        ],
+        "change": [
+          0.01594,
+          75
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "背包脚夫  ·  4473",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          6.06022,
+          30
+        ],
+        "shift": [
+          0.05221,
+          74
+        ],
+        "change": [
+          0.01594,
+          75
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.001",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  4575",
+        "rotation": [
+          1.23822,
+          23
+        ],
+        "shift": [
+          0.02242,
+          12
+        ],
+        "change": [
+          0.02294,
+          16
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "tables": {
+    "key": [
+      "d73ecdc7e4a23676b29448ec3ff76a0807d4b2b0cf65db7a45c7ffb682a8c8d6",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "tables",
+    "frames": 120,
+    "animated": 100,
+    "rotation_tracks": 82,
+    "worst": {
+      "rotation": {
+        "name": "棚下端盘  ·  4602",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          3.75832,
+          90
+        ],
+        "shift": [
+          0.04841,
+          50
+        ],
+        "change": [
+          0.00431,
+          112
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "棚下端盘  ·  4602",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          3.75832,
+          90
+        ],
+        "shift": [
+          0.04841,
+          50
+        ],
+        "change": [
+          0.00431,
+          112
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.001",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  4575",
+        "rotation": [
+          1.23822,
+          23
+        ],
+        "shift": [
+          0.02242,
+          12
+        ],
+        "change": [
+          0.02294,
+          16
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "moored": {
+    "key": [
+      "dfe852d1739a1d069045d8b33f0b06bc6ce018440eb39d400e413318966814b9",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "moored",
+    "frames": 144,
+    "animated": 165,
+    "rotation_tracks": 139,
+    "worst": {
+      "rotation": {
+        "name": "交领与系带 · jacket.052",
+        "type": "MESH",
+        "space": "牵纤  ·  102",
+        "rotation": [
+          1.75782,
+          34
+        ],
+        "shift": [
+          0.01361,
+          26
+        ],
+        "change": [
+          0.01358,
+          29
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  moored",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.5086,
+          144
+        ],
+        "shift": [
+          0.1639,
+          116
+        ],
+        "change": [
+          0.00158,
+          59
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.003",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  4822",
+        "rotation": [
+          1.26498,
+          7
+        ],
+        "shift": [
+          0.02194,
+          25
+        ],
+        "change": [
+          0.0219,
+          25
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "rigging": {
+    "key": [
+      "65eda8fddcce4b88790d0076f4372f34e6d6d4b90dc8f0ac8bb8ee78ffc72a75",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "rigging",
+    "frames": 144,
+    "animated": 166,
+    "rotation_tracks": 139,
+    "worst": {
+      "rotation": {
+        "name": "交领与系带 · jacket.052",
+        "type": "MESH",
+        "space": "牵纤  ·  102",
+        "rotation": [
+          1.76123,
+          28
+        ],
+        "shift": [
+          0.01361,
+          20
+        ],
+        "change": [
+          0.01358,
+          23
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "汴河漕船  ·  freighter",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          0.0334,
+          2
+        ],
+        "shift": [
+          0.04768,
+          83
+        ],
+        "change": [
+          0.00017,
+          18
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.003",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  4822",
+        "rotation": [
+          1.26498,
+          7
+        ],
+        "shift": [
+          0.02194,
+          25
+        ],
+        "change": [
+          0.0219,
+          25
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "cable": {
+    "key": [
+      "2725235815e8cf3dc0a5b78ff6020b7ac7cedf8a9d6dbdb124ee0f142c062149",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "cable",
+    "frames": 120,
+    "animated": 165,
+    "rotation_tracks": 139,
+    "worst": {
+      "rotation": {
+        "name": "交领与系带 · jacket.052",
+        "type": "MESH",
+        "space": "牵纤  ·  102",
+        "rotation": [
+          1.75257,
+          22
+        ],
+        "shift": [
+          0.01361,
+          14
+        ],
+        "change": [
+          0.01358,
+          17
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  cable",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.79408,
+          83
+        ],
+        "shift": [
+          0.21914,
+          40
+        ],
+        "change": [
+          0.01011,
+          61
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.003",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  4822",
+        "rotation": [
+          1.26498,
+          7
+        ],
+        "shift": [
+          0.02194,
+          25
+        ],
+        "change": [
+          0.0219,
+          25
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "pull": {
+    "key": [
+      "12a521887b12c404037a9dbae1bd04b602a2b5a71dec67293d2599e691bdca71",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "pull",
+    "frames": 168,
+    "animated": 169,
+    "rotation_tracks": 139,
+    "worst": {
+      "rotation": {
+        "name": "交领与系带 · jacket.052",
+        "type": "MESH",
+        "space": "牵纤  ·  102",
+        "rotation": [
+          1.75032,
+          86
+        ],
+        "shift": [
+          0.01361,
+          32
+        ],
+        "change": [
+          0.01358,
+          35
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  pull",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.43388,
+          93
+        ],
+        "shift": [
+          0.04864,
+          86
+        ],
+        "change": [
+          0.00123,
+          2
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.003",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  4822",
+        "rotation": [
+          1.26498,
+          7
+        ],
+        "shift": [
+          0.02194,
+          25
+        ],
+        "change": [
+          0.0219,
+          25
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "landing": {
+    "key": [
+      "726bce1aa09b7347f6e7c95c01de971067de942b50c1bead8599530a7c123a83",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "landing",
+    "frames": 144,
+    "animated": 440,
+    "rotation_tracks": 373,
+    "worst": {
+      "rotation": {
+        "name": "辋毂 · 木轮",
+        "type": "MESH",
+        "space": "独轮小车",
+        "rotation": [
+          4.0971,
+          110
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  landing",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.16057,
+          92
+        ],
+        "shift": [
+          0.07892,
+          24
+        ],
+        "change": [
+          0.00036,
+          66
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.008",
+        "type": "MESH",
+        "space": "挑担  ·  6350",
+        "rotation": [
+          1.29239,
+          24
+        ],
+        "shift": [
+          0.0182,
+          3
+        ],
+        "change": [
+          0.02396,
+          7
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "barrow": {
+    "key": [
+      "d05a5c35eae464834a2ee1558ce414ef5d811e779c61201dc363de12cf3a792e",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "barrow",
+    "frames": 120,
+    "animated": 304,
+    "rotation_tracks": 259,
+    "worst": {
+      "rotation": {
+        "name": "辋毂 · 木轮",
+        "type": "MESH",
+        "space": "独轮小车",
+        "rotation": [
+          4.09708,
+          72
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "往来  ·  passerby  ·  6447",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          0.0,
+          0
+        ],
+        "shift": [
+          0.04062,
+          53
+        ],
+        "change": [
+          0.0,
+          117
+        ],
+        "format": null
+      },
+      "change": {
+        "name": "担头 · hanging load.005",
+        "type": "MESH",
+        "space": "挑担  ·  6350",
+        "rotation": [
+          1.34552,
+          16
+        ],
+        "shift": [
+          0.02469,
+          14
+        ],
+        "change": [
+          0.02357,
+          19
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "inn": {
+    "key": [
+      "25a94688328442b01c99b46ffb77ccf5f1a81a02f3fc298a5be1cec0f0570d92",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "inn",
+    "frames": 144,
+    "animated": 304,
+    "rotation_tracks": 259,
+    "worst": {
+      "rotation": {
+        "name": "辋毂 · 木轮",
+        "type": "MESH",
+        "space": "独轮小车",
+        "rotation": [
+          4.09713,
+          128
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  inn",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.21632,
+          144
+        ],
+        "shift": [
+          0.0656,
+          122
+        ],
+        "change": [
+          0.00106,
+          73
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.005",
+        "type": "MESH",
+        "space": "挑担  ·  6350",
+        "rotation": [
+          1.33393,
+          20
+        ],
+        "shift": [
+          0.02358,
+          8
+        ],
+        "change": [
+          0.02515,
+          13
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "balcony": {
+    "key": [
+      "66b0ecb32cc26c14d7803ced40fff38548578d41990df4d88a4aeb306f2481ee",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "balcony",
+    "frames": 120,
+    "animated": 433,
+    "rotation_tracks": 367,
+    "worst": {
+      "rotation": {
+        "name": "辋毂 · 木轮",
+        "type": "MESH",
+        "space": "独轮小车",
+        "rotation": [
+          4.09713,
+          119
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  balcony",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          2.21831,
+          82
+        ],
+        "shift": [
+          0.1224,
+          109
+        ],
+        "change": [
+          0.00609,
+          84
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.009",
+        "type": "MESH",
+        "space": "挑担  ·  6350",
+        "rotation": [
+          1.33393,
+          14
+        ],
+        "shift": [
+          0.02358,
+          2
+        ],
+        "change": [
+          0.02515,
+          7
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "bend": {
+    "key": [
+      "7cd7acd85029253e697211e534d66bd23238bb19b4e94b1cc5f44dde4f4644dd",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "bend",
+    "frames": 144,
+    "animated": 162,
+    "rotation_tracks": 162,
+    "worst": {
+      "rotation": {
+        "name": "面 · scarf.003",
+        "type": "MESH",
+        "space": "挑担  ·  6528",
+        "rotation": [
+          1.57336,
+          4
+        ],
+        "shift": [
+          0.01199,
+          26
+        ],
+        "change": [
+          0.01499,
+          22
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  bend",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.11282,
+          18
+        ],
+        "shift": [
+          0.10192,
+          122
+        ],
+        "change": [
+          0.00114,
+          74
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.015",
+        "type": "MESH",
+        "space": "挑担  ·  6528",
+        "rotation": [
+          1.23467,
+          7
+        ],
+        "shift": [
+          0.0228,
+          6
+        ],
+        "change": [
+          0.02174,
+          10
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "canopy": {
+    "key": [
+      "b5330eb20831229b177b2a54927268a4b6b465773d7a715363b74f1bf684bb77",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "canopy",
+    "frames": 120,
+    "animated": 206,
+    "rotation_tracks": 167,
+    "worst": {
+      "rotation": {
+        "name": "驴首 · poll",
+        "type": "MESH",
+        "space": "鞍鞯",
+        "rotation": [
+          2.59844,
+          30
+        ],
+        "shift": [
+          0.01728,
+          76
+        ],
+        "change": [
+          0.01402,
+          51
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "往来  ·  passerby  ·  7041",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          0.0,
+          0
+        ],
+        "shift": [
+          0.04024,
+          42
+        ],
+        "change": [
+          0.0,
+          69
+        ],
+        "format": null
+      },
+      "change": {
+        "name": "担头 · hanging load.005",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  6727",
+        "rotation": [
+          1.20361,
+          26
+        ],
+        "shift": [
+          0.02187,
+          12
+        ],
+        "change": [
+          0.02034,
+          16
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "cartroad": {
+    "key": [
+      "b109606b87150a3d4c8997dee10247885f8fd12fb5690d64e59b4e2d93c595fe",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "cartroad",
+    "frames": 168,
+    "animated": 215,
+    "rotation_tracks": 177,
+    "worst": {
+      "rotation": {
+        "name": "驴首 · poll",
+        "type": "MESH",
+        "space": "鞍鞯",
+        "rotation": [
+          2.61664,
+          146
+        ],
+        "shift": [
+          0.01729,
+          142
+        ],
+        "change": [
+          0.014,
+          17
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  cartroad",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.77114,
+          132
+        ],
+        "shift": [
+          0.07674,
+          139
+        ],
+        "change": [
+          0.00124,
+          78
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.005",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  6727",
+        "rotation": [
+          1.20361,
+          26
+        ],
+        "shift": [
+          0.02187,
+          12
+        ],
+        "change": [
+          0.02034,
+          16
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "crossroad": {
+    "key": [
+      "1b196925b8be3b6fe3784b55783a754d7deee8275391aae11572301727c1a850",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "crossroad",
+    "frames": 144,
+    "animated": 329,
+    "rotation_tracks": 276,
+    "worst": {
+      "rotation": {
+        "name": "驴首 · poll",
+        "type": "MESH",
+        "space": "鞍鞯",
+        "rotation": [
+          2.80102,
+          86
+        ],
+        "shift": [
+          0.01729,
+          60
+        ],
+        "change": [
+          0.01402,
+          121
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  crossroad",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.30073,
+          127
+        ],
+        "shift": [
+          0.0686,
+          123
+        ],
+        "change": [
+          0.00104,
+          78
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.005",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  6727",
+        "rotation": [
+          1.20361,
+          26
+        ],
+        "shift": [
+          0.02187,
+          12
+        ],
+        "change": [
+          0.02034,
+          16
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "screen": {
+    "key": [
+      "65652cef1501a675d338a61cdaad9e915994a7d54b107b6fd6b5a65ffddbcca0",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "screen",
+    "frames": 144,
+    "animated": 328,
+    "rotation_tracks": 276,
+    "worst": {
+      "rotation": {
+        "name": "驴首 · poll",
+        "type": "MESH",
+        "space": "鞍鞯",
+        "rotation": [
+          2.58807,
+          15
+        ],
+        "shift": [
+          0.01728,
+          2
+        ],
+        "change": [
+          0.014,
+          63
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  screen",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.58319,
+          2
+        ],
+        "shift": [
+          0.07134,
+          130
+        ],
+        "change": [
+          0.00256,
+          60
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.005",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  6727",
+        "rotation": [
+          1.20361,
+          26
+        ],
+        "shift": [
+          0.02187,
+          12
+        ],
+        "change": [
+          0.02034,
+          16
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "footbridge": {
+    "key": [
+      "3dc60f0b6fb372c6a9254e7987ae76ad1ebf79396cdcd3735a9977ea4926f416",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "footbridge",
+    "frames": 120,
+    "animated": 335,
+    "rotation_tracks": 276,
+    "worst": {
+      "rotation": {
+        "name": "面 · bun.011",
+        "type": "MESH",
+        "space": "平桥看水  ·  7125",
+        "rotation": [
+          4.02999,
+          87
+        ],
+        "shift": [
+          0.00502,
+          87
+        ],
+        "change": [
+          0.00256,
+          81
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  footbridge",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.57022,
+          120
+        ],
+        "shift": [
+          0.07375,
+          20
+        ],
+        "change": [
+          0.00046,
+          55
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.005",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  6727",
+        "rotation": [
+          1.20361,
+          26
+        ],
+        "shift": [
+          0.02187,
+          12
+        ],
+        "change": [
+          0.02034,
+          16
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "tower": {
+    "key": [
+      "5c503501d639a1832e5024de209d2df0971b5f44ebbf67f9b892cc4484378635",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "tower",
+    "frames": 192,
+    "animated": 250,
+    "rotation_tracks": 218,
+    "worst": {
+      "rotation": {
+        "name": "辋毂 · 木轮",
+        "type": "MESH",
+        "space": "独轮小车",
+        "rotation": [
+          4.05222,
+          106
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  tower",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.17111,
+          192
+        ],
+        "shift": [
+          0.15561,
+          163
+        ],
+        "change": [
+          0.00214,
+          103
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.017",
+        "type": "MESH",
+        "space": "挑担  ·  7544",
+        "rotation": [
+          1.21422,
+          26
+        ],
+        "shift": [
+          0.02032,
+          11
+        ],
+        "change": [
+          0.01963,
+          10
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "outside": {
+    "key": [
+      "a85cdb84cc16f8d2917d9d42fa41c09168170b9fa88e0cbd7f8e7d8279a88918",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "outside",
+    "frames": 144,
+    "animated": 247,
+    "rotation_tracks": 207,
+    "worst": {
+      "rotation": {
+        "name": "面 · hair.009",
+        "type": "MESH",
+        "space": "牵驼  ·  7529",
+        "rotation": [
+          3.51479,
+          45
+        ],
+        "shift": [
+          0.00942,
+          51
+        ],
+        "change": [
+          0.00691,
+          127
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "往来  ·  passerby  ·  7411",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          0.0,
+          0
+        ],
+        "shift": [
+          0.03942,
+          35
+        ],
+        "change": [
+          0.0,
+          35
+        ],
+        "format": null
+      },
+      "change": {
+        "name": "担头 · hanging load.007",
+        "type": "MESH",
+        "space": "挑担  ·  7495",
+        "rotation": [
+          1.11418,
+          11
+        ],
+        "shift": [
+          0.01974,
+          24
+        ],
+        "change": [
+          0.01721,
+          22
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "inside": {
+    "key": [
+      "237ae92f45bb64cb2f308c04d9bc7d4519b93e4e2d54ee783bbee0128a2c8548",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "inside",
+    "frames": 168,
+    "animated": 256,
+    "rotation_tracks": 220,
+    "worst": {
+      "rotation": {
+        "name": "辋毂 · 木轮",
+        "type": "MESH",
+        "space": "独轮小车",
+        "rotation": [
+          4.05222,
+          89
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  inside",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.45394,
+          92
+        ],
+        "shift": [
+          0.0905,
+          89
+        ],
+        "change": [
+          0.00316,
+          62
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.015",
+        "type": "MESH",
+        "space": "挑担  ·  7543",
+        "rotation": [
+          1.21316,
+          27
+        ],
+        "shift": [
+          0.02267,
+          27
+        ],
+        "change": [
+          0.02036,
+          4
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "wine": {
+    "key": [
+      "725a178fb8a0501702d2eb4589500c9197728a7a6d5c12d5c1bd0eca7a37e62d",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "wine",
+    "frames": 144,
+    "animated": 335,
+    "rotation_tracks": 284,
+    "worst": {
+      "rotation": {
+        "name": "辋毂 · 木轮",
+        "type": "MESH",
+        "space": "独轮小车",
+        "rotation": [
+          3.71115,
+          121
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  wine",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.37325,
+          8
+        ],
+        "shift": [
+          0.10103,
+          26
+        ],
+        "change": [
+          0.00106,
+          75
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.007",
+        "type": "MESH",
+        "space": "挑担  ·  7894",
+        "rotation": [
+          1.2734,
+          26
+        ],
+        "shift": [
+          0.02135,
+          11
+        ],
+        "change": [
+          0.02107,
+          10
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "counter": {
+    "key": [
+      "f3a209844f0ab8480cdc9d70d627b3afe51af22fccfba896bb7934c5be022e4e",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "counter",
+    "frames": 144,
+    "animated": 337,
+    "rotation_tracks": 284,
+    "worst": {
+      "rotation": {
+        "name": "辋毂 · 木轮",
+        "type": "MESH",
+        "space": "独轮小车",
+        "rotation": [
+          3.71125,
+          141
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  counter",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.33022,
+          110
+        ],
+        "shift": [
+          0.04135,
+          129
+        ],
+        "change": [
+          0.00238,
+          96
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.006",
+        "type": "MESH",
+        "space": "挑担  ·  7894",
+        "rotation": [
+          1.19895,
+          22
+        ],
+        "shift": [
+          0.01946,
+          26
+        ],
+        "change": [
+          0.02108,
+          4
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "chairs": {
+    "key": [
+      "6571602955feba10fa0501e96879a9b15b1429a67d4fcaa205263786f8f75f7f",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "chairs",
+    "frames": 120,
+    "animated": 341,
+    "rotation_tracks": 284,
+    "worst": {
+      "rotation": {
+        "name": "辋毂 · 木轮",
+        "type": "MESH",
+        "space": "独轮小车",
+        "rotation": [
+          3.71125,
+          67
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "往来  ·  passerby  ·  7881",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          0.0,
+          0
+        ],
+        "shift": [
+          0.04019,
+          2
+        ],
+        "change": [
+          0.0,
+          2
+        ],
+        "format": null
+      },
+      "change": {
+        "name": "担头 · hanging load.007",
+        "type": "MESH",
+        "space": "挑担  ·  7894",
+        "rotation": [
+          1.26798,
+          26
+        ],
+        "shift": [
+          0.02356,
+          26
+        ],
+        "change": [
+          0.02177,
+          4
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "stalls": {
+    "key": [
+      "6d3c752604700aebd8b38b9d6adafb614696782775c179328adc39c94c153396",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "stalls",
+    "frames": 144,
+    "animated": 322,
+    "rotation_tracks": 277,
+    "worst": {
+      "rotation": {
+        "name": "面 · hair.012",
+        "type": "MESH",
+        "space": "回首让路  ·  8281",
+        "rotation": [
+          3.82204,
+          23
+        ],
+        "shift": [
+          0.0055,
+          36
+        ],
+        "change": [
+          0.00212,
+          45
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  stalls",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.41069,
+          144
+        ],
+        "shift": [
+          0.06487,
+          26
+        ],
+        "change": [
+          0.00122,
+          74
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.003",
+        "type": "MESH",
+        "space": "挑担  ·  8634",
+        "rotation": [
+          1.24483,
+          4
+        ],
+        "shift": [
+          0.0229,
+          3
+        ],
+        "change": [
+          0.02106,
+          7
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "well": {
+    "key": [
+      "baaa26a1458c926de9352998981438f15170bb317a4510784397b168b9ef8068",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "well",
+    "frames": 120,
+    "animated": 89,
+    "rotation_tracks": 83,
+    "worst": {
+      "rotation": {
+        "name": "驴首 · poll",
+        "type": "MESH",
+        "space": "鞍鞯",
+        "rotation": [
+          2.65004,
+          84
+        ],
+        "shift": [
+          0.01729,
+          2
+        ],
+        "change": [
+          0.01401,
+          63
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  well",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.1927,
+          120
+        ],
+        "shift": [
+          0.04144,
+          104
+        ],
+        "change": [
+          0.00068,
+          70
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.001",
+        "type": "MESH",
+        "space": "挑担  ·  8285",
+        "rotation": [
+          1.24897,
+          5
+        ],
+        "shift": [
+          0.02281,
+          18
+        ],
+        "change": [
+          0.02172,
+          22
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "pail": {
+    "key": [
+      "aa628960f23b9f68543801fc2465119ac04d614e455144362ba3ba679e38ff29",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "pail",
+    "frames": 120,
+    "animated": 19,
+    "rotation_tracks": 17,
+    "worst": {
+      "rotation": {
+        "name": "面 · scarf.002",
+        "type": "MESH",
+        "space": "井边汲水  ·  8400",
+        "rotation": [
+          1.83327,
+          107
+        ],
+        "shift": [
+          0.01682,
+          43
+        ],
+        "change": [
+          0.00268,
+          9
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "出井 · 木桶.001",
+        "type": "MESH",
+        "space": "井边汲水  ·  8401",
+        "rotation": [
+          0.22538,
+          120
+        ],
+        "shift": [
+          0.02399,
+          38
+        ],
+        "change": [
+          0.00351,
+          26
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "出井 · 木桶",
+        "type": "MESH",
+        "space": "井边汲水  ·  8400",
+        "rotation": [
+          0.48996,
+          53
+        ],
+        "shift": [
+          0.02163,
+          47
+        ],
+        "change": [
+          0.00398,
+          2
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "avenue": {
+    "key": [
+      "aa0bcafc61bc7e6b55afb79ab7208db0c6a4513aa8fdd2b3343f32a1bcc54846",
+      "341034748922d405a702af28dbae62aece0cdbfb9492153664f4e00cfaa1a226"
+    ],
+    "slug": "avenue",
+    "frames": 216,
+    "animated": 339,
+    "rotation_tracks": 296,
+    "worst": {
+      "rotation": {
+        "name": "驴首 · poll",
+        "type": "MESH",
+        "space": "鞍鞯",
+        "rotation": [
+          2.76593,
+          74
+        ],
+        "shift": [
+          0.01729,
+          207
+        ],
+        "change": [
+          0.01401,
+          181
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  avenue",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.26059,
+          2
+        ],
+        "shift": [
+          0.10878,
+          125
+        ],
+        "change": [
+          0.00109,
+          82
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.001",
+        "type": "MESH",
+        "space": "挑担  ·  8285",
+        "rotation": [
+          1.23552,
+          4
+        ],
+        "shift": [
+          0.02281,
+          3
+        ],
+        "change": [
+          0.02172,
+          7
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  }
+}

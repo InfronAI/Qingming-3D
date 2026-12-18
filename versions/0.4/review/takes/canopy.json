@@ -1,0 +1,759 @@
+{
+  "uid": "72d9eaa297b51f8e6e6b17d8808a60e2a386d4a92f13bb622a55c0716694e931",
+  "slug": "canopy",
+  "source": {
+    "file": "40-canopy.blend",
+    "scene_sha256": "b5330eb20831229b177b2a54927268a4b6b465773d7a715363b74f1bf684bb77",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1,
+  "last": 120,
+  "frames": 120,
+  "seconds": 491.192,
+  "bytes": 281053034,
+  "sha256": "a139dce0fb342bef6de2c33ac639a178695da132709f162157552888d596e2d1",
+  "decoded_sha256": "d7196b91515a2db6354c43acccfdbba274b551bd32ef2d5b2bb7e1051e87cb64",
+  "exposures": [
+    {
+      "frame": 1,
+      "hash": "42177cfa1939fdc2a67c088a35fb1b868fd873d01c1bb9279bd9b7c8c7bcf944",
+      "time": 3.313,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 2,
+      "hash": "07be87cf7dd35a5eed6ff4e5666485a8500cf25b0cddc1139a2269c02233cd96",
+      "time": 2.335,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 3,
+      "hash": "2a2927774192b4e98ce2cfd0b6938037655b15146c95f5d86dd1ace7a20d5aa4",
+      "time": 2.342,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 4,
+      "hash": "4c1fd0b1d24063700f0b458e0369b618bb873af7fc9515691537be63b34925aa",
+      "time": 2.552,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 5,
+      "hash": "bd1659954cbdcab28de5b882bd9ed1a451a936395e898953ac8c154504df270f",
+      "time": 2.017,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 6,
+      "hash": "f2c615ba461ee3a3d3117d95e58cc22c45a5657de9360019f066e0af0d61e201",
+      "time": 2.031,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 7,
+      "hash": "7ce3cb711073ae9e371ed2667ec78d80139edef43801a531cfd8cbcb61770865",
+      "time": 2.229,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 8,
+      "hash": "c9e8546044131c4cb1187448a427f70bb5f522e5a17990059b3037bb836a6a16",
+      "time": 2.557,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 9,
+      "hash": "8443e75e6a8b5bdabc640ba268f2096ba05d1ff71bce12116764f9215f46232f",
+      "time": 2.235,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 10,
+      "hash": "c774d84bab5e0732ca0c9eff54bbbe5b67df91e6b235175e395fb1e083ed7510",
+      "time": 2.106,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 11,
+      "hash": "cefaa464ca53d333be4557ca94536104a51843c1500d00b991767eb2c169a26d",
+      "time": 2.832,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 12,
+      "hash": "8a708fe64c4dc7fca934ec37354aac7696350c39cffd3219992f7ef9ff44e794",
+      "time": 2.735,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 13,
+      "hash": "0a000b110cc9244ab7bf131635074b84e6d142ab35068fc876dc8380e8332cd4",
+      "time": 1.985,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 14,
+      "hash": "8af881f5bf9242bc1e4ae89e7204a1b2de1748e1db6fe5d6912211bab5db7a5c",
+      "time": 2.632,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 15,
+      "hash": "2bc077160338ae27a8bd278e8ed2740f683b18bfb40b6a8867e6c2e432a737d3",
+      "time": 2.737,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 16,
+      "hash": "6e674f9ebfc0b27211f6768f89b18b9ff3b995865e52bff74f715073d5f97bf3",
+      "time": 2.226,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 17,
+      "hash": "551d54323e6fa668ec70ffca681fc234e55bed2d6b4ef46d8b3fb70a243bfba3",
+      "time": 1.821,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 18,
+      "hash": "8c411113f4df8249b7fbfa52152944e3de7d3587884f9f439e0524c5a727fd41",
+      "time": 1.849,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 19,
+      "hash": "4904484cc9d2900256bbc20c0be3031c49187d5b747cd5d8992d4dda8fe5f8d1",
+      "time": 2.656,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 20,
+      "hash": "10ea69b56be575ab6e228c34375f9fa9301d91e67c0b8bf92a9d5827e42936cf",
+      "time": 3.291,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 21,
+      "hash": "5a9abb412bb9d0d99e3bc1780a81b82c5b0bc01c61437872f91829979937895c",
+      "time": 2.449,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 22,
+      "hash": "2665a2921ff4a5003408b225505f1f958c4eb6d9d6cffd4a0bde0baa3da81dfc",
+      "time": 2.164,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 23,
+      "hash": "5126a4b24e5e8cad4e37de48b3bf41a80ed509f851f76d490f6968a7de4b04e6",
+      "time": 1.808,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 24,
+      "hash": "273074a180524d1bfe9b5b0adc9f6fe1ebb610320eb5e662efd592f3df373e39",
+      "time": 2.001,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 25,
+      "hash": "72b57f4f76f70a9115ab8deb0cea8a80745a8e166be937d1383a8dcf8c7845e4",
+      "time": 4.745,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 26,
+      "hash": "83e772989d62bc160cbb2063aaf7843c9b669e604132ac695ccc6f6376d4eeed",
+      "time": 2.269,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 27,
+      "hash": "9ae103ecb97e9c423306037206d3b4839beeabacdc6a068a55db4b46e59c0c1d",
+      "time": 2.499,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 28,
+      "hash": "2a0c0a310fe15c31cd23b4248ba9d46389d0651615a108f0146b2f710c989eb9",
+      "time": 2.12,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 29,
+      "hash": "645f7657bfae9c914cc518db13f65fb490867af8d9549ee0a7a507622b482b03",
+      "time": 3.038,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 30,
+      "hash": "8f5afe6e8087bf68d511cc03d5585c620127a8ab65719ddc9bc639a58f909c16",
+      "time": 2.637,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 31,
+      "hash": "11bfd84cb8b1e3dc80cbc47000b4970a1addc540917999b16c2966a0315608b7",
+      "time": 2.611,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 32,
+      "hash": "45bd25293e11284b0984987cf4e0a0e7d759c1e10a441e7594fdfee6f8ddeddd",
+      "time": 2.08,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 33,
+      "hash": "434f8c89b70c4a444b2a1128b1ac4f6f8d9915bb8679583a629b16657aaac922",
+      "time": 1.939,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 34,
+      "hash": "9e1b940303c88c704758db42aa86a899b85e46359f17b00c066ae9b4f255ab82",
+      "time": 2.68,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 35,
+      "hash": "ea756734e9abb3d280ac78a9d2a42aa5393651e2e04ccffd4c992d9d92d1cc0c",
+      "time": 2.445,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 36,
+      "hash": "d28e0a372643ff321960b4d0ccc15a01ab8c07ddaddce105aa8ef6eb38ec9923",
+      "time": 2.299,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 37,
+      "hash": "37d175670c47f08203044d3a4b266c8597e81f412fd9d35933c935bb26086820",
+      "time": 2.933,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 38,
+      "hash": "7c9b5f37079ccbd221d6d0561407e3e1575366daec8aa49a0fe3868a68a1a439",
+      "time": 4.242,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 39,
+      "hash": "6b607f4b136dcf8e40286e103369fc2ea592e0ac500ee19a605cb818f0d5ea37",
+      "time": 4.573,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 40,
+      "hash": "7b3e0a2840fdc672985e45ea7c377b11a8a0059a3bcc5cf0d57914fca35fc780",
+      "time": 3.276,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 41,
+      "hash": "f4d090940d9a04651fc7cbb4d834ec6701836d541bb932b86060eb0cca4cc5a0",
+      "time": 4.8,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 42,
+      "hash": "ca9132329ee882e0a1308e02ab604055152df2fa7b7f9fac67c43afb4b411c0c",
+      "time": 4.752,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 43,
+      "hash": "75d77734fd94b1077e2e4d41e4a39b6a6cde1c4720d91ca0b187f77b588b0b81",
+      "time": 3.66,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 44,
+      "hash": "0a46131a341c77ef7608768f9d59afa358f5a428b151c5657a4cae8aeff7606c",
+      "time": 3.351,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 45,
+      "hash": "4e210347d691f5db852cdd63cc04b26e864c992b5a202e7c4764507f09fd072c",
+      "time": 2.854,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 46,
+      "hash": "187256c36a3fdce90e1290199ea0ec3d602e081b5fdce78b64e3ae8e811cbc27",
+      "time": 2.945,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 47,
+      "hash": "af06867f972012d3ce2a3d94cfed8878c87999c5e1634f575e07c0dc8de2d274",
+      "time": 2.875,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 48,
+      "hash": "50225c069e6cc7ff8e889daabc6de854fd4175ffea4e2eb236b23c08bd696a19",
+      "time": 2.53,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 49,
+      "hash": "da9f24945c166ae1b3d70558504a2a16cf1c27986ca43bd77bef593e64b13c4d",
+      "time": 2.286,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 50,
+      "hash": "e01e8791a694d23f2b01d9e3c235f8a17f29f87a0d593ddea94f49f4a7235c88",
+      "time": 2.73,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 51,
+      "hash": "1d2181423a672690550d62c3675a7d063a424af43dab4f5c9da304b397fb04eb",
+      "time": 2.707,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 52,
+      "hash": "2a299bc7c32a388b734f3f0d42b56715643b9ff3095122028b2b7ff5755b7fb9",
+      "time": 2.757,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 53,
+      "hash": "7322378a96e6dbb9354fb2744fa6b019b33e91eedf75ed9a5c5815d614f70d46",
+      "time": 2.445,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 54,
+      "hash": "f227dfba828f47450eac9ac8bceb8893df5674a6449117e59957578a8593c6c0",
+      "time": 1.954,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 55,
+      "hash": "cfa50fa8cb2820b94181305b6b5feedba28ea9eb2dd1d382aca835a5836893d9",
+      "time": 3.264,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 56,
+      "hash": "47d3acda0ca78e37c506f55e5402b4c7ce82343fd7c6ed4fb84345ff1762f694",
+      "time": 2.576,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 57,
+      "hash": "efb2f7b559314e57bd8b4552738550df58a492229e11bb130d2d911296b12998",
+      "time": 4.198,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 58,
+      "hash": "237d1c770ea4ac294b301d43444ee32ae4188439a58fdeef999d338614b550a4",
+      "time": 3.261,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 59,
+      "hash": "e31af8611684a4251c0f95979b0444aed1ba011a86c51c85eea52bd9b37a2440",
+      "time": 2.516,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 60,
+      "hash": "c654a145757a01ecff6fa3cc7f2c8b9b17162157cb3a82fd60b3164cd9c3328d",
+      "time": 2.459,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 61,
+      "hash": "437b8e0736f87418fbc73372640f83e97d47aee40a8e2c91a6b709783c667ac0",
+      "time": 1.964,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 62,
+      "hash": "d60fb84660d1f6e684983463c62dfcab7f59cad7690a9acebc23010cb7259860",
+      "time": 3.307,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 63,
+      "hash": "cf43ffbe683d8360d5ca7290788ff09c48ced007469771690085df3f1ccb8137",
+      "time": 2.452,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 64,
+      "hash": "9710d4e42d3e5075da3ef77a659c8d43b056cd87cc606504f2776e0daf83044e",
+      "time": 2.71,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 65,
+      "hash": "86581255c242477c86a3f60c50796ea0094303397f650109c831bbb7c4def1de",
+      "time": 4.01,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 66,
+      "hash": "32867222846fa186b091514f67289634b6bd6e09b0f762ca8940fd047b3ee747",
+      "time": 3.601,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 67,
+      "hash": "7f6ef602974005e7d79bcb10e1e40f60ff6c3046e6fac9b3b91134129f944cae",
+      "time": 3.664,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 68,
+      "hash": "fe9609479bf7a015e5acb1a1d12885034d89871cc99489d348aeb30c3679686d",
+      "time": 3.668,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 69,
+      "hash": "03dfc50aeaf8f477f04899dc31febf31d9beb229dbc7fcf450ddee29ddf34b96",
+      "time": 3.003,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 70,
+      "hash": "e197e0cc40062e35d4d7fee4e5e0e97f3a934d1d335fca6d72cb9524ca322f58",
+      "time": 3.769,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 71,
+      "hash": "8523a18bcb0e0d65779ddf867e748a1ad2f455aa22b29c160fb2a3698f3a3cbc",
+      "time": 2.511,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 72,
+      "hash": "f83a6d7861a6c6ea558b4dbd2d48c704487fefc34c67193be522989b0450c29b",
+      "time": 3.419,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 73,
+      "hash": "7c535cc4b5719ddb5f855e4563229b1f9ed1b44266c7e6d820cef92ff3c960ac",
+      "time": 3.584,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 74,
+      "hash": "a04a763413496dceb794e36804486a375089dab0dcd46ecb2b2d5ca2201ba700",
+      "time": 3.016,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 75,
+      "hash": "6f455318a352a054e3353491d88150c02dfe6f2f6118724c8c6ee85b946bd8dd",
+      "time": 4.474,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 76,
+      "hash": "f27331bcb47efa5d83be52c0baab4f700923048a57804b9552cf463f34a79f85",
+      "time": 5.027,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 77,
+      "hash": "d40296148c3b41afb399c3a1cf3b7b56c57c9caf0bdefeee6021eb0fc8678b10",
+      "time": 4.122,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 78,
+      "hash": "90121b314daa1232dd59d961b38bfc184e46991353accf0bbbf54fd6e431171b",
+      "time": 2.888,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 79,
+      "hash": "5880a734c9fb081e31ebd7a3bf21928fd911b59d0638c7ea19fcf7d0c5811925",
+      "time": 3.194,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 80,
+      "hash": "22dd904d844f29bd3708d09ee1ee49dadce0331a7b5e7881115b843b6a6c796a",
+      "time": 6.143,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 81,
+      "hash": "ae924d74f2b776449f50b8a15861f372854ee0e1df31e1a6e7f3efc79ed9380c",
+      "time": 5.718,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 82,
+      "hash": "6299baa22f65381e7c4cf0dd1b469f61b0eaffa71adc2a32ee6fd0b8094ec742",
+      "time": 4.316,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 83,
+      "hash": "f9869240c22bd08b5cb359595372d7ac238ffd9570bfe2de1b7c9716f13b5813",
+      "time": 5.538,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 84,
+      "hash": "f6eafce7be84348d6fe9e2c4a67bacc9cdf94a3665fa436480e674afd692ee46",
+      "time": 4.115,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 85,
+      "hash": "f8085fac0fa31544654d51740fe7a412ea04e8c11022c4eec028e0b9aa6a8256",
+      "time": 3.522,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 86,
+      "hash": "4b9c00fca6f4514590e19edb4b07650b6584df92d16441f8c2e3fbf8077b1cc2",
+      "time": 3.637,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 87,
+      "hash": "ea01208344dbb3138ab8e52bf031844b68f8ab30a0cf130d9d3d271e086697d7",
+      "time": 3.911,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 88,
+      "hash": "684d5df386d4d127d25daa812b1b7ec59aefb49ba4b1e3ebb7f7b3cc11f02c2a",
+      "time": 6.056,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 89,
+      "hash": "0f8ed9817fcd31934a8f82d5c103bc0ac7e7e51a8e5f42ca048ffb813e569539",
+      "time": 7.084,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 90,
+      "hash": "0506ab11c26a6dc48874d37bbf17f8181d7eadd7a28a44dd6a8b65d169db8409",
+      "time": 3.833,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 91,
+      "hash": "fb0232f9e2326345a83f3a014ad336435451f5efdb77519a41f00e5f57c6f65e",
+      "time": 2.935,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 92,
+      "hash": "82a8360d50892ffa471894dd30da43286ca8846e4a2e2cffe7a43a7af8d0116b",
+      "time": 3.442,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 93,
+      "hash": "002dd7a90bb101d63f8fdce2c7aec1fa0f7d30642b70960407f13571d2ad886b",
+      "time": 3.465,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 94,
+      "hash": "b92752356cc5a6f09605c4ba734321fd4c740bebbd5323cec06504b5608edfec",
+      "time": 4.715,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 95,
+      "hash": "beb5768d0de193fd18191688f91d6daab763cdc67dfd03e033b683cea1b873ef",
+      "time": 3.921,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 96,
+      "hash": "560ba228c940981a19b64b81288ea5b69eda9c82fc5058f653303518da132e55",
+      "time": 2.774,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 97,
+      "hash": "fa467f4ca5ed9e835e69d1c1df3e16ad95e93eab583f6176225b9a5bcdb8a1a1",
+      "time": 3.179,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 98,
+      "hash": "da5f24ef4778c5bd5142640970eec55cdb5c89ade619bf351d3a129da457aa00",
+      "time": 2.188,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 99,
+      "hash": "8867c72f763a8fde4d38483f4c709d46fa76fc7a37a397f4146493c5c69945a1",
+      "time": 2.261,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 100,
+      "hash": "eb9453cef160c38bb66aba2d7bb729674e4e0957c62f5199f38696f6b33f22e4",
+      "time": 1.884,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 101,
+      "hash": "2c4673c0ab23f597ee022072981d13ed91df14e72ba91737412cd19685de27ff",
+      "time": 2.092,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 102,
+      "hash": "1394c1e74c176089c5df78774d3d6677aaebee233fa76815ed03e214149efadc",
+      "time": 2.197,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 103,
+      "hash": "6c467c6711c315e1b936881d32b4950c610e8956e3e7c61b97de5b8390324246",
+      "time": 1.751,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 104,
+      "hash": "47bc559dc747f684d3342c059edd61a665cdaa417a62b70e89e2517d0a1a5c68",
+      "time": 2.003,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 105,
+      "hash": "e5634b76c75b65a2b13f281787f12da618f5ba0af256ded213c02bce0c99170f",
+      "time": 2.006,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 106,
+      "hash": "fb9277740a446158de904cf0fc03fda476c782a537834dc02b0f6e3b205ec7c3",
+      "time": 1.843,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 107,
+      "hash": "d66979c1c3777c814c886c153660122c07113db581ef2d01e2e8e19d902144fd",
+      "time": 2.077,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 108,
+      "hash": "97f233672184641ff7f5b0b3ea314bce1a475cbe574bfd1aaa3719aea1d6f174",
+      "time": 1.973,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 109,
+      "hash": "7118da1447e53725e826f36993e509f434dd7dc5ff68b5277c550103d2dd7d03",
+      "time": 1.905,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 110,
+      "hash": "bb33b196901d408337542afa7df7d4e052b8d7fcc0e4f694f428842ad21b9660",
+      "time": 2.1,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 111,
+      "hash": "0ff040a1fc2438bff09c6b596a268b68262134df2c6bff23c55956009b0efcc0",
+      "time": 2.168,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 112,
+      "hash": "82a14fba4a4adcae0380cd0aa304854aa8fb8078352c959e98f51de921695a4a",
+      "time": 1.799,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 113,
+      "hash": "5f1960876a4f00471f4dd414abbd906dbeb3a86a500394c2b3cab4be05f04913",
+      "time": 2.359,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 114,
+      "hash": "f7a7ffec81e9de5554f4a3da27dfb835df279b659e6fc974f13495ae6d54cef0",
+      "time": 2.513,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 115,
+      "hash": "62791626ade916c5c933fb3857f1a35250c91dcedd40ccc5e34e0f8e94e4821f",
+      "time": 1.903,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 116,
+      "hash": "2fd41329a5d674adadd997c8b39fe3ef3161d601f8af41bd24b6994f54792603",
+      "time": 1.946,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 117,
+      "hash": "abf739a8c27a0e7393690c95658bf12ce938b8d1bc728a74ce8b4e5450b85050",
+      "time": 2.854,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 118,
+      "hash": "81c4f68457e111cd9c73167c7ec9dd679a25cd04efc286d89d0b31a90395035d",
+      "time": 3.04,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 119,
+      "hash": "5c0811ce131b0f3583bda504bbf48c316a4bfe29c37aafc5b967d839ec72a287",
+      "time": 1.997,
+      "camera": "摄影机  ·  canopy"
+    },
+    {
+      "frame": 120,
+      "hash": "1ed5425e309de9de60a7131413256d1e2b7672acf640d5b3efdec9ed635f715f",
+      "time": 2.031,
+      "camera": "摄影机  ·  canopy"
+    }
+  ]
+}

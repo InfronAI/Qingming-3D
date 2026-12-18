@@ -1,0 +1,14 @@
+{
+  "shot": "avenue",
+  "name": "清明上河图  ·  54  街巷未尽",
+  "order": 54,
+  "frames": 216,
+  "objects": 927,
+  "actors": 110,
+  "meshes": 791,
+  "vertices": 1394934,
+  "deformations": 251,
+  "limbs": {},
+  "external": [],
+  "sha256": "aa0bcafc61bc7e6b55afb79ab7208db0c6a4513aa8fdd2b3343f32a1bcc54846"
+}

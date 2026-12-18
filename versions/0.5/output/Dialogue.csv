@@ -1,0 +1,48 @@
+﻿编号,章,镜头,人物,台词,英文,说话起点（秒）,说话终点（秒）,首采样,采样数,字幕入帧（从零起）,字幕出帧（不含）,干声文件
+1,1,train,赶脚人,慢点儿，慢点儿！,"Easy, easy!",9.344,11.5465,448512,105720,224,283,assets/actors/easy.wav
+2,1,hamlet,行路人,劳驾，去河边怎么走？,Excuse me. Which way to the river?,19.704,21.633917,945792,92636,473,525,assets/actors/road.wav
+3,1,hamlet,篱边人,顺着那排柳树走，就到了。,Just follow the row of willows.,22.434,25.034979,1076832,124847,538,606,assets/actors/willows.wav
+4,1,sedan,后轿夫,前头的，慢半步！,"Half a step slower, up front!",32.834,34.787208,1576032,93754,788,840,assets/actors/pace.wav
+5,1,sedan,前轿夫,好嘞！这回呢？,All right! How’s that?,35.404,37.658062,1699392,108195,849,909,assets/actors/stride.wav
+6,1,sedan,后轿夫,齐了！,In step!,37.974,38.611312,1822752,30591,911,938,assets/actors/even.wav
+7,2,plank,脚夫,大哥，这包搁哪儿？,Where do you want this one?,67.244,68.982042,3227712,83426,1613,1661,assets/actors/where.wav
+8,2,stack,点货人,就这儿，挨着我放。,Right here. Set it down beside me.,70.064,72.343917,3363072,109436,1681,1742,assets/actors/stack.wav
+9,2,stack,点货人,轻点儿。,Gently.,72.644,73.869,3486912,58800,1743,1778,assets/actors/soft.wav
+10,2,tally,点货人,哎，不歇会儿？,"Hey, won’t you take a break?",74.904,76.267833,3595392,65464,1797,1836,assets/actors/rest.wav
+11,2,tally,脚夫,船上还等着我呢！,They’re waiting for me on the boat!,77.294,79.099083,3710112,86644,1855,1904,assets/actors/later.wav
+12,2,tables,端茶人,两盏茶，哪桌的？,Two teas! Which table?,81.594,83.239271,3916512,78973,1958,2003,assets/actors/cups.wav
+13,2,tables,棚下茶客,这儿，靠河这桌！,Here! The table by the river.,84.034,85.529708,4033632,71794,2016,2058,assets/actors/window.wav
+14,2,rigging,理绳人,岸上的，绳理好了！,All clear on the line!,95.124,97.324,4565952,105600,2283,2341,assets/actors/line.wav
+15,2,cable,领纤人,听见啦！,We hear you!,99.244,100.019625,4763712,37230,2381,2408,assets/actors/heard.wav
+16,2,pull,领纤人,来，一齐使劲！,"Now, all together!",104.094,106.119542,4996512,97226,2498,2552,assets/actors/heave.wav
+17,2,pull,纤夫,嘿哟！,Heave-ho!,106.524,107.797958,5113152,61150,2556,2593,assets/actors/ho.wav
+18,3,look,扶栏人,船家！当心桅杆！,Boatman! Mind the mast!,129.074,131.119,6195552,98160,3097,3152,assets/actors/mast.wav
+19,3,look,递绳人,绳扔哪边？,Which side for the rope?,131.444,132.471583,6309312,49324,3154,3185,assets/actors/rope.wav
+20,3,bow,船头领航,这边！往船头扔！,Here! Towards the bow!,133.184,134.985417,6392832,86468,3196,3245,assets/actors/here.wav
+21,3,bow,递绳人,接好了！,Catch!,136.564,137.216208,6555072,31306,3277,3304,assets/actors/catch.wav
+22,3,scroll,船头领航,放桅！慢着放！,Lower the mast! Easy!,141.984,143.978042,6815232,95714,3407,3461,assets/actors/furl.wav
+23,3,haul,绞绳人,稳住，别松手！,Steady! Hold on tight!,145.064,147.004,6963072,93120,3481,3532,assets/actors/brace.wav
+24,3,haul,绞绳同伴,抓牢了！,I’ve got it!,147.214,147.882438,7066272,32085,3533,3560,assets/actors/hold.wav
+25,3,align,船头领航,低头！,Heads down!,156.534,157.117125,7513632,27990,3756,3783,assets/actors/down.wav
+26,3,out,船头领航,桥上的，多谢啦！,"Thanks, everyone up there!",163.134,165.929812,7830432,134199,3915,3988,assets/actors/thanks.wav
+27,3,relief,桥上女子,一路顺风啊！,Safe journey!,167.029,168.984,8017392,93840,4008,4055,assets/actors/farewell.wav
+28,3,relief,目送的老客,可算过去了。,They’re through at last.,169.019,170.574,8112912,74640,4056,4099,assets/actors/safe.wav
+29,4,barrow,推车人,当心车轮！,Mind the wheel!,187.164,188.437958,8983872,61150,4492,4528,assets/actors/wheel.wav
+30,4,barrow,过路人,嚯，好险！,"Whoa, that was close!",189.124,190.703375,9077952,75810,4539,4582,assets/actors/close.wav
+31,4,canopy,邻桌茶客,这茶还没喝完？,Still on that cup of tea?,208.129,209.468729,9990192,64307,4995,5033,assets/actors/rush.wav
+32,4,canopy,饮茶人,你尝尝，烫着呢！,Try it. It’s scalding!,211.244,213.149,10139712,91440,5069,5121,assets/actors/hot.wav
+33,5,footbridge,黄衫女子,瞧什么呢？,What are you looking at?,232.114,233.030375,11141472,43986,5570,5598,assets/actors/watch.wav
+34,5,footbridge,平桥指水人,瞧，那圈水纹。,"Look, those ripples.",233.604,235.364,11212992,84480,5606,5652,assets/actors/ripple.wav
+35,5,footbridge,黄衫女子,哦，看见了！,"Oh, I see them!",235.544,237.004,11306112,70080,5653,5694,assets/actors/see.wav
+36,5,outside,牵驼人,劳驾，担子让一让！,"Make room for the camels, please!",245.344,247.152688,11776512,86817,5888,5937,assets/actors/camel.wav
+37,5,outside,挑担人,哎，您先过！,Go ahead!,247.689,249.048146,11889072,65239,5944,5983,assets/actors/pass.wav
+38,6,counter,伞下客,店家，来一盏！,"A cup, please!",263.974,265.419,12670752,69360,6335,6370,assets/actors/order.wav
+39,6,counter,执壶人,好嘞！,Coming right up!,265.454,266.035833,12741792,27928,6371,6398,assets/actors/serve.wav
+40,6,counter,伞下客,哎，够了够了！,"Oh, that’s plenty!",266.704,268.139,12801792,68880,6401,6440,assets/actors/enough.wav
+41,6,counter,执壶人,您慢用。,Here you are.,268.384,269.259104,12882432,42005,6441,6468,assets/actors/enjoy.wav
+42,6,stalls,伞下招呼人,后头有担子！,Mind the pole behind you!,275.134,276.440792,13206432,62726,6603,6640,assets/actors/makeway.wav
+43,6,stalls,回首人,来，这边走！,"Here, this way!",277.374,278.611729,13313952,59411,6657,6692,assets/actors/letting.wav
+44,6,well,等水人,要我搭把手吗？,Need a hand?,281.204,282.455292,13497792,60062,6749,6784,assets/actors/help.wav
+45,6,well,右井汲水人,不用，提上来啦！,I’ve got it. Here it comes!,283.514,285.253562,13608672,83499,6804,6852,assets/actors/lift.wav
+46,6,pail,左井汲水人,当心，别洒了！,"Careful, don’t spill it!",286.494,288.432396,13751712,93043,6875,6928,assets/actors/place.wav
+47,6,pail,右井汲水人,稳当着呢。,Steady as can be.,289.804,290.72625,13910592,44268,6955,6983,assets/actors/done.wav

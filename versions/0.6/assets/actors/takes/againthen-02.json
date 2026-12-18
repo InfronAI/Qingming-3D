@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "那就再来一回！",
+    "instruct": "年轻男子，明朗温和的哥哥，普通话自然亲切。胸有成竹，笑着说。",
+    "seed": 52335191,
+    "temperature": 0.69
+  },
+  "seconds": 1.44,
+  "rate": 24000,
+  "elapsed": 0.974,
+  "hash": "4211e1c8d4cc958f7a933a279f4958357bb6c9f151900e35f89400e564a0de9f"
+}

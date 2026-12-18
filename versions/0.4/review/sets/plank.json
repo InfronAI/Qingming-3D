@@ -1,0 +1,21 @@
+{
+  "shot": "plank",
+  "name": "清明上河图  ·  11  跳板",
+  "order": 11,
+  "frames": 144,
+  "objects": 379,
+  "actors": 37,
+  "meshes": 297,
+  "vertices": 919825,
+  "deformations": 83,
+  "limbs": {
+    "背包脚夫  ·  4473": [
+      0.3703,
+      1.375,
+      0.7536,
+      5.5417
+    ]
+  },
+  "external": [],
+  "sha256": "32b46c22f0f38f2596ff554a8fc060cf7f8d2713a71dc259cd706a072aad6874"
+}

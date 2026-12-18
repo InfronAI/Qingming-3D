@@ -1,0 +1,35 @@
+;FFMETADATA1
+title=清明上河图 · 第三声
+album=汴河 · 0.6
+comment=取景于张择端《清明上河图》卷。兄妹、小鼓与对白为原创故事，普通话由 AI 合成。
+genre=Animation
+[CHAPTER]
+TIMEBASE=1/24
+START=0
+END=2016
+title=01  鼓上的鱼
+[CHAPTER]
+TIMEBASE=1/24
+START=2016
+END=3816
+title=02  没做成的买卖
+[CHAPTER]
+TIMEBASE=1/24
+START=3816
+END=5832
+title=03  借过，借过
+[CHAPTER]
+TIMEBASE=1/24
+START=5832
+END=7776
+title=04  第三声
+[CHAPTER]
+TIMEBASE=1/24
+START=7776
+END=8856
+title=05  追进城去
+[CHAPTER]
+TIMEBASE=1/24
+START=8856
+END=10800
+title=06  再来一回

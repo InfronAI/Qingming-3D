@@ -1,0 +1,1580 @@
+{
+  "lines": [
+    {
+      "n": 1,
+      "id": "mine",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 243,
+      "out": 316,
+      "start": 10.124,
+      "end": 12.965458,
+      "at": 10.17,
+      "zh": "哥，今儿这面鼓，我自己卖。",
+      "en": "Brother, I’ll sell this drum myself.",
+      "who": "〔阿梨〕哥，今儿这面鼓，我自己卖。",
+      "shot": "ant",
+      "chapter": 1
+    },
+    {
+      "n": 2,
+      "id": "try",
+      "person": 92,
+      "role": "阿川",
+      "in": 332,
+      "out": 392,
+      "start": 13.834,
+      "end": 16.137812,
+      "at": 13.88,
+      "zh": "成。先吆喝一声，听听。",
+      "en": "All right. Let’s hear you call out.",
+      "who": "〔阿川〕成。先吆喝一声，听听。",
+      "shot": "ant",
+      "chapter": 1
+    },
+    {
+      "n": 3,
+      "id": "tiny",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 407,
+      "out": 449,
+      "start": 16.994,
+      "end": 18.513437,
+      "at": 17.04,
+      "zh": "卖小鼓喽……",
+      "en": "Drums for sale…",
+      "who": "〔阿梨〕卖小鼓喽……",
+      "shot": "ant",
+      "chapter": 1
+    },
+    {
+      "n": 4,
+      "id": "ants",
+      "person": 92,
+      "role": "阿川",
+      "in": 469,
+      "out": 506,
+      "start": 19.574,
+      "end": 20.901875,
+      "at": 19.62,
+      "zh": "蚂蚁听见了。",
+      "en": "The ants heard you.",
+      "who": "〔阿川〕蚂蚁听见了。",
+      "shot": "ant",
+      "chapter": 1
+    },
+    {
+      "n": 5,
+      "id": "tease",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 522,
+      "out": 555,
+      "start": 21.774,
+      "end": 22.926208,
+      "at": 21.82,
+      "zh": "你才是蚂蚁！",
+      "en": "You’re the ant!",
+      "who": "〔阿梨〕你才是蚂蚁！",
+      "shot": "ant",
+      "chapter": 1
+    },
+    {
+      "n": 6,
+      "id": "easy",
+      "person": 3360,
+      "role": "赶脚人",
+      "in": 584,
+      "out": 642,
+      "start": 24.344,
+      "end": 26.5465,
+      "at": 24.39,
+      "zh": "慢点儿，慢点儿！",
+      "en": "Easy, easy!",
+      "who": "〔赶脚人〕慢点儿，慢点儿！",
+      "shot": "train",
+      "chapter": 1
+    },
+    {
+      "n": 7,
+      "id": "crowd",
+      "person": 92,
+      "role": "阿川",
+      "in": 732,
+      "out": 819,
+      "start": 30.524,
+      "end": 33.953917,
+      "at": 30.57,
+      "zh": "桥上人多。走散了，就在原地等我。",
+      "en": "If we get split up on the bridge, stay put.",
+      "who": "〔阿川〕桥上人多。走散了，就在原地等我。",
+      "shot": "pact",
+      "chapter": 1
+    },
+    {
+      "n": 8,
+      "id": "two",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 832,
+      "out": 869,
+      "start": 34.664,
+      "end": 36.031958,
+      "at": 34.71,
+      "zh": "那我敲两下。",
+      "en": "Then I’ll beat my drum twice.",
+      "who": "〔阿梨〕那我敲两下。",
+      "shot": "pact",
+      "chapter": 1
+    },
+    {
+      "n": 9,
+      "id": "three",
+      "person": 92,
+      "role": "阿川",
+      "in": 962,
+      "out": 1011,
+      "start": 40.104,
+      "end": 41.957375,
+      "at": 40.15,
+      "zh": "第三声，归我。",
+      "en": "The third note’s mine.",
+      "who": "〔阿川〕第三声，归我。",
+      "shot": "pact",
+      "chapter": 1
+    },
+    {
+      "n": 10,
+      "id": "wind",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 1024,
+      "out": 1069,
+      "start": 42.694,
+      "end": 44.351146,
+      "at": 42.74,
+      "zh": "要是听不见呢？",
+      "en": "What if I can’t hear it?",
+      "who": "〔阿梨〕要是听不见呢？",
+      "shot": "pact",
+      "chapter": 1
+    },
+    {
+      "n": 11,
+      "id": "againthen",
+      "person": 92,
+      "role": "阿川",
+      "in": 1075,
+      "out": 1112,
+      "start": 44.814,
+      "end": 46.137188,
+      "at": 44.86,
+      "zh": "那就再来一回！",
+      "en": "We do it again!",
+      "who": "〔阿川〕那就再来一回！",
+      "shot": "pact",
+      "chapter": 1
+    },
+    {
+      "n": 12,
+      "id": "cups",
+      "person": 4602,
+      "role": "端茶人",
+      "in": 1142,
+      "out": 1186,
+      "start": 47.594,
+      "end": 49.239271,
+      "at": 47.64,
+      "zh": "两盏茶，哪桌的？",
+      "en": "Two teas! Which table?",
+      "who": "〔端茶人〕两盏茶，哪桌的？",
+      "shot": "tables",
+      "chapter": 2
+    },
+    {
+      "n": 13,
+      "id": "window",
+      "person": 4522,
+      "role": "棚下茶客",
+      "in": 1200,
+      "out": 1241,
+      "start": 50.034,
+      "end": 51.529708,
+      "at": 50.08,
+      "zh": "这儿，靠河这桌！",
+      "en": "Here! The table by the river.",
+      "who": "〔棚下茶客〕这儿，靠河这桌！",
+      "shot": "tables",
+      "chapter": 2
+    },
+    {
+      "n": 14,
+      "id": "fish",
+      "person": 9110,
+      "role": "小七",
+      "in": 1258,
+      "out": 1309,
+      "start": 52.434,
+      "end": 54.34025,
+      "at": 52.48,
+      "zh": "爹，鼓上有条鱼！",
+      "en": "Look, Dad! A fish on that drum!",
+      "who": "〔小七〕爹，鼓上有条鱼！",
+      "shot": "buyer",
+      "chapter": 2
+    },
+    {
+      "n": 15,
+      "id": "jump",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 1317,
+      "out": 1357,
+      "start": 54.904,
+      "end": 56.349979,
+      "at": 54.95,
+      "zh": "一敲，它就跳。",
+      "en": "It jumps when I play.",
+      "who": "〔阿梨〕一敲，它就跳。",
+      "shot": "buyer",
+      "chapter": 2
+    },
+    {
+      "n": 16,
+      "id": "ask",
+      "person": 9113,
+      "role": "小七爹",
+      "in": 1372,
+      "out": 1426,
+      "start": 57.164,
+      "end": 59.222896,
+      "at": 57.21,
+      "zh": "小娘子，怎么卖呀？",
+      "en": "How much, miss?",
+      "who": "〔小七爹〕小娘子，怎么卖呀？",
+      "shot": "buyer",
+      "chapter": 2
+    },
+    {
+      "n": 17,
+      "id": "murmur",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 1438,
+      "out": 1467,
+      "start": 59.914,
+      "end": 60.919312,
+      "at": 59.96,
+      "zh": "一文钱。",
+      "en": "One copper.",
+      "who": "〔阿梨〕一文钱。",
+      "shot": "buyer",
+      "chapter": 2
+    },
+    {
+      "n": 18,
+      "id": "pardon",
+      "person": 9113,
+      "role": "小七爹",
+      "in": 1471,
+      "out": 1524,
+      "start": 61.314,
+      "end": 63.324,
+      "at": 61.36,
+      "zh": "多少？没听清。",
+      "en": "Sorry, how much?",
+      "who": "〔小七爹〕多少？没听清。",
+      "shot": "buyer",
+      "chapter": 2
+    },
+    {
+      "n": 19,
+      "id": "late",
+      "person": 9113,
+      "role": "小七爹",
+      "in": 1526,
+      "out": 1607,
+      "start": 63.584,
+      "end": 66.779,
+      "at": 63.63,
+      "zh": "哎，车来了！小七，快走！",
+      "en": "Our cart’s here! Come on, Qi!",
+      "who": "〔小七爹〕哎，车来了！小七，快走！",
+      "shot": "buyer",
+      "chapter": 2
+    },
+    {
+      "n": 20,
+      "id": "unsold",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 1608,
+      "out": 1642,
+      "start": 67.004,
+      "end": 68.229646,
+      "at": 67.05,
+      "zh": "一文钱……",
+      "en": "One copper…",
+      "who": "〔阿梨〕一文钱……",
+      "shot": "buyer",
+      "chapter": 2
+    },
+    {
+      "n": 21,
+      "id": "danger",
+      "person": 9126,
+      "role": "茶婶",
+      "in": 1926,
+      "out": 1989,
+      "start": 80.254,
+      "end": 82.739,
+      "at": 80.3,
+      "zh": "哎呀，那船冲着桥来了！",
+      "en": "That boat’s headed right for the bridge!",
+      "who": "〔茶婶〕哎呀，那船冲着桥来了！",
+      "shot": "lane",
+      "chapter": 3
+    },
+    {
+      "n": 22,
+      "id": "coil",
+      "person": 92,
+      "role": "阿川",
+      "in": 1990,
+      "out": 2046,
+      "start": 82.914,
+      "end": 85.067667,
+      "at": 82.96,
+      "zh": "阿梨，在红伞底下等我！",
+      "en": "Li, wait for me under the red parasol!",
+      "who": "〔阿川〕阿梨，在红伞底下等我！",
+      "shot": "lane",
+      "chapter": 3
+    },
+    {
+      "n": 23,
+      "id": "excuse",
+      "person": 92,
+      "role": "阿川",
+      "in": 2057,
+      "out": 2090,
+      "start": 85.734,
+      "end": 86.911729,
+      "at": 85.78,
+      "zh": "借过！借过！",
+      "en": "Let me through!",
+      "who": "〔阿川〕借过！借过！",
+      "shot": "lane",
+      "chapter": 3
+    },
+    {
+      "n": 24,
+      "id": "shout",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 2111,
+      "out": 2172,
+      "start": 87.974,
+      "end": 90.301333,
+      "at": 88.02,
+      "zh": "让一让！让拿绳的过去！",
+      "en": "Make way! Let him through with the rope!",
+      "who": "〔阿梨〕让一让！让拿绳的过去！",
+      "shot": "lane",
+      "chapter": 3
+    },
+    {
+      "n": 25,
+      "id": "move",
+      "person": 9126,
+      "role": "茶婶",
+      "in": 2185,
+      "out": 2232,
+      "start": 91.044,
+      "end": 92.80625,
+      "at": 91.09,
+      "zh": "都往我这边站！",
+      "en": "Everyone, over here!",
+      "who": "〔茶婶〕都往我这边站！",
+      "shot": "lane",
+      "chapter": 3
+    },
+    {
+      "n": 26,
+      "id": "mast",
+      "person": 59,
+      "role": "扶栏人",
+      "in": 2257,
+      "out": 2311,
+      "start": 94.074,
+      "end": 96.119,
+      "at": 94.12,
+      "zh": "船家！当心桅杆！",
+      "en": "Boatman! Mind the mast!",
+      "who": "〔扶栏人〕船家！当心桅杆！",
+      "shot": "look",
+      "chapter": 3
+    },
+    {
+      "n": 27,
+      "id": "rope",
+      "person": 92,
+      "role": "阿川",
+      "in": 2314,
+      "out": 2344,
+      "start": 96.444,
+      "end": 97.471583,
+      "at": 96.49,
+      "zh": "绳扔哪边？",
+      "en": "Which side for the rope?",
+      "who": "〔阿川〕绳扔哪边？",
+      "shot": "look",
+      "chapter": 3
+    },
+    {
+      "n": 28,
+      "id": "here",
+      "person": 6,
+      "role": "船头领航",
+      "in": 2356,
+      "out": 2404,
+      "start": 98.184,
+      "end": 99.985417,
+      "at": 98.23,
+      "zh": "这边！往船头扔！",
+      "en": "Here! Towards the bow!",
+      "who": "〔船头领航〕这边！往船头扔！",
+      "shot": "bow",
+      "chapter": 3
+    },
+    {
+      "n": 29,
+      "id": "catch",
+      "person": 92,
+      "role": "阿川",
+      "in": 2437,
+      "out": 2465,
+      "start": 101.564,
+      "end": 102.216208,
+      "at": 101.61,
+      "zh": "接好了！",
+      "en": "Catch!",
+      "who": "〔阿川〕接好了！",
+      "shot": "bow",
+      "chapter": 3
+    },
+    {
+      "n": 30,
+      "id": "furl",
+      "person": 6,
+      "role": "船头领航",
+      "in": 2567,
+      "out": 2620,
+      "start": 106.984,
+      "end": 108.978042,
+      "at": 107.03,
+      "zh": "放桅！慢着放！",
+      "en": "Lower the mast! Easy!",
+      "who": "〔船头领航〕放桅！慢着放！",
+      "shot": "scroll",
+      "chapter": 3
+    },
+    {
+      "n": 31,
+      "id": "brace",
+      "person": 24,
+      "role": "绞绳人",
+      "in": 2641,
+      "out": 2692,
+      "start": 110.064,
+      "end": 112.004,
+      "at": 110.11,
+      "zh": "稳住，别松手！",
+      "en": "Steady! Hold on tight!",
+      "who": "〔绞绳人〕稳住，别松手！",
+      "shot": "haul",
+      "chapter": 3
+    },
+    {
+      "n": 32,
+      "id": "hold",
+      "person": 25,
+      "role": "绞绳同伴",
+      "in": 2693,
+      "out": 2721,
+      "start": 112.214,
+      "end": 112.882437,
+      "at": 112.26,
+      "zh": "抓牢了！",
+      "en": "I’ve got it!",
+      "who": "〔绞绳同伴〕抓牢了！",
+      "shot": "haul",
+      "chapter": 3
+    },
+    {
+      "n": 33,
+      "id": "down",
+      "person": 6,
+      "role": "船头领航",
+      "in": 2916,
+      "out": 2944,
+      "start": 121.534,
+      "end": 122.117125,
+      "at": 121.58,
+      "zh": "低头！",
+      "en": "Heads down!",
+      "who": "〔船头领航〕低头！",
+      "shot": "align",
+      "chapter": 3
+    },
+    {
+      "n": 34,
+      "id": "thanks",
+      "person": 6,
+      "role": "船头领航",
+      "in": 3075,
+      "out": 3147,
+      "start": 128.134,
+      "end": 130.929812,
+      "at": 128.18,
+      "zh": "桥上的，多谢啦！",
+      "en": "Thanks, everyone up there!",
+      "who": "〔船头领航〕桥上的，多谢啦！",
+      "shot": "out",
+      "chapter": 3
+    },
+    {
+      "n": 35,
+      "id": "farewell",
+      "person": 86,
+      "role": "桥上女子",
+      "in": 3168,
+      "out": 3215,
+      "start": 132.029,
+      "end": 133.984,
+      "at": 132.075,
+      "zh": "一路顺风啊！",
+      "en": "Safe journey!",
+      "who": "〔桥上女子〕一路顺风啊！",
+      "shot": "relief",
+      "chapter": 3
+    },
+    {
+      "n": 36,
+      "id": "safe",
+      "person": 85,
+      "role": "目送的老客",
+      "in": 3216,
+      "out": 3258,
+      "start": 134.019,
+      "end": 135.574,
+      "at": 134.065,
+      "zh": "可算过去了。",
+      "en": "They’re through at last.",
+      "who": "〔目送的老客〕可算过去了。",
+      "shot": "relief",
+      "chapter": 3
+    },
+    {
+      "n": 37,
+      "id": "through",
+      "person": 9126,
+      "role": "茶婶",
+      "in": 3277,
+      "out": 3326,
+      "start": 136.544,
+      "end": 138.384833,
+      "at": 136.59,
+      "zh": "过了，船过去了！",
+      "en": "They made it through!",
+      "who": "〔茶婶〕过了，船过去了！",
+      "shot": "listen",
+      "chapter": 4
+    },
+    {
+      "n": 38,
+      "id": "brother",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 3398,
+      "out": 3426,
+      "start": 141.594,
+      "end": 142.071417,
+      "at": 141.64,
+      "zh": "哥？",
+      "en": "Brother?",
+      "who": "〔阿梨〕哥？",
+      "shot": "listen",
+      "chapter": 4
+    },
+    {
+      "n": 39,
+      "id": "onlycart",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 3473,
+      "out": 3516,
+      "start": 144.704,
+      "end": 146.296875,
+      "at": 144.75,
+      "zh": "是车轮啊……",
+      "en": "Just a cart wheel…",
+      "who": "〔阿梨〕是车轮啊……",
+      "shot": "listen",
+      "chapter": 4
+    },
+    {
+      "n": 40,
+      "id": "wait",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 3538,
+      "out": 3583,
+      "start": 147.434,
+      "end": 149.100333,
+      "at": 147.48,
+      "zh": "说好了，在这儿等。",
+      "en": "I promised I’d wait right here.",
+      "who": "〔阿梨〕说好了，在这儿等。",
+      "shot": "listen",
+      "chapter": 4
+    },
+    {
+      "n": 41,
+      "id": "wrong",
+      "person": 92,
+      "role": "阿川",
+      "in": 3666,
+      "out": 3714,
+      "start": 152.774,
+      "end": 154.552312,
+      "at": 152.82,
+      "zh": "怎么又一把红伞？",
+      "en": "Another red parasol?",
+      "who": "〔阿川〕怎么又一把红伞？",
+      "shot": "other",
+      "chapter": 4
+    },
+    {
+      "n": 42,
+      "id": "yellow",
+      "person": 9126,
+      "role": "茶婶",
+      "in": 3732,
+      "out": 3784,
+      "start": 155.534,
+      "end": 157.481458,
+      "at": 155.58,
+      "zh": "黄衫的！你找阿梨？",
+      "en": "You in yellow! Looking for Li?",
+      "who": "〔茶婶〕黄衫的！你找阿梨？",
+      "shot": "other",
+      "chapter": 4
+    },
+    {
+      "n": 43,
+      "id": "there",
+      "person": 92,
+      "role": "阿川",
+      "in": 3795,
+      "out": 3823,
+      "start": 158.124,
+      "end": 159.067125,
+      "at": 158.17,
+      "zh": "她在哪儿？",
+      "en": "Where is she?",
+      "who": "〔阿川〕她在哪儿？",
+      "shot": "other",
+      "chapter": 4
+    },
+    {
+      "n": 44,
+      "id": "quiet",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 3848,
+      "out": 3934,
+      "start": 160.364,
+      "end": 163.739,
+      "at": 160.41,
+      "zh": "各位，能不能……静一静？",
+      "en": "Could everyone… be quiet for a moment?",
+      "who": "〔阿梨〕各位，能不能……静一静？",
+      "shot": "answer",
+      "chapter": 4
+    },
+    {
+      "n": 45,
+      "id": "just",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 3935,
+      "out": 3973,
+      "start": 163.994,
+      "end": 165.366542,
+      "at": 164.04,
+      "zh": "就一小会儿！",
+      "en": "Just for a moment!",
+      "who": "〔阿梨〕就一小会儿！",
+      "shot": "answer",
+      "chapter": 4
+    },
+    {
+      "n": 46,
+      "id": "hear",
+      "person": 9126,
+      "role": "茶婶",
+      "in": 3987,
+      "out": 4033,
+      "start": 166.134,
+      "end": 167.873813,
+      "at": 166.18,
+      "zh": "嘘，听。",
+      "en": "Shh. Listen.",
+      "who": "〔茶婶〕嘘，听。",
+      "shot": "answer",
+      "chapter": 4
+    },
+    {
+      "n": 47,
+      "id": "found",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 4133,
+      "out": 4161,
+      "start": 172.224,
+      "end": 172.715188,
+      "at": 172.27,
+      "zh": "哥！",
+      "en": "Brother!",
+      "who": "〔阿梨〕哥！",
+      "shot": "answer",
+      "chapter": 4
+    },
+    {
+      "n": 48,
+      "id": "ran",
+      "person": 92,
+      "role": "阿川",
+      "in": 4187,
+      "out": 4227,
+      "start": 174.464,
+      "end": 175.927938,
+      "at": 174.51,
+      "zh": "我沿街吹了一路。",
+      "en": "I whistled all the way up the street.",
+      "who": "〔阿川〕我沿街吹了一路。",
+      "shot": "answer",
+      "chapter": 4
+    },
+    {
+      "n": 49,
+      "id": "iheard",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 4247,
+      "out": 4312,
+      "start": 176.994,
+      "end": 179.459062,
+      "at": 177.04,
+      "zh": "这一声，我听见了。",
+      "en": "I heard that one.",
+      "who": "〔阿梨〕这一声，我听见了。",
+      "shot": "answer",
+      "chapter": 4
+    },
+    {
+      "n": 50,
+      "id": "ants2",
+      "person": 92,
+      "role": "阿川",
+      "in": 4320,
+      "out": 4362,
+      "start": 180.004,
+      "end": 181.552396,
+      "at": 180.05,
+      "zh": "刚才那一嗓子……",
+      "en": "And that shout of yours…",
+      "who": "〔阿川〕刚才那一嗓子……",
+      "shot": "answer",
+      "chapter": 4
+    },
+    {
+      "n": 51,
+      "id": "laugh",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 4371,
+      "out": 4405,
+      "start": 182.134,
+      "end": 183.359646,
+      "at": 182.18,
+      "zh": "蚂蚁也听见了！",
+      "en": "Even the ants heard it!",
+      "who": "〔阿梨〕蚂蚁也听见了！",
+      "shot": "answer",
+      "chapter": 4
+    },
+    {
+      "n": 52,
+      "id": "hawker",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 4612,
+      "out": 4700,
+      "start": 192.194,
+      "end": 195.739,
+      "at": 192.24,
+      "zh": "卖小鼓喽！一文钱一面！",
+      "en": "Drums for sale! One copper each!",
+      "who": "〔阿梨〕卖小鼓喽！一文钱一面！",
+      "shot": "sale",
+      "chapter": 5
+    },
+    {
+      "n": 53,
+      "id": "same",
+      "person": 9110,
+      "role": "小七",
+      "in": 4701,
+      "out": 4745,
+      "start": 195.874,
+      "end": 197.508521,
+      "at": 195.92,
+      "zh": "爹！是那条鱼！",
+      "en": "Dad! It’s that fish!",
+      "who": "〔小七〕爹！是那条鱼！",
+      "shot": "sale",
+      "chapter": 5
+    },
+    {
+      "n": 54,
+      "id": "streets",
+      "person": 9113,
+      "role": "小七爹",
+      "in": 4758,
+      "out": 4836,
+      "start": 198.254,
+      "end": 201.313667,
+      "at": 198.3,
+      "zh": "这回，隔两条街都听见了！",
+      "en": "We heard you two streets away this time!",
+      "who": "〔小七爹〕这回，隔两条街都听见了！",
+      "shot": "sale",
+      "chapter": 5
+    },
+    {
+      "n": 55,
+      "id": "coin",
+      "person": 9110,
+      "role": "小七",
+      "in": 4838,
+      "out": 4876,
+      "start": 201.584,
+      "end": 202.959333,
+      "at": 201.63,
+      "zh": "姐姐，给你钱！",
+      "en": "Here’s your coin!",
+      "who": "〔小七〕姐姐，给你钱！",
+      "shot": "sale",
+      "chapter": 5
+    },
+    {
+      "n": 56,
+      "id": "reluctant",
+      "person": 92,
+      "role": "阿川",
+      "in": 4912,
+      "out": 4956,
+      "start": 204.694,
+      "end": 206.322167,
+      "at": 204.74,
+      "zh": "怎么，舍不得啦？",
+      "en": "Can’t bear to part with it?",
+      "who": "〔阿川〕怎么，舍不得啦？",
+      "shot": "sale",
+      "chapter": 5
+    },
+    {
+      "n": 57,
+      "id": "missing",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 4964,
+      "out": 5021,
+      "start": 206.844,
+      "end": 209.024458,
+      "at": 206.89,
+      "zh": "那以后，我敲什么呀？",
+      "en": "What will I play if we get lost?",
+      "who": "〔阿梨〕那以后，我敲什么呀？",
+      "shot": "sale",
+      "chapter": 5
+    },
+    {
+      "n": 58,
+      "id": "voice",
+      "person": 92,
+      "role": "阿川",
+      "in": 5027,
+      "out": 5086,
+      "start": 209.494,
+      "end": 211.718063,
+      "at": 209.54,
+      "zh": "傻丫头，喊我一声啊。",
+      "en": "Just call out to me, silly.",
+      "who": "〔阿川〕傻丫头，喊我一声啊。",
+      "shot": "sale",
+      "chapter": 5
+    },
+    {
+      "n": 59,
+      "id": "give",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 5100,
+      "out": 5132,
+      "start": 212.504,
+      "end": 213.651604,
+      "at": 212.55,
+      "zh": "小七，接好！",
+      "en": "Here you go, Qi!",
+      "who": "〔阿梨〕小七，接好！",
+      "shot": "sale",
+      "chapter": 5
+    },
+    {
+      "n": 60,
+      "id": "thanksqi",
+      "person": 9110,
+      "role": "小七",
+      "in": 5146,
+      "out": 5174,
+      "start": 214.444,
+      "end": 215.221542,
+      "at": 214.49,
+      "zh": "谢谢姐姐！",
+      "en": "Thank you!",
+      "who": "〔小七〕谢谢姐姐！",
+      "shot": "sale",
+      "chapter": 5
+    },
+    {
+      "n": 61,
+      "id": "yourturn",
+      "person": 9110,
+      "role": "小七",
+      "in": 5219,
+      "out": 5252,
+      "start": 217.454,
+      "end": 218.649,
+      "at": 217.5,
+      "zh": "爹，该你了！",
+      "en": "Your turn, Dad!",
+      "who": "〔小七〕爹，该你了！",
+      "shot": "again",
+      "chapter": 5
+    },
+    {
+      "n": 62,
+      "id": "air",
+      "person": 9110,
+      "role": "小七",
+      "in": 5271,
+      "out": 5315,
+      "start": 219.634,
+      "end": 221.281062,
+      "at": 219.68,
+      "zh": "爹，你漏气了！",
+      "en": "Dad, you’re leaking air!",
+      "who": "〔小七〕爹，你漏气了！",
+      "shot": "again",
+      "chapter": 5
+    },
+    {
+      "n": 63,
+      "id": "retry",
+      "person": 9113,
+      "role": "小七爹",
+      "in": 5332,
+      "out": 5370,
+      "start": 222.174,
+      "end": 223.565708,
+      "at": 222.22,
+      "zh": "再来一回。",
+      "en": "Let’s try again.",
+      "who": "〔小七爹〕再来一回。",
+      "shot": "again",
+      "chapter": 5
+    },
+    {
+      "n": 64,
+      "id": "call",
+      "person": 9102,
+      "role": "阿梨",
+      "in": 5477,
+      "out": 5505,
+      "start": 228.224,
+      "end": 228.788625,
+      "at": 228.27,
+      "zh": "哥！",
+      "en": "Brother!",
+      "who": "〔阿梨〕哥！",
+      "shot": "again",
+      "chapter": 5
+    },
+    {
+      "n": 65,
+      "id": "yes",
+      "person": 92,
+      "role": "阿川",
+      "in": 5507,
+      "out": 5537,
+      "start": 229.484,
+      "end": 230.506875,
+      "at": 229.53,
+      "zh": "哎，在呢！",
+      "en": "Right here!",
+      "who": "〔阿川〕哎，在呢！",
+      "shot": "again",
+      "chapter": 5
+    }
+  ],
+  "cc": [
+    {
+      "in": 18,
+      "out": 78,
+      "cc": "［鸟鸣，水声，几下拨弦］"
+    },
+    {
+      "in": 243,
+      "out": 316,
+      "cc": "〔阿梨〕哥，今儿这面鼓，我自己卖。",
+      "key": "mine"
+    },
+    {
+      "in": 332,
+      "out": 392,
+      "cc": "〔阿川〕成。先吆喝一声，听听。",
+      "key": "try"
+    },
+    {
+      "in": 407,
+      "out": 449,
+      "cc": "〔阿梨〕卖小鼓喽……",
+      "key": "tiny"
+    },
+    {
+      "in": 469,
+      "out": 501,
+      "cc": "〔阿川〕蚂蚁听见了。",
+      "key": "ants"
+    },
+    {
+      "in": 501,
+      "out": 522,
+      "cc": "［三个轻快的音符］"
+    },
+    {
+      "in": 522,
+      "out": 555,
+      "cc": "〔阿梨〕你才是蚂蚁！",
+      "key": "tease"
+    },
+    {
+      "in": 584,
+      "out": 642,
+      "cc": "〔赶脚人〕慢点儿，慢点儿！",
+      "key": "easy"
+    },
+    {
+      "in": 660,
+      "out": 696,
+      "cc": "［驴铃声和蹄声］"
+    },
+    {
+      "in": 732,
+      "out": 819,
+      "cc": "〔阿川〕桥上人多。走散了，就在原地等我。",
+      "key": "crowd"
+    },
+    {
+      "in": 832,
+      "out": 869,
+      "cc": "〔阿梨〕那我敲两下。",
+      "key": "two"
+    },
+    {
+      "in": 903,
+      "out": 930,
+      "cc": "［咚，咚］"
+    },
+    {
+      "in": 944,
+      "out": 962,
+      "cc": "［阿川吹了一声口哨］"
+    },
+    {
+      "in": 962,
+      "out": 1011,
+      "cc": "〔阿川〕第三声，归我。",
+      "key": "three"
+    },
+    {
+      "in": 1024,
+      "out": 1069,
+      "cc": "〔阿梨〕要是听不见呢？",
+      "key": "wind"
+    },
+    {
+      "in": 1075,
+      "out": 1112,
+      "cc": "〔阿川〕那就再来一回！",
+      "key": "againthen"
+    },
+    {
+      "in": 1142,
+      "out": 1186,
+      "cc": "〔端茶人〕两盏茶，哪桌的？",
+      "key": "cups"
+    },
+    {
+      "in": 1200,
+      "out": 1241,
+      "cc": "〔棚下茶客〕这儿，靠河这桌！",
+      "key": "window"
+    },
+    {
+      "in": 1258,
+      "out": 1309,
+      "cc": "〔小七〕爹，鼓上有条鱼！",
+      "key": "fish"
+    },
+    {
+      "in": 1317,
+      "out": 1337,
+      "cc": "〔阿梨〕一敲，它就跳。",
+      "key": "jump"
+    },
+    {
+      "in": 1337,
+      "out": 1360,
+      "cc": "［小鼓响了一下］\n〔阿梨〕一敲，它就跳。",
+      "key": "jump"
+    },
+    {
+      "in": 1372,
+      "out": 1426,
+      "cc": "〔小七爹〕小娘子，怎么卖呀？",
+      "key": "ask"
+    },
+    {
+      "in": 1438,
+      "out": 1467,
+      "cc": "〔阿梨〕一文钱。",
+      "key": "murmur"
+    },
+    {
+      "in": 1471,
+      "out": 1506,
+      "cc": "〔小七爹〕多少？没听清。",
+      "key": "pardon"
+    },
+    {
+      "in": 1506,
+      "out": 1526,
+      "cc": "［车轮声由远而近］\n〔小七爹〕多少？没听清。",
+      "key": "pardon"
+    },
+    {
+      "in": 1526,
+      "out": 1607,
+      "cc": "〔小七爹〕哎，车来了！小七，快走！",
+      "key": "late"
+    },
+    {
+      "in": 1608,
+      "out": 1642,
+      "cc": "〔阿梨〕一文钱……",
+      "key": "unsold"
+    },
+    {
+      "in": 1666,
+      "out": 1722,
+      "cc": "［橹入水，鼓声渐紧］"
+    },
+    {
+      "in": 1926,
+      "out": 1989,
+      "cc": "〔茶婶〕哎呀，那船冲着桥来了！",
+      "key": "danger"
+    },
+    {
+      "in": 1990,
+      "out": 2046,
+      "cc": "〔阿川〕阿梨，在红伞底下等我！",
+      "key": "coil"
+    },
+    {
+      "in": 2057,
+      "out": 2090,
+      "cc": "〔阿川〕借过！借过！",
+      "key": "excuse"
+    },
+    {
+      "in": 2093,
+      "out": 2111,
+      "cc": "［咚，咚］"
+    },
+    {
+      "in": 2111,
+      "out": 2172,
+      "cc": "〔阿梨〕让一让！让拿绳的过去！",
+      "key": "shout"
+    },
+    {
+      "in": 2185,
+      "out": 2226,
+      "cc": "〔茶婶〕都往我这边站！",
+      "key": "move"
+    },
+    {
+      "in": 2226,
+      "out": 2254,
+      "cc": "［急促的脚步远去］\n〔茶婶〕都往我这边站！",
+      "key": "move"
+    },
+    {
+      "in": 2257,
+      "out": 2311,
+      "cc": "〔扶栏人〕船家！当心桅杆！",
+      "key": "mast"
+    },
+    {
+      "in": 2314,
+      "out": 2344,
+      "cc": "〔阿川〕绳扔哪边？",
+      "key": "rope"
+    },
+    {
+      "in": 2356,
+      "out": 2404,
+      "cc": "〔船头领航〕这边！往船头扔！",
+      "key": "here"
+    },
+    {
+      "in": 2437,
+      "out": 2459,
+      "cc": "〔阿川〕接好了！",
+      "key": "catch"
+    },
+    {
+      "in": 2459,
+      "out": 2495,
+      "cc": "［绳索掠过水面］"
+    },
+    {
+      "in": 2567,
+      "out": 2620,
+      "cc": "〔船头领航〕放桅！慢着放！",
+      "key": "furl"
+    },
+    {
+      "in": 2641,
+      "out": 2692,
+      "cc": "〔绞绳人〕稳住，别松手！",
+      "key": "brace"
+    },
+    {
+      "in": 2693,
+      "out": 2721,
+      "cc": "〔绞绳同伴〕抓牢了！",
+      "key": "hold"
+    },
+    {
+      "in": 2743,
+      "out": 2782,
+      "cc": "［木架和缆绳吱呀作响］"
+    },
+    {
+      "in": 2916,
+      "out": 2944,
+      "cc": "〔船头领航〕低头！",
+      "key": "down"
+    },
+    {
+      "in": 2946,
+      "out": 2992,
+      "cc": "［桥洞里的回声］"
+    },
+    {
+      "in": 3075,
+      "out": 3147,
+      "cc": "〔船头领航〕桥上的，多谢啦！",
+      "key": "thanks"
+    },
+    {
+      "in": 3168,
+      "out": 3215,
+      "cc": "〔桥上女子〕一路顺风啊！",
+      "key": "farewell"
+    },
+    {
+      "in": 3216,
+      "out": 3258,
+      "cc": "〔目送的老客〕可算过去了。",
+      "key": "safe"
+    },
+    {
+      "in": 3277,
+      "out": 3326,
+      "cc": "〔茶婶〕过了，船过去了！",
+      "key": "through"
+    },
+    {
+      "in": 3360,
+      "out": 3387,
+      "cc": "［咚，咚］"
+    },
+    {
+      "in": 3398,
+      "out": 3416,
+      "cc": "〔阿梨〕哥？",
+      "key": "brother"
+    },
+    {
+      "in": 3416,
+      "out": 3432,
+      "cc": "［像一声口哨］"
+    },
+    {
+      "in": 3432,
+      "out": 3468,
+      "cc": "［吱呀，吱呀……］"
+    },
+    {
+      "in": 3473,
+      "out": 3516,
+      "cc": "〔阿梨〕是车轮啊……",
+      "key": "onlycart"
+    },
+    {
+      "in": 3538,
+      "out": 3583,
+      "cc": "〔阿梨〕说好了，在这儿等。",
+      "key": "wait"
+    },
+    {
+      "in": 3633,
+      "out": 3659,
+      "cc": "［车声里夹着一声口哨］"
+    },
+    {
+      "in": 3666,
+      "out": 3714,
+      "cc": "〔阿川〕怎么又一把红伞？",
+      "key": "wrong"
+    },
+    {
+      "in": 3732,
+      "out": 3784,
+      "cc": "〔茶婶〕黄衫的！你找阿梨？",
+      "key": "yellow"
+    },
+    {
+      "in": 3795,
+      "out": 3823,
+      "cc": "〔阿川〕她在哪儿？",
+      "key": "there"
+    },
+    {
+      "in": 3848,
+      "out": 3934,
+      "cc": "〔阿梨〕各位，能不能……静一静？",
+      "key": "quiet"
+    },
+    {
+      "in": 3935,
+      "out": 3973,
+      "cc": "〔阿梨〕就一小会儿！",
+      "key": "just"
+    },
+    {
+      "in": 3987,
+      "out": 4031,
+      "cc": "〔茶婶〕嘘，听。",
+      "key": "hear"
+    },
+    {
+      "in": 4031,
+      "out": 4053,
+      "cc": "［四周静了下来］"
+    },
+    {
+      "in": 4054,
+      "out": 4081,
+      "cc": "［咚，咚］"
+    },
+    {
+      "in": 4109,
+      "out": 4133,
+      "cc": "［街那头传来一声口哨］"
+    },
+    {
+      "in": 4133,
+      "out": 4161,
+      "cc": "〔阿梨〕哥！",
+      "key": "found"
+    },
+    {
+      "in": 4187,
+      "out": 4227,
+      "cc": "〔阿川〕我沿街吹了一路。",
+      "key": "ran"
+    },
+    {
+      "in": 4247,
+      "out": 4312,
+      "cc": "〔阿梨〕这一声，我听见了。",
+      "key": "iheard"
+    },
+    {
+      "in": 4320,
+      "out": 4362,
+      "cc": "〔阿川〕刚才那一嗓子……",
+      "key": "ants2"
+    },
+    {
+      "in": 4371,
+      "out": 4405,
+      "cc": "〔阿梨〕蚂蚁也听见了！",
+      "key": "laugh"
+    },
+    {
+      "in": 4612,
+      "out": 4700,
+      "cc": "〔阿梨〕卖小鼓喽！一文钱一面！",
+      "key": "hawker"
+    },
+    {
+      "in": 4701,
+      "out": 4745,
+      "cc": "〔小七〕爹！是那条鱼！",
+      "key": "same"
+    },
+    {
+      "in": 4758,
+      "out": 4836,
+      "cc": "〔小七爹〕这回，隔两条街都听见了！",
+      "key": "streets"
+    },
+    {
+      "in": 4838,
+      "out": 4862,
+      "cc": "〔小七〕姐姐，给你钱！",
+      "key": "coin"
+    },
+    {
+      "in": 4862,
+      "out": 4878,
+      "cc": "［叮，铜钱落案］\n〔小七〕姐姐，给你钱！",
+      "key": "coin"
+    },
+    {
+      "in": 4878,
+      "out": 4897,
+      "cc": "［咚，咚］"
+    },
+    {
+      "in": 4897,
+      "out": 4912,
+      "cc": "［一声口哨］"
+    },
+    {
+      "in": 4912,
+      "out": 4956,
+      "cc": "〔阿川〕怎么，舍不得啦？",
+      "key": "reluctant"
+    },
+    {
+      "in": 4964,
+      "out": 5021,
+      "cc": "〔阿梨〕那以后，我敲什么呀？",
+      "key": "missing"
+    },
+    {
+      "in": 5027,
+      "out": 5086,
+      "cc": "〔阿川〕傻丫头，喊我一声啊。",
+      "key": "voice"
+    },
+    {
+      "in": 5100,
+      "out": 5132,
+      "cc": "〔阿梨〕小七，接好！",
+      "key": "give"
+    },
+    {
+      "in": 5146,
+      "out": 5174,
+      "cc": "〔小七〕谢谢姐姐！",
+      "key": "thanksqi"
+    },
+    {
+      "in": 5202,
+      "out": 5219,
+      "cc": "［咚，咚］"
+    },
+    {
+      "in": 5219,
+      "out": 5252,
+      "cc": "〔小七〕爹，该你了！",
+      "key": "yourturn"
+    },
+    {
+      "in": 5253,
+      "out": 5271,
+      "cc": "［噗，只有一股气］"
+    },
+    {
+      "in": 5271,
+      "out": 5315,
+      "cc": "〔小七〕爹，你漏气了！",
+      "key": "air"
+    },
+    {
+      "in": 5332,
+      "out": 5370,
+      "cc": "〔小七爹〕再来一回。",
+      "key": "retry"
+    },
+    {
+      "in": 5393,
+      "out": 5420,
+      "cc": "［咚，咚］"
+    },
+    {
+      "in": 5435,
+      "out": 5461,
+      "cc": "［爹终于吹响了口哨］"
+    },
+    {
+      "in": 5477,
+      "out": 5505,
+      "cc": "〔阿梨〕哥！",
+      "key": "call"
+    },
+    {
+      "in": 5507,
+      "out": 5537,
+      "cc": "〔阿川〕哎，在呢！",
+      "key": "yes"
+    },
+    {
+      "in": 5579,
+      "out": 5649,
+      "cc": "［脚步渐远，弦音收住］"
+    }
+  ]
+}

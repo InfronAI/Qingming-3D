@@ -1,0 +1,14 @@
+{
+  "shot": "copse",
+  "name": "清明上河图  ·  05  截柳",
+  "order": 5,
+  "frames": 144,
+  "objects": 146,
+  "actors": 10,
+  "meshes": 110,
+  "vertices": 661071,
+  "deformations": 47,
+  "limbs": {},
+  "external": [],
+  "sha256": "c27cee94d0448fdb62b25cb1176c1616294360629a437039b247e5d45b6134e7"
+}

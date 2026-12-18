@@ -1,0 +1,14 @@
+{
+  "shot": "cable",
+  "name": "清明上河图  ·  17  长纤",
+  "order": 17,
+  "frames": 120,
+  "objects": 485,
+  "actors": 55,
+  "meshes": 411,
+  "vertices": 1024283,
+  "deformations": 144,
+  "limbs": {},
+  "external": [],
+  "sha256": "2725235815e8cf3dc0a5b78ff6020b7ac7cedf8a9d6dbdb124ee0f142c062149"
+}

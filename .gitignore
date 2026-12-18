@@ -1,0 +1,34 @@
+# Reproducible toolchains and transient work
+/.tools/
+__pycache__/
+.ruff_cache/
+*.py[cod]
+.DS_Store
+*.blend[1-9]
+*.log
+*.partial.*
+/versions/*/work/
+/versions/*/renders/
+/versions/*/review/detail/
+/versions/*/output/*.mov
+/versions/*/output/*.zip
+/versions/*/scenes/*.blend
+/versions/*/.tools
+/versions/*/research/cache/
+# Existing self-contained archival packages stay on disk
+/versions/0.1/*.blend
+/versions/0.1/output/
+/versions/0.1/review/
+/versions/0.1/versions/
+# Local release artifacts. Version descriptions, code, stills, manifests and original artwork stay visible.
+/versions/*/output/*.mp4
+/versions/*/output/*.wav
+/versions/*/output/audio/
+/versions/*/output/stills/*.png
+/versions/*/output/*.glb
+
+.venv/
+
+# MP4 and WAV files are distributed in the project-media-0.6 release.
+*.mp4
+*.wav

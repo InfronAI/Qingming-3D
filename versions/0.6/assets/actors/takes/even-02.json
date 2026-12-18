@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "齐了！",
+    "instruct": "年轻男子，边走路边简短地回答，明朗亲切。",
+    "seed": 255863519,
+    "temperature": 0.69
+  },
+  "seconds": 0.72,
+  "rate": 24000,
+  "elapsed": 0.427,
+  "hash": "7299bbc2c452a22658ba8e078db5f296a629ca1708c7a353cc536d3bb245d537"
+}

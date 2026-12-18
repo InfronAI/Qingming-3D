@@ -1,0 +1,1047 @@
+{
+  "uid": "a619fe41f25a8a6b24c50362f0c72914a18fc25cff1577246ce01668980644d0",
+  "slug": "brush",
+  "source": {
+    "file": "09-brush.blend",
+    "scene_sha256": "ad3eef21390b02f2af7615840a0535c35838a1927bd5cd3aacae183f87c15d14",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1,
+  "last": 168,
+  "frames": 168,
+  "seconds": 186.344,
+  "bytes": 413698638,
+  "sha256": "8ff58c4846129cefb44b11a90b5918d4e21b9dcf27069a4af94ee8d811e72de4",
+  "decoded_sha256": "68b21a18b82f06b5bfe43993766f545feaa8f1417d98e463840fec755e9b2342",
+  "exposures": [
+    {
+      "frame": 1,
+      "hash": "511617b3479aa591110e7161066e00e72b2c4d1df5a34c9a31c6868d3313d327",
+      "time": 1.793,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 2,
+      "hash": "11a5aee4212fbd6abfec711c972d0a1a1c741eff5e3c3024ce24cfdc2be8d70c",
+      "time": 1.517,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 3,
+      "hash": "8b10186a9d4f36185b00a47c5863ecd1cb5fa83db109d5a1cd7bfeb0b03b7282",
+      "time": 1.493,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 4,
+      "hash": "712a2517e027505a1df314a926aacb25c5331a497fbf4f52538664ac04dd6bf7",
+      "time": 1.627,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 5,
+      "hash": "9909c070750f6db16cef6712c6b7cdbb0b93e46015b748698f4b1ea50819e1ad",
+      "time": 1.596,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 6,
+      "hash": "b59e1818634af9450a7420855be835632a81c48e810c526518e68db49e252334",
+      "time": 1.699,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 7,
+      "hash": "fe92e603e84bed6887195c37224d7e0a164b5e271bbc24d393aac3fafe53efdf",
+      "time": 1.563,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 8,
+      "hash": "e999c9d67e7bbd6f3b1d49296d1b2d8343865540ff70eb7bdc5ed15cb5374289",
+      "time": 1.712,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 9,
+      "hash": "a271fcf81075acc63ee54b13ea63e9b51f184364a4ca5b27218bba8b7ff7a37c",
+      "time": 1.784,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 10,
+      "hash": "7537e07073ef13e4e67aa291fdf6b9dcdda646f348e3753a26550ed070d1c396",
+      "time": 1.562,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 11,
+      "hash": "9850a951b3a6b699348169980981591619ef4527f7f35468df9830eb59b9d3c3",
+      "time": 1.451,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 12,
+      "hash": "3cb225ac08adf4283484703f8fad04997ead604c45e333d12fda82c27fa33662",
+      "time": 1.466,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 13,
+      "hash": "9286017ce44f3be3325d5fd966573079ee76b566735f7e3c2c0b295a88c63c4d",
+      "time": 1.607,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 14,
+      "hash": "a7fe2952708eb793777516d285c18a6f33c88abad6ed4a1013e4a55e66a963be",
+      "time": 1.429,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 15,
+      "hash": "5d8903baa6f28bfa8c42ac1c175161ee93c978baf2c2a0eeb3c61a6512469efc",
+      "time": 1.561,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 16,
+      "hash": "823c4eef24c8c2d01d58af62cb52132b3bf82de824605355c7f7433e073f58cf",
+      "time": 1.412,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 17,
+      "hash": "74336a1dc43d1b2b2e1a32dc7668ab81e828fb0a6549e57394183ccf2c44ee87",
+      "time": 1.387,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 18,
+      "hash": "359b426b18af98d3e98c18ab538662d2639f6be4efb9e8234b4c428279bc3bc0",
+      "time": 1.409,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 19,
+      "hash": "7e218296b1ae148a01896166efec1b4ad3c57476e5bf4e6ce170473a5c82dbd6",
+      "time": 1.372,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 20,
+      "hash": "f7d0c36bebc31b544d66cd0ed79e38459b6da3790b2fd5bc0280687b3080c1cd",
+      "time": 1.392,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 21,
+      "hash": "eff45b2286a613508cd64efd5442bf3376c70097c346d400e918f001b6ac596f",
+      "time": 1.391,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 22,
+      "hash": "baa7a4f7cb3a5ed2b1b0500aa173ff2f84e76ed5741f5e31ec5dbbb2b460b985",
+      "time": 1.399,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 23,
+      "hash": "6e00221cf7b70bc4cca034e340d15bf915e4553cda09915c04cb1e39ae65ced9",
+      "time": 1.387,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 24,
+      "hash": "d7021463466f153b10b2fc112e1787fe5e02b28644bf41d93fbf9f56bd1197da",
+      "time": 1.4,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 25,
+      "hash": "5de681db7ffb7612560200e258cd0569e35aa0d6d9424194cb9105c0554d2696",
+      "time": 1.457,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 26,
+      "hash": "5c9890c09e9bb98d5fce1831be98a22ef53b3dbec519f911bec488bad7b174b3",
+      "time": 1.459,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 27,
+      "hash": "480aa3f113587bbbb96996237c04f371e7ea28ea8dcf5010dc4d599f1e905d1f",
+      "time": 1.447,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 28,
+      "hash": "6dcb8421357471cb648317cc43508de969701310e2111c9a267b5673ea41a050",
+      "time": 1.379,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 29,
+      "hash": "9322a5fb2dd1b7afc2c248b62cc7de997cab13c2da4f99d1d6aa245e3b27b632",
+      "time": 1.399,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 30,
+      "hash": "88b5cf5f2dc780552da3564087b498db7a4f0318d3b5658d786b427d94e8bb8b",
+      "time": 1.407,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 31,
+      "hash": "404b53430eca840078fc3284fcc98ea9642fe1512fc0f9936c1817a092e7fcf2",
+      "time": 1.391,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 32,
+      "hash": "2dc6b811e8feba7110112e635e816f20274820ebe5a4b342dda11250fa009953",
+      "time": 1.38,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 33,
+      "hash": "3592318fe070321f0f6b0005dcc6fd112cc22b7541f303c9c9e884923a141af6",
+      "time": 1.382,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 34,
+      "hash": "8ea5598c4966a0fc28c657a6e8e9e5298dfabd4600963174cb0983b90266bffb",
+      "time": 1.403,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 35,
+      "hash": "a5a24210b056a83053ff7835e4e92dfe226b7674766da88565c23041d5fd8a62",
+      "time": 1.452,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 36,
+      "hash": "d10495599ce6d6f65573c53df75052b3c9ae2176f23c6fa12ba0710090bed849",
+      "time": 1.404,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 37,
+      "hash": "9f5399672b4db1d4949763cac3bed6d78e9944a65d21abf4e30d9ef4f9fc9d00",
+      "time": 1.392,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 38,
+      "hash": "68e1a9fdc30a551b2b40ec5fec3f60f820fedf55591b79c7cfba38da8b8fdeb8",
+      "time": 1.417,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 39,
+      "hash": "f5fdd9c072bbd3235c7401233245b794e847f667d1b173c01dac6191d58fde0b",
+      "time": 1.413,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 40,
+      "hash": "ef29f277692811556405bec985398873d28d1347987051b775c5387f0f0a4cf0",
+      "time": 1.432,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 41,
+      "hash": "8c5beebcb188f46f0e6c780b104a2ddd559a22b961e76779ce3816955e047d67",
+      "time": 1.447,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 42,
+      "hash": "090ee863d910ca7d0ad15ba757b4722aad969a02e131eda9d5a9fb269bfe074e",
+      "time": 1.483,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 43,
+      "hash": "a09bd2f071fb4a2ffb08b0bb89533e7f018fffeaa33c71db63008673a07b2520",
+      "time": 1.395,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 44,
+      "hash": "210b71d1e59d0d0cb28234aeddc16408eae7973236a849bd8345e6042724a6e4",
+      "time": 1.389,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 45,
+      "hash": "ce5c7649c0cdd7178f4a8f48defeff805a4aa9a5071f24fdc6d40ac7ca965716",
+      "time": 1.392,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 46,
+      "hash": "9af4823148d06c4ff838009b4382315cac871906d2ef151ef21ce83e99f4594b",
+      "time": 1.437,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 47,
+      "hash": "d73dd51742b38fb2b3968f34f99d7c299cca08333e4f5095ed44e727916a7698",
+      "time": 1.38,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 48,
+      "hash": "0204779b7c3bf3a759c185e8fe9557d3746c9e05ae8c9b99f756b5e878f409a4",
+      "time": 1.38,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 49,
+      "hash": "5e6e8bed122f35e8b31a331650d373d89ad6eb319f6609b3a07c69e628636e47",
+      "time": 1.413,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 50,
+      "hash": "b4ecbc45d7a3a091b33f4b9c23082167f58a778ba9409acaaf97384aaa95f6c4",
+      "time": 1.406,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 51,
+      "hash": "da20fd156e06ba673dd46c23d715fe835f77a019e1468ffc6aab6e68e573f966",
+      "time": 1.373,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 52,
+      "hash": "e268d8b569a1cb0849b906f09f6fc1cb08ca67a6796f93a23357e4e6a825935f",
+      "time": 1.391,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 53,
+      "hash": "66d796219f137a115ccccdbb237d1804d220e80ec91a9b61835b84148788aeff",
+      "time": 1.394,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 54,
+      "hash": "1cb1dccaff4935f132da68c8ebe7d375067b51a6bfbd758a4fd3a3f125110f01",
+      "time": 1.414,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 55,
+      "hash": "0eb01d2ff8912362cd54be663096a9e5922ed271c13123bd84a3cf865739b91c",
+      "time": 1.426,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 56,
+      "hash": "a4be758ebeb9d1f8042fcbd02588f4982398925b8b136fe431d957f25a80cf40",
+      "time": 1.408,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 57,
+      "hash": "edfab0184f5476ff13a1b7d5b4cedd377161547882a5fd88a994fe5442e9eb1d",
+      "time": 1.394,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 58,
+      "hash": "070351b52d033d5621c1858ac482297400d2039473825e4c7ed172420e184d53",
+      "time": 1.41,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 59,
+      "hash": "debba4bbe951345583b4456a211b6fd6bd59f3f988965796901bfe98e0a7f1c5",
+      "time": 1.474,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 60,
+      "hash": "b7ccbc52edfb16d81ab9923a2d5391d9e1d6f38f176965f138e5940bec369313",
+      "time": 1.407,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 61,
+      "hash": "9b03096e20a3b6c6b8524e96db7d43e5249c86360fd1a9fc603864b2e9884085",
+      "time": 1.478,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 62,
+      "hash": "7fd13e2b9c72b619c891e9e47a69e6094a197b0e3fd0990cc261cc70f71f2ab9",
+      "time": 1.492,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 63,
+      "hash": "453c64a94efb57e1f4d6a79c8effa02573d95981c2f25e3b8da063c18be7e11f",
+      "time": 1.485,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 64,
+      "hash": "6a230ad9ac99a4a0a1673be40a18a5138de289ea188f396069576fa2d0a00938",
+      "time": 1.487,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 65,
+      "hash": "23cb24ce5ff799004a8385c07f69a95010c465b55ec38dc56831df5ba5875bcb",
+      "time": 1.448,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 66,
+      "hash": "0480731795fde71441c995c2050eb7bea0ffcf5570a993a5e708486114d32f01",
+      "time": 1.46,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 67,
+      "hash": "622d49f6852fb87eef89490a4b08a85a1423f2a7b64cafe12e3c4a1a2632a41c",
+      "time": 1.417,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 68,
+      "hash": "aabdacc7cb97ed9e0d471b249e8aa0c769d05c7d70e86c68cea6e2263b8a71d9",
+      "time": 1.418,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 69,
+      "hash": "8c8e9dc99f910b03b80bf76a81e76c454111e318ca69097f3f63299e8a737dc0",
+      "time": 1.395,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 70,
+      "hash": "112cfed5f0b596f81cd856cab2f65acdbc843c588618d93c2cf0f859ab450a6f",
+      "time": 1.453,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 71,
+      "hash": "94b35d337b52ed08f1c84f2de341660e1e1ff0c64f31ef0e82b97e5668b48c2f",
+      "time": 1.459,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 72,
+      "hash": "af23a775f78327415eb9e8a2b2b33d2507f76b20b0c2efaa229a41d9ba801174",
+      "time": 1.688,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 73,
+      "hash": "cb6f240b75a77d23cc01e961e152bce6c9be5bc1d98aa3d616b86c8063960c2a",
+      "time": 1.394,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 74,
+      "hash": "32a5b5bfe5e44fcfeb6c7379957bd58e87a619ffe25c33fe052df09a13c5a551",
+      "time": 1.369,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 75,
+      "hash": "3a1952990893674f0fbdac558e35f82587ffa8243a99f1616a554fad1d87a0b5",
+      "time": 1.489,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 76,
+      "hash": "17744edd68e2b86f966b3ce1ea99ea9138ebbdd97b75a991c31968458cea9e8e",
+      "time": 1.392,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 77,
+      "hash": "f3bb5d7be6d6fa2b2f99b1c06c88163dfa228a06892a600faff5358c1af0b197",
+      "time": 1.353,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 78,
+      "hash": "82aee247af62d7da2f071774115bf24bdb7297d5846883dd07766c9e0e4bdb1f",
+      "time": 1.365,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 79,
+      "hash": "7a8613dfe710324582c0da1806375659e893ad341edc3dc42cd84829aae99c76",
+      "time": 1.389,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 80,
+      "hash": "c6b87fd8044e01c4ab3ef1a3769f8c4c90b593d8d8c4bd89cf13c9c34fe09412",
+      "time": 1.421,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 81,
+      "hash": "baf90d0bf4dda48dd82fc3e85359664d1b3357ccaa7bd2d571ba456c2ebb43d2",
+      "time": 1.373,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 82,
+      "hash": "1e942c8a8c9cdcb6c18a12c7e139d1978e1f0327e187f36be9554a034e8f3e1b",
+      "time": 1.463,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 83,
+      "hash": "4ec30b30a86472f4a1e9c474002850ce3246cc78bdbb5af01699fd2304bab40d",
+      "time": 1.432,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 84,
+      "hash": "148c128ef0c9999d6efdcd9c2ad854fbf8ca7b91fc246bb1916b127f3ab66965",
+      "time": 1.492,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 85,
+      "hash": "3cebb7698141911ed3a8dba0c49ab995749804dc9e15de5a08055cd1e434c8c2",
+      "time": 1.614,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 86,
+      "hash": "248eaf63bbf528d5ef6011ce32fea6fcc830413725302fffe9b22f78f4a3a316",
+      "time": 1.453,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 87,
+      "hash": "56b87f2ab563bb1cb7e2047a5d86772793cee8e0f77ec8924b49b865dd4e493a",
+      "time": 1.598,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 88,
+      "hash": "6ce933e28d7a11050f80a737b97a0639c5fd34c94ee85be6975f7e74257e8561",
+      "time": 1.476,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 89,
+      "hash": "a87f3e859f02e10e2567e8c8c820e95b104053dbd8364b138250b2b627b04a9a",
+      "time": 1.514,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 90,
+      "hash": "58446e9ad14bfc41df620341f5ca9cba4acf1ddb2702d8ca2252fd5e98c9d4ad",
+      "time": 1.704,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 91,
+      "hash": "b877c44164409dd491e35e169fdb1af10dd0a20613c915b7ba808bea70006be9",
+      "time": 1.496,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 92,
+      "hash": "a3838fff07328f6b24ca7b0d958b1f82c6b435ff15a9e80943863b0efdfd9c50",
+      "time": 1.454,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 93,
+      "hash": "7da8343638c040dc0c75ef1dc3c504193b1269dc27b64f474126c82bb91d298c",
+      "time": 1.487,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 94,
+      "hash": "00cca09d3bd189996855d0ee621927b819dcad005b4be038a7470f20323ebd63",
+      "time": 1.621,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 95,
+      "hash": "04885437eba07a70878908fc0d3c5c68867252da9bd00a1e01b6d0c2ac1141b2",
+      "time": 1.54,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 96,
+      "hash": "714d8596b586d1c305982754971d0cb66d41365016a791af7096135d632e2318",
+      "time": 1.452,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 97,
+      "hash": "cc8cf88bb9f546c3b5b8a9fc8d57c116e4591e4fe00ac3df9f9b4f7277153dfa",
+      "time": 1.473,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 98,
+      "hash": "90fbd0dbfb95fdee87ae42386e6145dac97a837eb1ebd6a750d7f646cafd8c58",
+      "time": 1.453,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 99,
+      "hash": "c57d6fe288807498a55958bd6d0f6a7f9c6cdfaa3212f9b662247ec7d591b566",
+      "time": 1.459,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 100,
+      "hash": "4be51ee300b0e7115909f102bd181b4f380a936023cb76d8675ffe50adbe9df6",
+      "time": 1.465,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 101,
+      "hash": "49f659bcb71a6c273d2f847c5b60f50b9fafe87064420b4d99d5dc173b8e0d27",
+      "time": 1.468,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 102,
+      "hash": "c0f7fadbbd8f4452649e166e91b50528b6cfd98d5ecf7b72a6fcac83a1482d77",
+      "time": 1.463,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 103,
+      "hash": "fc18495f430b37ef11b7316e8e51173cc274bc11c84ce2ed990759bd3653f932",
+      "time": 1.432,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 104,
+      "hash": "8002401177161a2e346c88cfb91b130673f176cbfb8c0b53961dfd2b39d7102e",
+      "time": 1.461,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 105,
+      "hash": "2d67a4fb1db6915dd36cad90d0084ec468f42b233b87820220ceeb39fedffa1c",
+      "time": 1.434,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 106,
+      "hash": "62faddb0fe05bb941ab1ec4b18c5562e6c2f25bdd30a0bcf590c6b41313d2f12",
+      "time": 1.506,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 107,
+      "hash": "3fd38dfe163265475b49f90580a0832236404d7c164d1fe5ba6be2bf6323cdb1",
+      "time": 1.482,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 108,
+      "hash": "0b4653cb9fad5724a7d34d10102bc09985267381f9c201afc93d1d6c7d35e15a",
+      "time": 1.471,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 109,
+      "hash": "a120d9dff6a6b8b926cf21d707f5a02eb32187ce1d01f29ff027e80026fdccd2",
+      "time": 1.426,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 110,
+      "hash": "1171b1e3992ca5f8280ddeabeefb4c591bff10088b82f58567752427f06eb235",
+      "time": 1.421,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 111,
+      "hash": "0cf1a1f947aff68fb2652a4cfda17db2bfdb3a51dd7118bb7d672109b9c1976b",
+      "time": 1.561,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 112,
+      "hash": "9619db4d66ad4b1ae381e920217f46ecb15c888995a86c33226cfea8485be166",
+      "time": 1.463,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 113,
+      "hash": "af9f66673aa2848b7b99b6b0105c0504941bfef6b4dae6f350f641e83f5de6a1",
+      "time": 1.55,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 114,
+      "hash": "12203913cf27c6e52fa0d48b7643a53d34cc38a2f968d5c6371017c59852b01c",
+      "time": 1.484,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 115,
+      "hash": "997174e9fe692923b74dd004aa3e67806b017e98b45fbf0b994eb6c756afb516",
+      "time": 1.638,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 116,
+      "hash": "cb5a46c271b297e0786e6460f8c7a3185e89d27ef2f7132b401c03415c66724c",
+      "time": 1.686,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 117,
+      "hash": "11c1e951fd66945b89cdd1f12eaf4899525a0a8a8fc9d3dbbf0bd6d4ae88254c",
+      "time": 1.563,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 118,
+      "hash": "18a4abd225aadda8a7d5376441ac8ab0fb0eaa38103a366d006f490e9228856c",
+      "time": 1.616,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 119,
+      "hash": "bce87d476798abb318905dc7d2b35b93e3c5d9734a7344aec45a2b46fa148041",
+      "time": 1.582,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 120,
+      "hash": "976efdd2a96550d844e9fa74a0ac923bf4681165273059e2b19c6aacc5acf964",
+      "time": 1.517,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 121,
+      "hash": "8687d1d4e0d9de051771ab1578631e09c4ec875a22a07d2f2618e192a258adb0",
+      "time": 1.633,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 122,
+      "hash": "df56b9d8a6649675b8a9263d544e49fa48adbc783bf2a3be31f35b778c810eaa",
+      "time": 1.492,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 123,
+      "hash": "cb0462bb97d8025111ced6e33ca9bd6ce8d0882fd4ac5a3b645d4fb36b70f9ef",
+      "time": 1.58,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 124,
+      "hash": "7125782520c96140474a835e979f1cfd26ac7fcb411d47dab93476a1ab2b37cc",
+      "time": 1.555,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 125,
+      "hash": "d6df584fedb98254e4e2552ae0a2797cd85dd726b00f3ebd65b8551205c5d26e",
+      "time": 1.816,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 126,
+      "hash": "b82b59472e41ca7a3b3c76ed86f51b6dad3286e10e40d40bc34f4e626717f9d5",
+      "time": 1.594,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 127,
+      "hash": "de30395b648f72438f7a0debf553b01f4e28b7b7955c4bf204697aa215473755",
+      "time": 1.539,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 128,
+      "hash": "f2cc81f25d0f041d0d7d06a58053bf1b4e49e9e63d7db0982307862d12220781",
+      "time": 1.5,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 129,
+      "hash": "c077ac8a400928e6a432bab6b7a1517fbf49ddbc5ec4e62f91ab8d009097b249",
+      "time": 1.489,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 130,
+      "hash": "781f992292118804ddd9e390e60295b4274cae3cf90f7655ceedfe6f5834410b",
+      "time": 1.473,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 131,
+      "hash": "705d51fc93f2be8c76d9f2cb4c4985a410fd1a5193f477d5e5b76c720f1483c5",
+      "time": 1.519,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 132,
+      "hash": "d2ef8bf77d4c770bc37db55b41af05ff591430b0943fe003e1f339c4a32d7592",
+      "time": 1.49,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 133,
+      "hash": "7adb69f367843e271a33de3804565099f0b32607943b6484d071560107b1b2f8",
+      "time": 1.453,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 134,
+      "hash": "f701dd230aed7b3b3095da8aa330a2a1e1516fe3656d090dfcedcbc168dd443d",
+      "time": 1.463,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 135,
+      "hash": "50b87ce505a1db47d8b131379cc76aaa7b0558d86dded22518970ad9a54f9d17",
+      "time": 1.455,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 136,
+      "hash": "488afeb9c9a7f16025383cecc6fe207aef0051e020706f3518acf0b944561ae6",
+      "time": 1.409,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 137,
+      "hash": "516e30a5f182e041b0892df9567e52f61413370450502336c4f25165a7e41c32",
+      "time": 1.412,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 138,
+      "hash": "6bc991f0f323d05a478753fd66def24731c3ee8d86d38adfaab09fc0a06d3dfe",
+      "time": 1.423,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 139,
+      "hash": "57fa0e4faec683844c023d2e43ac0ced9abc6190e4bf0f5655931bba934d5e0a",
+      "time": 1.402,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 140,
+      "hash": "da9ea62265f4de576c8fc2e957b72ed26090e068ef303cdbaa5a17376adee39b",
+      "time": 1.415,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 141,
+      "hash": "a71271b1cce5c3584fcf14190712131e0e708f50b103f041ebd22446cf7db77e",
+      "time": 1.404,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 142,
+      "hash": "187ba09558c37087087a38107c120ae890ecf278620dcf59437b8e817e506a70",
+      "time": 1.416,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 143,
+      "hash": "adc19f2aecd481f24d2b98717c2b67f49a430d3da5cd2ad78eb8d2f354ae18e3",
+      "time": 1.429,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 144,
+      "hash": "c51cb6ffb147a855d184642115886318a97048f6cd3bbdf55888fc31f215d599",
+      "time": 1.483,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 145,
+      "hash": "08aed93a89940ff57ed98a53c1382c6cf6509fd4e2ccb8e967f25faffb56df74",
+      "time": 1.422,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 146,
+      "hash": "066d6ea97757467eb83574401a7e2beb9872dd019d9e516f6894b5d830365128",
+      "time": 1.398,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 147,
+      "hash": "cb76ca2cacdabfb08575679e17a63c2ecf506a2644a43db8e0b72a22b272842b",
+      "time": 1.412,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 148,
+      "hash": "98701a4ddf71fed80eb83ab02e22a4f5200a0a383c27145bc6f09c6324cc2e0f",
+      "time": 1.545,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 149,
+      "hash": "41c9ecf3650adb1c73825de5c9c33057f69a4f3bd2bc835f5143d06daebc18f1",
+      "time": 1.436,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 150,
+      "hash": "da98aa8bfb3a1b0a876b57f3f6146bc502b78a9dc23e493dbcac3c37d2015918",
+      "time": 1.482,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 151,
+      "hash": "e6f80c8cc0c577cf1168285ec25edc5d55c7f1c6080eb5385f0cee977294aee6",
+      "time": 1.441,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 152,
+      "hash": "46af29adbedd396262e4d9197f1deaee4cbc3071e5cde549ab0779e31ff79c97",
+      "time": 1.412,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 153,
+      "hash": "e0d3f2e190269941f63fa7243634171e4fcb1972300560ad5c21339c39569437",
+      "time": 1.403,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 154,
+      "hash": "bf84323371d0937224a263675b0bcc276f326e4a5c1adc770ef366a70bd8ec21",
+      "time": 1.406,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 155,
+      "hash": "855731a3ce49d3fc0d0d2526b49ada4f05ecece70a77e2d441a54f7f12278e08",
+      "time": 1.409,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 156,
+      "hash": "58d5e4bbe12f22a4cd71035648fa9b2b4d0ad5684733cd16d79656d09bdf1b0a",
+      "time": 1.441,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 157,
+      "hash": "627955201f60ab94dd4c3f40328fb66bf04c6785990c0fee4956d3801f5fbac9",
+      "time": 1.467,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 158,
+      "hash": "8027e24ddd405caead46adfbfdb102215c6edd180dfca751bd3261bc42339f75",
+      "time": 1.452,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 159,
+      "hash": "ee1fb30cee9f3b7ca93d325335814721693a8f4eaa7139ce46ee20d4b6f88836",
+      "time": 1.498,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 160,
+      "hash": "b20371e830ffe893c5cb0afa90cb6cc918ad20b055338101c9e419c175065cd2",
+      "time": 1.518,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 161,
+      "hash": "3d2fd6faf10a5ffca79dbc46974f296b5523ae1d17a6423044e5d7e3dd6d6ce8",
+      "time": 1.415,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 162,
+      "hash": "c88ed5ea67c342a4ce1f4af5c8de08799bb3483122c47be8cc34d888fdcfae70",
+      "time": 1.367,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 163,
+      "hash": "87084439174e735631b0e58c1b2813899fc8b61a88c2fdd6980acc15a1106cc7",
+      "time": 1.407,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 164,
+      "hash": "60c94cb54822f964d918565d521589df1d0002b6318ee026fd6add9562254a0d",
+      "time": 1.499,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 165,
+      "hash": "d386ce122969f89371d208d5172fa4cb2b715ec190cf772a1697a608b97931bc",
+      "time": 1.62,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 166,
+      "hash": "1df6026530be952c662ed7c447fa2a8740d7d64730c894d6a25e53acd889114f",
+      "time": 1.458,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 167,
+      "hash": "3ebdaccca60b4b9c8317bf15fe5cb0ef5a8a3b47932d88e6954038a61ea30a1e",
+      "time": 1.489,
+      "camera": "摄影机  ·  brush"
+    },
+    {
+      "frame": 168,
+      "hash": "6a7eff24c692632da419b0f0bd409942f198d4064817598676e6f1c67bf118c5",
+      "time": 1.495,
+      "camera": "摄影机  ·  brush"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "ryan",
+    "text": "放桅！慢着放！",
+    "instruct": "成年船工，在甲板上大声发号令，语速稍快，有节奏，尽量利落。",
+    "seed": 71235308,
+    "temperature": 0.69
+  },
+  "seconds": 2.0,
+  "rate": 24000,
+  "elapsed": 1.171,
+  "hash": "42127d872f82d532f4b2848f51e8c93ac2d7017b695e9107f5749261b5751de7"
+}

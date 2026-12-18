@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>读卷与影像 · {{title}} {{edition}}</title>
+<meta name="description" content="自右向左读清明上河图。对照宋、明、清画本，查阅影像时码与建模笔记。">
+<style>{{common.css}}
+{{atlas.css}}</style>
+</head>
+<body id="top">
+<a class="skip" href="#note">跳到图说</a>
+<header class="wrap mast">
+ <a class="mark" href="../index.html"><span class="stamp" aria-hidden="true">汴<br>河</span><strong>{{title}}</strong><span class="sub">读卷与影像</span></a>
+ <nav aria-label="资料"><a href="../index.html">观片</a><a href="#pictures" aria-current="page">读卷</a><a href="#film">影像</a><a href="#shelf">文献</a></nav>
+</header>
+<main>
+<section class="dark" id="pictures" aria-label="原画浏览器">
+<div class="wrap">
+ <div class="volumes">
+   <div class="shelfbar" id="rolls" aria-label="选择画本">
+    <button data-roll="S01">宋本</button><button data-roll="M01">明人本</button><button data-roll="Q01">清院本</button>
+    <button data-roll="A05">大都会藏一</button><button data-roll="B10">大都会藏二</button>
+   </div>
+   <a class="num" id="toPhotos" href="#photos">全部图像 ↓</a>
+ </div>
+</div>
+<div id="stage">
+ <canvas id="scroll" tabindex="0" aria-label="画卷局部。拖动或按方向键平移，按加号和减号缩放。"></canvas>
+ <figure id="corner"><span id="counter" class="mono"></span><span id="place"></span></figure>
+ <div id="zoombar">
+  <button aria-label="缩小" title="缩小" id="less">−</button>
+  <button aria-label="适合高度" title="适合高度" id="reset">适高</button>
+  <button aria-label="放大" title="放大" id="more">＋</button>
+  <button id="wide" aria-label="切换大图" title="切换大图">展卷</button>
+ </div>
+ <p role="status" id="loading" hidden>载入中</p>
+</div>
+<div class="wrap overview">
+ <div id="navigator"><canvas id="map" aria-hidden="true"></canvas><div id="scope"></div></div>
+ <div id="stopnav">
+   <button id="onward" title="往左读" aria-label="下一处，往左读">←</button>
+   <div id="stops" class="shelfbar" aria-label="读图点"></div>
+   <button id="backward" title="往右读" aria-label="上一处，往右读">→</button>
+ </div>
+</div>
+</section>
+<noscript>读卷需要 JavaScript。也可打开 <a href="images/song.jpg">宋本原卷</a> 或 <a href="images.json">原图目录</a>。</noscript>
+<div class="wrap">
+<section class="caption" id="note" aria-live="polite">
+ <div><p id="code" class="kicker"></p><h1 id="work"></h1></div>
+ <div><p id="words"></p><div id="edits"></div></div>
+ <div class="source"><p id="byline"></p><a id="file" target="_blank" rel="noopener">查看原图 ↗</a>　<a id="source" target="_blank" rel="noreferrer">来源页 ↗</a></div>
+</section>
+<div class="compare">
+ <h2 class="song">同一座桥？</h2><p>从宋卷露在桥腹的梁头，看到后世摹本里平滑的拱弧。选一幅，回到上方细看。</p>
+ <div id="compare"></div>
+</div>
+<section id="photos">
+ <div class="headline">
+  <div><div class="kicker" id="imagecount"></div><h2>图像索引</h2></div>
+  <p>长卷按原图位置分段显示，可双指缩放或拖动总览框。在电脑上点一下画卷，用滚轮缩放，按方向键平移。馆藏分拍按来源排序，有重复的边缘，也有装裱、题字和卷后跋。清代摹本只作比较。</p>
+ </div>
+ <div class="shelfbar filters" id="types"></div>
+ <div id="grid"></div>
+ <p class="note credits" id="imagecredit"></p>
+</section>
+<section id="film">
+ <div class="headline"><div><div class="kicker" id="filmcount"></div><h2>影像笔记</h2></div><p>沿时间轴抽看公开节目。短线标出取样位置，右侧时码是建议复看区间。链接打开频道原页，片头广告可能使时码略有偏差。节目画面和声音均未收进影片。</p></div>
+ <div class="shelfbar filters" id="kinds"></div>
+ <div id="movies"></div>
+</section>
+<section id="shelf">
+ <div class="headline"><div><div class="kicker" id="textcount"></div><h2>馆藏与研究</h2></div><p>先看宋本，再看图版、模型与分歧。资料的图号、页码和取用范围标在各条之下。外部馆藏、论文和节目网页需要联网。</p></div>
+ <div class="shelfbar filters" id="topics"></div>
+ <div id="books"></div>
+</section>
+<aside id="sources" class="note">
+ <p>宋、明、清三卷及宋本局部取自 Wikimedia Commons，文件保留各自标记与原始色阶。不同数字图像的色差不代表古画的原色。两组大都会藏品分拍取自该馆开放馆藏，题签为本片的查图提示。全卷名称、署名及年代以馆藏记录为准。</p>
+ <nav><a href="images.json">原图清单与散列</a><a href="films.json">节目与采样秒数</a><a href="reading.json">书目网址</a><a href="guide.json">镜头参考表</a></nav>
+</aside>
+<footer class="foot"><span>{{title}}　<span class="mono">{{edition}}</span>　读卷与影像</span><nav><a href="../index.html">回到影片</a><a href="#top">回到卷首 ↑</a></nav></footer>
+</div>
+</main>
+<script>const BOOK={{data}};
+{{atlas.js}}</script>
+</body>
+</html>

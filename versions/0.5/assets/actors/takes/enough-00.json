@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "uncle_fu",
+    "text": "哎，够了够了！",
+    "instruct": "成年男人看见杯子快满了，赶紧笑着劝止，普通话，语速快，连在一起。",
+    "seed": 122925649,
+    "temperature": 0.78
+  },
+  "seconds": 1.52,
+  "rate": 24000,
+  "elapsed": 1.376,
+  "hash": "b862efeaa7fe97703180221da7c45f4a12db0dd833db55a1afc1077bcbb0dc24"
+}

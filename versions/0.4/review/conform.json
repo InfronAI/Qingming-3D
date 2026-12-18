@@ -1,0 +1,63 @@
+{
+  "frames": 7200,
+  "seconds": 300,
+  "rate": 24,
+  "shots": 54,
+  "new": 38,
+  "chapters": [
+    [
+      "郊野行旅",
+      "On the outskirts",
+      0
+    ],
+    [
+      "汴河舟楫",
+      "Working the river",
+      52
+    ],
+    [
+      "虹桥一霎",
+      "Under Rainbow Bridge",
+      110
+    ],
+    [
+      "桥市沿街",
+      "From bridge to street",
+      180
+    ],
+    [
+      "城门内外",
+      "At the city gate",
+      220
+    ],
+    [
+      "汴京市井",
+      "Within the city",
+      258
+    ]
+  ],
+  "bridge": {
+    "first": 2641,
+    "last": 4320,
+    "frames": 1680,
+    "shots": 16,
+    "identical_graded_inputs": true
+  },
+  "captions": {
+    "Qingming.zh-Hans.vtt": "b56e2be2158d23ac564fc934ea4db58418cc2f081dd641092db0d9f09534d048",
+    "Qingming.zh-Hans.srt": "0ab565dfb76c712bdf207e8f079c9de9b5bd9a0a1d8c8cc675348295fdb5ba5f",
+    "Qingming.en.vtt": "d5129b7aa48dd1df528a7d91bd5ef66456f40ca72cd8f9aeb649bf14fbc0343f",
+    "Qingming.en.srt": "d58209882fa9c74f10b54ccc71b3aa596e5fa231d789ff8111c43733a3487b68",
+    "Qingming.zh-Hans.cc.vtt": "8ff3fd4ab66280a42b3a14a70f005df4b7b81f4db11ba85a1f37dbf71d0fe2d0",
+    "Qingming.zh-Hans.cc.srt": "a2ec2977cd103daab0b464321971c4bd66ec6fe014b6db96456a74640d37776c",
+    "Qingming.chapters.vtt": "14ddc17a5d825d42b7adfedd3dc4ba94a8f209ff9ea704db99cc12a93a5981b0"
+  },
+  "source": "483b7e080f9e8835059bb3e2b12ad7f93413e4c5df0cd397656948995395e29a",
+  "score": "8d1a81e063b4589dca0ccf544afd7b1a737b2af30bfc65591c8483c1935cb7b7",
+  "movies": {
+    "Qingming.mp4": "5bf4ef5bbfc02238284a5aa36c23a208947df5581f883542180b17d98d8e7a53",
+    "Qingming.mov": "57d57b762a829073f398e15cc5071b2c608da8b439d375d77b83f5e980aebc0a"
+  },
+  "screening": "Qingming.mp4",
+  "master": "Qingming.mov"
+}

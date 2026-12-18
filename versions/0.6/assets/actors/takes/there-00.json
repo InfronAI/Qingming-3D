@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "她在哪儿？",
+    "instruct": "年轻男子，明朗温和的哥哥，普通话自然亲切。惊喜，赶紧问路。",
+    "seed": 170912869,
+    "temperature": 0.78
+  },
+  "seconds": 1.04,
+  "rate": 24000,
+  "elapsed": 1.485,
+  "hash": "6efc74f2ed0747aaab14a8faeeda31ede8219e27c185cea9ad89a9e0080299ec"
+}

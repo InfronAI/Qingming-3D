@@ -1,0 +1,99 @@
+﻿编号,章,场,角色,台词,英文,长卷入点,长卷出点（不含）,故事入点,故事出点（不含）,起始采样,采样数,台词编号,录音文件
+1,1,蚂蚁听见了,阿梨,哥，今儿这面鼓，我自己卖。,"Brother, I’ll sell this drum myself.",00:00:10:03,00:00:13:04,00:00:10:03,00:00:13:04,485952,136390,mine,../assets/actors/mine.wav
+2,1,蚂蚁听见了,阿川,成。先吆喝一声，听听。,All right. Let’s hear you call out.,00:00:13:20,00:00:16:08,00:00:13:20,00:00:16:08,664032,110583,try,../assets/actors/try.wav
+3,1,蚂蚁听见了,阿梨,卖小鼓喽……,Drums for sale…,00:00:16:23,00:00:18:17,00:00:16:23,00:00:18:17,815712,72933,tiny,../assets/actors/tiny.wav
+4,1,蚂蚁听见了,阿川,蚂蚁听见了。,The ants heard you.,00:00:19:13,00:00:21:02,00:00:19:13,00:00:21:02,939552,63738,ants,../assets/actors/ants.wav
+5,1,蚂蚁听见了,阿梨,你才是蚂蚁！,You’re the ant!,00:00:21:18,00:00:23:03,00:00:21:18,00:00:23:03,1045152,55306,tease,../assets/actors/tease.wav
+6,1,五驴上路,赶脚人,慢点儿，慢点儿！,"Easy, easy!",00:00:24:08,00:00:26:18,00:00:24:08,00:00:26:18,1168512,105720,easy,../assets/actors/easy.wav
+7,1,驮筐,行路人,劳驾，去河边怎么走？,Excuse me. Which way to the river?,00:00:34:17,00:00:36:20,,,1665792,92636,road,../assets/actors/road.wav
+8,1,茅檐深处,篱边人,顺着那排柳树走，就到了。,Just follow the row of willows.,00:00:37:10,00:00:40:05,,,1796832,124847,willows,../assets/actors/willows.wav
+9,1,轿前轿后,后轿夫,前头的，慢半步！,"Half a step slower, up front!",00:00:47:20,00:00:49:23,,,2296032,93754,pace,../assets/actors/pace.wav
+10,1,轿前轿后,前轿夫,好嘞！这回呢？,All right! How’s that?,00:00:50:09,00:00:52:20,,,2419392,108195,stride,../assets/actors/stride.wav
+11,1,轿前轿后,后轿夫,齐了！,In step!,00:00:52:23,00:00:54:03,,,2542752,30591,even,../assets/actors/even.wav
+12,1,两声鼓，一声哨,阿川,桥上人多。走散了，就在原地等我。,"If we get split up on the bridge, stay put.",00:01:00:12,00:01:04:03,00:00:30:12,00:00:34:03,2905152,164636,crowd,../assets/actors/crowd.wav
+13,1,两声鼓，一声哨,阿梨,那我敲两下。,Then I’ll beat my drum twice.,00:01:04:16,00:01:06:05,00:00:34:16,00:00:36:05,3103872,65662,two,../assets/actors/two.wav
+14,1,两声鼓，一声哨,阿川,第三声，归我。,The third note’s mine.,00:01:10:02,00:01:12:03,00:00:40:02,00:00:42:03,3364992,88962,three,../assets/actors/three.wav
+15,1,两声鼓，一声哨,阿梨,要是听不见呢？,What if I can’t hear it?,00:01:12:16,00:01:14:13,00:00:42:16,00:00:44:13,3489312,79543,wind,../assets/actors/wind.wav
+16,1,两声鼓，一声哨,阿川,那就再来一回！,We do it again!,00:01:14:19,00:01:16:08,00:00:44:19,00:00:46:08,3591072,63513,againthen,../assets/actors/againthen.wav
+17,2,跳板,脚夫,大哥，这包搁哪儿？,Where do you want this one?,00:01:39:05,00:01:41:04,,,4763712,83426,where,../assets/actors/where.wav
+18,2,卸包,点货人,就这儿，挨着我放。,Right here. Set it down beside me.,00:01:42:01,00:01:44:13,,,4899072,109436,stack,../assets/actors/stack.wav
+19,2,卸包,点货人,轻点儿。,Gently.,00:01:44:15,00:01:46:01,,,5022912,58800,soft,../assets/actors/soft.wav
+20,2,卸包,点货人,哎，不歇会儿？,"Hey, won’t you take a break?",00:01:46:21,00:01:48:11,,,5131392,65464,rest,../assets/actors/rest.wav
+21,2,点货,脚夫,船上还等着我呢！,They’re waiting for me on the boat!,00:01:49:07,00:01:51:07,,,5246112,86644,later,../assets/actors/later.wav
+22,2,棚下歇脚,端茶人,两盏茶，哪桌的？,Two teas! Which table?,00:01:53:14,00:01:55:10,00:00:47:14,00:00:49:10,5452512,78973,cups,../assets/actors/cups.wav
+23,2,棚下歇脚,棚下茶客,这儿，靠河这桌！,Here! The table by the river.,00:01:56:00,00:01:57:17,00:00:50:00,00:00:51:17,5569632,71794,window,../assets/actors/window.wav
+24,2,茶棚里的小客人,小七,爹，鼓上有条鱼！,"Look, Dad! A fish on that drum!",00:01:58:10,00:02:00:13,00:00:52:10,00:00:54:13,5684832,91500,fish,../assets/actors/fish.wav
+25,2,茶棚里的小客人,阿梨,一敲，它就跳。,It jumps when I play.,00:02:00:21,00:02:02:13,00:00:54:21,00:00:56:13,5803392,69407,jump,../assets/actors/jump.wav
+26,2,茶棚里的小客人,小七爹,小娘子，怎么卖呀？,"How much, miss?",00:02:03:04,00:02:05:10,00:00:57:04,00:00:59:10,5911872,98827,ask,../assets/actors/ask.wav
+27,2,茶棚里的小客人,阿梨,一文钱。,One copper.,00:02:05:22,00:02:07:03,00:00:59:22,00:01:01:03,6043872,48255,murmur,../assets/actors/murmur.wav
+28,2,茶棚里的小客人,小七爹,多少？没听清。,"Sorry, how much?",00:02:07:07,00:02:09:12,00:01:01:07,00:01:03:12,6111072,96480,pardon,../assets/actors/pardon.wav
+29,2,茶棚里的小客人,小七爹,哎，车来了！小七，快走！,"Our cart’s here! Come on, Qi!",00:02:09:14,00:02:12:23,00:01:03:14,00:01:06:23,6220032,153360,late,../assets/actors/late.wav
+30,2,茶棚里的小客人,阿梨,一文钱……,One copper…,00:02:13:00,00:02:14:10,00:01:07:00,00:01:08:10,6384192,58831,unsold,../assets/actors/unsold.wav
+31,2,理索,理绳人,岸上的，绳理好了！,All clear on the line!,00:02:24:03,00:02:26:12,,,6917952,105600,line,../assets/actors/line.wav
+32,2,长纤,领纤人,听见啦！,We hear you!,00:02:28:05,00:02:29:09,,,7115712,37230,heard,../assets/actors/heard.wav
+33,2,柳下行纤,领纤人,来，一齐使劲！,"Now, all together!",00:02:33:02,00:02:35:07,,,7348512,97226,heave,../assets/actors/heave.wav
+34,2,柳下行纤,纤夫,嘿哟！,Heave-ho!,00:02:35:12,00:02:37:00,,,7465152,61150,ho,../assets/actors/ho.wav
+35,3,把路让开,茶婶,哎呀，那船冲着桥来了！,That boat’s headed right for the bridge!,00:02:58:06,00:03:00:21,00:01:20:06,00:01:22:21,8556192,119280,danger,../assets/actors/danger.wav
+36,3,把路让开,阿川,阿梨，在红伞底下等我！,"Li, wait for me under the red parasol!",00:03:00:22,00:03:03:06,00:01:22:22,00:01:25:06,8683872,103376,coil,../assets/actors/coil.wav
+37,3,把路让开,阿川,借过！借过！,Let me through!,00:03:03:17,00:03:05:02,00:01:25:17,00:01:27:02,8819232,56531,excuse,../assets/actors/excuse.wav
+38,3,把路让开,阿梨,让一让！让拿绳的过去！,Make way! Let him through with the rope!,00:03:05:23,00:03:08:12,00:01:27:23,00:01:30:12,8926752,111712,shout,../assets/actors/shout.wav
+39,3,把路让开,茶婶,都往我这边站！,"Everyone, over here!",00:03:09:01,00:03:11:00,00:01:31:01,00:01:33:00,9074112,84588,move,../assets/actors/move.wav
+40,3,望水,扶栏人,船家！当心桅杆！,Boatman! Mind the mast!,00:03:12:01,00:03:14:07,00:01:34:01,00:01:36:07,9219552,98160,mast,../assets/actors/mast.wav
+41,3,望水,阿川,绳扔哪边？,Which side for the rope?,00:03:14:10,00:03:15:16,00:01:36:10,00:01:37:16,9333312,49324,rope,../assets/actors/rope.wav
+42,3,抵篙,船头领航,这边！往船头扔！,Here! Towards the bow!,00:03:16:04,00:03:18:04,00:01:38:04,00:01:40:04,9416832,86468,here,../assets/actors/here.wav
+43,3,抵篙,阿川,接好了！,Catch!,00:03:19:13,00:03:20:17,00:01:41:13,00:01:42:17,9579072,31306,catch,../assets/actors/catch.wav
+44,3,虹桥一霎,船头领航,放桅！慢着放！,Lower the mast! Easy!,00:03:24:23,00:03:27:04,00:01:46:23,00:01:49:04,9839232,95714,furl,../assets/actors/furl.wav
+45,3,合力,绞绳人,稳住，别松手！,Steady! Hold on tight!,00:03:28:01,00:03:30:04,00:01:50:01,00:01:52:04,9987072,93120,brace,../assets/actors/brace.wav
+46,3,合力,绞绳同伴,抓牢了！,I’ve got it!,00:03:30:05,00:03:31:09,00:01:52:05,00:01:53:09,10090272,32085,hold,../assets/actors/hold.wav
+47,3,转舵,船头领航,低头！,Heads down!,00:03:39:12,00:03:40:16,00:02:01:12,00:02:02:16,10537632,27990,down,../assets/actors/down.wav
+48,3,见光,船头领航,桥上的，多谢啦！,"Thanks, everyone up there!",00:03:46:03,00:03:49:03,00:02:08:03,00:02:11:03,10854432,134199,thanks,../assets/actors/thanks.wav
+49,3,回头,桥上女子,一路顺风啊！,Safe journey!,00:03:50:00,00:03:51:23,00:02:12:00,00:02:13:23,11041392,93840,farewell,../assets/actors/farewell.wav
+50,3,回头,目送的老客,可算过去了。,They’re through at last.,00:03:52:00,00:03:53:18,00:02:14:00,00:02:15:18,11136912,74640,safe,../assets/actors/safe.wav
+51,4,等不到的第三声,茶婶,过了，船过去了！,They made it through!,00:04:03:13,00:04:05:14,00:02:16:13,00:02:18:14,11690112,88360,through,../assets/actors/through.wav
+52,4,等不到的第三声,阿梨,哥？,Brother?,00:04:08:14,00:04:09:18,00:02:21:14,00:02:22:18,11932512,22916,brother,../assets/actors/brother.wav
+53,4,等不到的第三声,阿梨,是车轮啊……,Just a cart wheel…,00:04:11:17,00:04:13:12,00:02:24:17,00:02:26:12,12081792,76458,onlycart,../assets/actors/onlycart.wav
+54,4,等不到的第三声,阿梨,说好了，在这儿等。,I promised I’d wait right here.,00:04:14:10,00:04:16:07,00:02:27:10,00:02:29:07,12212832,79984,wait,../assets/actors/wait.wav
+55,4,独轮,推车人,当心车轮！,Mind the wheel!,00:04:24:04,00:04:25:15,,,12679872,61150,wheel,../assets/actors/wheel.wav
+56,4,独轮,过路人,嚯，好险！,"Whoa, that was close!",00:04:26:03,00:04:27:21,,,12773952,75810,close,../assets/actors/close.wav
+57,4,隔着一条街,阿川,怎么又一把红伞？,Another red parasol?,00:04:30:18,00:04:32:18,00:02:32:18,00:02:34:18,12997152,85359,wrong,../assets/actors/wrong.wav
+58,4,隔着一条街,茶婶,黄衫的！你找阿梨？,You in yellow! Looking for Li?,00:04:33:12,00:04:35:16,00:02:35:12,00:02:37:16,13129632,93478,yellow,../assets/actors/yellow.wav
+59,4,隔着一条街,阿川,她在哪儿？,Where is she?,00:04:36:03,00:04:37:07,00:02:38:03,00:02:39:07,13253952,45270,there,../assets/actors/there.wav
+60,4,借一会儿清静,阿梨,各位，能不能……静一静？,Could everyone… be quiet for a moment?,00:04:44:08,00:04:47:22,00:02:40:08,00:02:43:22,13649472,162000,quiet,../assets/actors/quiet.wav
+61,4,借一会儿清静,阿梨,就一小会儿！,Just for a moment!,00:04:47:23,00:04:49:13,00:02:43:23,00:02:45:13,13823712,65882,just,../assets/actors/just.wav
+62,4,借一会儿清静,茶婶,嘘，听。,Shh. Listen.,00:04:50:03,00:04:52:01,00:02:46:03,00:02:48:01,13926432,83511,hear,../assets/actors/hear.wav
+63,4,借一会儿清静,阿梨,哥！,Brother!,00:04:56:05,00:04:57:09,00:02:52:05,00:02:53:09,14218752,23577,found,../assets/actors/found.wav
+64,4,借一会儿清静,阿川,我沿街吹了一路。,I whistled all the way up the street.,00:04:58:11,00:05:00:03,00:02:54:11,00:02:56:03,14326272,70269,ran,../assets/actors/ran.wav
+65,4,借一会儿清静,阿梨,这一声，我听见了。,I heard that one.,00:05:00:23,00:05:03:16,00:02:56:23,00:02:59:16,14447712,118323,iheard,../assets/actors/iheard.wav
+66,4,借一会儿清静,阿川,刚才那一嗓子……,And that shout of yours…,00:05:04:00,00:05:05:18,00:03:00:00,00:03:01:18,14592192,74323,ants2,../assets/actors/ants2.wav
+67,4,借一会儿清静,阿梨,蚂蚁也听见了！,Even the ants heard it!,00:05:06:03,00:05:07:13,00:03:02:03,00:03:03:13,14694432,58831,laugh,../assets/actors/laugh.wav
+68,4,檐下,邻桌茶客,这茶还没喝完？,Still on that cup of tea?,00:05:19:03,00:05:20:16,,,15318192,64307,rush,../assets/actors/rush.wav
+69,4,檐下,饮茶人,你尝尝，烫着呢！,Try it. It’s scalding!,00:05:22:05,00:05:24:08,,,15467712,91440,hot,../assets/actors/hot.wav
+70,5,平桥,黄衫女子,瞧什么呢？,What are you looking at?,00:05:43:02,00:05:44:06,,,16469472,43986,watch,../assets/actors/watch.wav
+71,5,平桥,平桥指水人,瞧，那圈水纹。,"Look, those ripples.",00:05:44:14,00:05:46:12,,,16540992,84480,ripple,../assets/actors/ripple.wav
+72,5,平桥,黄衫女子,哦，看见了！,"Oh, I see them!",00:05:46:13,00:05:48:05,,,16634112,70080,see,../assets/actors/see.wav
+73,5,出城,牵驼人,劳驾，担子让一让！,"Make room for the camels, please!",00:05:56:08,00:05:58:08,,,17104512,86817,camel,../assets/actors/camel.wav
+74,5,出城,挑担人,哎，您先过！,Go ahead!,00:05:58:16,00:06:00:06,,,17217072,65239,pass,../assets/actors/pass.wav
+75,6,案上杯盘,伞下客,店家，来一盏！,"A cup, please!",00:06:14:23,00:06:16:10,,,17998752,69360,order,../assets/actors/order.wav
+76,6,案上杯盘,执壶人,好嘞！,Coming right up!,00:06:16:11,00:06:17:15,,,18069792,27928,serve,../assets/actors/serve.wav
+77,6,案上杯盘,伞下客,哎，够了够了！,"Oh, that’s plenty!",00:06:17:17,00:06:19:08,,,18129792,68880,enough,../assets/actors/enough.wav
+78,6,案上杯盘,执壶人,您慢用。,Here you are.,00:06:19:09,00:06:20:13,,,18210432,42005,enjoy,../assets/actors/enjoy.wav
+79,6,一文钱的买卖,阿梨,卖小鼓喽！一文钱一面！,Drums for sale! One copper each!,00:06:21:04,00:06:24:20,00:03:12:04,00:03:15:20,18297312,170160,hawker,../assets/actors/hawker.wav
+80,6,一文钱的买卖,小七,爹！是那条鱼！,Dad! It’s that fish!,00:06:24:21,00:06:26:17,00:03:15:21,00:03:17:17,18473952,78457,same,../assets/actors/same.wav
+81,6,一文钱的买卖,小七爹,这回，隔两条街都听见了！,We heard you two streets away this time!,00:06:27:06,00:06:30:12,00:03:18:06,00:03:21:12,18588192,146864,streets,../assets/actors/streets.wav
+82,6,一文钱的买卖,小七,姐姐，给你钱！,Here’s your coin!,00:06:30:14,00:06:32:04,00:03:21:14,00:03:23:04,18748032,66016,coin,../assets/actors/coin.wav
+83,6,一文钱的买卖,阿川,怎么，舍不得啦？,Can’t bear to part with it?,00:06:33:16,00:06:35:12,00:03:24:16,00:03:26:12,18897312,78152,reluctant,../assets/actors/reluctant.wav
+84,6,一文钱的买卖,阿梨,那以后，我敲什么呀？,What will I play if we get lost?,00:06:35:20,00:06:38:05,00:03:26:20,00:03:29:05,19000512,104662,missing,../assets/actors/missing.wav
+85,6,一文钱的买卖,阿川,傻丫头，喊我一声啊。,"Just call out to me, silly.",00:06:38:11,00:06:40:22,00:03:29:11,00:03:31:22,19127712,106755,voice,../assets/actors/voice.wav
+86,6,一文钱的买卖,阿梨,小七，接好！,"Here you go, Qi!",00:06:41:12,00:06:42:20,00:03:32:12,00:03:33:20,19272192,55085,give,../assets/actors/give.wav
+87,6,一文钱的买卖,小七,谢谢姐姐！,Thank you!,00:06:43:10,00:06:44:14,00:03:34:10,00:03:35:14,19365312,37322,thanksqi,../assets/actors/thanksqi.wav
+88,6,伞下人声,伞下招呼人,后头有担子！,Mind the pole behind you!,00:06:50:03,00:06:51:15,,,19686432,62726,makeway,../assets/actors/makeway.wav
+89,6,伞下人声,回首人,来，这边走！,"Here, this way!",00:06:52:09,00:06:53:19,,,19793952,59411,letting,../assets/actors/letting.wav
+90,6,井台,等水人,要我搭把手吗？,Need a hand?,00:06:56:05,00:06:57:15,,,19977792,60062,help,../assets/actors/help.wav
+91,6,井台,右井汲水人,不用，提上来啦！,I’ve got it. Here it comes!,00:06:58:12,00:07:00:11,,,20088672,83499,lift,../assets/actors/lift.wav
+92,6,汲水,左井汲水人,当心，别洒了！,"Careful, don’t spill it!",00:07:01:11,00:07:03:15,,,20231712,93043,place,../assets/actors/place.wav
+93,6,汲水,右井汲水人,稳当着呢。,Steady as can be.,00:07:04:19,00:07:05:23,,,20390592,44268,done,../assets/actors/done.wav
+94,6,爹，再来一回,小七,爹，该你了！,"Your turn, Dad!",00:07:07:11,00:07:08:20,00:03:37:11,00:03:38:20,20517792,57360,yourturn,../assets/actors/yourturn.wav
+95,6,爹，再来一回,小七,爹，你漏气了！,"Dad, you’re leaking air!",00:07:09:15,00:07:11:11,00:03:39:15,00:03:41:11,20622432,79059,air,../assets/actors/air.wav
+96,6,爹，再来一回,小七爹,再来一回。,Let’s try again.,00:07:12:04,00:07:13:18,00:03:42:04,00:03:43:18,20744352,66802,retry,../assets/actors/retry.wav
+97,6,爹，再来一回,阿梨,哥！,Brother!,00:07:18:05,00:07:19:09,00:03:48:05,00:03:49:09,21034752,27102,call,../assets/actors/call.wav
+98,6,爹，再来一回,阿川,哎，在呢！,Right here!,00:07:19:11,00:07:20:17,00:03:49:11,00:03:50:17,21095232,49098,yes,../assets/actors/yes.wav

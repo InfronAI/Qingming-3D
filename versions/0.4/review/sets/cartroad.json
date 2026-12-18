@@ -1,0 +1,21 @@
+{
+  "shot": "cartroad",
+  "name": "清明上河图  ·  41  牛车上街",
+  "order": 41,
+  "frames": 168,
+  "objects": 534,
+  "actors": 63,
+  "meshes": 448,
+  "vertices": 809052,
+  "deformations": 141,
+  "limbs": {
+    "牵车  ·  5307": [
+      0.4801,
+      6.25,
+      0.7377,
+      3.6667
+    ]
+  },
+  "external": [],
+  "sha256": "b109606b87150a3d4c8997dee10247885f8fd12fb5690d64e59b4e2d93c595fe"
+}

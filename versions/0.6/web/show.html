@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f4f0e6">
+<meta name="description" content="阿梨第一次上街卖小鼓。要是走散了，她敲两声，哥哥吹一声口哨。清明上河图三维动画，故事版与长卷版。">
+<title>第三声 · 清明上河图</title>
+<link rel="icon" type="image/svg+xml" href="web/fish.svg">
+<link rel="stylesheet" href="web/show.css">
+<script>window.SHOW=@@PROGRAM@@</script>
+<script src="web/show.js" defer></script>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3.95c0-.86.92-1.33 1.65-.87l12.6 8.06c.65.4.65 1.3 0 1.72l-12.6 8.06c-.73.46-1.65-.01-1.65-.87z"/></symbol>
+ <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5.5 4h4v16h-4zm9 0h4v16h-4z"/></symbol>
+ <symbol id="i-next" viewBox="0 0 24 24"><path d="m5 5 10 7-10 7zM18 5v14"/></symbol>
+ <symbol id="i-volume" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM15.5 9a5 5 0 0 1 0 6M18.5 6a9 9 0 0 1 0 12"/></symbol>
+ <symbol id="i-muted" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 10l5 5m-5 0 5-5"/></symbol>
+ <symbol id="i-loop" viewBox="0 0 24 24"><path d="M4 11V9q0-3 3-3h12m-3-3 3 3-3 3m4 4v2q0 3-3 3H5m3-3-3 3 3 3"/></symbol>
+ <symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+ <symbol id="i-restore" viewBox="0 0 24 24"><path d="M4 9h5V4m6 0v5h5m0 6h-5v5m-6 0v-5H4"/></symbol>
+ <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+ <symbol id="i-listen" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 18 0M3 12h4v7H5a2 2 0 0 1-2-2zM21 12h-4v7h2a2 2 0 0 0 2-2z"/></symbol>
+</svg>
+<div class="page">
+ <nav class="ribbon" aria-label="放映厅">
+   <a class="home" href="../../index.html"><svg class="mirrored"><use href="#i-chevron"/></svg>汴河放映厅</a>
+   <span>第六卷<span class="dot">·</span>@@BADGE@@</span>
+   <a class="link" href="#resources">影片与字幕 <span aria-hidden="true">↓</span></a>
+ </nav>
+ <header>
+   <div class="identity">
+     <img src="web/fish.svg" width="58" height="58" alt="">
+     <h1><small>清明上河图</small>第三声</h1>
+     <p>走散了，你敲两声。<br>第三声，归我。</p>
+   </div>
+   <div id="editions" role="group" aria-label="选择剪辑版本">
+     <button data-cut="story" aria-pressed="true">故事版 <time>04:00</time></button>
+     <button data-cut="scroll" aria-pressed="false">长卷版 <time>07:30</time></button>
+   </div>
+ </header>
+ <main>
+   <div class="presentation">
+     <section id="stage" aria-label="影片">
+       <div id="player" class="waiting">
+         <div class="picture">
+           <video id="movie" playsinline preload="metadata" controls poster="@@GALLERY@@/cover.jpg" src="@@MOVIE@@" aria-label="第三声 · 故事版"></video>
+           <div id="words" aria-hidden="true" hidden></div>
+           <button id="start" type="button" aria-label="开始放映" hidden>
+             <span class="circle"><svg><use href="#i-play"/></svg></span>
+             <span class="prompt">开始放映</span>
+           </button>
+           <div id="toast" role="status" hidden></div>
+         </div>
+         <div id="controls" hidden>
+           <div id="timeline">
+             <div class="bar"><div id="fill"></div><div id="points"></div></div>
+             <input type="range" id="seek" step="1" min="0" value="0" max="5759" aria-label="放映进度">
+           </div>
+           <div class="tools">
+             <button id="play" title="播放 / 暂停（空格）" aria-label="播放"><svg><use href="#i-play"/></svg></button>
+             <button id="prev" title="上一场" aria-label="上一场"><svg class="mirrored"><use href="#i-next"/></svg></button>
+             <button id="next" title="下一场" aria-label="下一场"><svg><use href="#i-next"/></svg></button>
+             <span class="clock"><time id="elapsed">00:00</time><span>/</span><time id="length">04:00</time></span>
+             <span class="spring"></span>
+             <button id="mute" title="静音（M）" aria-label="静音"><svg><use href="#i-volume"/></svg></button>
+             <button id="repeat" title="循环当前场次（L）" aria-label="循环当前场次" aria-pressed="false"><svg><use href="#i-loop"/></svg></button>
+             <label id="captionSwitch" title="切换字幕（C）"><span id="lang">中文</span>
+               <svg><use href="#i-chevron"/></svg>
+               <select id="captions" aria-label="字幕">
+                  <option value="zh">中文</option><option value="en">English</option>
+                  <option value="cc">人物与音效</option><option value="off">关闭字幕</option>
+               </select>
+             </label>
+             <button id="full" title="全屏（F）" aria-label="全屏"><svg><use href="#i-full"/></svg></button>
+           </div>
+         </div>
+       </div>
+       <div class="now">
+         <p><span id="act"></span><span class="dot">/</span><strong id="current"></strong></p>
+         <span id="timecode" title="分 / 秒 / 帧">00:00:00</span>
+       </div>
+       <div id="failure" role="alert" hidden>浏览器无法播放此文件。<a href="@@MOVIE@@">用本地播放器打开影片</a></div>
+     </section>
+     <aside aria-label="选看">
+       <div class="shelf">
+         <nav class="tabs" aria-label="浏览方式">
+           <button data-panel="new" aria-pressed="true">九场戏</button>
+           <button data-panel="all" aria-pressed="false">分章</button>
+           <button data-panel="lines" aria-pressed="false">对白</button>
+         </nav>
+         <div class="filter" hidden>
+           <label for="role">人物</label><select id="role" aria-label="按人物查找台词"></select>
+           <span id="count"></span>
+         </div>
+         <div id="list" tabindex="0" aria-label="分场播放"></div>
+       </div>
+     </aside>
+   </div>
+   <section id="cast" aria-label="按人物查找台词">
+      <div class="sectionTitle"><h2>听他们说</h2><p>选一个人，听听他在片里说过的话。</p></div>
+      <div id="people"></div>
+   </section>
+   <section id="resources">
+     <div class="sectionTitle"><h2>影片与字幕</h2><p>普通话配音由 AI 合成。人物故事与对白为本片虚构。</p></div>
+     <div class="downloads">
+       <div><h3>故事版 <time>04:00</time></h3>
+         <p>跟着一面画着红鱼的小鼓，去看阿梨的第一笔买卖。</p>
+         <div id="storyLinks"></div></div>
+       <div><h3>长卷版 <time>07:30</time></h3>
+         <p>沿汴河从郊外进城。听船上号子，也听街边的闲谈。</p>
+         <div id="scrollLinks"></div></div>
+       <div><h3>走进画卷</h3>
+         <p><a href="review/One-Minute.mp4">一分钟预告</a>　<a href="review/First-Call.mp4">两声鼓，一声哨 ↗</a></p>
+         <div class="more">
+           <a href="@@GALLERY@@/story.jpg">九场选帧</a><a href="output/Dialogue.md">对白本</a><a href="output/Dialogue.csv" download>台词表</a>
+           <a href="../0.4/research/index.html">读原卷</a>
+           <a href="../0.4/studio/index.html">桥船工坊</a><a href="docs/workflow.md">制作说明</a>
+         </div>
+         @@EDIT@@</div>
+     </div>
+   </section>
+ </main>
+ <footer><span>《清明上河图 · 第三声》　0.6</span>
+ <details><summary>键盘操作</summary>
+ <p>空格 播放或暂停　← → 逐帧　C 字幕　L 循环本场　M 静音　F 全屏</p></details>
+ <a class="link" href="../../index.html">返回放映厅 ↑</a></footer>
+</div>
+<noscript>请直接使用影片上的播放控件。</noscript>
+</body></html>

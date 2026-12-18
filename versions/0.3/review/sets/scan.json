@@ -1,0 +1,21 @@
+{
+  "shot": "scan",
+  "name": "纸燕过虹桥  ·  17  船上望城",
+  "order": 17,
+  "frames": 120,
+  "objects": 160,
+  "actors": 12,
+  "meshes": 114,
+  "vertices": 376474,
+  "deformations": 39,
+  "limbs": {
+    "船工  ·  爹  ·  024": [
+      0.4961,
+      2.5833,
+      0.7845,
+      3.25
+    ]
+  },
+  "external": [],
+  "sha256": "58f84d5f47c5d40fa7b0a3ec867af755d14b3e616cb379b1098fe18bc8ca45be"
+}

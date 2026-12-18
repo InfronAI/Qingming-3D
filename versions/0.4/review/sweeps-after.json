@@ -1,0 +1,42 @@
+[
+  {
+    "sweep": 1,
+    "frames": 1680,
+    "keys": "QUATERNION",
+    "max_tip_error_m": 1.0607655548357647e-06,
+    "worst_frame": 31,
+    "max_handle_error_m": 2.8826851545499946e-07,
+    "max_turn_rad": 0.12193676084280014,
+    "tip_over_5cm": []
+  },
+  {
+    "sweep": 2,
+    "frames": 1680,
+    "keys": "QUATERNION",
+    "max_tip_error_m": 8.74244128977508e-07,
+    "worst_frame": 55,
+    "max_handle_error_m": 2.3758035510930063e-07,
+    "max_turn_rad": 0.12123235315084457,
+    "tip_over_5cm": []
+  },
+  {
+    "sweep": 3,
+    "frames": 1680,
+    "keys": "QUATERNION",
+    "max_tip_error_m": 1.2015336287834581e-06,
+    "worst_frame": 27,
+    "max_handle_error_m": 3.2652296622913295e-07,
+    "max_turn_rad": 0.12104526162147522,
+    "tip_over_5cm": []
+  },
+  {
+    "sweep": 4,
+    "frames": 1680,
+    "keys": "QUATERNION",
+    "max_tip_error_m": 9.86581409867698e-07,
+    "worst_frame": 29,
+    "max_handle_error_m": 2.6810859110342675e-07,
+    "max_turn_rad": 0.12102752178907394,
+    "tip_over_5cm": []
+  }
+]

@@ -1,0 +1,764 @@
+{
+  "uid": "f08f2926a6b9a7f8cdf5cc9c7c601204aa459870b6b59ac3ad6b40b2c64a71c8",
+  "slug": "chairs",
+  "source": {
+    "file": "50-chairs.blend",
+    "scene_sha256": "6571602955feba10fa0501e96879a9b15b1429a67d4fcaa205263786f8f75f7f",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1,
+  "last": 120,
+  "frames": 120,
+  "seconds": 212.793,
+  "bytes": 428690447,
+  "sha256": "57d64be98eb948230765385bf30d1ed038b347169a885acb9398dfe08e58d322",
+  "decoded_sha256": "832df1139d74389541b78ca47e08909a19baf447c1366e4a328df3092b1fe013",
+  "exposures": [
+    {
+      "frame": 1,
+      "hash": "49840c3fa5ad6a130e1c797469d43f7f783b4d3c29b4326c427668c81074bcd8",
+      "time": 2.188,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 2,
+      "hash": "e4527a13914de07289b1b812b365a9e675634aa65795096a31110b8fbbe6b55b",
+      "time": 1.449,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 3,
+      "hash": "09465dfc1213c9cecdf6f019e510ca6d83a683358a8a6663242584d167a0903e",
+      "time": 1.618,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 4,
+      "hash": "2de13aee74bf7c4888253ea004acb78cdf20427b185d95c0324472901fabc307",
+      "time": 1.512,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 5,
+      "hash": "9e9bf1cc49f9d54fef596e6c255d75cc1c511a0359e1854c9b41a7cbd91a0a96",
+      "time": 1.532,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 6,
+      "hash": "27bcdcd75c8430a64702df1af188ad61b83d777faba4aa254441537f851e6f3d",
+      "time": 1.626,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 7,
+      "hash": "31b116bfc8d74629601163fdd89de4ea5c2cb69e9b42cbf45d426f839053c886",
+      "time": 1.837,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 8,
+      "hash": "6c7581b399e7db06bdd1913af8c6c8ac45f128f13468a905b8ee2980a1fbd867",
+      "time": 1.506,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 9,
+      "hash": "24bcb055f196ec4af814c9eab2030d71e2a68be9e388b8faf3489e6f246572b4",
+      "time": 1.616,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 10,
+      "hash": "818e2f30d67be1d1ec33757ff92188f1d084ae2bb8dac9da2bec3d13808b6ca6",
+      "time": 1.581,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 11,
+      "hash": "a25c817cb233337a1485d959ac343473e457889b678c18dc94ab29f4458ff9c5",
+      "time": 2.615,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 12,
+      "hash": "ce181a586d8aaddf4ad1fffb61573c2a7f189efac2d654969d97f6ebd010657f",
+      "time": 1.965,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 13,
+      "hash": "7f852dd4db57ff6398004e7b5cf965344d85a14bed34ccb4020dcd713a799b9b",
+      "time": 2.253,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 14,
+      "hash": "c4ddf7dc253af86f63bdd42576c1d54378abc49239e58dbe530edec67560d3f9",
+      "time": 1.872,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 15,
+      "hash": "29ccc3ac31df6810d83e405aec54b63e9183a5c70aa8647c475b7ee8a13e43da",
+      "time": 1.685,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 16,
+      "hash": "ec8b525f204d0bc412b210dbedee92acffcac05dd735b822c3162712b97e5ab8",
+      "time": 1.879,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 17,
+      "hash": "0a4ce2caed11963deeb40a8628a91f6cd46efa888e16e1bec32a8764cd7f75c5",
+      "time": 1.569,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 18,
+      "hash": "585a99e06bff64fc7c6292609a1152d1e5f2ebb6dc04114fe2b2f4d0a3f308d9",
+      "time": 1.405,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 19,
+      "hash": "58d72987ad20b25c924a51a2bf3a1efcd5e306592a53fe0aa2a575eeb4391af6",
+      "time": 1.434,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 20,
+      "hash": "a7e76a9341c6fe6378a9fe3559dfcee21e66dc2d459ff3e437790c88a9b4ed17",
+      "time": 1.455,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 21,
+      "hash": "06c59462c477d2c0c5a4f3e706215c9405eec990e7091c643393d95ba318f8a1",
+      "time": 1.302,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 22,
+      "hash": "d34cf444ed407f2465bb754f9b922851faef55c4c3a063e858b0b8da4b058a1f",
+      "time": 1.246,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 23,
+      "hash": "bcf43e2fde0d16c83677fa7c9511612c2125855399dd6f83a9a8421449bad144",
+      "time": 1.242,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 24,
+      "hash": "252b12f5b8165527f4542284797d354ae1d778a31d00206a22fa3a4a1e306e8f",
+      "time": 1.259,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 25,
+      "hash": "51ba186be65c6dedd2206f364e61610eca4957e18fb980069a9bff493c2031ae",
+      "time": 1.28,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 26,
+      "hash": "e19c432a737218ee7cc4bd0eb86c2e8f71f438478f630a3fb355ccf37d6251d5",
+      "time": 1.328,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 27,
+      "hash": "525ed4f8b0741d169dd9f83b75e69e59f9ae2dda794e01ac22e92c005d8e0ce5",
+      "time": 1.32,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 28,
+      "hash": "cfa5c83365e6f2d2d615ea64afae5f7bf52d00cca6e446f22bbee2551ed70322",
+      "time": 1.321,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 29,
+      "hash": "91eee2d7cecd8ad02cdd0169d0e968ca477add3de3518c48d3fff15036355834",
+      "time": 1.333,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 30,
+      "hash": "dd07e726cfaed43b4b7c22c30fa472d93d7ae8f64d52a7042cb167a2caed351c",
+      "time": 1.281,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 31,
+      "hash": "1f20032a674c1012da04927cbcc5aaf6fc70a54e1fed044a3fdefca8ebb42226",
+      "time": 1.355,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 32,
+      "hash": "23becb5476a9b9ffda6b78189e8d1c1c7aae0ff8163c7f79960a52ba48659b2d",
+      "time": 1.364,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 33,
+      "hash": "06b20657408d2ef456c831016538f97752b467cb79d0e6ef01e5bd73190ee104",
+      "time": 1.265,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 34,
+      "hash": "705d8235a99e30a04062b61b5b138f0d1e42461972a8d752d81f7b4c3ba60da7",
+      "time": 1.281,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 35,
+      "hash": "ad8b7d816ad102fa54acce1b7a9e841bb4cdd99064665212eb5078ff7fd62eeb",
+      "time": 1.285,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 36,
+      "hash": "e341a35bbc65292e2623b4d9b8b0c94077b574f26fcd6ffa1a7bb699665d98c5",
+      "time": 1.623,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 37,
+      "hash": "8a2865beddf43287b7641b5a61c7d5e6b46bf42bbc156f87dd2b511363829d1c",
+      "time": 1.32,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 38,
+      "hash": "32ae01fb37f83412d5e00aa15c1387fdf8c0501cc85515f98e521ab549a275c2",
+      "time": 1.354,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 39,
+      "hash": "ccc6223a87245ccbcf4051b3f44d2fa596d143b6116a2687f584496816dc91ed",
+      "time": 1.458,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 40,
+      "hash": "a33849f585802640cd391b6f64787ff7e8e259f1bb9853a6641038fbb44f8364",
+      "time": 1.365,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 41,
+      "hash": "d74cb09123c4c13fa4cd78286cbc24d81f78b5bcef202af1f87bd3afce172e5b",
+      "time": 1.288,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 42,
+      "hash": "8691f883d828eaeaf4707dee03d04ecc88aa2fe2eb75ed1c2c74ce528ead577f",
+      "time": 1.343,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 43,
+      "hash": "63806f2f5cf9530908f6e588ad062c12e38d03b0327ecc6389750167282dd809",
+      "time": 1.343,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 44,
+      "hash": "4abae1196c8f832554c619482c8f001210f6526518a0929458ec72f1bac0e955",
+      "time": 1.336,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 45,
+      "hash": "17c6d341593f929a0c76112c3be3f6a2ed039b3e72310842a4312649eb0a21ca",
+      "time": 1.393,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 46,
+      "hash": "96657e16a8ad778f479ef3a977fbd8524f28c5afa41bcf8efd24d53f2c22e576",
+      "time": 1.317,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 47,
+      "hash": "8421c7f54eb6332bb58147ec61fb86a6e807fe96a761645e670128e05b10b6bb",
+      "time": 1.422,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 48,
+      "hash": "cf412b6d61e2fc9e8cb5139015cb867d60d93ba6cb709e6b38cae149720e9d10",
+      "time": 1.456,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 49,
+      "hash": "ade6be2ca684504bda745d0dc7f710d712b25bc1689c807b93ac7907378366a9",
+      "time": 1.307,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 50,
+      "hash": "a3f48742be0cfaa286980ab7ddb296f898d1fc97c56d5ffb6f479f0a3e7b794e",
+      "time": 1.366,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 51,
+      "hash": "76c53db252c5ae16c4fe660c62714615f6cd08586dccf1513419b32835920e77",
+      "time": 1.316,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 52,
+      "hash": "6d0d49e45a1125dc35bcb945d1e14c85052365b95dee872f87df0605e96ec522",
+      "time": 1.344,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 53,
+      "hash": "64a872dcedfd17eee0c3cc72a982896af0076b94cc3fcdefa82ba4821e509373",
+      "time": 1.363,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 54,
+      "hash": "c665fe6c09bbdd9844413e4156b80c25d02bd6a24c65878303f0c45e9f760a1a",
+      "time": 1.341,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 55,
+      "hash": "8bcc737dc9bb4ebd7f5a23e4fd974fa2433352393338741cd806376267a07f20",
+      "time": 1.319,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 56,
+      "hash": "8b86728ca98299e5306b4b2ac5e25a8e4ab04b04e9bdd1fcb0479c38ef83e744",
+      "time": 1.301,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 57,
+      "hash": "29fa2252ff6700e828bce0c4c11049af5dda99700447fa39cde31b98aa078bba",
+      "time": 1.339,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 58,
+      "hash": "7603feb56dd74dd33759d61c3d0b87504d1bd75a29e0c28651373eaa2fc44802",
+      "time": 1.286,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 59,
+      "hash": "b35c8e875e4d2b5a8beed889dd2c18792620ed14703814f10236bb792291b6a6",
+      "time": 1.263,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 60,
+      "hash": "21e4ab76c7bae1234b7c767fd129e28ee556b291eee8b12ca5efd691bb2f5efc",
+      "time": 1.273,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 61,
+      "hash": "f0deb281c0bdd6a30fe37c80b697b29653f1c7b41b77a2bddf79b7e208495a4c",
+      "time": 1.377,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 62,
+      "hash": "78607dadfa58f03e6108c2cfacab05b2425316c65afd0c404774d23d4f100a67",
+      "time": 1.306,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 63,
+      "hash": "ca83a185f02e07ebe4f52916708da489e5e0357c22d98fdd4d66a2146776e732",
+      "time": 1.317,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 64,
+      "hash": "b3dd41a53a82ef293b301b1db297100e36977eecf0f39ae9ae2ecac047e9cecf",
+      "time": 1.264,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 65,
+      "hash": "2a980ffb6d28bf7461f5f693cd2f56063906d477e5e55a5d9f29fd097998f224",
+      "time": 1.309,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 66,
+      "hash": "638624213c2798b7449f7d9baf8ae2a2b2d5a7c60c312c3e199f55b2e0360622",
+      "time": 1.248,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 67,
+      "hash": "7114b38672f727b7e282c412f3e9c6558e68407cf978ca8d826075b6a91823e7",
+      "time": 1.259,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 68,
+      "hash": "05aaf6fd43964d2417181e599c32bfeb28e2f1b445a4d1f3cface87d0ed78f74",
+      "time": 1.294,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 69,
+      "hash": "860c9163f324318f0991221648102978c29ab68992826e52ce431d24730ebfb7",
+      "time": 1.265,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 70,
+      "hash": "65f1fc1fa21995d2460166157c4ff068948e78d74c2529a3e52deda7c4d682eb",
+      "time": 1.346,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 71,
+      "hash": "9a1669f4a986b5a2d4b5b331fbd59c1c29b08eef76aa8d142376a0746a4e5f62",
+      "time": 1.286,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 72,
+      "hash": "27d61e2555d2e1e6d275d1bf4b89bb32e82bffa4cedc37ed1b6aed576b5f50f7",
+      "time": 1.43,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 73,
+      "hash": "1e6020ed46f1c9cd3d0f9765e6e03e56974f8c07148de2d774126e072a847a42",
+      "time": 1.433,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 74,
+      "hash": "099978f7613ff5adce51b85cb49118d0de2ca813b2d11ba930ca057df1b2009f",
+      "time": 1.41,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 75,
+      "hash": "57d53dabda917e8ae62c09736141826b081a78eec60efb48a67113c27fbaa829",
+      "time": 1.315,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 76,
+      "hash": "f3b9259bd966922000b626c21829be20f52ea15e0f4f4bb3a2614da59db09827",
+      "time": 1.428,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 77,
+      "hash": "fe80bbc668978fc8c8004825368b788aea5194df0c770127adc3b7a3fa9f7763",
+      "time": 1.394,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 78,
+      "hash": "3ee1324c6e7f66ea301970d5979f885e9efe0a76e1af33eac72a0dcdb161df0d",
+      "time": 1.307,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 79,
+      "hash": "44830b9c284e5ff4f3ab83f48560af1fd67c2275c0531a3dacc9e50ffa13b0fd",
+      "time": 1.223,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 80,
+      "hash": "20d61fac3c9329be608fca8e36ebc177eee8c24da4ebdda6a30f2ac08cb82501",
+      "time": 1.289,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 81,
+      "hash": "d884b33d6b25c933243f8660bef75464d318d963b4572ac1d9dc15b53466513d",
+      "time": 1.292,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 82,
+      "hash": "1fa694088578881dcac481fb5c39e9a9425e093e8aeec1326611f58d5851b57a",
+      "time": 1.24,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 83,
+      "hash": "7f7779ff57a819868d32658e3f754dad1cf689a260dd303272500258b308c449",
+      "time": 1.275,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 84,
+      "hash": "39d34f59652acee877be98a2d7ff8714cbb9b8e25c6284c6f51ce981598e7938",
+      "time": 1.224,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 85,
+      "hash": "33df08838de8edcb2d436b1b10759cb13e90da3eded0a187b1839cd7ea821d0f",
+      "time": 1.236,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 86,
+      "hash": "ab3f0068284398561dbedf9ca85e647fe1cd4d4817239b8e0a91da8739110f2b",
+      "time": 1.272,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 87,
+      "hash": "dd6fa7d40f2b1e127e3a7368e535de2e1680cccd318fe4ba688244676bb703c4",
+      "time": 1.23,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 88,
+      "hash": "b00ee59e6795741db1d23d58bebf087c71f8709fc39b05ac27cb44549d2d1cb7",
+      "time": 1.242,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 89,
+      "hash": "bdb4c64f7f2b74458e1e41d147c304a5e29fbcb5589ed70aa6b646e9167bdb96",
+      "time": 1.266,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 90,
+      "hash": "e048a10096d3cd2cb6ceeaba448fe81c5110f14fd7145fe9e737fbf8617b2ab9",
+      "time": 1.287,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 91,
+      "hash": "ab6372dda7763a0aecf05de358015f6783849f1e862b204dc2fbbf5e9fbe577b",
+      "time": 1.241,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 92,
+      "hash": "a0ea5a4c458156a99ea361fff0bb513b8c08d9a661037df4c6cfdeb50f183bf0",
+      "time": 1.218,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 93,
+      "hash": "da95709de10766763eab0746ff3ddb8fe7ab77439653f184dd60a5a99ddd442e",
+      "time": 1.201,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 94,
+      "hash": "83934e0db7a3a1744c28282ba107ea76a4e440d6ece4837afd073e97a948dc3c",
+      "time": 1.301,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 95,
+      "hash": "f7f21915e840c4a39d3cc3ad78125177a563f28ea6553f77304858e6daa46dc5",
+      "time": 1.345,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 96,
+      "hash": "df5e13427be337711b7b23722dd94b3b1604cabb4f45c7f3645f138755ad05e6",
+      "time": 1.422,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 97,
+      "hash": "c955e9819ecc05e5fc6a121728baf4b248784f37cfeba585cb6dff22877233da",
+      "time": 1.273,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 98,
+      "hash": "a4858aa9ec26e6466a9bb67c59d3f5cbb96ecd572d745460cbd5e856e6007abf",
+      "time": 1.301,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 99,
+      "hash": "18ed22b6a1b05363b201b6b2b32d846189584d5a3bfb5729bd454186e42e7b98",
+      "time": 1.277,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 100,
+      "hash": "3b2d4dadaebdc823dfe0203fac65b1cc120f2a6b53dd95e2225e33bcf64f8a03",
+      "time": 1.292,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 101,
+      "hash": "f409ae1cacfb2a48b311d463b8b0e760f4eac8fd12b99e60b4ec0f7705dd664a",
+      "time": 1.24,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 102,
+      "hash": "71fac30e779ad4aee46c88ac9b542a201e8dde1d39cfbc9a58ac203df13297bc",
+      "time": 1.433,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 103,
+      "hash": "c4186d287f3aa43efb0ac1b4351b16f393963bb8f9b8074559a975112de8018e",
+      "time": 1.352,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 104,
+      "hash": "93582eb7fe595acbaf34f9f9a4e4c3bb026d05ccdfb61cb1c85e266676765f81",
+      "time": 1.286,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 105,
+      "hash": "2186e1a16ec317dcfb0daeb89b130b4d38905ec98b92e3be434eb765f4dc0373",
+      "time": 1.46,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 106,
+      "hash": "540bb11856b35ab42440de89c508e4d1c226378322a2e1c803620de9881d5886",
+      "time": 1.301,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 107,
+      "hash": "33691db50df1f566ae267b64e437d8e06c4ae8d655fd5d205cb4e5ff3dff5960",
+      "time": 1.307,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 108,
+      "hash": "7a7c7b750913a6c60adfdd546bcf17f0d45d05f09c632159e88ce98d42d47253",
+      "time": 1.424,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 109,
+      "hash": "03bdfd0de1f05c29efa23e715812c9f1944689769ff04fef2fb278abe70c54cf",
+      "time": 1.365,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 110,
+      "hash": "00b1ee0eeb0780cae8d4113997fbf9ed7f40b8e1167ac41326e0082dc0fc7ce4",
+      "time": 1.209,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 111,
+      "hash": "287d3b6d6f5381f619880ec5acbf5541bee74b1ffbf62448c7a6b65540fe9bd6",
+      "time": 1.334,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 112,
+      "hash": "5949754a40789ae3b9ddb29fd6ca209f4a0d9b798b6cf782ba4083f048c851c6",
+      "time": 1.297,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 113,
+      "hash": "2e2ad02f1439b14b4525226127c2fbf6ef74a84d67a4456a6ba86f74007ade17",
+      "time": 1.799,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 114,
+      "hash": "82dd25c6009f50bb13108739d3ed661f553a51f0d94e012dff81070e61f3d9ae",
+      "time": 1.531,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 115,
+      "hash": "4dfb943d0e37651badd3edbd5ae38ae577017a4330088804330619ac6ecce2c1",
+      "time": 1.368,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 116,
+      "hash": "87f6e556a037c29669e045e6584acff184bec3ec7eaf4db0e3ea8fb62fc7746e",
+      "time": 1.218,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 117,
+      "hash": "1c39f476ea5d6f40642e6f2bdbdd7a017e0d377515bfb2b2b9a740a860552d01",
+      "time": 1.213,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 118,
+      "hash": "2f9f81195e014697cd08666b6f9bde85377be72e3c8638d542e3a2052b33de94",
+      "time": 1.208,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 119,
+      "hash": "dc519c0fa39da5ac5943cb28ccbf8dfa00c88ea9dcf7398b782f81f4308acd75",
+      "time": 1.224,
+      "camera": "摄影机  ·  chairs"
+    },
+    {
+      "frame": 120,
+      "hash": "3d3e02abfa065ded0cb7d238b15a00417f68ead6031b3ac97bc125be5a11c1fa",
+      "time": 1.366,
+      "camera": "摄影机  ·  chairs"
+    }
+  ],
+  "streamed": {
+    "script": "stream_roll.py",
+    "sha256": "dfeb567d8e1c604e5dfc0183fddbe22e2acff7cd4b570f8f8156249341a23982",
+    "retained": 0
+  }
+}

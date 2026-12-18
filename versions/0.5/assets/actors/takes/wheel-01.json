@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "uncle_fu",
+    "text": "当心车轮！",
+    "instruct": "男人使劲推车，大声提醒前方的人，语气紧迫，喊声有力。",
+    "seed": 30455442,
+    "temperature": 0.89
+  },
+  "seconds": 1.2,
+  "rate": 24000,
+  "elapsed": 1.101,
+  "hash": "3579311fc93b884eda5f24d1c4e954fac9b1acbcf6b2437df739f71b188c0d53"
+}

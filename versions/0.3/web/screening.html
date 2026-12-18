@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#192b27">
+<title>{{title}} · 汴河 {{edition}}</title>
+<meta name="description" content="小满给爹放了一只红尾纸燕。不料风筝线断了，一直飘到虹桥。五分钟三维动画短片，取意于《清明上河图》。">
+<style>{{common.css}}
+{{screening.css}}</style>
+</head>
+<body id="top">
+<a class="skip" href="#shots">跳到镜头索引</a>
+<header class="wrap mast">
+  <a href="../../index.html" id="foyer" class="mark"><span class="stamp" aria-hidden="true">汴<br>河</span><strong>上河图</strong><span class="sub">三维影像　／　{{edition}}</span></a>
+  <nav aria-label="页面"><a href="#theatre" aria-current="page">观片</a><a href="#oars">看桨</a><a href="research/index.html">读卷</a><a href="studio/index.html">模型</a><a href="#files">下载</a></nav>
+</header>
+<main>
+<section class="dark" id="theatre" aria-label="影片放映">
+ <div class="wrap stage">
+  <div class="screen">
+   <video id="film" aria-label="{{title}} · 正片" preload="metadata" playsinline controls src="{{video}}" poster="{{poster}}">请直接打开<a href="output/Paper-Swallow.mp4">中文字幕版</a>。</video>
+   <div id="deck" hidden>
+    <output class="mono" id="clock" aria-label="分、秒、帧" aria-live="off">00:00:00</output>
+    <div class="steps"><button id="prev" aria-label="上一帧" title="上一帧（←）">−1 帧</button><button id="next" aria-label="下一帧" title="下一帧（→）">＋1 帧</button></div>
+    <button aria-pressed="false" id="loop" title="循环当前镜头（L）">循环本镜</button>
+    <label><span class="sr">播放速度</span><select id="rate" aria-label="播放速度">
+     <option value="0.25">¼×</option><option value="0.5">½×</option><option value="1" selected>1×</option>
+     <option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option>
+    </select></label>
+    <label><span class="sr">字幕语言</span><select id="lang" aria-label="字幕语言"><option value="off">字幕关</option><option value="zh" selected>中文字幕</option><option value="en">English</option><option value="cc">中文含音效</option></select></label>
+   </div>
+   <p id="fallback" hidden>浏览器未能加载影片。<a href="output/Paper-Swallow.mp4" download>下载中文字幕版 ↗</a></p>
+  </div>
+  <aside class="notes">
+   <p class="kicker">三维动画短片　／　{{duration}}</p>
+   <h1>{{title}}</h1>
+   <p class="scope">爹说，燕子回来的时候，他也就回来了。小满扎了一只红尾纸燕，在柳树下等他的船。</p>
+   <div id="shot-note" hidden>
+    <p class="kicker" id="where"></p>
+    <h2 id="name"></h2>
+    <p id="description"></p>
+    <nav aria-label="本镜资料"><a id="origin"></a><a id="model">看此刻的船位 ↗</a><a id="scene" download>本镜片场 ↓</a></nav>
+   </div>
+   <noscript><a href="output/Paper-Swallow.mp4">直接播放中文字幕版 ↗</a></noscript>
+  </aside>
+ </div>
+</section>
+<div class="wrap">
+<section id="shots" hidden>
+ <div class="headline">
+  <div><p class="kicker">全六章　／　{{count}} 镜</p><h2>从哪一幕看起</h2></div>
+  <p>选一章，再点画面跳到这一镜。用左右键逐帧看，按 L 循环本镜，按 C 换字幕。过桥的十六镜还可以对照宋本和船模。</p>
+ </div>
+ <nav id="chapters" aria-label="六章选看"></nav>
+ <div id="contact"></div>
+ <div id="sources" hidden><span id="source-title"></span><nav id="refs" aria-label="本镜参考的图像、影像及文献"></nav></div>
+</section>
+<section id="oars">
+ <div class="headline">
+  <div><p class="kicker">镜 30　／　02:27 – 02:31</p><h2>看桨叶翻过水面</h2></div>
+  <p>收桨时，旧片里有两支桨突然翻面。点选短片帧号，两段视频会停在同一刻。顺着船工的手往下看，能看清桨叶出水的弧线。<a id="detail" href="review/oar-detail.mp4">逐格看挥桨 · 96 帧/秒 ↗</a></p>
+ </div>
+ <div class="proofs">
+  <figure>
+   <video id="comparison" aria-label="船桨动作对照，左边为旧片，右边为修复后" controls playsinline preload="none" poster="review/oar-proof.jpg" src="review/oars-in-motion.mp4"></video>
+   <figcaption><h3>左右对照</h3><span class="mono">00:22</span></figcaption>
+   <div id="holds" hidden role="group" aria-label="按短片帧号同时定格两段视频"><span>短片帧号</span></div>
+   <nav aria-label="对照与单帧"><a id="in-feature" href="#shot-hull">去正片看这一镜 ↗</a><a href="#frame-3586" id="frame-link">定格第 3586 帧 ↗</a><a href="review/oars-in-motion.mp4" download>对照短片 ↓</a></nav>
+  </figure>
+  <figure>
+   <video id="short" aria-label="虹桥一霎 · 过桥短片修复版" controls playsinline preload="none" poster="review/short-poster.jpg" src="output/Rainbow-Bridge.mp4"></video>
+   <figcaption><h3>虹桥一霎 · 修复版</h3><span class="mono">01:10</span></figcaption>
+   <nav aria-label="短片选看"><button hidden id="in-short">从 00:10 慢放挥桨</button><a href="studio/index.html#pass-12.375">转动船模 ↗</a><a href="output/Rainbow-Bridge.mp4" download>短片 ↓</a></nav>
+  </figure>
+ </div>
+</section>
+<dialog id="loupe" aria-labelledby="loupe-title">
+ <div class="loupe-bar loupe-head">
+  <h3 id="loupe-title">挥桨慢镜</h3>
+  <span>每格 1/96 秒　·　四倍慢放</span>
+  <button id="loupe-close" autofocus>关闭 <span aria-hidden="true">×</span></button>
+ </div>
+ <video id="fine" src="review/oar-detail.mp4" aria-label="船桨出水与回转，四倍慢放，无声" preload="none" poster="review/hull.jpg" muted playsinline controls></video>
+ <div class="loupe-bar loupe-step">
+  <output class="mono" id="fine-clock" aria-label="短片帧号" aria-live="off">短片 241 帧</output>
+  <button id="fine-prev" title="上一格（←）">‹　上一格</button>
+  <button id="fine-next" title="下一格（→）">下一格　›</button>
+  <button id="fine-cue">定位第 298 帧</button>
+ </div>
+ <div class="loupe-bar loupe-links">
+  <a href="#shot-hull" id="fine-back">回到正片 ↗</a>
+  <a href="review/oar-detail.mp4" download>慢镜 MP4 ↓</a>
+ </div>
+</dialog>
+<section id="files">
+ <div class="headline"><div><p class="kicker">放映资料　／　{{edition}}</p><h2>影片与原声</h2></div>
+ <p>过桥取意于《清明上河图》。小满、纸燕与三声暗号是为短片创作的故事。片中文字是小满的心里话。静音看时，选“中文含音效”就能读到父女间的敲击暗号。<a href="research/index.html#S01">沿河读卷 ↗</a></p></div>
+ <div class="archive">
+  <div><h3>正片与剪辑</h3>
+    <a href="output/Paper-Swallow.mp4" download>中文字幕版 MP4 ↓</a>
+    {{compact}}
+    <a href="output/Paper-Swallow-Clean.mp4" download>无字幕版 MP4 ↓</a>
+    <a href="output/Paper-Swallow.mov" download>无字幕母版 ProRes 422 HQ ↓</a>
+    <a href="output/shots.csv" download>分镜表 CSV ↓</a>
+    <a href="output/Paper-Swallow.edl" download>剪辑表 EDL ↓</a>
+    <a href="review/cover.png" download>封面 · 3456 × 1728 PNG ↓</a>
+    <a href="{{storyboard}}">六章选帧 JPG ↗</a>
+    {{repairs}}
+  </div>
+  <div><h3>字幕与章节</h3>
+    <a href="output/captions/Paper-Swallow.zh-Hans.srt" download>中文 SRT ↓</a>
+    <a href="output/captions/Paper-Swallow.en.srt" download>English SRT ↓</a>
+    <a href="output/captions/Paper-Swallow.zh-Hans.cc.srt" download>中文含音效 SRT ↓</a>
+    <a href="output/captions/Paper-Swallow.zh-Hans.vtt" download>中文 WebVTT ↓</a>
+    <a href="output/captions/Paper-Swallow.en.vtt" download>English WebVTT ↓</a>
+    <a href="output/captions/Paper-Swallow.zh-Hans.cc.vtt" download>中文含音效 WebVTT ↓</a>
+    <a href="output/captions/Paper-Swallow.chapters.vtt" download>章节 WebVTT ↓</a>
+    <a href="output/Rainbow-Bridge.mov" download>过桥短片母版 ProRes ↓</a>
+  </div>
+  <div class="sound"><h3>《{{music}}》</h3><audio preload="none" controls aria-label="完整原声" src="{{wav}}"></audio>
+    <a href="{{wav}}" download>立体声混音 · 48 kHz / 24 bit ↓</a>
+    <details><summary>十一条独立分轨 WAV</summary><div>{{stems}}</div></details>
+  </div>
+ </div>
+</section>
+<footer class="foot"><span>{{title}}　<span class="mono">{{edition}}</span></span>
+<nav><a href="research/index.html">读卷与影像</a><a href="studio/index.html">桥船工坊</a><a href="#top">回到放映 ↑</a></nav></footer>
+</div>
+</main>
+<script>const REEL={{data}};
+{{screening.js}}</script>
+</body>
+</html>

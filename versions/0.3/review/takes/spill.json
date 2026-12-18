@@ -1,0 +1,615 @@
+{
+  "uid": "69ec00f98b119c23544ee1ff6078c5a639b9c7d62cdc531f906747ba1fec6ace",
+  "slug": "spill",
+  "source": {
+    "file": "24-spill.blend",
+    "scene_sha256": "0d4c474291e5db71159b9ac3bb0fd7c21300d2f2e802663dd31b357803662152",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1,
+  "last": 96,
+  "frames": 96,
+  "seconds": 157.309,
+  "bytes": 235667135,
+  "sha256": "3561612226b81b419735e092655420574885b274d093057bf583fbd3ca22dfb7",
+  "decoded_sha256": "7bb1d8123f2856f096e6d891d2aa69a2f2fbe7af4dce14af7fcf792f6307bdbc",
+  "exposures": [
+    {
+      "frame": 1,
+      "hash": "0f3d152523268e6e31e67d6598125f4ca2bc1258f4476cca04625b645ca4e9a2",
+      "time": 1.716,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 2,
+      "hash": "68ef4e7324db734ab01945f5aee2411d1267c05c13fffb1422fb85d06f9e437d",
+      "time": 1.399,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 3,
+      "hash": "719a9d39f6d66e8c6f5cf2b25346217553e499b1b2b4ba2047b92d7974bed78c",
+      "time": 1.387,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 4,
+      "hash": "34ebe1802c97d650de8b6e9b81a2f145318a4e3bdb0573f285f2fe7c6a627de8",
+      "time": 1.325,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 5,
+      "hash": "d42fe0eafceef7cf686b70dc8bea4b17ec5196c256af0826504d8756569ef141",
+      "time": 1.349,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 6,
+      "hash": "9d43cc74fa9debd2ca931b3ae9cba0134801f05d8b1b2e94d9c40f76d9e48f1c",
+      "time": 1.322,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 7,
+      "hash": "efea51aecd08a567a05a67e09a407671ce4866818881855ead7b2fb81fb5ae99",
+      "time": 1.351,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 8,
+      "hash": "d8687932c94ad7d409253a5551a25090fa7a64a8ebce75cf1c137dcbf71686db",
+      "time": 1.322,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 9,
+      "hash": "859ccf634caae87bd978633c186085cc4be622f981ffc99e4e630adce6850e9d",
+      "time": 1.335,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 10,
+      "hash": "5dda60359c32da4ff810d36dbaa2d1f16a4c117436810a24e3e8b11a0b2ca5bf",
+      "time": 1.335,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 11,
+      "hash": "bef7781fcdd05b9a72e50ce035f9531977574923882f5b1303a169a6793e8565",
+      "time": 1.357,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 12,
+      "hash": "353dd992ca208685f4d9a7ba50588141228a38079ae64d351c32bb3b5b6ce276",
+      "time": 1.353,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 13,
+      "hash": "68f2ee1ecec84055d207e137f98982fff330afbe812a2090a4b9eed2b6f8a510",
+      "time": 1.344,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 14,
+      "hash": "0e90e2166ef1e06721cfba92546ef42db9a02da3d5188759b92802b7b4bd2ef3",
+      "time": 1.506,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 15,
+      "hash": "100be276df28ae4774bd9dc092108e23f9ddad6133ea0ce997ae44bff7d53358",
+      "time": 1.355,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 16,
+      "hash": "c958b87ecc3064addc931cde30570bc78dbb16991ed3327aeab727d9e41ca830",
+      "time": 1.346,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 17,
+      "hash": "a8e74bc0ba6ac57d660882f65ca4f5f514458ba1b840711c2097e5496fb4e0eb",
+      "time": 1.366,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 18,
+      "hash": "193d81e066b58be43d428ef43344d958f581623b10be25115f600acf4276dfad",
+      "time": 1.328,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 19,
+      "hash": "94c558809ef5cb835d10ee59e14bd021dedbfb90d66d9a255da0410a4074370d",
+      "time": 1.352,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 20,
+      "hash": "a3821e37eb809b035c8b1a4eb61d69506ff0db93a42bf25a0eaa6b3771ba62f2",
+      "time": 1.346,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 21,
+      "hash": "21b456ce191ebc582205f2bb1c522a53ba3e374b1499a7e6cd7837369c9d339e",
+      "time": 1.347,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 22,
+      "hash": "a8244ab388edc59cf1c62844a1cae225c6f5f8cd9c74870f59040bc4d85710bc",
+      "time": 1.437,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 23,
+      "hash": "b70f782758caa202aa35881a48d312fc8cf011b3d1978ced6e1083c4840bcf10",
+      "time": 1.402,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 24,
+      "hash": "ea495c437fca7446bb214f1c4314957009298ee0f8fc39eb6cbbd2d15ef011ec",
+      "time": 1.415,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 25,
+      "hash": "76792ef66df7d989a957e3d7e66bc15574dbc72806c087a3a5c7a2ff1955f2ac",
+      "time": 1.517,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 26,
+      "hash": "bd90992f2a492a29c6a1ab223c89d4b78ec60a50b99ff20922ed11a909de0950",
+      "time": 1.416,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 27,
+      "hash": "85240cc979db5b6cbca7389b6175fa970e5fb1a2df50e7983d97fb863435c9d7",
+      "time": 1.41,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 28,
+      "hash": "f58957237846bb7011d2e09feb5fe7a2972957a191f14b7009e15c41b5913d1e",
+      "time": 1.4,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 29,
+      "hash": "af6c7f04a6770639711a1cc80ab6443ddc940b3a0930ab01a0c8dccf620974dc",
+      "time": 1.43,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 30,
+      "hash": "f009ea57823a4fc05c3d4a4e39fce319bd0995788d7197894a4097e10a2081c8",
+      "time": 1.408,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 31,
+      "hash": "54527e24f4c5dbfed20b26afe3f125540e94674b0f73e847af9f459079730962",
+      "time": 1.423,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 32,
+      "hash": "77fdfd2072e419e01a6fb279239d548a022a7cb2545b30d8c8e5c6bdcaee0c6e",
+      "time": 1.412,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 33,
+      "hash": "1eb1d58160f4f612ca62c4331a173607fc6d8a6874d1b38e2ec6956b963a5197",
+      "time": 1.421,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 34,
+      "hash": "689f20bdb3dbaf2ed407bf86dcb729e6830f033bc26f502b115133fa9673010a",
+      "time": 1.447,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 35,
+      "hash": "38f507b9b0f50f24f1f3d6f6a983e3ab04eee5c2e6b47ba5aad2c3ce08393c1e",
+      "time": 1.418,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 36,
+      "hash": "2f707b9f7cc0fef7206952666cd208dba4fa2944c650f08e8f57c954ae4bb649",
+      "time": 1.432,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 37,
+      "hash": "4d4a1c9f0e9a20e696f7062b9567eafa5f800729eaf54d378d58c7510d8a2a1a",
+      "time": 1.403,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 38,
+      "hash": "8b41c1ce41668bc7af53d5cc783b9f8df52232dc84a0c65328dddee977db1c0a",
+      "time": 1.436,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 39,
+      "hash": "9dc36b0f7cddd3c76dec21a6857a0a3126cb2a249c0e827f87f95c4fb05623dd",
+      "time": 1.408,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 40,
+      "hash": "6dcfbf5e0a0117d1d6af0aab6835db38c59ba7818e756f606a33af3d1265ac89",
+      "time": 1.439,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 41,
+      "hash": "05b33463e23e73a3ccb2db79f58271c159b80709cd3e62aad918579900ab00d4",
+      "time": 1.438,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 42,
+      "hash": "b6972b0547be1ca0f7e5373acc8ff12b082680ad358a7418aed925d4441ecdde",
+      "time": 1.449,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 43,
+      "hash": "99bcea99731788606c2d12f47f5df7c6aaf314b3a8435d2b30cc7de072d3e4b1",
+      "time": 1.466,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 44,
+      "hash": "c1543d8f40dc90dc29f7fd43fe550101c62d2419f31d77d29aedbdc3791ec913",
+      "time": 1.457,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 45,
+      "hash": "e5eb3b42c374cebe2ccee7f25b0fae8708011df485513ebddef45d9580c1f125",
+      "time": 1.401,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 46,
+      "hash": "ab08dd39af33d6668467a84b444eb2a40131aa193a2c6167535647ac803a6e21",
+      "time": 1.605,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 47,
+      "hash": "f8995cfb7a92d308ed351231976f0b6586686e0117be875855e18f9be2ee7e20",
+      "time": 1.46,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 48,
+      "hash": "d5b52f338d7ab1d98b6470a79b8784e664a38b46eef80852f04537fde43e7d15",
+      "time": 1.366,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 49,
+      "hash": "2d86f718f9d25b55d38514f5a6d3cb4c31becc661d5f1239abc35916110b41f5",
+      "time": 1.385,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 50,
+      "hash": "1ffc29cf8b720aae5f560520e77c3bd062b88edf101376c71c0e7e174a4886d2",
+      "time": 1.525,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 51,
+      "hash": "da7754f19a8395522643594bbd77267db121b61025920aa44f19979111bd048b",
+      "time": 1.433,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 52,
+      "hash": "61796e973ed86a0ac4859bb78c61a9f8e0e497f40c3a9b84814d3712ad33b2fb",
+      "time": 1.354,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 53,
+      "hash": "a169b112ec42a53ccaf70a77bf4de62996c9dfdcc71582723a783c7cb1b5c3ae",
+      "time": 1.377,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 54,
+      "hash": "e70beebad6cddf6f20a5ab5749cd1bdeb42cdd8aee25174dd6c02a0c515d6963",
+      "time": 1.39,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 55,
+      "hash": "7ebaa8393b7fc4f8954d4c92943b76589b67682db3b379b4d5c3e08f7a1995e1",
+      "time": 1.383,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 56,
+      "hash": "cd72b6f30514ff79370fe2cbacac7b28220d2ecd26c3e35b5b66423c8049d8ff",
+      "time": 1.464,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 57,
+      "hash": "0e731f519006786b4e5fc1d08daf9e4ddbf733c1ccb63285f8d4d022559c5bd8",
+      "time": 1.376,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 58,
+      "hash": "c451a37ba4d28abd7ac1bafb088f17768793699f142f79a6f8da9e33154ef862",
+      "time": 1.387,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 59,
+      "hash": "c29ed656d6d9391dc12c0fe196ca7a7a743d68cce7ae183361f1a5efc440f82e",
+      "time": 1.355,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 60,
+      "hash": "6ec891976bc441213bbf55061b52106780f3ba58853f236e77a6b0043bb8f36e",
+      "time": 1.353,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 61,
+      "hash": "5a9f3497ce6bc9065d6d247ec76da0831488b90dce1ebafb2a4d2e887ae12e79",
+      "time": 1.364,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 62,
+      "hash": "0ed575023fc5f523e38ccf0a3e504f60fb420850a59d0f22146cefeef1e9e374",
+      "time": 1.363,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 63,
+      "hash": "686f016858ee29f6fe2b41f3c3c0bde795fd3a5c9b2edba79e9eb4d6b320fab6",
+      "time": 1.421,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 64,
+      "hash": "f859f3d87b9aade4af76bdcece5d2184fa48245b4764d86b7cac87e5506a7d52",
+      "time": 1.367,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 65,
+      "hash": "ea169d0890bf11a5006a9b731f427995ba645d41338f8336c6ee888271ff83df",
+      "time": 1.389,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 66,
+      "hash": "aa609aa811a6c70ee61e657287e38a64592d06851f8700d7e248377fab719cd0",
+      "time": 1.476,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 67,
+      "hash": "76782ae1a39846989d0d155f6166b696299b0fd765b768cb2724978a15ce014e",
+      "time": 1.417,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 68,
+      "hash": "f84a3a4c694e079736396dd6e460a13e60e15f46b6899f84e4b16e05453eca2a",
+      "time": 1.625,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 69,
+      "hash": "d66fe32a17f5ebe5ea97cdaee3fcd8db6025ce2ac14547fe067d128833c89886",
+      "time": 1.415,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 70,
+      "hash": "724dd61ee2898e59f7a1211b856eb0e2cb7e454d49b592afee425df2e241255e",
+      "time": 1.383,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 71,
+      "hash": "275d928dc6259ad671602fe6b54c30395733946aee3533a4dca081bf3208816d",
+      "time": 1.374,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 72,
+      "hash": "7bad39ad80279b905401e50a6dbe167505a525989b3138031394754a26c1d52f",
+      "time": 1.448,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 73,
+      "hash": "7e161cd84f5568f2ec1c89e4b2d7fae1864c349ec8c4b7d78b8ec624480d2362",
+      "time": 1.407,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 74,
+      "hash": "76b76affa024cbc825096578f59b0fbd040e34593411a2f09d7252bf07084ad1",
+      "time": 1.374,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 75,
+      "hash": "76abaa1f23759ecaf42d3101116c2ed20a8cfba132c6418e213a0d1b649db100",
+      "time": 1.437,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 76,
+      "hash": "1b4ebf52c690ad450f7024bdbb1acaf7c57cd8360ce4245d4e73aedfc7f81c69",
+      "time": 1.411,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 77,
+      "hash": "9137f6257092a82b4ff71942671f5af75cd77b4c9a89359f3f06d3c1aef3cfb5",
+      "time": 1.402,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 78,
+      "hash": "025c96d8c63daeb1a5b125ecf2c155f61e9bee5f20857420e82207abb3817bec",
+      "time": 1.399,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 79,
+      "hash": "df529d04d23f193fc999545d8de160909f6839d6f3834eb65186d914b0dcc628",
+      "time": 1.425,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 80,
+      "hash": "e7124446723b985d5114382cca9155904d5ea0cf11f5495aa537c83ab619ff99",
+      "time": 1.659,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 81,
+      "hash": "98f3927bb40236868d7dfe235aaf2ef22b442238c6998ef154918a0e0ce512ee",
+      "time": 1.552,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 82,
+      "hash": "b2e7aaf3e0c07099a9d5ad93bcb5175e63e1e2a9e218dcae8543039c48070235",
+      "time": 1.429,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 83,
+      "hash": "bdbe60bf62fe6c97eef207dd60b470cf4774ed11fb6f9b4a841fd4f85d9200e0",
+      "time": 1.436,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 84,
+      "hash": "659adf098231bc8bb396a84487081b4bcaa308668f4deb25e83b89d36dacc54e",
+      "time": 1.434,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 85,
+      "hash": "fe195bcc76eb552ca7c1146fb315a077d8e8fa0020f582695096e5b9d9b729ae",
+      "time": 1.475,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 86,
+      "hash": "264223daf391d17c28557a27faf5aaf0e62567bbbf37dc1935cbb2cffa2904e2",
+      "time": 1.429,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 87,
+      "hash": "beb44bccb0977b2cc85628e82dcadc0135d4674a7ae118d5ba2e99b469340e61",
+      "time": 1.445,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 88,
+      "hash": "6f8632bd7395a796870bd3b595ce998b54fb351e419bc52b15c08e34e00cefbc",
+      "time": 1.429,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 89,
+      "hash": "76431fc88b3935b6f6a77cfd14b665aca3d213677cad608a8e7ab87f7830d46f",
+      "time": 1.458,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 90,
+      "hash": "16cac93a6bfd32cbcc629bcb6ba04653499e0fb6031225ae634656441c4986a4",
+      "time": 1.409,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 91,
+      "hash": "621973f0598dc0b5ee5d0efe8c06d34ad3a7639f8dc65883822aa1d2233a94bb",
+      "time": 1.424,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 92,
+      "hash": "06fd5a3c144809cb17a9513414d73fea97f9ef7189a0d307162942020b0e7fed",
+      "time": 1.439,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 93,
+      "hash": "6f03965258220b813fd51278d20fc6a251fa1259768e270a5f44a17ec1e47161",
+      "time": 1.433,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 94,
+      "hash": "b5e961798815248c01e26e3c740975fbc6d53107878c0b1326702578c5084f62",
+      "time": 1.467,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 95,
+      "hash": "c29db005ab1740e177071859e06756a661b2dfdca2a73e26f3a9551d18ee4d4b",
+      "time": 1.421,
+      "camera": "摄影机  ·  spill"
+    },
+    {
+      "frame": 96,
+      "hash": "354ff9c5bb445c86a5c7266a4946901027abec40819be69b1294afb89e82cea9",
+      "time": 1.407,
+      "camera": "摄影机  ·  spill"
+    }
+  ]
+}

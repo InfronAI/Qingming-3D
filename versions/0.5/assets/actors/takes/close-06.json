@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "嚯，好险！",
+    "instruct": "年轻男声，忽然松了口气，带着笑意的感叹。",
+    "seed": 50437741,
+    "temperature": 0.69
+  },
+  "seconds": 1.6,
+  "rate": 24000,
+  "elapsed": 0.785,
+  "hash": "4c1f2d1de2c613dff20682a6341cc6c21ae68f3da1fd3ec0b4eefe8538895cb7"
+}

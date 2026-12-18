@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "serena",
+    "text": "小七，接好！",
+    "instruct": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。想通了，笑着轻快地说。",
+    "seed": 68071037,
+    "temperature": 0.78
+  },
+  "seconds": 1.28,
+  "rate": 24000,
+  "elapsed": 0.718,
+  "hash": "6ee8f876cc6c6d9db3a124d36c8ee08bd2bae8418bcdce1c8989e582b2aea3a9"
+}

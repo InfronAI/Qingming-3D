@@ -1,0 +1,823 @@
+{
+  "clips": {
+    "Qingming.mp4": {
+      "sha256": "5bf4ef5bbfc02238284a5aa36c23a208947df5581f883542180b17d98d8e7a53",
+      "bytes": 879231802,
+      "seconds": 300,
+      "frames": 7200,
+      "dimensions": [
+        2160,
+        1080
+      ],
+      "fps": 24,
+      "pixels": "yuv420p",
+      "video": "h264",
+      "profile": "High",
+      "color": [
+        "bt709",
+        "iec61966-2-1",
+        "bt709"
+      ],
+      "rate": 23119639,
+      "audio": "aac",
+      "chapters": [
+        {
+          "name": "郊野行旅",
+          "start": 0,
+          "end": 52
+        },
+        {
+          "name": "汴河舟楫",
+          "start": 52,
+          "end": 110
+        },
+        {
+          "name": "虹桥一霎",
+          "start": 110,
+          "end": 180
+        },
+        {
+          "name": "桥市沿街",
+          "start": 180,
+          "end": 220
+        },
+        {
+          "name": "城门内外",
+          "start": 220,
+          "end": 258
+        },
+        {
+          "name": "汴京市井",
+          "start": 258,
+          "end": 300
+        }
+      ],
+      "keyframes": 163,
+      "synchronous_cuts": 54,
+      "sound": {
+        "samples": 14400000,
+        "sample_rate": 48000,
+        "channels": 2,
+        "max_error": 0.03504157066345215,
+        "correlation": [
+          0.999831438160126,
+          0.9998210159952224
+        ],
+        "measured": {
+          "i": -17.52,
+          "tp": -2.25,
+          "lra": 4.2,
+          "thresh": -27.56
+        }
+      }
+    },
+    "Qingming.mov": {
+      "sha256": "57d57b762a829073f398e15cc5071b2c608da8b439d375d77b83f5e980aebc0a",
+      "bytes": 7479825088,
+      "seconds": 300,
+      "frames": 7200,
+      "dimensions": [
+        2160,
+        1080
+      ],
+      "fps": 24,
+      "pixels": "yuv422p10le",
+      "video": "prores",
+      "profile": "HQ",
+      "color": [
+        "bt709",
+        "iec61966-2-1",
+        "bt709"
+      ],
+      "rate": 197154878,
+      "audio": "pcm_s24le",
+      "chapters": [
+        {
+          "name": "郊野行旅",
+          "start": 0,
+          "end": 52
+        },
+        {
+          "name": "汴河舟楫",
+          "start": 52,
+          "end": 110
+        },
+        {
+          "name": "虹桥一霎",
+          "start": 110,
+          "end": 180
+        },
+        {
+          "name": "桥市沿街",
+          "start": 180,
+          "end": 220
+        },
+        {
+          "name": "城门内外",
+          "start": 220,
+          "end": 258
+        },
+        {
+          "name": "汴京市井",
+          "start": 258,
+          "end": 300
+        }
+      ],
+      "keyframes": 7200,
+      "synchronous_cuts": 54,
+      "sound": {
+        "samples": 14400000,
+        "sample_rate": 48000,
+        "channels": 2,
+        "max_error": 0.0,
+        "correlation": [
+          1.0,
+          1.0
+        ],
+        "measured": {
+          "i": -17.49,
+          "tp": -2.31,
+          "lra": 4.1,
+          "thresh": -27.53
+        }
+      }
+    }
+  },
+  "picture": {
+    "proxy": [
+      540,
+      270
+    ],
+    "frames": 7200,
+    "distinct": [
+      7200,
+      7200
+    ],
+    "shots": [
+      {
+        "slug": "brook",
+        "first": 1,
+        "last": 216,
+        "maximum_delta": 5.98299,
+        "minimum_delta": 4.892586,
+        "median_delta": 5.46102,
+        "peak_at": 216,
+        "cut_delta": null,
+        "inspect": [],
+        "minimum_psnr": 44.417
+      },
+      {
+        "slug": "train",
+        "first": 217,
+        "last": 360,
+        "maximum_delta": 18.594143,
+        "minimum_delta": 8.047901,
+        "median_delta": 16.25722,
+        "peak_at": 298,
+        "cut_delta": 49.125789,
+        "inspect": [],
+        "minimum_psnr": 44.632
+      },
+      {
+        "slug": "hoof",
+        "first": 361,
+        "last": 480,
+        "maximum_delta": 36.374355,
+        "minimum_delta": 13.559849,
+        "median_delta": 21.40682,
+        "peak_at": 450,
+        "cut_delta": 51.126968,
+        "inspect": [],
+        "minimum_psnr": 45.787
+      },
+      {
+        "slug": "hamlet",
+        "first": 481,
+        "last": 624,
+        "maximum_delta": 18.180096,
+        "minimum_delta": 8.667051,
+        "median_delta": 15.38602,
+        "peak_at": 557,
+        "cut_delta": 55.122702,
+        "inspect": [],
+        "minimum_psnr": 44.452
+      },
+      {
+        "slug": "copse",
+        "first": 625,
+        "last": 768,
+        "maximum_delta": 13.402606,
+        "minimum_delta": 10.02963,
+        "median_delta": 11.403,
+        "peak_at": 654,
+        "cut_delta": 62.322764,
+        "inspect": [],
+        "minimum_psnr": 43.713
+      },
+      {
+        "slug": "sedan",
+        "first": 769,
+        "last": 936,
+        "maximum_delta": 17.042798,
+        "minimum_delta": 12.133347,
+        "median_delta": 14.59637,
+        "peak_at": 810,
+        "cut_delta": 60.477078,
+        "inspect": [],
+        "minimum_psnr": 44.81
+      },
+      {
+        "slug": "retinue",
+        "first": 937,
+        "last": 1080,
+        "maximum_delta": 13.215007,
+        "minimum_delta": 6.488587,
+        "median_delta": 8.13925,
+        "peak_at": 940,
+        "cut_delta": 51.941584,
+        "inspect": [],
+        "minimum_psnr": 45.671
+      },
+      {
+        "slug": "byway",
+        "first": 1081,
+        "last": 1248,
+        "maximum_delta": 14.433916,
+        "minimum_delta": 7.517984,
+        "median_delta": 11.87687,
+        "peak_at": 1135,
+        "cut_delta": 52.655014,
+        "inspect": [],
+        "minimum_psnr": 44.865
+      },
+      {
+        "slug": "inlet",
+        "first": 1249,
+        "last": 1416,
+        "maximum_delta": 14.991571,
+        "minimum_delta": 6.589033,
+        "median_delta": 7.87235,
+        "peak_at": 1251,
+        "cut_delta": 47.197572,
+        "inspect": [],
+        "minimum_psnr": 44.116
+      },
+      {
+        "slug": "rope",
+        "first": 1417,
+        "last": 1536,
+        "maximum_delta": 25.95607,
+        "minimum_delta": 1.328313,
+        "median_delta": 16.86298,
+        "peak_at": 1460,
+        "cut_delta": 59.028073,
+        "inspect": [],
+        "minimum_psnr": 46.271
+      },
+      {
+        "slug": "plank",
+        "first": 1537,
+        "last": 1680,
+        "maximum_delta": 20.707195,
+        "minimum_delta": 9.546872,
+        "median_delta": 14.95188,
+        "peak_at": 1671,
+        "cut_delta": 60.976262,
+        "inspect": [],
+        "minimum_psnr": 45.234
+      },
+      {
+        "slug": "stack",
+        "first": 1681,
+        "last": 1800,
+        "maximum_delta": 13.821015,
+        "minimum_delta": 1.284225,
+        "median_delta": 8.07305,
+        "peak_at": 1691,
+        "cut_delta": 60.422997,
+        "inspect": [],
+        "minimum_psnr": 45.968
+      },
+      {
+        "slug": "tally",
+        "first": 1801,
+        "last": 1944,
+        "maximum_delta": 15.770933,
+        "minimum_delta": 3.545802,
+        "median_delta": 5.6984,
+        "peak_at": 1827,
+        "cut_delta": 65.581132,
+        "inspect": [],
+        "minimum_psnr": 46.571
+      },
+      {
+        "slug": "tables",
+        "first": 1945,
+        "last": 2064,
+        "maximum_delta": 9.475974,
+        "minimum_delta": 4.904122,
+        "median_delta": 8.06921,
+        "peak_at": 1997,
+        "cut_delta": 51.970144,
+        "inspect": [],
+        "minimum_psnr": 46.495
+      },
+      {
+        "slug": "moored",
+        "first": 2065,
+        "last": 2208,
+        "maximum_delta": 15.401132,
+        "minimum_delta": 8.269232,
+        "median_delta": 14.30292,
+        "peak_at": 2112,
+        "cut_delta": 65.123642,
+        "inspect": [],
+        "minimum_psnr": 45.457
+      },
+      {
+        "slug": "rigging",
+        "first": 2209,
+        "last": 2352,
+        "maximum_delta": 7.201571,
+        "minimum_delta": 2.208265,
+        "median_delta": 5.15654,
+        "peak_at": 2300,
+        "cut_delta": 54.513004,
+        "inspect": [],
+        "minimum_psnr": 46.276
+      },
+      {
+        "slug": "cable",
+        "first": 2353,
+        "last": 2472,
+        "maximum_delta": 22.50094,
+        "minimum_delta": 8.067572,
+        "median_delta": 18.06889,
+        "peak_at": 2389,
+        "cut_delta": 73.326248,
+        "inspect": [],
+        "minimum_psnr": 44.973
+      },
+      {
+        "slug": "pull",
+        "first": 2473,
+        "last": 2640,
+        "maximum_delta": 11.361756,
+        "minimum_delta": 8.800734,
+        "median_delta": 9.92942,
+        "peak_at": 2521,
+        "cut_delta": 70.948916,
+        "inspect": [],
+        "minimum_psnr": 45.779
+      },
+      {
+        "slug": "reach",
+        "first": 2641,
+        "last": 2784,
+        "maximum_delta": 3.348697,
+        "minimum_delta": 2.611708,
+        "median_delta": 2.98839,
+        "peak_at": 2741,
+        "cut_delta": 66.677167,
+        "inspect": [],
+        "minimum_psnr": 44.424
+      },
+      {
+        "slug": "tow",
+        "first": 2785,
+        "last": 2880,
+        "maximum_delta": 12.825576,
+        "minimum_delta": 9.037771,
+        "median_delta": 11.28394,
+        "peak_at": 2827,
+        "cut_delta": 97.5357,
+        "inspect": [],
+        "minimum_psnr": 45.949
+      },
+      {
+        "slug": "hull",
+        "first": 2881,
+        "last": 2976,
+        "maximum_delta": 14.881385,
+        "minimum_delta": 9.417455,
+        "median_delta": 12.88998,
+        "peak_at": 2952,
+        "cut_delta": 86.826927,
+        "inspect": [],
+        "minimum_psnr": 43.75
+      },
+      {
+        "slug": "street",
+        "first": 2977,
+        "last": 3096,
+        "maximum_delta": 13.951934,
+        "minimum_delta": 9.562366,
+        "median_delta": 11.91494,
+        "peak_at": 2980,
+        "cut_delta": 61.499081,
+        "inspect": [],
+        "minimum_psnr": 44.886
+      },
+      {
+        "slug": "look",
+        "first": 3097,
+        "last": 3192,
+        "maximum_delta": 9.456687,
+        "minimum_delta": 6.532853,
+        "median_delta": 8.74562,
+        "peak_at": 3150,
+        "cut_delta": 60.609794,
+        "inspect": [],
+        "minimum_psnr": 45.719
+      },
+      {
+        "slug": "bow",
+        "first": 3193,
+        "last": 3288,
+        "maximum_delta": 21.838594,
+        "minimum_delta": 17.171241,
+        "median_delta": 20.76442,
+        "peak_at": 3227,
+        "cut_delta": 58.254136,
+        "inspect": [],
+        "minimum_psnr": 43.371
+      },
+      {
+        "slug": "coil",
+        "first": 3289,
+        "last": 3360,
+        "maximum_delta": 26.701962,
+        "minimum_delta": 6.238512,
+        "median_delta": 23.27968,
+        "peak_at": 3333,
+        "cut_delta": 55.893793,
+        "inspect": [],
+        "minimum_psnr": 45.178
+      },
+      {
+        "slug": "scroll",
+        "first": 3361,
+        "last": 3480,
+        "maximum_delta": 4.023567,
+        "minimum_delta": 2.917778,
+        "median_delta": 3.8692,
+        "peak_at": 3437,
+        "cut_delta": 54.503422,
+        "inspect": [],
+        "minimum_psnr": 43.508
+      },
+      {
+        "slug": "haul",
+        "first": 3481,
+        "last": 3576,
+        "maximum_delta": 11.920213,
+        "minimum_delta": 6.43452,
+        "median_delta": 8.71416,
+        "peak_at": 3561,
+        "cut_delta": 55.844026,
+        "inspect": [],
+        "minimum_psnr": 44.834
+      },
+      {
+        "slug": "step",
+        "first": 3577,
+        "last": 3672,
+        "maximum_delta": 23.748999,
+        "minimum_delta": 4.254945,
+        "median_delta": 21.24279,
+        "peak_at": 3626,
+        "cut_delta": 71.630734,
+        "inspect": [],
+        "minimum_psnr": 43.494
+      },
+      {
+        "slug": "align",
+        "first": 3673,
+        "last": 3768,
+        "maximum_delta": 11.353676,
+        "minimum_delta": 4.657819,
+        "median_delta": 5.70652,
+        "peak_at": 3768,
+        "cut_delta": 49.852257,
+        "inspect": [],
+        "minimum_psnr": 44.946
+      },
+      {
+        "slug": "belly",
+        "first": 3769,
+        "last": 3888,
+        "maximum_delta": 6.282558,
+        "minimum_delta": 4.543155,
+        "median_delta": 5.16478,
+        "peak_at": 3886,
+        "cut_delta": 79.372195,
+        "inspect": [],
+        "minimum_psnr": 45.988
+      },
+      {
+        "slug": "out",
+        "first": 3889,
+        "last": 4008,
+        "maximum_delta": 11.602085,
+        "minimum_delta": 6.555213,
+        "median_delta": 10.01058,
+        "peak_at": 4008,
+        "cut_delta": 57.225953,
+        "inspect": [],
+        "minimum_psnr": 43.775
+      },
+      {
+        "slug": "relief",
+        "first": 4009,
+        "last": 4104,
+        "maximum_delta": 14.51546,
+        "minimum_delta": 10.508347,
+        "median_delta": 12.64167,
+        "peak_at": 4060,
+        "cut_delta": 65.331049,
+        "inspect": [],
+        "minimum_psnr": 46.082
+      },
+      {
+        "slug": "wake",
+        "first": 4105,
+        "last": 4200,
+        "maximum_delta": 5.093402,
+        "minimum_delta": 4.29773,
+        "median_delta": 4.76567,
+        "peak_at": 4199,
+        "cut_delta": 61.782037,
+        "inspect": [],
+        "minimum_psnr": 46.145
+      },
+      {
+        "slug": "part",
+        "first": 4201,
+        "last": 4320,
+        "maximum_delta": 13.321385,
+        "minimum_delta": 10.308779,
+        "median_delta": 12.57386,
+        "peak_at": 4254,
+        "cut_delta": 46.718772,
+        "inspect": [],
+        "minimum_psnr": 43.856
+      },
+      {
+        "slug": "landing",
+        "first": 4321,
+        "last": 4464,
+        "maximum_delta": 17.079369,
+        "minimum_delta": 6.079698,
+        "median_delta": 14.44342,
+        "peak_at": 4417,
+        "cut_delta": 49.663361,
+        "inspect": [],
+        "minimum_psnr": 44.438
+      },
+      {
+        "slug": "barrow",
+        "first": 4465,
+        "last": 4584,
+        "maximum_delta": 16.194472,
+        "minimum_delta": 9.008244,
+        "median_delta": 11.28157,
+        "peak_at": 4582,
+        "cut_delta": 63.804849,
+        "inspect": [],
+        "minimum_psnr": 44.916
+      },
+      {
+        "slug": "inn",
+        "first": 4585,
+        "last": 4728,
+        "maximum_delta": 10.673525,
+        "minimum_delta": 5.688807,
+        "median_delta": 9.14881,
+        "peak_at": 4624,
+        "cut_delta": 60.988923,
+        "inspect": [],
+        "minimum_psnr": 43.676
+      },
+      {
+        "slug": "balcony",
+        "first": 4729,
+        "last": 4848,
+        "maximum_delta": 35.615398,
+        "minimum_delta": 5.780686,
+        "median_delta": 24.24003,
+        "peak_at": 4779,
+        "cut_delta": 52.296694,
+        "inspect": [],
+        "minimum_psnr": 45.701
+      },
+      {
+        "slug": "bend",
+        "first": 4849,
+        "last": 4992,
+        "maximum_delta": 13.259266,
+        "minimum_delta": 8.852195,
+        "median_delta": 10.89493,
+        "peak_at": 4970,
+        "cut_delta": 35.901015,
+        "inspect": [],
+        "minimum_psnr": 45.167
+      },
+      {
+        "slug": "canopy",
+        "first": 4993,
+        "last": 5112,
+        "maximum_delta": 3.94013,
+        "minimum_delta": 1.513813,
+        "median_delta": 2.71936,
+        "peak_at": 5024,
+        "cut_delta": 67.894273,
+        "inspect": [],
+        "minimum_psnr": 48.1
+      },
+      {
+        "slug": "cartroad",
+        "first": 5113,
+        "last": 5280,
+        "maximum_delta": 21.223765,
+        "minimum_delta": 9.01701,
+        "median_delta": 13.06027,
+        "peak_at": 5263,
+        "cut_delta": 58.577263,
+        "inspect": [],
+        "minimum_psnr": 44.496
+      },
+      {
+        "slug": "crossroad",
+        "first": 5281,
+        "last": 5424,
+        "maximum_delta": 15.994918,
+        "minimum_delta": 4.914925,
+        "median_delta": 8.36251,
+        "peak_at": 5424,
+        "cut_delta": 51.922126,
+        "inspect": [],
+        "minimum_psnr": 44.762
+      },
+      {
+        "slug": "screen",
+        "first": 5425,
+        "last": 5568,
+        "maximum_delta": 26.578779,
+        "minimum_delta": 12.98751,
+        "median_delta": 17.55339,
+        "peak_at": 5489,
+        "cut_delta": 76.426139,
+        "inspect": [],
+        "minimum_psnr": 45.622
+      },
+      {
+        "slug": "footbridge",
+        "first": 5569,
+        "last": 5688,
+        "maximum_delta": 17.991612,
+        "minimum_delta": 12.912209,
+        "median_delta": 16.20574,
+        "peak_at": 5642,
+        "cut_delta": 48.795679,
+        "inspect": [],
+        "minimum_psnr": 45.133
+      },
+      {
+        "slug": "tower",
+        "first": 5689,
+        "last": 5880,
+        "maximum_delta": 16.57692,
+        "minimum_delta": 6.116667,
+        "median_delta": 12.79609,
+        "peak_at": 5822,
+        "cut_delta": 73.074979,
+        "inspect": [],
+        "minimum_psnr": 43.971
+      },
+      {
+        "slug": "outside",
+        "first": 5881,
+        "last": 6024,
+        "maximum_delta": 16.018416,
+        "minimum_delta": 9.758176,
+        "median_delta": 13.21943,
+        "peak_at": 5923,
+        "cut_delta": 56.890226,
+        "inspect": [],
+        "minimum_psnr": 45.255
+      },
+      {
+        "slug": "inside",
+        "first": 6025,
+        "last": 6192,
+        "maximum_delta": 19.514328,
+        "minimum_delta": 8.593765,
+        "median_delta": 13.63972,
+        "peak_at": 6122,
+        "cut_delta": 75.399698,
+        "inspect": [],
+        "minimum_psnr": 45.755
+      },
+      {
+        "slug": "wine",
+        "first": 6193,
+        "last": 6336,
+        "maximum_delta": 16.506043,
+        "minimum_delta": 7.20415,
+        "median_delta": 13.4849,
+        "peak_at": 6194,
+        "cut_delta": 60.218937,
+        "inspect": [],
+        "minimum_psnr": 42.819
+      },
+      {
+        "slug": "counter",
+        "first": 6337,
+        "last": 6480,
+        "maximum_delta": 14.373107,
+        "minimum_delta": 2.334108,
+        "median_delta": 6.02252,
+        "peak_at": 6457,
+        "cut_delta": 70.062202,
+        "inspect": [],
+        "minimum_psnr": 46.838
+      },
+      {
+        "slug": "chairs",
+        "first": 6481,
+        "last": 6600,
+        "maximum_delta": 15.799746,
+        "minimum_delta": 12.032791,
+        "median_delta": 14.02415,
+        "peak_at": 6499,
+        "cut_delta": 69.288148,
+        "inspect": [],
+        "minimum_psnr": 45.332
+      },
+      {
+        "slug": "stalls",
+        "first": 6601,
+        "last": 6744,
+        "maximum_delta": 28.402936,
+        "minimum_delta": 7.61334,
+        "median_delta": 10.36543,
+        "peak_at": 6716,
+        "cut_delta": 65.899897,
+        "inspect": [],
+        "minimum_psnr": 45.614
+      },
+      {
+        "slug": "well",
+        "first": 6745,
+        "last": 6864,
+        "maximum_delta": 5.948676,
+        "minimum_delta": 2.391523,
+        "median_delta": 3.90457,
+        "peak_at": 6863,
+        "cut_delta": 70.883745,
+        "inspect": [],
+        "minimum_psnr": 46.629
+      },
+      {
+        "slug": "pail",
+        "first": 6865,
+        "last": 6984,
+        "maximum_delta": 8.837558,
+        "minimum_delta": 2.377936,
+        "median_delta": 6.30912,
+        "peak_at": 6933,
+        "cut_delta": 47.991866,
+        "inspect": [],
+        "minimum_psnr": 47.392
+      },
+      {
+        "slug": "avenue",
+        "first": 6985,
+        "last": 7200,
+        "maximum_delta": 10.862764,
+        "minimum_delta": 5.812881,
+        "median_delta": 8.66096,
+        "peak_at": 7097,
+        "cut_delta": 58.373621,
+        "inspect": [],
+        "minimum_psnr": 44.214
+      }
+    ],
+    "frame_log_sha256": "a331d70e280cbe97ed199eda5e8cd9b7006d53dd9c66cdc8dd2a9485d1e3196d",
+    "minimum_psnr": 42.819
+  },
+  "bridge": {
+    "first": 2641,
+    "last": 4320,
+    "frames": 1680,
+    "shots": 16,
+    "identical_graded_inputs": true,
+    "pcm_samples": 3216000,
+    "pcm_interval": [
+      111,
+      178
+    ],
+    "proof": "3c6b7371b3f33a6f18f9ea47c309ff3539c1e8546c2bb3cb0f220e3c337aebb0",
+    "max_tip_error_m": 1.2015336287834581e-06
+  }
+}

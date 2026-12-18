@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "0.5",
+  "title": "清明上河图 · 汴河人声",
+  "state": "work",
+  "date": "2026-12-18",
+  "parent": "0.4",
+  "description": "",
+  "entry": null,
+  "movie": null,
+  "poster": null,
+  "source": [
+    "src",
+    "assets",
+    "research/images",
+    "research/images.json",
+    "research/films.json",
+    "research/reading.json",
+    "research/guide.json",
+    "docs",
+    "web",
+    "tests",
+    "requirements.txt",
+    "production.json",
+    "edit.json",
+    "blend",
+    "make"
+  ]
+}

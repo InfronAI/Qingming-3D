@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "uncle_fu",
+    "text": "就这儿，挨着我放。",
+    "instruct": "沉稳的年长男子，一边指一边亲切招呼，像日常干活聊天。",
+    "seed": 27819577,
+    "temperature": 0.78
+  },
+  "seconds": 2.24,
+  "rate": 24000,
+  "elapsed": 1.028,
+  "hash": "2c2b7fbc98cc86803e8f24383c087aa3898c0a2e2bb392791584a003ba3c4e44"
+}

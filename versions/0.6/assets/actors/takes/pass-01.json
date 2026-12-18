@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "ryan",
+    "text": "哎，您先过！",
+    "instruct": "成年男子，爽快地答应，扭头让路，大声回答。",
+    "seed": 242277186,
+    "temperature": 0.89
+  },
+  "seconds": 1.36,
+  "rate": 24000,
+  "elapsed": 1.259,
+  "hash": "e9c72497299ee96e703788b7355635e955b3c0e5c03dda9c7accf152759feda7"
+}

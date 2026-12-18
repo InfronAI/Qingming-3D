@@ -1,0 +1,334 @@
+{
+  "key": "a95aad25f870f0515ee0ebfef6a5a1ad6d610f59fd3eda13997fef02514bbce5",
+  "source": "d67fd6644c3fa57f30dc0ec7a58c072c37ecf4b33bd6a78cba7ae2df0b3b6380",
+  "file": {
+    "sha256": "1c1b995ae8ead7dfc4480fbe8af1f18c87a970f415cb5b563fd65f34d3f6e549",
+    "bytes": 95400293,
+    "seconds": 300,
+    "frames": 7200,
+    "dimensions": [
+      1440,
+      720
+    ],
+    "fps": 24,
+    "pixels": "yuv420p",
+    "video": "h264",
+    "profile": "High",
+    "color": [
+      "bt709",
+      "iec61966-2-1",
+      "bt709"
+    ],
+    "rate": 2217422,
+    "audio": "aac",
+    "chapters": [
+      {
+        "name": "三声为约",
+        "start": 0,
+        "end": 50
+      },
+      {
+        "name": "一双红尾",
+        "start": 50,
+        "end": 95
+      },
+      {
+        "name": "追风",
+        "start": 95,
+        "end": 137
+      },
+      {
+        "name": "虹桥一霎",
+        "start": 137,
+        "end": 219
+      },
+      {
+        "name": "拾燕",
+        "start": 219,
+        "end": 262
+      },
+      {
+        "name": "两人一线",
+        "start": 262,
+        "end": 300
+      }
+    ],
+    "keyframes": 122,
+    "synchronous_cuts": 61,
+    "sound": {
+      "samples": 14400000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "max_error": 0.08542466163635254,
+      "correlation": [
+        0.9998729922754678,
+        0.9998849365807561
+      ],
+      "measured": {
+        "i": -17.54,
+        "tp": -2.14,
+        "lra": 5.4,
+        "thresh": -27.61
+      }
+    }
+  },
+  "comparison": {
+    "frames": 7200,
+    "size": [
+      720,
+      360
+    ],
+    "min_change": 1.158681841563786,
+    "psnr_min": 33.14551051832815,
+    "worst_frame": 3985,
+    "psnr_avg": 37.85914260144924,
+    "audio_payload": "2fb32dd301905b213c6d4cfd0339e06366bf6ad7f02829136dd5782df65860f8",
+    "cuts": [
+      {
+        "shot": "skim",
+        "minimum": 37.03758750765645
+      },
+      {
+        "shot": "willow",
+        "minimum": 37.120821715724254
+      },
+      {
+        "shot": "knock",
+        "minimum": 39.56351237450482
+      },
+      {
+        "shot": "promise",
+        "minimum": 34.634485076645866
+      },
+      {
+        "shot": "sign",
+        "minimum": 34.925269835939396
+      },
+      {
+        "shot": "rush",
+        "minimum": 35.34936429811611
+      },
+      {
+        "shot": "shop",
+        "minimum": 35.304222976391834
+      },
+      {
+        "shot": "ribs",
+        "minimum": 39.774496392814534
+      },
+      {
+        "shot": "brush",
+        "minimum": 36.97909301334074
+      },
+      {
+        "shot": "tails",
+        "minimum": 38.34466469079422
+      },
+      {
+        "shot": "reveal",
+        "minimum": 34.84106813435653
+      },
+      {
+        "shot": "carry",
+        "minimum": 35.54003484700554
+      },
+      {
+        "shot": "launch",
+        "minimum": 36.31171226869651
+      },
+      {
+        "shot": "reel",
+        "minimum": 38.50804221086073
+      },
+      {
+        "shot": "wind",
+        "minimum": 33.34724274564032
+      },
+      {
+        "shot": "aloft",
+        "minimum": 35.78820665482774
+      },
+      {
+        "shot": "scan",
+        "minimum": 37.52455958157108
+      },
+      {
+        "shot": "higher",
+        "minimum": 38.34464767660279
+      },
+      {
+        "shot": "gust",
+        "minimum": 33.19325533385549
+      },
+      {
+        "shot": "strain",
+        "minimum": 36.406397946592
+      },
+      {
+        "shot": "snap",
+        "minimum": 40.4228675965755
+      },
+      {
+        "shot": "escape",
+        "minimum": 33.849809125553165
+      },
+      {
+        "shot": "pursuit",
+        "minimum": 33.97895583820488
+      },
+      {
+        "shot": "spill",
+        "minimum": 37.62702146345131
+      },
+      {
+        "shot": "choice",
+        "minimum": 36.95369389545361
+      },
+      {
+        "shot": "caught",
+        "minimum": 34.18068305925948
+      },
+      {
+        "shot": "find",
+        "minimum": 35.766529031532706
+      },
+      {
+        "shot": "reach",
+        "minimum": 34.63946794446074
+      },
+      {
+        "shot": "tow",
+        "minimum": 35.94548705107119
+      },
+      {
+        "shot": "hull",
+        "minimum": 33.37071976895841
+      },
+      {
+        "shot": "street",
+        "minimum": 35.08034231103436
+      },
+      {
+        "shot": "call",
+        "minimum": 38.02182930065611
+      },
+      {
+        "shot": "look",
+        "minimum": 35.859870297793094
+      },
+      {
+        "shot": "bow",
+        "minimum": 33.14551051832815
+      },
+      {
+        "shot": "coil",
+        "minimum": 35.42823649104849
+      },
+      {
+        "shot": "scroll",
+        "minimum": 33.25831826267744
+      },
+      {
+        "shot": "purchase",
+        "minimum": 37.86907358807535
+      },
+      {
+        "shot": "haul",
+        "minimum": 35.54216440392081
+      },
+      {
+        "shot": "step",
+        "minimum": 33.41534735772583
+      },
+      {
+        "shot": "align",
+        "minimum": 34.93032960330939
+      },
+      {
+        "shot": "belly",
+        "minimum": 37.35928340361363
+      },
+      {
+        "shot": "listen",
+        "minimum": 38.22769546513383
+      },
+      {
+        "shot": "out",
+        "minimum": 33.152385491987886
+      },
+      {
+        "shot": "relief",
+        "minimum": 36.38768905451788
+      },
+      {
+        "shot": "wake",
+        "minimum": 37.766877142541084
+      },
+      {
+        "shot": "part",
+        "minimum": 33.52338657377114
+      },
+      {
+        "shot": "loose",
+        "minimum": 34.04295147153323
+      },
+      {
+        "shot": "fall",
+        "minimum": 33.60000277291574
+      },
+      {
+        "shot": "spot",
+        "minimum": 35.39967521028335
+      },
+      {
+        "shot": "rescue",
+        "minimum": 35.07098862011571
+      },
+      {
+        "shot": "recognize",
+        "minimum": 34.96478957308333
+      },
+      {
+        "shot": "patch",
+        "minimum": 39.02869062808331
+      },
+      {
+        "shot": "sew",
+        "minimum": 35.40364244003676
+      },
+      {
+        "shot": "answer",
+        "minimum": 36.021253077617274
+      },
+      {
+        "shot": "echo",
+        "minimum": 38.980840183587034
+      },
+      {
+        "shot": "runhome",
+        "minimum": 36.3533668783146
+      },
+      {
+        "shot": "return",
+        "minimum": 34.84800015074356
+      },
+      {
+        "shot": "embrace",
+        "minimum": 36.76206985558533
+      },
+      {
+        "shot": "blue",
+        "minimum": 38.09424284775405
+      },
+      {
+        "shot": "together",
+        "minimum": 37.463786491001294
+      },
+      {
+        "shot": "home",
+        "minimum": 36.850010212944206
+      }
+    ]
+  },
+  "target_kbps": 2220
+}

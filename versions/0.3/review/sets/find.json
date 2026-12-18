@@ -1,0 +1,21 @@
+{
+  "shot": "find",
+  "name": "纸燕过虹桥  ·  27  白头巾",
+  "order": 27,
+  "frames": 144,
+  "objects": 2384,
+  "actors": 260,
+  "meshes": 1731,
+  "vertices": 3288764,
+  "deformations": 603,
+  "limbs": {
+    "小满  ·  915": [
+      0.3174,
+      1.5833,
+      0.7782,
+      0.0833
+    ]
+  },
+  "external": [],
+  "sha256": "8584ea76778861660cae3c9e5246ecd436fb73cb4e44db71e5a6ddd33d600fcb"
+}

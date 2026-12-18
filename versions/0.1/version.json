@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "0.1",
+  "title": "汴水一日",
+  "state": "archived",
+  "date": "2026-12-16",
+  "parent": null,
+  "description": "从柳湾到茶楼，汴河边的一天。",
+  "entry": "index.html",
+  "movie": "output/Bian-River.mp4",
+  "poster": "output/stills/02-city.png",
+  "source": [
+    "scripts",
+    "docs",
+    "assets",
+    "requirements.txt",
+    "pyproject.toml",
+    "build_scene.py",
+    "config.json",
+    "timeline.json",
+    "blend",
+    "build",
+    "render",
+    "preview",
+    "film",
+    "audit",
+    "versions/edition-01/output/Bian-River.mp4"
+  ]
+}

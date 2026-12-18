@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>虹桥一霎 · 汴河 0.2</title>
+<meta name="description" content="船到虹桥下，长桅还在半空。沿汴水看一条漕船过桥，对照《清明上河图》与立体模型。">
+<style>* {
+  box-sizing: border-box;
+}
+:root {
+  --ivory: #f1ebdc;
+  --paper: #faf5e7;
+  --pale: #ded6c2;
+  --ink: #20352f;
+  --pine: #19362e;
+  --moss: #496058;
+  --rule: #cfc7b5;
+  --red: #9f3923;
+  --bronze: #836136;
+  --gold: #eac580;
+  --muted: #606b5e;
+  --pad: clamp(17px, 4.5vw, 90px);
+  --serif: "Songti SC", "Noto Serif CJK SC", STSong, "Source Han Serif SC", SimSun, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft Yahei", Arial, sans-serif;
+  --num: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  font: 16px/1.65 var(--sans);
+  background: var(--ivory);
+  color: var(--ink);
+  text-underline-offset: 0.25em;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body,
+dl,
+dd,
+ul,
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+button,
+menu {
+  margin: 0;
+}
+ul,
+menu {
+  padding: 0;
+  list-style: none;
+}
+h1,
+h2,
+h3,
+h4,
+strong,
+.song {
+  font-family: var(--serif);
+  font-weight: bold;
+  letter-spacing: 0.055em;
+  text-wrap: balance;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover {
+  color: var(--red);
+  text-decoration: underline;
+}
+button,
+input,
+select {
+  color: inherit;
+  font: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+button,
+a,
+input[type="range"],
+select {
+  touch-action: manipulation;
+  cursor: pointer;
+}
+:disabled {
+  cursor: default;
+  opacity: 0.38;
+}
+button:hover:not(:disabled) {
+  color: var(--red);
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+canvas:focus-visible,
+summary:focus-visible,
+select:focus-visible {
+  outline: 3px solid #b45e35;
+  outline-offset: 3px;
+}
+button {
+  white-space: nowrap;
+}
+button,
+select {
+  border-radius: 0;
+}
+img,
+canvas,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+input[type="range"] {
+  accent-color: var(--red);
+  min-width: 50px;
+}
+[hidden] {
+  display: none !important;
+}
+::selection {
+  color: white;
+  background: var(--red);
+}
+:target {
+  scroll-margin-top: 22px;
+}
+.mono,
+.kicker,
+.num,
+time {
+  font-family: var(--num);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.05em;
+}
+.kicker {
+  font-size: 12px;
+  letter-spacing: 0.145em;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: var(--red);
+}
+.wrap {
+  max-width: 1840px;
+  margin: auto;
+  padding: 0 var(--pad);
+}
+.mast {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 79px;
+  padding-block: 15px;
+}
+.mark {
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+}
+.mark:hover {
+  text-decoration: none;
+}
+.stamp {
+  display: inline-grid;
+  place-items: center;
+  background: var(--red);
+  color: var(--paper);
+  font: bold 16px/1.04 var(--serif);
+  padding: 0.22em 0.21em 0.21em 0.27em;
+  letter-spacing: 0.06em;
+  box-shadow:
+    inset 0 0 0 1px var(--red),
+    inset 0 0 0 2px var(--ivory);
+  border-radius: 2px;
+  transform: rotate(-2deg);
+  flex-shrink: 0;
+}
+.mark strong {
+  font-size: 21px;
+  letter-spacing: 0.12em;
+  line-height: 1.25;
+}
+.mast nav {
+  display: flex;
+  gap: clamp(15px, 2vw, 37px);
+  font-size: 14px;
+  align-items: center;
+  white-space: nowrap;
+}
+.mast nav a[aria-current] {
+  color: var(--red);
+  font-weight: 600;
+}
+.mast .sub {
+  font-family: var(--serif);
+  font-size: 15px;
+  margin-left: 3px;
+  padding-left: 15px;
+  border-left: 1px solid var(--rule);
+  letter-spacing: 0.12em;
+}
+.headline {
+  padding-block: clamp(45px, 5vw, 86px) 28px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+  gap: 24px;
+}
+.headline h2 {
+  font-size: clamp(31px, 3.7vw, 57px);
+  line-height: 1.22;
+  margin-top: 8px;
+}
+.headline > p {
+  justify-self: end;
+  max-width: 36em;
+  color: var(--moss);
+  font-size: 15px;
+  line-height: 1.9;
+}
+.dark {
+  color: var(--ivory);
+  background: #192b27;
+  --red: var(--gold);
+  --rule: #ffffff32;
+  --muted: #b6c5b0;
+  --moss: #bdcaba;
+}
+.note {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.8;
+  text-wrap: pretty;
+}
+.ref {
+  font: 12px/1.72 var(--num);
+  letter-spacing: 0.045em;
+  display: inline-block;
+  padding: 2px 7px;
+  border: 1px solid var(--rule);
+  color: var(--red);
+}
+.foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  border-top: 1px solid var(--rule);
+  margin-top: 58px;
+  min-height: 90px;
+  font-size: 13px;
+  color: var(--moss);
+}
+.foot nav {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.sr {
+  position: absolute;
+  clip-path: inset(50%);
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.skip {
+  position: fixed;
+  z-index: 90;
+  left: 0;
+  top: -99px;
+  padding: 11px;
+  background: var(--paper);
+  color: var(--ink);
+}
+.skip:focus {
+  top: 0;
+}
+@media (max-width: 780px) {
+  .headline {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding-bottom: 22px;
+  }
+  .headline > p {
+    justify-self: start;
+    font-size: 14px;
+  }
+  .mast {
+    min-height: 64px;
+    gap: 10px;
+    padding-block: 12px;
+  }
+  .mast nav {
+    gap: 16px;
+    font-size: 13px;
+  }
+  .mast .sub {
+    display: none;
+  }
+  .mark strong {
+    font-size: 19px;
+  }
+  .mark {
+    gap: 9px;
+  }
+  .stamp {
+    font-size: 14px;
+  }
+  .foot {
+    flex-wrap: wrap;
+    align-content: center;
+    padding-block: 24px;
+    margin-top: 42px;
+  }
+}
+@media (max-width: 480px) {
+  .mast nav {
+    gap: 12px;
+  }
+  .mast .wide {
+    display: none;
+  }
+  .mark strong {
+    font-size: 17px;
+  }
+  .mast nav {
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::after,
+  *::before {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.stage {
+  display: grid;
+  grid-template-columns: minmax(0, 2.9fr) minmax(260px, 1fr);
+  gap: clamp(26px, 3.4vw, 76px);
+  align-items: center;
+  padding-block: clamp(27px, 3.4vw, 64px);
+}
+.screen {
+  min-width: 0;
+}
+#film {
+  width: 100%;
+  aspect-ratio: 2;
+  background: #0e1b18;
+  object-fit: contain;
+}
+#film::cue {
+  font-family: var(--sans);
+  background: rgba(15, 27, 25, 0.79);
+  color: #fffce9;
+}
+#deck,
+.steps,
+.notes nav,
+#sources,
+#refs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+#deck {
+  gap: 14px 22px;
+  background: #10231f;
+  color: #e6e2d3;
+  min-height: 53px;
+  padding: 7px 18px;
+  font-size: 13px;
+}
+#deck output {
+  margin-right: auto;
+  color: var(--gold);
+  font-size: 14px;
+}
+#deck button,
+#lang {
+  min-height: 32px;
+}
+#lang {
+  width: 6em;
+  color: inherit;
+}
+#lang option {
+  color: var(--ink);
+  background: var(--ivory);
+}
+.steps {
+  gap: 14px;
+}
+#loop[aria-pressed="true"] {
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+#fallback {
+  color: var(--gold);
+  margin-top: 10px;
+}
+.notes h1 {
+  font-size: clamp(37px, 3.9vw, 70px);
+  margin: 8px 0 6px;
+  line-height: 1.35;
+  letter-spacing: 0.1em;
+}
+.notes .scope {
+  font-size: 14px;
+  line-height: 1.85;
+  color: var(--moss);
+  text-wrap: pretty;
+}
+#shot-note {
+  border-top: 1px solid var(--rule);
+  margin-top: clamp(18px, 2vw, 39px);
+  padding-top: clamp(17px, 1.8vw, 31px);
+}
+#shot-note h2 {
+  font-size: clamp(23px, 2vw, 32px);
+  margin: 7px 0 10px;
+  line-height: 1.5;
+}
+#description {
+  font: 16px/1.95 var(--serif);
+  color: #e3dfd0;
+  min-height: 7.8em;
+  text-wrap: pretty;
+}
+.notes nav {
+  gap: 10px 20px;
+  color: var(--gold);
+  font-size: 13px;
+  margin-top: 16px;
+}
+#contact {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px clamp(15px, 1.7vw, 32px);
+}
+.shot {
+  display: block;
+}
+.shot:hover {
+  text-decoration: none;
+}
+.shot img {
+  width: 100%;
+  aspect-ratio: 2;
+  object-fit: cover;
+}
+.shot[aria-current="true"] img {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+}
+.shot[aria-current="true"] {
+  color: var(--red);
+}
+.shot .legend {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding-top: 12px;
+  line-height: 1.35;
+}
+.legend strong {
+  font-size: 18px;
+  letter-spacing: 0.09em;
+}
+.legend .num,
+.legend time {
+  font-size: 12px;
+  color: var(--bronze);
+}
+.legend time {
+  margin-left: auto;
+}
+#sources {
+  margin-top: 34px;
+  border-block: 1px solid var(--rule);
+  padding: 20px 0;
+  gap: 12px 30px;
+  font-size: 14px;
+  color: var(--moss);
+}
+#refs {
+  gap: 9px;
+}
+#refs a:hover {
+  border-color: currentColor;
+  text-decoration: none;
+}
+#files .headline a {
+  color: var(--red);
+  white-space: nowrap;
+}
+.archive {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.5fr;
+  gap: 34px;
+}
+.archive > div {
+  border-top: 1px solid var(--rule);
+  padding-top: 20px;
+}
+.archive h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+.archive a,
+summary {
+  font-size: 14px;
+  padding: 0.38em 0;
+  display: block;
+  width: fit-content;
+  color: var(--moss);
+}
+.archive a:hover,
+summary:hover {
+  color: var(--red);
+}
+summary {
+  cursor: pointer;
+  display: list-item;
+}
+.archive audio {
+  width: 100%;
+  max-width: 420px;
+  height: 41px;
+  margin: 8px 0 10px;
+}
+details div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+details .mono {
+  color: var(--red);
+  font-size: 12px;
+}
+@media (max-width: 1150px) {
+  .stage {
+    grid-template-columns: minmax(0, 2.5fr) minmax(235px, 1fr);
+    gap: 25px;
+  }
+  #description {
+    font-size: 15px;
+    line-height: 1.8;
+    min-height: 9em;
+  }
+  .notes nav {
+    gap: 9px 13px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 950px) {
+  .stage {
+    display: block;
+  }
+  .notes {
+    display: grid;
+    grid-template-columns: 1fr 1.9fr;
+    gap: 0 28px;
+    margin-top: 26px;
+    align-items: start;
+    grid-template-rows: auto auto 1fr;
+  }
+  #shot-note {
+    grid-column: 2;
+    grid-row: 1/4;
+    margin: 0;
+    padding: 0 0 0 25px;
+    border-left: 1px solid var(--rule);
+    border-top: 0;
+  }
+  #description {
+    min-height: auto;
+  }
+  #contact {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .stage {
+    padding: 0 0 25px;
+  }
+  .notes {
+    display: block;
+    padding: 0 var(--pad);
+    margin-top: 20px;
+  }
+  .notes h1 {
+    font-size: 32px;
+    display: inline-block;
+    margin: 3px 0;
+  }
+  #shot-note {
+    padding: 15px 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--rule);
+    margin-top: 18px;
+  }
+  #shot-note h2 {
+    margin: 4px 0;
+  }
+  .notes nav {
+    font-size: 13px;
+    gap: 11px 22px;
+    margin-top: 11px;
+  }
+  #deck {
+    padding: 6px var(--pad);
+    gap: 5px 14px;
+    min-height: 46px;
+  }
+  #contact,
+  .archive {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .archive {
+    gap: 24px 15px;
+  }
+  .sound {
+    grid-column: 1/-1;
+  }
+  .legend strong {
+    font-size: 16px;
+    letter-spacing: 0.03em;
+  }
+  .shot .legend {
+    gap: 6px;
+    padding-top: 9px;
+  }
+  .legend .num,
+  .legend time {
+    font-size: 11px;
+  }
+  #contact {
+    row-gap: 21px;
+  }
+}
+@media (max-width: 470px) {
+  #deck,
+  #deck output {
+    font-size: 12px;
+  }
+  #deck {
+    gap: 4px 10px;
+    padding-inline: 12px;
+  }
+  .steps {
+    gap: 10px;
+  }
+}
+@media (max-width: 380px) {
+  #deck {
+    gap: 4px 7px;
+    padding-inline: 8px;
+  }
+  #deck output {
+    letter-spacing: 0;
+  }
+  .steps {
+    gap: 5px;
+  }
+  .legend strong {
+    font-size: 15px;
+  }
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#shots">跳到镜头索引</a>
+<header class="wrap mast">
+  <a href="../../index.html" id="foyer" class="mark"><span class="stamp" aria-hidden="true">汴<br>河</span><strong>上河图</strong><span class="sub">三维影像　／　0.2</span></a>
+  <nav aria-label="页面"><a href="#theatre" aria-current="page">观片</a><a href="research/index.html">读卷</a><a href="studio/index.html">模型</a><a href="#files">下载</a></nav>
+</header>
+<main>
+<section class="dark" id="theatre" aria-label="影片放映">
+ <div class="wrap stage">
+  <div class="screen">
+   <video id="film" aria-label="虹桥一霎 · 正片" preload="metadata" playsinline controls src="output/Rainbow-Bridge.mp4" poster="review/pages/scroll.jpg">请直接打开<a href="output/Rainbow-Bridge.mp4">影片文件</a>。</video>
+   <div id="deck" hidden>
+    <output class="mono" id="clock" aria-label="分、秒、帧">00:00:00</output>
+    <div class="steps"><button id="prev" aria-label="上一帧" title="上一帧（←）">−1 帧</button><button id="next" aria-label="下一帧" title="下一帧（→）">＋1 帧</button></div>
+    <button aria-pressed="false" id="loop" title="循环当前镜头（L）">循环本镜</button>
+    <label><span class="sr">字幕语言</span><select id="lang" aria-label="字幕语言"><option value="off">字幕关</option><option value="zh">中文</option><option value="en">English</option></select></label>
+   </div>
+   <p id="fallback" hidden>浏览器未能加载影片。<a href="output/Rainbow-Bridge.mp4" download>下载 MP4 播放 ↗</a></p>
+  </div>
+  <aside class="notes">
+   <p class="kicker">正片　/　70 秒</p>
+   <h1>虹桥一霎</h1>
+   <p class="scope">70 秒　·　2160 × 1080　·　24 帧/秒</p>
+   <div id="shot-note" hidden>
+    <p class="kicker" id="where"></p>
+    <h2 id="name"></h2>
+    <p id="description"></p>
+    <nav><a id="origin"></a><a id="model">看此刻的船位 ↗</a></nav>
+   </div>
+   <noscript>桥上人探身投绳，桥下漕船落桅。<a href="output/Rainbow-Bridge.mp4">直接播放正片 ↗</a></noscript>
+  </aside>
+ </div>
+</section>
+<div class="wrap">
+<section id="shots" hidden>
+ <div class="headline">
+  <div><p class="kicker">16 镜　／　70 秒</p><h2>一条船过虹桥</h2></div>
+  <p>点画面从这一镜看起。放映时按左右键逐帧看，按 L 循环本镜，按 C 切换中英字幕。每一镜都能回到宋本的对应位置。</p>
+ </div>
+ <div id="contact"></div>
+ <div id="sources"><span id="source-title"></span><nav id="refs" aria-label="本镜引用的图像、影像及文献"></nav></div>
+</section>
+<section id="files">
+ <div class="headline"><div><p class="kicker">放映资料　／　0.2</p><h2>影片与原声</h2></div>
+ <p>这段过桥的故事取意于《清明上河图》。船的航迹、桅杆的落点和人物的应答是为影片设计的。<a href="studio/index.html#pass-31">转动模型看桥下 ↗</a></p></div>
+ <div class="archive">
+  <div><h3>放映与剪辑</h3>
+    <a href="output/Rainbow-Bridge.mp4" download>正片 MP4 ↓</a><a href="output/Rainbow-Bridge.mov" download>ProRes 422 HQ 母版 ↓</a>
+    <a href="output/shots.csv" download>镜头表 CSV ↓</a>
+    <a href="output/Rainbow-Bridge.edl" download>剪辑表 EDL ↓</a>
+  </div>
+  <div><h3>双语字幕</h3>
+    <a href="output/captions/Rainbow-Bridge.zh-Hans.srt" download>中文 SRT ↓</a>
+    <a href="output/captions/Rainbow-Bridge.en.srt" download>English SRT ↓</a>
+    <a href="output/captions/Rainbow-Bridge.zh-Hans.vtt" download>中文 WebVTT ↓</a>
+    <a href="output/captions/Rainbow-Bridge.en.vtt" download>English WebVTT ↓</a>
+  </div>
+  <div class="sound"><h3>《汴河短引》</h3><audio preload="none" controls aria-label="完整原声" src="output/Rainbow-Bridge.wav"></audio>
+    <a href="output/Rainbow-Bridge.wav" download>立体声混音 · 48 kHz / 24 bit ↓</a>
+    <details><summary>独立分轨 WAV</summary><div><a href="output/audio/01-silk.wav" download><span class="mono">01</span> 弦 ↓</a><a href="output/audio/02-wind.wav" download><span class="mono">02</span> 箫笛与弓弦 ↓</a><a href="output/audio/03-pulse.wav" download><span class="mono">03</span> 鼓板与铃 ↓</a><a href="output/audio/04-water.wav" download><span class="mono">04</span> 汴水 ↓</a><a href="output/audio/05-timber.wav" download><span class="mono">05</span> 船工与纤绳 ↓</a><a href="output/audio/06-fair.wav" download><span class="mono">06</span> 街市 ↓</a><a href="output/audio/07-calls.wav" download><span class="mono">07</span> 应声 ↓</a><a href="output/audio/08-air.wav" download><span class="mono">08</span> 风与鸟 ↓</a><a href="output/audio/09-echo.wav" download><span class="mono">09</span> 桥洞反射 ↓</a></div></details>
+  </div>
+ </div>
+</section>
+<footer class="foot"><span>虹桥一霎　<span class="mono">0.2</span></span>
+<nav><a href="research/index.html">读卷与影像</a><a href="studio/index.html">桥船工坊</a><a href="#top">回到放映 ↑</a></nav></footer>
+</div>
+</main>
+<script>const REEL={"shots":[{"slug":"reach","title":"一城从水上来","note":"看那一列泊船。水面往后退，最远的一排瓦屋几乎融进了天空。开场借了宋本的长岸，把横卷里的散点铺陈换成一次横移。","refs":["S05","S01","R10","V02"],"place":"舱篷","number":"01","name":"汴水来舟","first":1,"last":144,"start":0.0,"end":6.0,"frame":94,"line":"汴水入画，篷船沿岸驶来。","stop":4,"picture":"review/pages/reach.jpg"},{"slug":"tow","title":"人向前，索在后","note":"四个人迈步时，脚掌先后落地，身体重心压到前脚。牵缆段与虹桥在画中隔着一段水路，影片把它们接成一条船的行程。","refs":["S05","S08","R04","V03","V09"],"place":"纤索","number":"02","name":"牵缆","first":145,"last":240,"start":6.0,"end":10.0,"frame":210,"line":"一队纤夫在柳下躬身使力。","stop":5,"picture":"review/pages/tow.jpg"},{"slug":"hull","title":"一根橹的两端","note":"视线落到舷外。前后两柄木橹划出不同的弧线，手腕与桨叶共享同一根转轴。船工姿势参考近代劳作影像，手势与节奏为影片设计。","refs":["S02","S05","V09","R11"],"place":"斜船","number":"03","name":"橹声","first":241,"last":336,"start":10.0,"end":14.0,"frame":301,"line":"船首分水，木橹一前一后探进河面。","stop":7,"picture":"review/pages/hull.jpg"},{"slug":"street","title":"给肩舆让一条路","note":"街面从桥的两侧往中间收。伞盖压低，扁担穿过空当，挑货的人、驮畜与肩舆各自避让。铺幌和屋脊借用了卷内不同街区的形象。","refs":["S03","S06","R12","R13","V05"],"place":"桥市","number":"04","name":"赶集","first":337,"last":456,"start":14.0,"end":19.0,"frame":426,"line":"桥头，挑担、货摊和驮畜挤在一处。","stop":9,"picture":"review/pages/street.jpg"},{"slug":"look","title":"栏上先动的是谁","note":"同一排人里，有人以手拢口，有人探身，还有人已把绳圈放在栏边。相隔几拍才响起的招呼声，把注意力引向画面下方。","refs":["S04","S02","R04","R20"],"place":"虹桥","number":"05","name":"望水","first":457,"last":552,"start":19.0,"end":23.0,"frame":524,"line":"有人停在桥边，抬臂示意船工。","stop":8,"picture":"review/pages/look.jpg"},{"slug":"bow","title":"从篙尖往回看","note":"一根细篙把船与拱架连起来。近桥时，篙尖短暂抵住同一处梁端，船工的双臂和腰背随船位一起变。抵住的位置和受力时长来自排练。","refs":["S02","R04","R21","V01"],"place":"斜船","number":"06","name":"抵篙","first":553,"last":648,"start":23.0,"end":27.0,"frame":643,"line":"漕船斜向桥孔，舱顶的人举起长篙。","stop":7,"picture":"review/pages/bow.jpg"},{"slug":"coil","title":"顺着垂绳往下","note":"绳圈越过栏杆，正好把桥面与桥下的两层空间连在一起。桥上人为何相助、如何把绳子交到船上，仍有画外的空白。","refs":["S02","S04","R04","R05","V01"],"place":"虹桥","number":"07","name":"绳下","first":649,"last":720,"start":27.0,"end":30.0,"frame":668,"line":"桥上的绳圈向水面垂落。","stop":8,"picture":"review/pages/coil.jpg"},{"slug":"scroll","title":"把一眼摊开成五秒","note":"从屋顶上方，终于能同时看清人群、两道绳和斜船。船与桥的夹角取自画面关系。偏航缘由有不同解释，影片保留了这个悬念。","refs":["S02","S03","R04","R05","V01"],"place":"虹桥","number":"08","name":"虹桥一霎","first":721,"last":840,"start":30.0,"end":35.0,"frame":744,"line":"行人俯身，橹手低头，桅杆斜指河岸。","stop":8,"picture":"review/pages/scroll.jpg"},{"slug":"haul","title":"松一手，压一手","note":"船工交替换手，长桅从系索之间向后倒去。锚定在桅脚的转轴、索具和船工关节一起运动。模型演示只给了动作启发。","refs":["S02","S05","R10","V10"],"place":"斜船","number":"09","name":"合力","first":841,"last":936,"start":35.0,"end":39.0,"frame":901,"line":"船工收放帆索，长桅继续落下。","stop":7,"picture":"review/pages/haul.jpg"},{"slug":"step","title":"木头接住木头","note":"桅梢接近水平，速度慢下来。落承时有一次短促的回弹，跟着传来两声渐轻的木响。这一小段余振让桅的分量落到了甲板上。","refs":["S02","R04","R10","V10"],"place":"斜船","number":"10","name":"桅落","first":937,"last":1032,"start":39.0,"end":43.0,"frame":967,"line":"桅梢掠过船尾，轻轻颤了一下。","stop":7,"picture":"review/pages/step.jpg"},{"slug":"align","title":"看船身转了多少","note":"从正上方看，舱顶和桥栏的夹角慢慢改变。影片将倾斜角与转向时间具体化，使落桅与摆正可以在同一段水路上完成。","refs":["S02","R05","V01","V06"],"place":"虹桥","number":"11","name":"转舵","first":1033,"last":1128,"start":43.0,"end":47.0,"frame":1083,"line":"船身渐渐顺直，进入拱影。","stop":8,"picture":"review/pages/align.jpg"},{"slug":"belly","title":"站到梁下去","note":"从船上仰望，两组折线木拱交替压过头顶。桥腹组成参考结构论文，机位参考木拱桥影像。片中没有移用后世廊屋。","refs":["S02","R07","R08","R22","V04","V07","V08"],"place":"虹桥","number":"12","name":"过梁","first":1129,"last":1248,"start":47.0,"end":52.0,"frame":1193,"line":"船上仰望，长短交替的梁木从头顶掠过。","stop":8,"picture":"review/pages/belly.jpg"},{"slug":"out","title":"光重新照到舷边","note":"船篷穿出拱影，船上人、泊舟和树干逐层亮起来。镜头从宋画里看不到的另一侧回望，检验整座桥在水面上的尺度。","refs":["S02","S05","R06","V04"],"place":"疏水","number":"13","name":"见光","first":1249,"last":1368,"start":52.0,"end":57.0,"frame":1297,"line":"船头从桥下出来，日光重新照到舱篷上。","stop":6,"picture":"review/pages/out.jpg"},{"slug":"relief","title":"桥上的后半句","note":"回到栏杆另一边，几个人仍在往下看。绳影渐远，脚步和市声重新占据声场。这是为画中人物续写的小结局。","refs":["S04","R20","V05"],"place":"桥市","number":"14","name":"回头","first":1369,"last":1464,"start":57.0,"end":61.0,"frame":1401,"line":"有人从栏边起身，桥上的买卖又热闹起来。","stop":9,"picture":"review/pages/relief.jpg"},{"slug":"wake","title":"画外的水声","note":"舵后的泡沫先聚再散，几缕波纹沿船身向外分开。近水纹理参考运河实拍，水流方向和速度按船的行进设计。","refs":["S05","R05","V11"],"place":"疏水","number":"15","name":"余波","first":1465,"last":1560,"start":61.0,"end":65.0,"frame":1528,"line":"船尾的桨舵划开水面，弧纹慢慢散开。","stop":6,"picture":"review/pages/wake.jpg"},{"slug":"part","title":"一叶舟又回到长卷里","note":"从船尾上方退开，两岸、拱桥和一段城廓重新进入视野。卷内不同的河段被接在了一起，保留了繁密与开阔交替的节奏。","refs":["S01","S07","S08","R01","V02","V03"],"place":"河曲","number":"16","name":"远行","first":1561,"last":1680,"start":65.0,"end":70.0,"frame":1620,"line":"越过瓦屋和柳梢，望见漕船继续向城中驶去。","stop":11,"picture":"review/pages/part.jpg"}],"fps":24,"length":70,"cues":[[0.58,5.62,"弦音渐起。漕船贴着柳岸驶来。","Strings rise over the water. A cargo boat follows the willow bank."],[6.18,9.72,"岸上，四名纤夫弓身踏步。","Four haulers lean into the towline."],[10.19,13.66,"舷侧的木橹先后入水。","Two oars dip into the river in turn."],[14.17,18.76,"桥头熙攘，脚步声里夹着铃响。","Footsteps and bells mingle in the crowd at the bridge."],[19.17,22.73,"有人隔着栏杆，向船上招呼。","A bystander calls down to the crew."],[23.14,26.78,"船头斜向拱口，长篙举起。","The bow veers towards the arch. A long pole rises."],[27.17,29.91,"桥上传来木响，绳圈垂下。","A knock on timber. Rope uncoils over the railing."],[30.21,34.75,"从桥市上方看去，长桅还在半空。","Seen from above the market, the mast is still high."],[35.21,38.77,"船工换手，麻索摩擦着滑轮。","The crew changes grip. Hemp rasps over pulleys."],[39.13,42.86,"桅杆向船尾倾倒，落在承架上。","The mast swings aft and settles on its support."],[43.24,46.83,"船身慢慢摆正。","The hull eases into line with the current."],[47.18,51.69,"橹声回荡，交错的梁木掠过头顶。","Oars echo beneath rows of interwoven beams."],[52.19,56.78,"船头穿出拱影，水声又清晰起来。","The bow clears the arch. The sound of water sharpens."],[57.19,60.76,"桥上的人回过头，市声渐近。","Heads turn on the bridge. The market comes back into earshot."],[61.21,64.72,"宽舵划过，白沫散成水纹。","Foam follows the broad rudder, dissolving into ripples."],[65.17,69.35,"船向城中驶去，弦音渐远。","The boat heads into the city. The strings fade."]],"final":true};
+"use strict";
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const { shots, fps, length, cues } = REEL;
+  const film = $("#film"),
+    sound = $("audio"),
+    lang = $("#lang"),
+    loop = $("#loop");
+  const pad = (n) => String(n).padStart(2, "0");
+  const clock = (t) => pad(Math.floor(t / 60)) + ":" + pad(Math.floor(t % 60));
+  const last = length * fps - 1;
+  const frame = () => Math.max(0, Math.min(last, Math.floor(film.currentTime * fps + 0.0001)));
+  const link = (text, url, cls = "") => {
+    const a = document.createElement("a");
+    a.className = cls;
+    a.textContent = text;
+    a.href = url;
+    return a;
+  };
+  if (/\/current\/(index\.html)?$/.test(location.pathname)) $("#foyer").href = "../index.html";
+  const cards = shots.map((row, i) => {
+    const card = link("", "#shot-" + row.slug, "shot");
+    const pic = document.createElement("img");
+    pic.src = row.picture;
+    pic.alt = "";
+    pic.loading = "lazy";
+    const name = document.createElement("strong"),
+      num = document.createElement("span");
+    const at = document.createElement("time"),
+      legend = document.createElement("span");
+    name.textContent = row.name;
+    num.className = "num";
+    num.textContent = row.number;
+    at.textContent = clock(row.start);
+    at.dateTime = "PT" + row.start + "S";
+    legend.className = "legend";
+    legend.append(num, name, at);
+    card.append(pic, legend);
+    card.title = row.line;
+    card.addEventListener("click", (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      try {
+        history.replaceState(null, "", card.hash);
+      } catch {}
+      go(i, true);
+    });
+    $("#contact").append(card);
+    return card;
+  });
+  let current = -1,
+    repeat = -1,
+    ticker = 0;
+  function display(i) {
+    if (i === current) return;
+    if (current >= 0) cards[current].removeAttribute("aria-current");
+    current = i;
+    const row = shots[i];
+    cards[i].setAttribute("aria-current", "true");
+    $("#where").textContent =
+      "镜 " + row.number + "　" + row.name + "　/　" + clock(row.start) + " – " + clock(row.end);
+    $("#name").textContent = row.title;
+    $("#description").textContent = row.note;
+    $("#origin").textContent = "宋本 · " + row.place + " ↗";
+    $("#origin").href = "research/index.html#S01-" + row.stop;
+    $("#source-title").textContent = "镜 " + row.number + "　" + row.name + " · 参考资料";
+    const category = { V: "影像", R: "文献" };
+    $("#refs").replaceChildren(
+      ...row.refs.map((r) => link((category[r[0]] || "图") + " " + r, "research/index.html#" + r, "ref")),
+    );
+  }
+  function sync() {
+    const n = frame(),
+      i = shots.findIndex((r) => n < r.last);
+    display(i);
+    $("#model").href = "studio/index.html#pass-" + (n / fps).toFixed(3);
+    $("#clock").textContent = clock(n / fps) + ":" + pad(n % fps);
+  }
+  function setLoop(i) {
+    repeat = i;
+    loop.setAttribute("aria-pressed", String(i >= 0));
+  }
+  function seek(n) {
+    const target = Math.max(0, Math.min(n, last));
+    if (repeat >= 0 && (target < shots[repeat].first - 1 || target >= shots[repeat].last)) setLoop(-1);
+    // Stay inside the requested frame, including at exact cuts in WebKit.
+    film.currentTime = (target + 0.2) / fps;
+    sync();
+  }
+  function go(i, scroll) {
+    if (i < 0) return;
+    film.pause();
+    if (repeat >= 0) setLoop(i);
+    const jump = () => seek(shots[i].first - 1);
+    if (film.readyState) jump();
+    else film.addEventListener("loadedmetadata", jump, { once: true });
+    if (scroll) {
+      $("#theatre").scrollIntoView({ block: "start" });
+      film.focus({ preventScroll: true });
+    }
+  }
+  function route(scroll) {
+    const i = shots.findIndex((r) => location.hash === "#shot-" + r.slug);
+    if (i >= 0) go(i, scroll);
+  }
+  function step(delta) {
+    film.pause();
+    seek(frame() + delta);
+  }
+  function tick() {
+    if (repeat >= 0 && !film.seeking && film.currentTime >= shots[repeat].end)
+      seek(shots[repeat].first - 1);
+    sync();
+    if (!film.paused) ticker = requestAnimationFrame(tick);
+  }
+  film.addEventListener("play", () => {
+    sound.pause();
+    cancelAnimationFrame(ticker);
+    tick();
+  });
+  sound.addEventListener("play", () => film.pause());
+  film.addEventListener("pause", () => {
+    cancelAnimationFrame(ticker);
+    sync();
+  });
+  film.addEventListener("seeked", () => {
+    sync();
+    if (repeat >= 0 && current !== repeat) setLoop(-1);
+  });
+  film.addEventListener("ended", () => {
+    if (repeat === shots.length - 1) {
+      seek(shots[repeat].first - 1);
+      film.play().catch(() => setLoop(-1));
+    }
+  });
+  film.addEventListener("error", () => ($("#fallback").hidden = false));
+  if (film.error) $("#fallback").hidden = false;
+  $("#prev").onclick = () => step(-1);
+  $("#next").onclick = () => step(1);
+  loop.onclick = () => setLoop(repeat < 0 ? current : -1);
+  // Embed the cues to avoid file:// cross-origin restrictions on VTT.
+  const tracks = {};
+  if (window.VTTCue && film.addTextTrack) {
+    for (const [value, label, code, col] of [
+      ["zh", "中文", "zh-Hans", 2],
+      ["en", "English", "en", 3],
+    ]) {
+      const track = film.addTextTrack("subtitles", label, code);
+      track.mode = "hidden";
+      for (const row of cues) track.addCue(new VTTCue(row[0], row[1], row[col]));
+      track.mode = "disabled";
+      tracks[value] = track;
+    }
+    lang.onchange = () => {
+      for (const [key, t] of Object.entries(tracks)) t.mode = lang.value === key ? "showing" : "disabled";
+    };
+    film.textTracks.addEventListener("change", () => {
+      lang.value = Object.keys(tracks).find((k) => tracks[k].mode === "showing") || "off";
+    });
+  } else lang.hidden = true;
+  document.addEventListener(
+    "keydown",
+    (e) => {
+      if (
+        e.altKey ||
+        e.ctrlKey ||
+        e.metaKey ||
+        e.shiftKey ||
+        e.target.closest("select,input,audio,summary,a") ||
+        !sound.paused
+      )
+        return;
+      if (e.key === "ArrowLeft" || e.key === "ArrowRight") step(e.key === "ArrowLeft" ? -1 : 1);
+      else if (e.key.toLowerCase() === "l") loop.click();
+      else if (e.key.toLowerCase() === "c" && !lang.hidden) {
+        lang.selectedIndex = (lang.selectedIndex + 1) % lang.length;
+        lang.onchange();
+      } else return;
+      e.preventDefault();
+    },
+    true,
+  );
+  for (const node of [$("#deck"), $("#shots"), $("#shot-note")]) node.hidden = false;
+  sync();
+  route(false);
+  window.addEventListener("hashchange", () => route(true));
+})();
+</script>
+</body>
+</html>

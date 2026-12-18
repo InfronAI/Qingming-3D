@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "uncle_fu",
+    "text": "你尝尝，烫着呢！",
+    "instruct": "语速稍快，轻松俏皮，爽朗地回答，说话干脆，清晰的普通话。",
+    "seed": 210280048,
+    "temperature": 0.69
+  },
+  "seconds": 2.08,
+  "rate": 24000,
+  "elapsed": 0.965,
+  "hash": "96e7af48a878835a14f69388e3f31eaff381d6404458c5635f20c104b326eb28"
+}

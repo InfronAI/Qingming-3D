@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "岸上的，绳理好了！",
+    "instruct": "沉稳的船工抬头向岸上大声喊话，声音有力，普通话。",
+    "seed": 18136084,
+    "temperature": 0.89
+  },
+  "seconds": 2.0,
+  "rate": 24000,
+  "elapsed": 0.951,
+  "hash": "a47941f5448ee7f067bc8fbd7afdb245fb86b268269b62ae7a12976c3c9f28ef"
+}

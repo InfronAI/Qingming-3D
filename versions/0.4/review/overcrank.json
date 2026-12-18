@@ -1,0 +1,3305 @@
+{
+  "uid": "fee119cb656371144c7b79b276ae752a8f22a0818e8259b99e03031be8f738b7",
+  "sha256": "1f48e8116d53b0a6b4bb39ea9a67d8811d39c7553985573f400dd6d30c6ef71c",
+  "decoded_sha256": "c39abc320cf74063013035c6eea8f6afc6083fac25a798589e3154f5cf5836c9",
+  "source": {
+    "rate": 96,
+    "source": {
+      "Crossing.blend": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4",
+      "highspeed.py": "8c442da59a9307515f9eac52f6f4e79635bb9e6705131bac8d11e90662511301",
+      "deck.py": "e134d16e7d538fb175c34821ce101661da7c009ce38e28a8aafa66c1b2d737d8",
+      "form.py": "73b57111dfd95c33a8d89a17a8758c72c35316ddf5722af2c78115eef2232027",
+      "figure.py": "fd1ce8f1e6c278a8686a6364c9e3988c5ba0a2671a279018dbd60c685a58738d",
+      "plan.py": "0b03c9dafcb736f657d26a6481bf591341c50b877cfc31b3a78b06bdf2fcd0c9"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "start": 241,
+    "count": 96,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "spatial_samples": 64
+  },
+  "frames": 384,
+  "new": 288,
+  "step_degrees": 1.750279090384903,
+  "tip_error_m": 1.254724317081487e-06,
+  "exposures": [
+    {
+      "subframe": 241.0,
+      "source_time": 10.0,
+      "turn_degrees": 0,
+      "deviation_m": 6.858135189692677e-07,
+      "index": 1
+    },
+    {
+      "subframe": 241.25,
+      "source_time": 10.010416666666666,
+      "turn_degrees": 1.707267361468923,
+      "deviation_m": 7.407632639837407e-07,
+      "index": 2,
+      "sample": 1,
+      "hash": "eed04d6c487d37a1edf0949c4433e604c9645aa5532f4f30e62d4dae3b39c98c"
+    },
+    {
+      "subframe": 241.5,
+      "source_time": 10.020833333333334,
+      "turn_degrees": 1.7273217573674324,
+      "deviation_m": 5.897929807962963e-07,
+      "index": 3,
+      "sample": 2,
+      "hash": "17e076a11598769ab3db9dc79084ce0274e53dfe62d5fd08028a5347d30f5966"
+    },
+    {
+      "subframe": 241.75,
+      "source_time": 10.03125,
+      "turn_degrees": 1.7417617377681915,
+      "deviation_m": 1.025540300896737e-06,
+      "index": 4,
+      "sample": 3,
+      "hash": "b0a1404d0961c00becdf5f0f9777c8e931da0d128d1f69998683672c9d885e7c"
+    },
+    {
+      "subframe": 242.0,
+      "source_time": 10.041666666666666,
+      "turn_degrees": 1.749384549047043,
+      "deviation_m": 3.3568686122050613e-07,
+      "index": 5
+    },
+    {
+      "subframe": 242.25,
+      "source_time": 10.052083333333334,
+      "turn_degrees": 1.750279090384903,
+      "deviation_m": 8.122701252841907e-07,
+      "index": 6,
+      "sample": 4,
+      "hash": "dcb587bf6120cff70cfa838fd420b6caa63d54f0e054177fa74a23245d0e6df0"
+    },
+    {
+      "subframe": 242.5,
+      "source_time": 10.0625,
+      "turn_degrees": 1.744007162457833,
+      "deviation_m": 4.916325802257291e-07,
+      "index": 7,
+      "sample": 5,
+      "hash": "e2b4498b8587bfa76fa93f1b0bc979f41437782e16bbc1f430c5a12f8ec12590"
+    },
+    {
+      "subframe": 242.75,
+      "source_time": 10.072916666666666,
+      "turn_degrees": 1.7304907516989068,
+      "deviation_m": 6.048306723195868e-07,
+      "index": 8,
+      "sample": 6,
+      "hash": "064edcbadc6e8413be59bec003cc6eafd7d18f4f5c1cc5630fcf038224e8b2fe"
+    },
+    {
+      "subframe": 243.0,
+      "source_time": 10.083333333333334,
+      "turn_degrees": 1.7086421504827995,
+      "deviation_m": 6.516231004412671e-07,
+      "index": 9
+    },
+    {
+      "subframe": 243.25,
+      "source_time": 10.09375,
+      "turn_degrees": 1.6790684985937023,
+      "deviation_m": 1.0127205431943002e-06,
+      "index": 10,
+      "sample": 7,
+      "hash": "de29e157866a2d73db99d0edb04dbe74686e20d71efa82080b751f5fff84864d"
+    },
+    {
+      "subframe": 243.5,
+      "source_time": 10.104166666666666,
+      "turn_degrees": 1.6403983153906172,
+      "deviation_m": 6.048306723195868e-07,
+      "index": 11,
+      "sample": 8,
+      "hash": "3faf87a6e8d779a5ee0555c4da8d70cd72c63fcd3bc189759beefbfa34850250"
+    },
+    {
+      "subframe": 243.75,
+      "source_time": 10.114583333333334,
+      "turn_degrees": 1.5934432194460126,
+      "deviation_m": 7.407632639837407e-07,
+      "index": 12,
+      "sample": 9,
+      "hash": "c19957e115850d20bd7f5839936af5bf9ac2914952682734eeb844430469ef0f"
+    },
+    {
+      "subframe": 244.0,
+      "source_time": 10.125,
+      "turn_degrees": 1.5379533752466539,
+      "deviation_m": 7.667628241518121e-07,
+      "index": 13
+    },
+    {
+      "subframe": 244.25,
+      "source_time": 10.135416666666666,
+      "turn_degrees": 1.4798563197750543,
+      "deviation_m": 5.828294193183385e-07,
+      "index": 14,
+      "sample": 10,
+      "hash": "2e595e78f2cda62688d7867df1867236170116680685e8a5387cfe5aa2a8e4e2"
+    },
+    {
+      "subframe": 244.5,
+      "source_time": 10.145833333333334,
+      "turn_degrees": 1.4708374818628756,
+      "deviation_m": 5.111752161012081e-07,
+      "index": 15,
+      "sample": 11,
+      "hash": "852186f6818f0252d2a0676c756078eca38ac488eb6b9f407568448eb346ffe8"
+    },
+    {
+      "subframe": 244.75,
+      "source_time": 10.15625,
+      "turn_degrees": 1.4542472725340319,
+      "deviation_m": 7.635612952455654e-07,
+      "index": 16,
+      "sample": 12,
+      "hash": "cd520f926686b94529fb9d60fa44e24464a7e346f71991eb1c8e7566d1fd0590"
+    },
+    {
+      "subframe": 245.0,
+      "source_time": 10.166666666666666,
+      "turn_degrees": 1.429274820267996,
+      "deviation_m": 7.581953728581156e-07,
+      "index": 17
+    },
+    {
+      "subframe": 245.25,
+      "source_time": 10.177083333333334,
+      "turn_degrees": 1.3965915113158387,
+      "deviation_m": 4.7300973769831103e-07,
+      "index": 18,
+      "sample": 13,
+      "hash": "4f33deb8c327d3933c49b1e4ec4d452b9346d44aa9f6f8508d87acd7bcbbc013"
+    },
+    {
+      "subframe": 245.5,
+      "source_time": 10.1875,
+      "turn_degrees": 1.3539064575412556,
+      "deviation_m": 5.361250896122364e-07,
+      "index": 19,
+      "sample": 14,
+      "hash": "6d2b960896a3b6008a84890b06554c976631573957092c6ed6f98c68978163ce"
+    },
+    {
+      "subframe": 245.75,
+      "source_time": 10.197916666666666,
+      "turn_degrees": 1.3038419179770024,
+      "deviation_m": 6.713737224410123e-07,
+      "index": 20,
+      "sample": 15,
+      "hash": "a94c14541ffd2d32dea09f43d97f0976ca83b1c1ccce9d286de7ae74b20ef710"
+    },
+    {
+      "subframe": 246.0,
+      "source_time": 10.208333333333334,
+      "turn_degrees": 1.348693422378949,
+      "deviation_m": 8.122701252841907e-07,
+      "index": 21
+    },
+    {
+      "subframe": 246.25,
+      "source_time": 10.21875,
+      "turn_degrees": 1.3999500433967809,
+      "deviation_m": 6.664909396573959e-07,
+      "index": 22,
+      "sample": 16,
+      "hash": "282f3a7f9ec1518890325fb145d5a0578de16ee20fbed86dd8499e69831ea43c"
+    },
+    {
+      "subframe": 246.5,
+      "source_time": 10.229166666666666,
+      "turn_degrees": 1.4493952769023841,
+      "deviation_m": 5.884068614163627e-07,
+      "index": 23,
+      "sample": 17,
+      "hash": "f97f874306611ae3664c38d768a7d952ab738e58d7aebe774598e0703c614c29"
+    },
+    {
+      "subframe": 246.75,
+      "source_time": 10.239583333333334,
+      "turn_degrees": 1.4966855857248482,
+      "deviation_m": 8.2424526935003e-07,
+      "index": 24,
+      "sample": 18,
+      "hash": "fbd612639345d36b12903063b2a9acc93ce8ea41c581a48d204f7d6579840942"
+    },
+    {
+      "subframe": 247.0,
+      "source_time": 10.25,
+      "turn_degrees": 1.5420193655152212,
+      "deviation_m": 6.713737224410123e-07,
+      "index": 25
+    },
+    {
+      "subframe": 247.25,
+      "source_time": 10.260416666666666,
+      "turn_degrees": 1.5830943089146796,
+      "deviation_m": 7.229109233593262e-07,
+      "index": 26,
+      "sample": 19,
+      "hash": "02ffac444ee2f44cc3ce61b27efc7a06a4d8a8ae994546e297f1b6c0dac7a551"
+    },
+    {
+      "subframe": 247.5,
+      "source_time": 10.270833333333334,
+      "turn_degrees": 1.6216829567345477,
+      "deviation_m": 8.2424526935003e-07,
+      "index": 27,
+      "sample": 20,
+      "hash": "0bd76ec024697cc9b934c45ca51bb83c27bc591a0f2c2f9b47d852753c706316"
+    },
+    {
+      "subframe": 247.75,
+      "source_time": 10.28125,
+      "turn_degrees": 1.6555965535109534,
+      "deviation_m": 7.407632639837407e-07,
+      "index": 28,
+      "sample": 21,
+      "hash": "f7a9f8c07e01a06aec2c5ccca496ce9b575a5a149aee79b96b4fdcce4438e44c"
+    },
+    {
+      "subframe": 248.0,
+      "source_time": 10.291666666666666,
+      "turn_degrees": 1.6855820444626615,
+      "deviation_m": 8.591698242466561e-07,
+      "index": 29
+    },
+    {
+      "subframe": 248.25,
+      "source_time": 10.302083333333334,
+      "turn_degrees": 1.7104734949540092,
+      "deviation_m": 9.460194753966221e-07,
+      "index": 30,
+      "sample": 22,
+      "hash": "1ff3859a90f5c9c8b083c59ee1472e3197f136bffa1c2cf90b793e7ba6813673"
+    },
+    {
+      "subframe": 248.5,
+      "source_time": 10.3125,
+      "turn_degrees": 1.7295859650772918,
+      "deviation_m": 5.421831925194946e-07,
+      "index": 31,
+      "sample": 23,
+      "hash": "c3fb60f94186ba7c0d653037aa377d1b2ba348732155f2b76a432a892218bcd7"
+    },
+    {
+      "subframe": 248.75,
+      "source_time": 10.322916666666666,
+      "turn_degrees": 1.7426602278091654,
+      "deviation_m": 5.361250896122364e-07,
+      "index": 32,
+      "sample": 24,
+      "hash": "26d3dbe8d69ae1b1beddc2c5526231076bdc129a0a5cbc040b989e95c0c6ad67"
+    },
+    {
+      "subframe": 249.0,
+      "source_time": 10.333333333333334,
+      "turn_degrees": 1.749831819715973,
+      "deviation_m": 7.407632639837407e-07,
+      "index": 33
+    },
+    {
+      "subframe": 249.25,
+      "source_time": 10.34375,
+      "turn_degrees": 1.749831819715973,
+      "deviation_m": 8.853814458572928e-07,
+      "index": 34,
+      "sample": 25,
+      "hash": "06719797376a6c19efcf352ece11779e964ddbf6649612401aab1de705be7d76"
+    },
+    {
+      "subframe": 249.5,
+      "source_time": 10.354166666666666,
+      "turn_degrees": 1.7422110361495313,
+      "deviation_m": 4.3525001278366967e-07,
+      "index": 35,
+      "sample": 26,
+      "hash": "9d9f8b1ced62c200fa82e7adec56898389c0d772459b838f2e504e89c4db0789"
+    },
+    {
+      "subframe": 249.75,
+      "source_time": 10.364583333333334,
+      "turn_degrees": 1.7282277179278112,
+      "deviation_m": 6.664909396573959e-07,
+      "index": 36,
+      "sample": 27,
+      "hash": "98beacc20f57887378e81c04dfcfa9f2237e13995c73158495899e6ee2acf016"
+    },
+    {
+      "subframe": 250.0,
+      "source_time": 10.375,
+      "turn_degrees": 1.7054324951814226,
+      "deviation_m": 4.0411949157714845e-07,
+      "index": 37
+    },
+    {
+      "subframe": 250.25,
+      "source_time": 10.385416666666666,
+      "turn_degrees": 1.6739329433897931,
+      "deviation_m": 6.516231004412671e-07,
+      "index": 38,
+      "sample": 28,
+      "hash": "09a7e4b5f025c629ec8f64032255458ed263cacfec7080213b317fdc7ba13d30"
+    },
+    {
+      "subframe": 250.5,
+      "source_time": 10.395833333333334,
+      "turn_degrees": 1.6346625573133933,
+      "deviation_m": 6.102070506946526e-07,
+      "index": 39,
+      "sample": 29,
+      "hash": "308e240255f6a877d77156355fa744e6785334583add7629d2f19883b8754349"
+    },
+    {
+      "subframe": 250.75,
+      "source_time": 10.40625,
+      "turn_degrees": 1.5865514518517638,
+      "deviation_m": 9.036386541991577e-07,
+      "index": 40,
+      "sample": 30,
+      "hash": "236bf49c11e7e7116c22fd3bfd4cb8f1f0214f70dbcd795419f2f38244ec0560"
+    },
+    {
+      "subframe": 251.0,
+      "source_time": 10.416666666666666,
+      "turn_degrees": 1.5292771140100336,
+      "deviation_m": 6.048306723195868e-07,
+      "index": 41
+    },
+    {
+      "subframe": 251.25,
+      "source_time": 10.427083333333334,
+      "turn_degrees": 1.463368456562055,
+      "deviation_m": 8.705000255673393e-07,
+      "index": 42,
+      "sample": 31,
+      "hash": "c45a304c9982586096526d42edd9c8bcd6f45935d9ceabba37c3de2829547bdd"
+    },
+    {
+      "subframe": 251.5,
+      "source_time": 10.4375,
+      "turn_degrees": 1.441815154305845,
+      "deviation_m": 6.312548256235971e-07,
+      "index": 43,
+      "sample": 32,
+      "hash": "b97cd192e5d8eaca72101cd124f3012664f65032d029a3e105954b56c528d20b"
+    },
+    {
+      "subframe": 251.75,
+      "source_time": 10.447916666666666,
+      "turn_degrees": 1.4121965725786136,
+      "deviation_m": 7.624911317270252e-07,
+      "index": 44,
+      "sample": 33,
+      "hash": "5f722b402616675257484a01170d46ea3661a6461552d522952757440322436d"
+    },
+    {
+      "subframe": 252.0,
+      "source_time": 10.458333333333334,
+      "turn_degrees": 1.3745606294262567,
+      "deviation_m": 7.919092395815824e-07,
+      "index": 45
+    },
+    {
+      "subframe": 252.25,
+      "source_time": 10.46875,
+      "turn_degrees": 1.328226226922477,
+      "deviation_m": 1.1111448959756112e-06,
+      "index": 46,
+      "sample": 34,
+      "hash": "b1d77f25be186a821c87dfa0f33662bbf188ef1018d28851a53953e05cf1afba"
+    },
+    {
+      "subframe": 252.5,
+      "source_time": 10.479166666666666,
+      "turn_degrees": 1.2734731893798332,
+      "deviation_m": 7.046064099599307e-07,
+      "index": 47,
+      "sample": 35,
+      "hash": "2c8ba261e400a23a1bb4a20bde30dcfe0fbfa1a6a3c2eabff6669fa5f6d5e123"
+    },
+    {
+      "subframe": 252.75,
+      "source_time": 10.489583333333334,
+      "turn_degrees": 1.209805367588148,
+      "deviation_m": 6.048306723195868e-07,
+      "index": 48,
+      "sample": 36,
+      "hash": "750bc0f6e250257d061636648877dd39ce6b739e5f1de6972a089b25a078f20d"
+    },
+    {
+      "subframe": 253.0,
+      "source_time": 10.5,
+      "turn_degrees": 1.1371021660198877,
+      "deviation_m": 8.74244128977508e-07,
+      "index": 49
+    },
+    {
+      "subframe": 253.25,
+      "source_time": 10.510416666666666,
+      "turn_degrees": 1.0557211023894204,
+      "deviation_m": 3.3324546982869794e-07,
+      "index": 50,
+      "sample": 37,
+      "hash": "58f7b75250b565c61723e82c260500ec190f5ddd4e070c38d7183a5a679bf9e2"
+    },
+    {
+      "subframe": 253.5,
+      "source_time": 10.520833333333334,
+      "turn_degrees": 0.9650891878584056,
+      "deviation_m": 3.959546197907912e-07,
+      "index": 51,
+      "sample": 38,
+      "hash": "52f129cfdcb80f2307da63136ba72fef8983fde0cdbdd34e54d26c6d4d8a44b2"
+    },
+    {
+      "subframe": 253.75,
+      "source_time": 10.53125,
+      "turn_degrees": 0.8695253964989655,
+      "deviation_m": 7.092268293680977e-07,
+      "index": 52,
+      "sample": 39,
+      "hash": "c0e4c72b4e6e8e2fd820bdffd15495068f6a4fe3b5755dffb9a71682b04dc469"
+    },
+    {
+      "subframe": 254.0,
+      "source_time": 10.541666666666666,
+      "turn_degrees": 0.7651459653551547,
+      "deviation_m": 5.111752161012081e-07,
+      "index": 53
+    },
+    {
+      "subframe": 254.25,
+      "source_time": 10.552083333333334,
+      "turn_degrees": 0.6549129020100842,
+      "deviation_m": 9.997364094860938e-07,
+      "index": 54,
+      "sample": 40,
+      "hash": "ebcaede926c198afec75eefb0d282611e56ec51fee86160dbbe423c3e6b1a59c"
+    },
+    {
+      "subframe": 254.5,
+      "source_time": 10.5625,
+      "turn_degrees": 0.5439249426791686,
+      "deviation_m": 8.082389831542969e-07,
+      "index": 55,
+      "sample": 41,
+      "hash": "1bb4d37b253cd7cb9b73ed7757fbd52d98d9dd319cef4d715ac016212db70f42"
+    },
+    {
+      "subframe": 254.75,
+      "source_time": 10.572916666666666,
+      "turn_degrees": 0.4476235442502201,
+      "deviation_m": 5.175254622673358e-07,
+      "index": 56,
+      "sample": 42,
+      "hash": "e5220940af9dad8485f9b4dddefc6f60af2dd18cb636baf36f6842c3897d44c5"
+    },
+    {
+      "subframe": 255.0,
+      "source_time": 10.583333333333334,
+      "turn_degrees": 0.45283876720749505,
+      "deviation_m": 5.828294193183385e-07,
+      "index": 57
+    },
+    {
+      "subframe": 255.25,
+      "source_time": 10.59375,
+      "turn_degrees": 0.45799459953550264,
+      "deviation_m": 5.657672882080079e-07,
+      "index": 58,
+      "sample": 43,
+      "hash": "27f5035b19759f7512d705608ffe1b3c5a1b2dbd9fdd1959f87c5221e78cd1d7"
+    },
+    {
+      "subframe": 255.5,
+      "source_time": 10.604166666666666,
+      "turn_degrees": 0.46309301558579985,
+      "deviation_m": 6.312548256235971e-07,
+      "index": 59,
+      "sample": 44,
+      "hash": "242eed774227e2e2873ff80da209d660a7584d06d51320ca6730d00d58cc32b6"
+    },
+    {
+      "subframe": 255.75,
+      "source_time": 10.614583333333334,
+      "turn_degrees": 0.4698049037449539,
+      "deviation_m": 3.959546197907912e-07,
+      "index": 60,
+      "sample": 45,
+      "hash": "0fbb4e477c1a8d8df2a6a3859ed3ff0869c2517689e3f132c44003bca6ff5e5e"
+    },
+    {
+      "subframe": 256.0,
+      "source_time": 10.625,
+      "turn_degrees": 0.47642218311193263,
+      "deviation_m": 5.729382624505643e-07,
+      "index": 61
+    },
+    {
+      "subframe": 256.25,
+      "source_time": 10.635416666666666,
+      "turn_degrees": 0.478062228925529,
+      "deviation_m": 6.516231004412671e-07,
+      "index": 62,
+      "sample": 46,
+      "hash": "afe096b25a9b36e9bf2025741c603d2d1392a14db10381c87844c14fbbed7593"
+    },
+    {
+      "subframe": 256.5,
+      "source_time": 10.645833333333334,
+      "turn_degrees": 0.4861793217847074,
+      "deviation_m": 4.445314407348633e-07,
+      "index": 63,
+      "sample": 47,
+      "hash": "b68a2e3e8776b2ba112178ff5eedf0cf012660dd15cfa2245f504221baaf0b4d"
+    },
+    {
+      "subframe": 256.75,
+      "source_time": 10.65625,
+      "turn_degrees": 0.4909851602786047,
+      "deviation_m": 4.998682047430469e-07,
+      "index": 64,
+      "sample": 48,
+      "hash": "cdb0034d847b0f74019ca3963ce11fdaf153e7510a9f439de7fdf18822883177"
+    },
+    {
+      "subframe": 257.0,
+      "source_time": 10.666666666666666,
+      "turn_degrees": 0.4941631192333647,
+      "deviation_m": 7.407632639837407e-07,
+      "index": 65
+    },
+    {
+      "subframe": 257.25,
+      "source_time": 10.677083333333334,
+      "turn_degrees": 0.4988920647382465,
+      "deviation_m": 4.849433898925782e-07,
+      "index": 66,
+      "sample": 49,
+      "hash": "7a6d11dd292189c939132464d2050632a6355e92702889ad577639f4f90d6b92"
+    },
+    {
+      "subframe": 257.5,
+      "source_time": 10.6875,
+      "turn_degrees": 0.5051284543372913,
+      "deviation_m": 5.175254622673358e-07,
+      "index": 67,
+      "sample": 50,
+      "hash": "62fb5daeddd5568bad644b2969b35694a815d391dd8df524ca706a7971e25f14"
+    },
+    {
+      "subframe": 257.75,
+      "source_time": 10.697916666666666,
+      "turn_degrees": 0.5097556940565634,
+      "deviation_m": 4.3525001278366967e-07,
+      "index": 68,
+      "sample": 51,
+      "hash": "652d34d81af31188b1346fd31204bdf1719ee45665ce90e3989cea315df31eeb"
+    },
+    {
+      "subframe": 258.0,
+      "source_time": 10.708333333333334,
+      "turn_degrees": 0.515860762596644,
+      "deviation_m": 5.884068614163627e-07,
+      "index": 69
+    },
+    {
+      "subframe": 258.25,
+      "source_time": 10.71875,
+      "turn_degrees": 0.518886376316401,
+      "deviation_m": 5.361250896122364e-07,
+      "index": 70,
+      "sample": 52,
+      "hash": "0b492229cb41cb37c3ca80602d634e88bf8565181ffce28cdeaed36da974dcd9"
+    },
+    {
+      "subframe": 258.5,
+      "source_time": 10.729166666666666,
+      "turn_degrees": 0.5248852567592291,
+      "deviation_m": 3.959546197907912e-07,
+      "index": 71,
+      "sample": 53,
+      "hash": "52ee8fccd365f0beba2e6cb26eedbcf6ef8815b4e81ec1ef30b2cbbd4921a088"
+    },
+    {
+      "subframe": 258.75,
+      "source_time": 10.739583333333334,
+      "turn_degrees": 0.5263742913591448,
+      "deviation_m": 5.361250896122364e-07,
+      "index": 72,
+      "sample": 54,
+      "hash": "e805d12dcf89ff6ca3e40aea92ea8b617cd78dd7c13a3fa41f0d062d303189f5"
+    },
+    {
+      "subframe": 259.0,
+      "source_time": 10.75,
+      "turn_degrees": 0.5322888082935527,
+      "deviation_m": 5.421831925194946e-07,
+      "index": 73
+    },
+    {
+      "subframe": 259.25,
+      "source_time": 10.760416666666666,
+      "turn_degrees": 0.5352215741292798,
+      "deviation_m": 7.919092395815824e-07,
+      "index": 74,
+      "sample": 55,
+      "hash": "0c2b804bf796d4b78696fa01a0143c565f6133bf2c9c49a2403e30e8c0671f08"
+    },
+    {
+      "subframe": 259.5,
+      "source_time": 10.770833333333334,
+      "turn_degrees": 0.5395908141248253,
+      "deviation_m": 9.563212616304254e-07,
+      "index": 75,
+      "sample": 56,
+      "hash": "60cb1da8ea266301e25a7c0956ccdaa989a009ad5cb5546f32fdd0bbcdad2fe1"
+    },
+    {
+      "subframe": 259.75,
+      "source_time": 10.78125,
+      "turn_degrees": 0.5424840929294132,
+      "deviation_m": 9.425605260622774e-07,
+      "index": 76,
+      "sample": 57,
+      "hash": "582ad263e9dac7c2b33014cd3f35c9cf8491841491afbd141f7b51245e78eb91"
+    },
+    {
+      "subframe": 260.0,
+      "source_time": 10.791666666666666,
+      "turn_degrees": 0.5439249426791686,
+      "deviation_m": 2.7998219669620965e-07,
+      "index": 77
+    },
+    {
+      "subframe": 260.25,
+      "source_time": 10.802083333333334,
+      "turn_degrees": 0.5482248135659561,
+      "deviation_m": 5.953051845360355e-07,
+      "index": 78,
+      "sample": 58,
+      "hash": "1eba2295348375f853b2f5fe478e38224fb539911c91f63b20f2c37a8ee61a42"
+    },
+    {
+      "subframe": 260.5,
+      "source_time": 10.8125,
+      "turn_degrees": 0.5496506689160492,
+      "deviation_m": 9.73248615791938e-07,
+      "index": 79,
+      "sample": 59,
+      "hash": "d31bdb32c3a183bfc6b4b1c24c72725ffd0283970087a4c018de43368f02670d"
+    },
+    {
+      "subframe": 260.75,
+      "source_time": 10.822916666666666,
+      "turn_degrees": 0.5539060902123787,
+      "deviation_m": 4.849433898925782e-07,
+      "index": 80,
+      "sample": 60,
+      "hash": "24c77fe67466bce00e17d0f36edd5ba9d2db1797c5e29a987c94eb7fe41d3c0f"
+    },
+    {
+      "subframe": 261.0,
+      "source_time": 10.833333333333334,
+      "turn_degrees": 0.5553173246887797,
+      "deviation_m": 5.112750452626131e-07,
+      "index": 81
+    },
+    {
+      "subframe": 261.25,
+      "source_time": 10.84375,
+      "turn_degrees": 0.5567249839880369,
+      "deviation_m": 4.998682047430469e-07,
+      "index": 82,
+      "sample": 61,
+      "hash": "ff53125463aee672dc33376bcf2d221632514144b8bd4968e8c825e2b61c42c1"
+    },
+    {
+      "subframe": 261.5,
+      "source_time": 10.854166666666666,
+      "turn_degrees": 0.5595296304159735,
+      "deviation_m": 5.842287716791065e-07,
+      "index": 83,
+      "sample": 62,
+      "hash": "26fef152a41b3acd7c9b7108ac6618617c395754e97658f040a34726f46e5b38"
+    },
+    {
+      "subframe": 261.75,
+      "source_time": 10.864583333333334,
+      "turn_degrees": 0.5609267242663584,
+      "deviation_m": 6.048306723195868e-07,
+      "index": 84,
+      "sample": 63,
+      "hash": "31bc4a0fc67fd7eb7a83a4b0781e77a2094049ce5d4c6746f35164718492c23b"
+    },
+    {
+      "subframe": 262.0,
+      "source_time": 10.875,
+      "turn_degrees": 0.5623203496613055,
+      "deviation_m": 5.361250896122364e-07,
+      "index": 85
+    },
+    {
+      "subframe": 262.25,
+      "source_time": 10.885416666666666,
+      "turn_degrees": 0.5650972484457388,
+      "deviation_m": 5.842287716791065e-07,
+      "index": 86,
+      "sample": 64,
+      "hash": "457ef5bce2e4e63bbb741411ce5e56723a6f045a1e1db064593ccf05c8b3f2c3"
+    },
+    {
+      "subframe": 262.5,
+      "source_time": 10.895833333333334,
+      "turn_degrees": 0.5637105066008147,
+      "deviation_m": 6.168616318844081e-07,
+      "index": 87,
+      "sample": 65,
+      "hash": "a99e4c3822a33e9b29bf1e5fb26d454574919a7cbb118c2a6ebbae501ede1edd"
+    },
+    {
+      "subframe": 262.75,
+      "source_time": 10.90625,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 3.627239776298109e-07,
+      "index": 88,
+      "sample": 66,
+      "hash": "5c7d791cd904c2198d1f480650281a1f0f3960a080030eebfe4c56efb5bd0599"
+    },
+    {
+      "subframe": 263.0,
+      "source_time": 10.916666666666666,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 4.849433898925782e-07,
+      "index": 89
+    },
+    {
+      "subframe": 263.25,
+      "source_time": 10.927083333333334,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 6.102070506946526e-07,
+      "index": 90,
+      "sample": 67,
+      "hash": "7811ccdcad32a4ed46099e46ebe02583b2932946e09e759d69e5413cff0acaf6"
+    },
+    {
+      "subframe": 263.5,
+      "source_time": 10.9375,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 5.063170607194366e-07,
+      "index": 91,
+      "sample": 68,
+      "hash": "4b3222929db1584830f86c8c08a4ac55e878c4953e603421a1aea3a81ebcc2c0"
+    },
+    {
+      "subframe": 263.75,
+      "source_time": 10.947916666666666,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 4.801045436034856e-07,
+      "index": 92,
+      "sample": 69,
+      "hash": "4f4ead151def774376f7c4ede1f1aa7849e492345ad95096e363cac4a623d9a0"
+    },
+    {
+      "subframe": 264.0,
+      "source_time": 10.958333333333334,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 4.140992533755665e-07,
+      "index": 93
+    },
+    {
+      "subframe": 264.25,
+      "source_time": 10.96875,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 3.750712770645015e-07,
+      "index": 94,
+      "sample": 70,
+      "hash": "ca727659db29c1f600ffe6b29713fb91de23476474309b83968e7bbc64e7c4eb"
+    },
+    {
+      "subframe": 264.5,
+      "source_time": 10.979166666666666,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 4.5899151068360634e-07,
+      "index": 95,
+      "sample": 71,
+      "hash": "8fd770fada8a4889a5e1101b272716c6cb727a21222dbd43affe8912a8450149"
+    },
+    {
+      "subframe": 264.75,
+      "source_time": 10.989583333333334,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 3.3324546982869794e-07,
+      "index": 96,
+      "sample": 72,
+      "hash": "4aee8f67453d1f1d10495a00c9b76020ec2c45b6edf81cdc1875b685ba945ab1"
+    },
+    {
+      "subframe": 265.0,
+      "source_time": 11.0,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 5.842287716791065e-07,
+      "index": 97
+    },
+    {
+      "subframe": 265.25,
+      "source_time": 11.010416666666666,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 4.5899151068360634e-07,
+      "index": 98,
+      "sample": 73,
+      "hash": "d559959fe4774f6bdf0090356f36d7e08d8d262621ef522767453b954851c26e"
+    },
+    {
+      "subframe": 265.5,
+      "source_time": 11.020833333333334,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 5.421831925194946e-07,
+      "index": 99,
+      "sample": 74,
+      "hash": "5aab31acdafd98ef1eabec40929af2ebda8c03d91b61d6bc733fca0e1dddbde8"
+    },
+    {
+      "subframe": 265.75,
+      "source_time": 11.03125,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 3.959546197907912e-07,
+      "index": 100,
+      "sample": 75,
+      "hash": "af69c208f65627f5864aca036641a426828e8b7e05fa685202daa7ce362183cf"
+    },
+    {
+      "subframe": 266.0,
+      "source_time": 11.041666666666666,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 5.842287716791065e-07,
+      "index": 101
+    },
+    {
+      "subframe": 266.25,
+      "source_time": 11.052083333333334,
+      "turn_degrees": 0.5650972484457388,
+      "deviation_m": 6.751827236984533e-07,
+      "index": 102,
+      "sample": 76,
+      "hash": "d4d4e943313d5e71d6c6d5cb32804c18b905bb6b5a9315a1eda692ed312fd023"
+    },
+    {
+      "subframe": 266.5,
+      "source_time": 11.0625,
+      "turn_degrees": 0.5637105066008147,
+      "deviation_m": 3.3324546982869794e-07,
+      "index": 103,
+      "sample": 77,
+      "hash": "e074be600f335ecb2372bbf8037764d9bbce8239eed68bc12cecf9a19b3d5bde"
+    },
+    {
+      "subframe": 266.75,
+      "source_time": 11.072916666666666,
+      "turn_degrees": 0.5637105066008147,
+      "deviation_m": 4.756994542373198e-07,
+      "index": 104,
+      "sample": 78,
+      "hash": "ec6bae83a52fa33d7bc4f7165e79b879fcff6bc9c5d205a41929dd8b74079c18"
+    },
+    {
+      "subframe": 267.0,
+      "source_time": 11.083333333333334,
+      "turn_degrees": 0.5623203496613055,
+      "deviation_m": 4.853641651473526e-07,
+      "index": 105
+    },
+    {
+      "subframe": 267.25,
+      "source_time": 11.09375,
+      "turn_degrees": 0.5595296304159735,
+      "deviation_m": 4.652861667332584e-07,
+      "index": 106,
+      "sample": 79,
+      "hash": "70c31cd5583b224642d6504b5e75c1014167e861ea857e5623ddeedc8011370d"
+    },
+    {
+      "subframe": 267.5,
+      "source_time": 11.104166666666666,
+      "turn_degrees": 0.5581290681101506,
+      "deviation_m": 4.046243256172995e-07,
+      "index": 107,
+      "sample": 80,
+      "hash": "637bcb794db9cd3bf8d5944a1f395f8a8a3434da63ac60f63a787c1473f852f8"
+    },
+    {
+      "subframe": 267.75,
+      "source_time": 11.114583333333334,
+      "turn_degrees": 0.5553173246887797,
+      "deviation_m": 9.081456081138605e-07,
+      "index": 108,
+      "sample": 81,
+      "hash": "ed9cfb5bcf1ecc2441da36ba2e357c197e936ad33eed0850b71b45a53ea6e9ee"
+    },
+    {
+      "subframe": 268.0,
+      "source_time": 11.125,
+      "turn_degrees": 0.5567249839880369,
+      "deviation_m": 4.825168114175783e-07,
+      "index": 109
+    },
+    {
+      "subframe": 268.25,
+      "source_time": 11.135416666666666,
+      "turn_degrees": 0.5567249839880369,
+      "deviation_m": 3.881440967005019e-07,
+      "index": 110,
+      "sample": 82,
+      "hash": "36cd3ee7e023cffe3d450da8c751361d6bb71ee5741e0a1a6b37db39217970a5"
+    },
+    {
+      "subframe": 268.5,
+      "source_time": 11.145833333333334,
+      "turn_degrees": 0.5609267242663584,
+      "deviation_m": 5.361250896122364e-07,
+      "index": 111,
+      "sample": 83,
+      "hash": "ee4164be60660fc8b0924fd49809e1b2d510cf4152d7838fbc0b47478ce5d23a"
+    },
+    {
+      "subframe": 268.75,
+      "source_time": 11.15625,
+      "turn_degrees": 0.5623203496613055,
+      "deviation_m": 6.858135189692677e-07,
+      "index": 112,
+      "sample": 84,
+      "hash": "25d7960e1bb97ac0a8e7bc81a0fe6bea1dd9b5584eea4ea2decd4b59d4db6200"
+    },
+    {
+      "subframe": 269.0,
+      "source_time": 11.166666666666666,
+      "turn_degrees": 0.5650972484457388,
+      "deviation_m": 7.057643506095695e-07,
+      "index": 113
+    },
+    {
+      "subframe": 269.25,
+      "source_time": 11.177083333333334,
+      "turn_degrees": 0.5650972484457388,
+      "deviation_m": 4.5899151068360634e-07,
+      "index": 114,
+      "sample": 85,
+      "hash": "9af9cdcc0f296880f52cda73e3204b75b00c22714a2bfc58fac6fc0bab54cefd"
+    },
+    {
+      "subframe": 269.5,
+      "source_time": 11.1875,
+      "turn_degrees": 0.5650972484457388,
+      "deviation_m": 4.12617677057294e-07,
+      "index": 115,
+      "sample": 86,
+      "hash": "70130fe95ccc066403c82f85a56496e0815ec30c1ce808275d6b6823ceb5052a"
+    },
+    {
+      "subframe": 269.75,
+      "source_time": 11.197916666666666,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 4.243254661560059e-07,
+      "index": 116,
+      "sample": 87,
+      "hash": "31f75239f95fdb1b6039e3c4143545d880a198ff7bab54a759d14ad7ee643c13"
+    },
+    {
+      "subframe": 270.0,
+      "source_time": 11.208333333333334,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 4.86624307895969e-07,
+      "index": 117
+    },
+    {
+      "subframe": 270.25,
+      "source_time": 11.21875,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 6.516231004412671e-07,
+      "index": 118,
+      "sample": 88,
+      "hash": "0cf52b93d1d7819b4574eada1c66b9ee41cf2fa33bb3deac2c331b046e420a83"
+    },
+    {
+      "subframe": 270.5,
+      "source_time": 11.229166666666666,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 4.680475332117787e-07,
+      "index": 119,
+      "sample": 89,
+      "hash": "cdf56e8e5f076ef0fd1957960c43e600c1c7f7bad7e6f2524a514578dfbe7a4c"
+    },
+    {
+      "subframe": 270.75,
+      "source_time": 11.239583333333334,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 5.175254622673358e-07,
+      "index": 120,
+      "sample": 90,
+      "hash": "b16e902ecb77ba6ac85f3f321f68dee96ece334ceeebe5659b6f8e0688f2f4b4"
+    },
+    {
+      "subframe": 271.0,
+      "source_time": 11.25,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 6.273621585407435e-07,
+      "index": 121
+    },
+    {
+      "subframe": 271.25,
+      "source_time": 11.260416666666666,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 4.642979472104053e-07,
+      "index": 122,
+      "sample": 91,
+      "hash": "9c93b76f9491569993191f6b8854f37a70e8cdeb99977986efea872ec8ae1607"
+    },
+    {
+      "subframe": 271.5,
+      "source_time": 11.270833333333334,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 3.0932150137832654e-07,
+      "index": 123,
+      "sample": 92,
+      "hash": "91d699d67357bb7a6ec9a4bd2bb7ae962e562898be879ba63f833c8e146f8e42"
+    },
+    {
+      "subframe": 271.75,
+      "source_time": 11.28125,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 4.4943436257193466e-07,
+      "index": 124,
+      "sample": 93,
+      "hash": "c7cf21d7a93d782e33849b7350cbf33a2a69e22241f5a53a99354d3866853255"
+    },
+    {
+      "subframe": 272.0,
+      "source_time": 11.291666666666666,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 5.729382624505643e-07,
+      "index": 125
+    },
+    {
+      "subframe": 272.25,
+      "source_time": 11.302083333333334,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 5.599643933924193e-07,
+      "index": 126,
+      "sample": 94,
+      "hash": "30e0054423e6aa62e9a4a31ce42560b261952fcbb05c69d221ace8f4073111be"
+    },
+    {
+      "subframe": 272.5,
+      "source_time": 11.3125,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 3.272182748972093e-07,
+      "index": 127,
+      "sample": 95,
+      "hash": "68e703fbd30935ac95ed2a588a560b8e7f7535a4e90d476bad001948bc600ca6"
+    },
+    {
+      "subframe": 272.75,
+      "source_time": 11.322916666666666,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 4.7174027315825307e-07,
+      "index": 128,
+      "sample": 96,
+      "hash": "c62867b5754afbfc676085bedf2d0893706bda5e59f8249af14e105ca4e20ada"
+    },
+    {
+      "subframe": 273.0,
+      "source_time": 11.333333333333334,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 4.916325802257291e-07,
+      "index": 129
+    },
+    {
+      "subframe": 273.25,
+      "source_time": 11.34375,
+      "turn_degrees": 0.5637105066008147,
+      "deviation_m": 4.5720901264617853e-07,
+      "index": 130,
+      "sample": 97,
+      "hash": "4adc8a34ddd9827754de5998255ae350ee60aa74cd602c57692b7920e8d3ffbf"
+    },
+    {
+      "subframe": 273.5,
+      "source_time": 11.354166666666666,
+      "turn_degrees": 0.5637105066008147,
+      "deviation_m": 3.812455658635126e-07,
+      "index": 131,
+      "sample": 98,
+      "hash": "c9ea6e949d27ff807cef48e8c865e51ddc709059cd206ce476c1477f03cd59ad"
+    },
+    {
+      "subframe": 273.75,
+      "source_time": 11.364583333333334,
+      "turn_degrees": 0.5609267242663584,
+      "deviation_m": 9.153105760419789e-07,
+      "index": 132,
+      "sample": 99,
+      "hash": "73d5cbc2b89ee1b72ea05e7c552c4b6735e743dba463de4403ec3e3460303ef2"
+    },
+    {
+      "subframe": 274.0,
+      "source_time": 11.375,
+      "turn_degrees": 0.5595296304159735,
+      "deviation_m": 4.998682047430469e-07,
+      "index": 133
+    },
+    {
+      "subframe": 274.25,
+      "source_time": 11.385416666666666,
+      "turn_degrees": 0.5567249839880369,
+      "deviation_m": 4.3525001278366967e-07,
+      "index": 134,
+      "sample": 100,
+      "hash": "987c6308ff9a7ac99c5387e2910d9b3b4b7440e0100db2df0f6a61f01634e7f0"
+    },
+    {
+      "subframe": 274.5,
+      "source_time": 11.395833333333334,
+      "turn_degrees": 0.5539060902123787,
+      "deviation_m": 3.7038163199187034e-07,
+      "index": 135,
+      "sample": 101,
+      "hash": "447db8f852862aaebf9d639a42d6df2111cb6768b2da4b856e829bb5f6261665"
+    },
+    {
+      "subframe": 274.75,
+      "source_time": 11.40625,
+      "turn_degrees": 0.5510727890064399,
+      "deviation_m": 5.599643933924193e-07,
+      "index": 136,
+      "sample": 102,
+      "hash": "8cd53d2c9e7cd5b85f29edda155b59209f44a843a6f6258a713613984166e9fc"
+    },
+    {
+      "subframe": 275.0,
+      "source_time": 11.416666666666666,
+      "turn_degrees": 0.5482248135659561,
+      "deviation_m": 6.237725406535664e-07,
+      "index": 137
+    },
+    {
+      "subframe": 275.25,
+      "source_time": 11.427083333333334,
+      "turn_degrees": 0.5453620038083687,
+      "deviation_m": 6.102070506946526e-07,
+      "index": 138,
+      "sample": 103,
+      "hash": "3abb6cbe4169d59e84df3ae39090e15efa9ef9404fd3128cdbe321b897101c72"
+    },
+    {
+      "subframe": 275.5,
+      "source_time": 11.4375,
+      "turn_degrees": 0.5424840929294132,
+      "deviation_m": 3.881440967005019e-07,
+      "index": 139,
+      "sample": 104,
+      "hash": "ea1266f16a24afc687dfe662707ce268a7fd3cef339a17440dccbac93fec1ced"
+    },
+    {
+      "subframe": 275.75,
+      "source_time": 11.447916666666666,
+      "turn_degrees": 0.5395908141248253,
+      "deviation_m": 5.421831925194946e-07,
+      "index": 140,
+      "sample": 105,
+      "hash": "d49fd86321932b14c1ae9b34e9eb8274cc602a540fdd353a9b6a109d830d2205"
+    },
+    {
+      "subframe": 276.0,
+      "source_time": 11.458333333333334,
+      "turn_degrees": 0.5352215741292798,
+      "deviation_m": 4.0411949157714845e-07,
+      "index": 141
+    },
+    {
+      "subframe": 276.25,
+      "source_time": 11.46875,
+      "turn_degrees": 0.5322888082935527,
+      "deviation_m": 9.081456081138605e-07,
+      "index": 142,
+      "sample": 106,
+      "hash": "4658e42edbf59c65d031f8f16ac358ff23151708d77ce0cdd77b7a9dea667dab"
+    },
+    {
+      "subframe": 276.5,
+      "source_time": 11.479166666666666,
+      "turn_degrees": 0.5293398207585469,
+      "deviation_m": 3.959546197907912e-07,
+      "index": 143,
+      "sample": 107,
+      "hash": "4473b0a1e0024dc512bcd73357ba4600edf038f72100738298f3810243aacd39"
+    },
+    {
+      "subframe": 276.75,
+      "source_time": 11.489583333333334,
+      "turn_degrees": 0.5248852567592291,
+      "deviation_m": 4.717132261569318e-07,
+      "index": 144,
+      "sample": 108,
+      "hash": "d99455cdf20a3a89348d5c6a5e8241d73d0fe9b82f06a6b69eb252707897473a"
+    },
+    {
+      "subframe": 277.0,
+      "source_time": 11.5,
+      "turn_degrees": 0.5218944343155569,
+      "deviation_m": 8.2424526935003e-07,
+      "index": 145
+    },
+    {
+      "subframe": 277.25,
+      "source_time": 11.510416666666666,
+      "turn_degrees": 0.515860762596644,
+      "deviation_m": 4.642979472104053e-07,
+      "index": 146,
+      "sample": 109,
+      "hash": "cd11d4d77968b62fe9c21696841525fd553d06d1593a4fedf2362949d0bddbeb"
+    },
+    {
+      "subframe": 277.5,
+      "source_time": 11.520833333333334,
+      "turn_degrees": 0.5112888047209667,
+      "deviation_m": 8.28198506751133e-07,
+      "index": 147,
+      "sample": 110,
+      "hash": "fc9c6bf7e0d3bf00fd7350ebf783d0df054d2fce4ff7a5bbd737e412766cfd95"
+    },
+    {
+      "subframe": 277.75,
+      "source_time": 11.53125,
+      "turn_degrees": 0.5082179409979585,
+      "deviation_m": 6.905596899181945e-07,
+      "index": 148,
+      "sample": 111,
+      "hash": "efa1ab163b30f4fe7fe38c3833a8608ed934f89ebc9d20fff8ac6cc6be23ba49"
+    },
+    {
+      "subframe": 278.0,
+      "source_time": 11.541666666666666,
+      "turn_degrees": 0.5035766140135233,
+      "deviation_m": 7.240395905936078e-07,
+      "index": 149
+    },
+    {
+      "subframe": 278.25,
+      "source_time": 11.552083333333334,
+      "turn_degrees": 0.49732074770317336,
+      "deviation_m": 6.516231004412671e-07,
+      "index": 150,
+      "sample": 112,
+      "hash": "b6620ac1db862375979e8e9eb5c35b8cb310676ca358fcb66c172850af1559c5"
+    },
+    {
+      "subframe": 278.5,
+      "source_time": 11.5625,
+      "turn_degrees": 0.4925767010769235,
+      "deviation_m": 4.140992533755665e-07,
+      "index": 151,
+      "sample": 113,
+      "hash": "21d44353f0cb31278efa577f4b5a970664def4818ef5758652c2d81c51e70d95"
+    },
+    {
+      "subframe": 278.75,
+      "source_time": 11.572916666666666,
+      "turn_degrees": 0.4877864973129231,
+      "deviation_m": 5.111752161012081e-07,
+      "index": 152,
+      "sample": 114,
+      "hash": "667e771ecbc6dae452d9da8abb45db09d3121e0e5e57d664802fb2b68a7aa060"
+    },
+    {
+      "subframe": 279.0,
+      "source_time": 11.583333333333334,
+      "turn_degrees": 0.4813254585232084,
+      "deviation_m": 6.664909396573959e-07,
+      "index": 153
+    },
+    {
+      "subframe": 279.25,
+      "source_time": 11.59375,
+      "turn_degrees": 0.47477653440878265,
+      "deviation_m": 7.624911317270252e-07,
+      "index": 154,
+      "sample": 115,
+      "hash": "580ea4897cbf1f4ad5c00087735cc768a6ebcd786e6fbe27e93e9960bc8d4b92"
+    },
+    {
+      "subframe": 279.5,
+      "source_time": 11.604166666666666,
+      "turn_degrees": 0.4698049037449539,
+      "deviation_m": 4.3525001278366967e-07,
+      "index": 155,
+      "sample": 116,
+      "hash": "b4f60a4a0e59489c53cf33b7249f51eb947b62601b9602106ac20278c799ad09"
+    },
+    {
+      "subframe": 279.75,
+      "source_time": 11.614583333333334,
+      "turn_degrees": 0.4664610458985566,
+      "deviation_m": 9.597306174053797e-07,
+      "index": 156,
+      "sample": 117,
+      "hash": "6fb77309e6f2b8024d841a84f2b5688646f765152617a7940f588fae142ca8e0"
+    },
+    {
+      "subframe": 280.0,
+      "source_time": 11.625,
+      "turn_degrees": 0.46139982236272425,
+      "deviation_m": 3.2329559326171877e-07,
+      "index": 157
+    },
+    {
+      "subframe": 280.25,
+      "source_time": 11.635416666666666,
+      "turn_degrees": 0.4545638702205993,
+      "deviation_m": 6.774277107986727e-07,
+      "index": 158,
+      "sample": 118,
+      "hash": "0ff72cb08c8bd56272419813f47a427e5a00981ee4f8b989614ef5b9814f0b4b"
+    },
+    {
+      "subframe": 280.5,
+      "source_time": 11.645833333333334,
+      "turn_degrees": 0.4476235442502201,
+      "deviation_m": 6.102070506946526e-07,
+      "index": 159,
+      "sample": 119,
+      "hash": "0a4cd213dd1df2aecf94e66ab8f1bf85f640d6b77a7f2b85df5447cee6233ef1"
+    },
+    {
+      "subframe": 280.75,
+      "source_time": 11.65625,
+      "turn_degrees": 0.5020199178521422,
+      "deviation_m": 9.285958944208107e-07,
+      "index": 160,
+      "sample": 120,
+      "hash": "fcdd51d78bb042f538bd019fb10e0d1641974887f6dd6396c3d49dc7532b4539"
+    },
+    {
+      "subframe": 281.0,
+      "source_time": 11.666666666666666,
+      "turn_degrees": 0.6129341324843627,
+      "deviation_m": 5.111752161012081e-07,
+      "index": 161
+    },
+    {
+      "subframe": 281.25,
+      "source_time": 11.677083333333334,
+      "turn_degrees": 0.7241537846385298,
+      "deviation_m": 5.175254622673358e-07,
+      "index": 162,
+      "sample": 121,
+      "hash": "370a23063cb3a5ed1282e8faa80e3d63f84385fdd9d35c0c41134a7bd5428019"
+    },
+    {
+      "subframe": 281.5,
+      "source_time": 11.6875,
+      "turn_degrees": 0.8308601224943465,
+      "deviation_m": 4.642979472104053e-07,
+      "index": 163,
+      "sample": 122,
+      "hash": "9ba8ac8582bec3608965ca2e0f662d3fd3709c064bd8822d70c602d30c71cf9e"
+    },
+    {
+      "subframe": 281.75,
+      "source_time": 11.697916666666666,
+      "turn_degrees": 0.92956206561229,
+      "deviation_m": 7.046064099599307e-07,
+      "index": 164,
+      "sample": 123,
+      "hash": "539bd5cd69eed8feaa775c48bf04ca0e077401f08eb60c2caae9596a4bf5a5da"
+    },
+    {
+      "subframe": 282.0,
+      "source_time": 11.708333333333334,
+      "turn_degrees": 1.0225801707628723,
+      "deviation_m": 6.664909396573959e-07,
+      "index": 165
+    },
+    {
+      "subframe": 282.25,
+      "source_time": 11.71875,
+      "turn_degrees": 1.107108670940246,
+      "deviation_m": 5.657672882080079e-07,
+      "index": 166,
+      "sample": 124,
+      "hash": "2e264ea14e1c9b715f4a62de34f323a8efdbab98b638441bd3aafa30958f0df1"
+    },
+    {
+      "subframe": 282.5,
+      "source_time": 11.729166666666666,
+      "turn_degrees": 1.182982574387273,
+      "deviation_m": 5.884068614163627e-07,
+      "index": 167,
+      "sample": 125,
+      "hash": "ef5afbeebc0c59dd75992e989b8f7c00713668038906e73c1264ad64e30b1156"
+    },
+    {
+      "subframe": 282.75,
+      "source_time": 11.739583333333334,
+      "turn_degrees": 1.2498995385114748,
+      "deviation_m": 5.175254622673358e-07,
+      "index": 168,
+      "sample": 126,
+      "hash": "bf7e6dd3841700b449cf543d5c53906d45a32c803292a62661563ed450108c87"
+    },
+    {
+      "subframe": 283.0,
+      "source_time": 11.75,
+      "turn_degrees": 1.3092334985530814,
+      "deviation_m": 6.048306723195868e-07,
+      "index": 169
+    },
+    {
+      "subframe": 283.25,
+      "source_time": 11.760416666666666,
+      "turn_degrees": 1.359099429022875,
+      "deviation_m": 4.849433898925782e-07,
+      "index": 170,
+      "sample": 127,
+      "hash": "0824ca907147a75d4442cbaf97d0982de3d20ce8e62404433b8e6946f23bc225"
+    },
+    {
+      "subframe": 283.5,
+      "source_time": 11.770833333333334,
+      "turn_degrees": 1.399390821658486,
+      "deviation_m": 8.705000255673393e-07,
+      "index": 171,
+      "sample": 128,
+      "hash": "c45179799bddaed59b40148c76af43a806d9a191e802660f271b88420a86c23c"
+    },
+    {
+      "subframe": 283.75,
+      "source_time": 11.78125,
+      "turn_degrees": 1.432010311030586,
+      "deviation_m": 5.657672882080079e-07,
+      "index": 172,
+      "sample": 129,
+      "hash": "a367e85151972c15c16675d9732fc9e218f12dde0aa8a0a4783f6d41b535d18d"
+    },
+    {
+      "subframe": 284.0,
+      "source_time": 11.791666666666666,
+      "turn_degrees": 1.4563985686791743,
+      "deviation_m": 6.858135189692677e-07,
+      "index": 173
+    },
+    {
+      "subframe": 284.25,
+      "source_time": 11.802083333333334,
+      "turn_degrees": 1.4719013905478109,
+      "deviation_m": 8.2424526935003e-07,
+      "index": 174,
+      "sample": 130,
+      "hash": "e78f01afa6b2d5703ab6315448a234d405593cc39394aac6040bd288393cf7f7"
+    },
+    {
+      "subframe": 284.5,
+      "source_time": 11.8125,
+      "turn_degrees": 1.4803851258272014,
+      "deviation_m": 8.438262716581051e-07,
+      "index": 175,
+      "sample": 131,
+      "hash": "39150948a2917760b8ac561736c0787be923b2977ebcc443736a8b0b54d33dce"
+    },
+    {
+      "subframe": 284.75,
+      "source_time": 11.822916666666666,
+      "turn_degrees": 1.5430342889372028,
+      "deviation_m": 7.092268293680977e-07,
+      "index": 176,
+      "sample": 132,
+      "hash": "5badbcfcad608399edab064d9bc695727d17d93e22274206f5d04d6e911ded31"
+    },
+    {
+      "subframe": 285.0,
+      "source_time": 11.833333333333334,
+      "turn_degrees": 1.5978579762490737,
+      "deviation_m": 8.705000255673393e-07,
+      "index": 177
+    },
+    {
+      "subframe": 285.25,
+      "source_time": 11.84375,
+      "turn_degrees": 1.64516290594523,
+      "deviation_m": 6.713737224410123e-07,
+      "index": 178,
+      "sample": 133,
+      "hash": "c18dbf155e6067219d0ff41ff977586d58eab4399c8f2afe2023fd915c3bfd28"
+    },
+    {
+      "subframe": 285.5,
+      "source_time": 11.854166666666666,
+      "turn_degrees": 1.6827936197340037,
+      "deviation_m": 1.0722501792244727e-06,
+      "index": 179,
+      "sample": 134,
+      "hash": "7ce82bedf193b5790cf89b172563fdeaa7ab758c93283cd2ac858a2b800763c4"
+    },
+    {
+      "subframe": 285.75,
+      "source_time": 11.864583333333334,
+      "turn_degrees": 1.7113885268593794,
+      "deviation_m": 7.624911317270252e-07,
+      "index": 180,
+      "sample": 135,
+      "hash": "a7caedf15eea859804bc1534e65b7051cbfcf8f46af6859db705ac4425089293"
+    },
+    {
+      "subframe": 286.0,
+      "source_time": 11.875,
+      "turn_degrees": 1.7322990442816677,
+      "deviation_m": 8.122701252841907e-07,
+      "index": 181
+    },
+    {
+      "subframe": 286.25,
+      "source_time": 11.885416666666666,
+      "turn_degrees": 1.7449045852817493,
+      "deviation_m": 6.858135189692677e-07,
+      "index": 182,
+      "sample": 136,
+      "hash": "dfd713296b5ae07cbb39950cc9c84dc36031737c4eb189cfe819dc7b548b07e2"
+    },
+    {
+      "subframe": 286.5,
+      "source_time": 11.895833333333334,
+      "turn_degrees": 1.750279090384903,
+      "deviation_m": 4.849433898925782e-07,
+      "index": 183,
+      "sample": 137,
+      "hash": "ef3608864f0b8c16fa2e3c9a2535b5f9fb4cf168b9c49ff2e195ac34f2bc9338"
+    },
+    {
+      "subframe": 286.75,
+      "source_time": 11.90625,
+      "turn_degrees": 1.7489370649347014,
+      "deviation_m": 6.664909396573959e-07,
+      "index": 184,
+      "sample": 138,
+      "hash": "6fa9ed04acad4f02b95da2c7d066af281e5395d89f8c49ac260511f056bf739c"
+    },
+    {
+      "subframe": 287.0,
+      "source_time": 11.916666666666666,
+      "turn_degrees": 1.7399632635823625,
+      "deviation_m": 2.2860450632308927e-07,
+      "index": 185
+    },
+    {
+      "subframe": 287.25,
+      "source_time": 11.927083333333334,
+      "turn_degrees": 1.7255082354210882,
+      "deviation_m": 9.425605260622774e-07,
+      "index": 186,
+      "sample": 139,
+      "hash": "ef6f3694d4c4c2c22eebc9fba8563fc3560ec17f3708960c4da686ef127057b7"
+    },
+    {
+      "subframe": 287.5,
+      "source_time": 11.9375,
+      "turn_degrees": 1.7054324951814226,
+      "deviation_m": 8.28198506751133e-07,
+      "index": 187,
+      "sample": 140,
+      "hash": "693af2935c134e21154a9b17dba08b413b9f484623bbe9b336bdb1ea98be6fbb"
+    },
+    {
+      "subframe": 287.75,
+      "source_time": 11.947916666666666,
+      "turn_degrees": 1.6795346590045557,
+      "deviation_m": 3.7038163199187034e-07,
+      "index": 188,
+      "sample": 141,
+      "hash": "0f59004ae03eace8a3c6185f2f3ef22d44b492cbc6db8299f62ee0b6c3a7d08c"
+    },
+    {
+      "subframe": 288.0,
+      "source_time": 11.958333333333334,
+      "turn_degrees": 1.6480150435322392,
+      "deviation_m": 3.614554616796631e-07,
+      "index": 189
+    },
+    {
+      "subframe": 288.25,
+      "source_time": 11.96875,
+      "turn_degrees": 1.6129717975001368,
+      "deviation_m": 3.959546197907912e-07,
+      "index": 190,
+      "sample": 142,
+      "hash": "9c38c46cbf9eecdcb8565739ad9886c1fba059531929d80fa64307a551436895"
+    },
+    {
+      "subframe": 288.5,
+      "source_time": 11.979166666666666,
+      "turn_degrees": 1.5736723831197643,
+      "deviation_m": 3.7038163199187034e-07,
+      "index": 191,
+      "sample": 143,
+      "hash": "bb9da023a01921c0d59f87fbda0acc6f739986a81c939550f6f5a174729d40a6"
+    },
+    {
+      "subframe": 288.75,
+      "source_time": 11.989583333333334,
+      "turn_degrees": 1.5313230758315697,
+      "deviation_m": 7.407632639837407e-07,
+      "index": 192,
+      "sample": 144,
+      "hash": "17cb0b187f1de413c013a3859a302fdb4f528f2ceeb35d01973022153317f889"
+    },
+    {
+      "subframe": 289.0,
+      "source_time": 12.0,
+      "turn_degrees": 1.4861896126829486,
+      "deviation_m": 1.0199514838070926e-06,
+      "index": 193
+    },
+    {
+      "subframe": 289.25,
+      "source_time": 12.010416666666666,
+      "turn_degrees": 1.4380100986079134,
+      "deviation_m": 6.102070506946526e-07,
+      "index": 194,
+      "sample": 145,
+      "hash": "78fac7df0611ec78abe463bf4b597c5d766df27d7ae26957f2d35bb85a8aaee9"
+    },
+    {
+      "subframe": 289.5,
+      "source_time": 12.020833333333334,
+      "turn_degrees": 1.3881594293420463,
+      "deviation_m": 9.460194753966221e-07,
+      "index": 195,
+      "sample": 146,
+      "hash": "92736019ee94371c10c51fa570e1123a33e778e9066ebc827a234ced5a3036a1"
+    },
+    {
+      "subframe": 289.75,
+      "source_time": 12.03125,
+      "turn_degrees": 1.3370363171781472,
+      "deviation_m": 1.168457543358213e-06,
+      "index": 196,
+      "sample": 147,
+      "hash": "dd30954cbcaa36aa9173421d502afce0adceb032f02a52696e4c22d514891855"
+    },
+    {
+      "subframe": 290.0,
+      "source_time": 12.041666666666666,
+      "turn_degrees": 1.316387908265258,
+      "deviation_m": 8.212678534690899e-07,
+      "index": 197
+    },
+    {
+      "subframe": 290.25,
+      "source_time": 12.052083333333334,
+      "turn_degrees": 1.3648461794357944,
+      "deviation_m": 8.74244128977508e-07,
+      "index": 198,
+      "sample": 148,
+      "hash": "15dac59f13d779a72823261e767c43d2bd377ad50be44e1e76157466a5600f6f"
+    },
+    {
+      "subframe": 290.5,
+      "source_time": 12.0625,
+      "turn_degrees": 1.4049729004793847,
+      "deviation_m": 7.138173422062732e-07,
+      "index": 199,
+      "sample": 149,
+      "hash": "723e59441934f3017461e4965f2d5bfcd54c077e3c685619c7dc8ee4ed2fe07f"
+    },
+    {
+      "subframe": 290.75,
+      "source_time": 12.072916666666666,
+      "turn_degrees": 1.4352860270678418,
+      "deviation_m": 6.917411444858827e-07,
+      "index": 200,
+      "sample": 150,
+      "hash": "95f0c1708da30a28812c8423c435842a328958aac9a6ebbdcfa37125220d03d0"
+    },
+    {
+      "subframe": 291.0,
+      "source_time": 12.083333333333334,
+      "turn_degrees": 1.4590832599098125,
+      "deviation_m": 1.2015336287834581e-06,
+      "index": 201
+    },
+    {
+      "subframe": 291.25,
+      "source_time": 12.09375,
+      "turn_degrees": 1.5138448351889187,
+      "deviation_m": 8.74244128977508e-07,
+      "index": 202,
+      "sample": 151,
+      "hash": "9269c61959f317923459f448d3a6af588bebcce8cb69bc84e031a4c6fc7de538"
+    },
+    {
+      "subframe": 291.5,
+      "source_time": 12.104166666666666,
+      "turn_degrees": 1.573174953249117,
+      "deviation_m": 8.826102921245441e-07,
+      "index": 203,
+      "sample": 152,
+      "hash": "d9f5bbc15da7d75ae47744f99860d0b159cf89d9ecaacd5e53494d812a77088e"
+    },
+    {
+      "subframe": 291.75,
+      "source_time": 12.114583333333334,
+      "turn_degrees": 1.6240943336766795,
+      "deviation_m": 6.713737224410123e-07,
+      "index": 204,
+      "sample": 153,
+      "hash": "833fcc424f9c7228f3325dab0a414a715024a17e6a328dea42b5b54ff295b0ab"
+    },
+    {
+      "subframe": 292.0,
+      "source_time": 12.125,
+      "turn_degrees": 1.6654950984438885,
+      "deviation_m": 7.092268293680977e-07,
+      "index": 205
+    },
+    {
+      "subframe": 292.25,
+      "source_time": 12.135416666666666,
+      "turn_degrees": 1.698534324284827,
+      "deviation_m": 6.905596899181945e-07,
+      "index": 206,
+      "sample": 154,
+      "hash": "782e89b48af25fab5fb58ebe310fe9a225000a566dfb0938cccd0ebeded1ad87"
+    },
+    {
+      "subframe": 292.5,
+      "source_time": 12.145833333333334,
+      "turn_degrees": 1.7227843773244285,
+      "deviation_m": 7.274150848388672e-07,
+      "index": 207,
+      "sample": 155,
+      "hash": "547b11b26fa9cbc419c684c1ada81e84d0add550363bb55c208ff6b4ffe0ed91"
+    },
+    {
+      "subframe": 292.75,
+      "source_time": 12.15625,
+      "turn_degrees": 1.7399632635823625,
+      "deviation_m": 6.67714982818361e-07,
+      "index": 208,
+      "sample": 156,
+      "hash": "e2ff7efc16fe5b01e58dda90b6a32fb336f505fa29dc26b0c176e399cbdbab9c"
+    },
+    {
+      "subframe": 293.0,
+      "source_time": 12.166666666666666,
+      "turn_degrees": 1.7489370649347014,
+      "deviation_m": 9.86581409867698e-07,
+      "index": 209
+    },
+    {
+      "subframe": 293.25,
+      "source_time": 12.177083333333334,
+      "turn_degrees": 1.750279090384903,
+      "deviation_m": 3.7038163199187034e-07,
+      "index": 210,
+      "sample": 157,
+      "hash": "67035511c18ba38c283cc308fd3bcdb0ed7f899c521e3701250b38c35b0d22f2"
+    },
+    {
+      "subframe": 293.5,
+      "source_time": 12.1875,
+      "turn_degrees": 1.7449045852817493,
+      "deviation_m": 6.007668143917291e-07,
+      "index": 211,
+      "sample": 158,
+      "hash": "17663bbbed4de07794fb0473f16462df3b5e7b77eb99f06bf2b5c68d828b6a88"
+    },
+    {
+      "subframe": 293.75,
+      "source_time": 12.197916666666666,
+      "turn_degrees": 1.7332024435211077,
+      "deviation_m": 6.312548256235971e-07,
+      "index": 212,
+      "sample": 159,
+      "hash": "da7dea65dc7f2126a4f9e49bb6c39dd16ff8803f9107a54df89efccf00c534b2"
+    },
+    {
+      "subframe": 294.0,
+      "source_time": 12.208333333333334,
+      "turn_degrees": 1.7154997671311982,
+      "deviation_m": 5.421831925194946e-07,
+      "index": 213
+    },
+    {
+      "subframe": 294.25,
+      "source_time": 12.21875,
+      "turn_degrees": 1.6920706174524678,
+      "deviation_m": 1.1458765249011286e-06,
+      "index": 214,
+      "sample": 160,
+      "hash": "e0f8ba5b4b1872e54085859664c3d9e7868e03d73ede72f38fbe9e73396b1920"
+    },
+    {
+      "subframe": 294.5,
+      "source_time": 12.229166666666666,
+      "turn_degrees": 1.6636142351011964,
+      "deviation_m": 9.884419107740565e-07,
+      "index": 215,
+      "sample": 161,
+      "hash": "c3ffbb99619603a5cd60c6860d156598af20370a935a2110c793ca4ff49d5d8f"
+    },
+    {
+      "subframe": 294.75,
+      "source_time": 12.239583333333334,
+      "turn_degrees": 1.6298673376292212,
+      "deviation_m": 5.111752161012081e-07,
+      "index": 216,
+      "sample": 162,
+      "hash": "0a571f911200dfa8d6020aa5aba5b3044eb41af87fa853e6a5f65ae2f82c0264"
+    },
+    {
+      "subframe": 295.0,
+      "source_time": 12.25,
+      "turn_degrees": 1.5924605259791769,
+      "deviation_m": 1.0607655548357647e-06,
+      "index": 217
+    },
+    {
+      "subframe": 295.25,
+      "source_time": 12.260416666666666,
+      "turn_degrees": 1.552137863883772,
+      "deviation_m": 6.811092060853954e-07,
+      "index": 218,
+      "sample": 163,
+      "hash": "117f40730b2fe6009b88fee606ebcdf21811a2de6be4ee7fb85ec98d0fa8608d"
+    },
+    {
+      "subframe": 295.5,
+      "source_time": 12.270833333333334,
+      "turn_degrees": 1.5076277622186203,
+      "deviation_m": 5.063602715971501e-07,
+      "index": 219,
+      "sample": 164,
+      "hash": "f332380e1c23a9f8e0f484f5b3c8c37b2f4ad95ef584c783489d759f8b6d00e7"
+    },
+    {
+      "subframe": 295.75,
+      "source_time": 12.28125,
+      "turn_degrees": 1.4601557063312103,
+      "deviation_m": 6.312548256235971e-07,
+      "index": 220,
+      "sample": 165,
+      "hash": "44fd17e9ea641475a3a85c0bcf375628ffb948b976efc55d65ee675b7edb0f4a"
+    },
+    {
+      "subframe": 296.0,
+      "source_time": 12.291666666666666,
+      "turn_degrees": 1.411642153317079,
+      "deviation_m": 5.884068614163627e-07,
+      "index": 221
+    },
+    {
+      "subframe": 296.25,
+      "source_time": 12.302083333333334,
+      "turn_degrees": 1.3614010960514635,
+      "deviation_m": 6.048306723195868e-07,
+      "index": 222,
+      "sample": 166,
+      "hash": "5460d6126cab15f95332e3e51deebd94ff6bae4bdb29926d8a831293cc777307"
+    },
+    {
+      "subframe": 296.5,
+      "source_time": 12.3125,
+      "turn_degrees": 1.3098311401054574,
+      "deviation_m": 6.115437599650512e-07,
+      "index": 223,
+      "sample": 167,
+      "hash": "d470760722610e3e81c22dcc19d61efdf35baedb05ce80dc49725cfc0c553f1a"
+    },
+    {
+      "subframe": 296.75,
+      "source_time": 12.322916666666666,
+      "turn_degrees": 1.2573915089790384,
+      "deviation_m": 4.798653087026898e-07,
+      "index": 224,
+      "sample": 168,
+      "hash": "196676bb0514caa31411cea9a16ebe093dcb98af9947da68cca44c8862ac77ec"
+    },
+    {
+      "subframe": 297.0,
+      "source_time": 12.333333333333334,
+      "turn_degrees": 1.2046185859654637,
+      "deviation_m": 8.486509323120118e-07,
+      "index": 225
+    },
+    {
+      "subframe": 297.25,
+      "source_time": 12.34375,
+      "turn_degrees": 1.1521457643885464,
+      "deviation_m": 7.451595237308237e-07,
+      "index": 226,
+      "sample": 169,
+      "hash": "442a371a5a6b4f997ddcbcff46acb3638db326e04138f220cab5bff703dfdd18"
+    },
+    {
+      "subframe": 297.5,
+      "source_time": 12.354166666666666,
+      "turn_degrees": 1.1014383332686661,
+      "deviation_m": 9.064018229346255e-07,
+      "index": 227,
+      "sample": 170,
+      "hash": "6624ddca4153f46a4e881c62b4af2452107973e37834414eebfeb25c266e882f"
+    },
+    {
+      "subframe": 297.75,
+      "source_time": 12.364583333333334,
+      "turn_degrees": 1.0505186326759863,
+      "deviation_m": 5.822161450507529e-07,
+      "index": 228,
+      "sample": 171,
+      "hash": "95b731dc57f6c703cf9fb96325a1c579f65541b3f56f94cac9a25865f88d0dba"
+    },
+    {
+      "subframe": 298.0,
+      "source_time": 12.375,
+      "turn_degrees": 1.0009192930272346,
+      "deviation_m": 5.421831925194946e-07,
+      "index": 229
+    },
+    {
+      "subframe": 298.25,
+      "source_time": 12.385416666666666,
+      "turn_degrees": 0.955307503193301,
+      "deviation_m": 5.315362027252248e-07,
+      "index": 230,
+      "sample": 172,
+      "hash": "3df62fa1e880c8d1dbe000f9a82011dd128069011b1c2f8573b5499380acf4ce"
+    },
+    {
+      "subframe": 298.5,
+      "source_time": 12.395833333333334,
+      "turn_degrees": 0.9099900518239127,
+      "deviation_m": 6.048306723195868e-07,
+      "index": 231,
+      "sample": 173,
+      "hash": "5ba0ac291a147213f84ccf740a2db96d35cc23c8a0e0d1adb3e121f0b951c86f"
+    },
+    {
+      "subframe": 298.75,
+      "source_time": 12.40625,
+      "turn_degrees": 0.86772329377514,
+      "deviation_m": 1.0354945917529516e-06,
+      "index": 232,
+      "sample": 174,
+      "hash": "ce16f766c227c45891d48ab45b52786df76aa08f8387423a0b1df8f46c65f8df"
+    },
+    {
+      "subframe": 299.0,
+      "source_time": 12.416666666666666,
+      "turn_degrees": 0.8280292225267878,
+      "deviation_m": 7.498023071145703e-07,
+      "index": 233
+    },
+    {
+      "subframe": 299.25,
+      "source_time": 12.427083333333334,
+      "turn_degrees": 0.7922836943097905,
+      "deviation_m": 1.254724317081487e-06,
+      "index": 234,
+      "sample": 175,
+      "hash": "59ccc65bedaaca3c414e619deae2c04eb9f97d7c79223c9bb2c668790a61e567"
+    },
+    {
+      "subframe": 299.5,
+      "source_time": 12.4375,
+      "turn_degrees": 0.7579516417250156,
+      "deviation_m": 1.1201110520292361e-06,
+      "index": 235,
+      "sample": 176,
+      "hash": "c87817e78ed7a558f55bd1facdb6e302d2f0894f98b66a3db42c4e5da6608146"
+    },
+    {
+      "subframe": 299.75,
+      "source_time": 12.447916666666666,
+      "turn_degrees": 0.7273890531492944,
+      "deviation_m": 3.959546197907912e-07,
+      "index": 236,
+      "sample": 177,
+      "hash": "6505f8d5df3f994657c5f0dc11b078e7c57b6cba0e12df49bb8cf48f0b48e35d"
+    },
+    {
+      "subframe": 300.0,
+      "source_time": 12.458333333333334,
+      "turn_degrees": 0.70108903622419,
+      "deviation_m": 9.85131924381585e-07,
+      "index": 237
+    },
+    {
+      "subframe": 300.25,
+      "source_time": 12.46875,
+      "turn_degrees": 0.6760825397340098,
+      "deviation_m": 5.051493644714356e-07,
+      "index": 238,
+      "sample": 178,
+      "hash": "22ed35b4276bfb2fa7252592945f3e1ebc462189514153c1828e932ccb265123"
+    },
+    {
+      "subframe": 300.5,
+      "source_time": 12.479166666666666,
+      "turn_degrees": 0.656106904454367,
+      "deviation_m": 4.849433898925782e-07,
+      "index": 239,
+      "sample": 179,
+      "hash": "b9188d4c830d7a063be7500248b1ccb28fa18a898f436d5d4517db2a9f4eb665"
+    },
+    {
+      "subframe": 300.75,
+      "source_time": 12.489583333333334,
+      "turn_degrees": 0.6477026234849308,
+      "deviation_m": 4.998682047430469e-07,
+      "index": 240,
+      "sample": 180,
+      "hash": "2a8246621a6903fb5967f292f0d35f86cc754b54eb3dc24fc8f4a4d6e1159b30"
+    },
+    {
+      "subframe": 301.0,
+      "source_time": 12.5,
+      "turn_degrees": 0.6691004322158172,
+      "deviation_m": 6.115437599650512e-07,
+      "index": 241
+    },
+    {
+      "subframe": 301.25,
+      "source_time": 12.510416666666666,
+      "turn_degrees": 0.6921002938330417,
+      "deviation_m": 2.1479245606166402e-07,
+      "index": 242,
+      "sample": 181,
+      "hash": "bf0c74c7f3fa57b1fa5981bb7c866f49ba565752e72de782349b2285cdea98ca"
+    },
+    {
+      "subframe": 301.5,
+      "source_time": 12.520833333333334,
+      "turn_degrees": 0.7165480488326033,
+      "deviation_m": 5.365057251515681e-07,
+      "index": 243,
+      "sample": 182,
+      "hash": "78b12a2b8f9ff6bbf0c8802363a3d59421a2dc7278a7a7d7bb6cdd2eb9b99d8c"
+    },
+    {
+      "subframe": 301.75,
+      "source_time": 12.53125,
+      "turn_degrees": 0.7454570379380938,
+      "deviation_m": 4.6605333323400025e-07,
+      "index": 244,
+      "sample": 183,
+      "hash": "adb9231ef84f3dc5d45bf4aab776fce2e9f0a962ec5ea6653af3f9389093cbe5"
+    },
+    {
+      "subframe": 302.0,
+      "source_time": 12.541666666666666,
+      "turn_degrees": 0.7783304182482478,
+      "deviation_m": 5.237987272167837e-07,
+      "index": 245
+    },
+    {
+      "subframe": 302.25,
+      "source_time": 12.552083333333334,
+      "turn_degrees": 0.8146883689738719,
+      "deviation_m": 7.549575130557214e-07,
+      "index": 246,
+      "sample": 184,
+      "hash": "6e07ce8cebd3f40ae09306d35d8ac0bc87c77b20105403660309cbf204696bab"
+    },
+    {
+      "subframe": 302.5,
+      "source_time": 12.5625,
+      "turn_degrees": 0.8531691745100477,
+      "deviation_m": 5.425595779813612e-07,
+      "index": 247,
+      "sample": 185,
+      "hash": "73f5e9115895915ddbf281d4d02f4499bd98d769ada33fef54ec342813abcda6"
+    },
+    {
+      "subframe": 302.75,
+      "source_time": 12.572916666666666,
+      "turn_degrees": 0.893498560072917,
+      "deviation_m": 6.102070506946526e-07,
+      "index": 248,
+      "sample": 186,
+      "hash": "84c41a072c1a8c353f79cbee82dfb40e01c6fc47fe408590169009669807a306"
+    },
+    {
+      "subframe": 303.0,
+      "source_time": 12.583333333333334,
+      "turn_degrees": 0.9379443085494824,
+      "deviation_m": 7.667628241518121e-07,
+      "index": 249
+    },
+    {
+      "subframe": 303.25,
+      "source_time": 12.59375,
+      "turn_degrees": 0.983565383171819,
+      "deviation_m": 1.0851661868070813e-06,
+      "index": 250,
+      "sample": 187,
+      "hash": "1a9af029bc95ad1d4a1b45dd1598a9391dacfd7cd98df36ecf5d4eaf50529b54"
+    },
+    {
+      "subframe": 303.5,
+      "source_time": 12.604166666666666,
+      "turn_degrees": 1.0309652951861208,
+      "deviation_m": 6.822322228514518e-07,
+      "index": 251,
+      "sample": 188,
+      "hash": "480c7ddd3e908d5161cadfef9c9fb93ed1310f9ce572b6d597e5994a338e0d40"
+    },
+    {
+      "subframe": 303.75,
+      "source_time": 12.614583333333334,
+      "turn_degrees": 1.0813582174390632,
+      "deviation_m": 1.1551033042853445e-06,
+      "index": 252,
+      "sample": 189,
+      "hash": "c77bedacbd945e9ac19b9c40f63ea8086013ac8278fe0d93aaae31d49876c858"
+    },
+    {
+      "subframe": 304.0,
+      "source_time": 12.625,
+      "turn_degrees": 1.1329646722084465,
+      "deviation_m": 3.991639008451654e-07,
+      "index": 253
+    },
+    {
+      "subframe": 304.25,
+      "source_time": 12.635416666666666,
+      "turn_degrees": 1.1849658905675156,
+      "deviation_m": 6.237725406535664e-07,
+      "index": 254,
+      "sample": 190,
+      "hash": "ba88594faab599e5e7bea30b42e4702a71fc3c38364c8dfceedf2ad170954d77"
+    },
+    {
+      "subframe": 304.5,
+      "source_time": 12.645833333333334,
+      "turn_degrees": 1.2373119267579644,
+      "deviation_m": 7.919092395815824e-07,
+      "index": 255,
+      "sample": 191,
+      "hash": "d689dcff1181c855d77f6ac637e557eb7eb4ca2536a2f0ea8c391f420986dae0"
+    },
+    {
+      "subframe": 304.75,
+      "source_time": 12.65625,
+      "turn_degrees": 1.2893541262520534,
+      "deviation_m": 8.331136745717449e-07,
+      "index": 256,
+      "sample": 192,
+      "hash": "8a1e173897f6b779fe8d7c8275a7635523bccbbc693e0aa91fd928434b8609e4"
+    },
+    {
+      "subframe": 305.0,
+      "source_time": 12.666666666666666,
+      "turn_degrees": 1.3417112614999036,
+      "deviation_m": 6.664909396573959e-07,
+      "index": 257
+    },
+    {
+      "subframe": 305.25,
+      "source_time": 12.677083333333334,
+      "turn_degrees": 1.392662871882612,
+      "deviation_m": 7.209315038555767e-07,
+      "index": 258,
+      "sample": 193,
+      "hash": "ef4d9ca868014deabd2a1d0a4c1f8b43b20a776ebc50d0ea18500162fe17edb8"
+    },
+    {
+      "subframe": 305.5,
+      "source_time": 12.6875,
+      "turn_degrees": 1.441815154305845,
+      "deviation_m": 8.763431575186597e-07,
+      "index": 259,
+      "sample": 194,
+      "hash": "7d602f6362b277848090a27f000d918a2f7a0dab7d77b32a30c1f28385562027"
+    },
+    {
+      "subframe": 305.75,
+      "source_time": 12.697916666666666,
+      "turn_degrees": 1.4898716182541143,
+      "deviation_m": 7.092268293680977e-07,
+      "index": 260,
+      "sample": 195,
+      "hash": "72e768badc45c175a4feb5c321eafb13034de2862732c7702bc897e0ffdc869f"
+    },
+    {
+      "subframe": 306.0,
+      "source_time": 12.708333333333334,
+      "turn_degrees": 1.5354066751815911,
+      "deviation_m": 9.563212616304254e-07,
+      "index": 261
+    },
+    {
+      "subframe": 306.25,
+      "source_time": 12.71875,
+      "turn_degrees": 1.5771502300677702,
+      "deviation_m": 5.884068614163627e-07,
+      "index": 262,
+      "sample": 196,
+      "hash": "5f59a2d4bfad67c9b1decb54d5dadc1a74cf7c4ca82090c77a3232e9cf5d2a85"
+    },
+    {
+      "subframe": 306.5,
+      "source_time": 12.729166666666666,
+      "turn_degrees": 1.616365014135458,
+      "deviation_m": 8.13274788779242e-07,
+      "index": 263,
+      "sample": 197,
+      "hash": "75bd488140d976b60453762c76a87d5fb3147f55f65cfceb25d5dfd5806e5d7b"
+    },
+    {
+      "subframe": 306.75,
+      "source_time": 12.739583333333334,
+      "turn_degrees": 1.651336223016158,
+      "deviation_m": 4.887173253309503e-07,
+      "index": 264,
+      "sample": 198,
+      "hash": "8ea901c4b29084d0284cbf50543c52092b3e85e4cc6089a94a24980e7af37aa8"
+    },
+    {
+      "subframe": 307.0,
+      "source_time": 12.75,
+      "turn_degrees": 1.6818631131812953,
+      "deviation_m": 6.858135189692677e-07,
+      "index": 265
+    },
+    {
+      "subframe": 307.25,
+      "source_time": 12.760416666666666,
+      "turn_degrees": 1.707267361468923,
+      "deviation_m": 7.407632639837407e-07,
+      "index": 266,
+      "sample": 199,
+      "hash": "e58f9bb6c7b900308b6c32178017a93bf701176dfbe905ae9ec2ce4573ef2924"
+    },
+    {
+      "subframe": 307.5,
+      "source_time": 12.770833333333334,
+      "turn_degrees": 1.7273217573674324,
+      "deviation_m": 5.897929807962963e-07,
+      "index": 267,
+      "sample": 200,
+      "hash": "3e8abb8a78efe4f02db98be6305a3eeafa4e5b034f5eed660602f452687a98f1"
+    },
+    {
+      "subframe": 307.75,
+      "source_time": 12.78125,
+      "turn_degrees": 1.7417617377681915,
+      "deviation_m": 1.025540300896737e-06,
+      "index": 268,
+      "sample": 201,
+      "hash": "6388fef96b4bda7108ad4e19b5a9bbb9dac12b90fe0c04d04e6351e83812ba8e"
+    },
+    {
+      "subframe": 308.0,
+      "source_time": 12.791666666666666,
+      "turn_degrees": 1.749384549047043,
+      "deviation_m": 3.3568686122050613e-07,
+      "index": 269
+    },
+    {
+      "subframe": 308.25,
+      "source_time": 12.802083333333334,
+      "turn_degrees": 1.750279090384903,
+      "deviation_m": 8.122701252841907e-07,
+      "index": 270,
+      "sample": 202,
+      "hash": "c11f69cb238f83077babc84badb7cb359832604cc5f7392e36b22da30fa5c4e5"
+    },
+    {
+      "subframe": 308.5,
+      "source_time": 12.8125,
+      "turn_degrees": 1.744007162457833,
+      "deviation_m": 4.916325802257291e-07,
+      "index": 271,
+      "sample": 203,
+      "hash": "78341d4b7b1de361d19a931d645db8dbe7a9413c1082179c2314cc9019f7f415"
+    },
+    {
+      "subframe": 308.75,
+      "source_time": 12.822916666666666,
+      "turn_degrees": 1.7304907516989068,
+      "deviation_m": 6.048306723195868e-07,
+      "index": 272,
+      "sample": 204,
+      "hash": "dc6397ed4099fad317f64e8a7d1534c3788e51d0c464109482126c8a43e2c641"
+    },
+    {
+      "subframe": 309.0,
+      "source_time": 12.833333333333334,
+      "turn_degrees": 1.7086421504827995,
+      "deviation_m": 6.516231004412671e-07,
+      "index": 273
+    },
+    {
+      "subframe": 309.25,
+      "source_time": 12.84375,
+      "turn_degrees": 1.6790684985937023,
+      "deviation_m": 1.0127205431943002e-06,
+      "index": 274,
+      "sample": 205,
+      "hash": "1001f7150f6a408211024ff88d832b7e2ff098bd4854ee71d6e55ad221f5d52a"
+    },
+    {
+      "subframe": 309.5,
+      "source_time": 12.854166666666666,
+      "turn_degrees": 1.6403983153906172,
+      "deviation_m": 6.048306723195868e-07,
+      "index": 275,
+      "sample": 206,
+      "hash": "8df6d45cb1c3ea307c72e7d59cc080caeaa150194197da0d7512d70e0e9a8278"
+    },
+    {
+      "subframe": 309.75,
+      "source_time": 12.864583333333334,
+      "turn_degrees": 1.5934432194460126,
+      "deviation_m": 7.407632639837407e-07,
+      "index": 276,
+      "sample": 207,
+      "hash": "f6ff0a88405f192d5d601a41ef38b776dc10146a14587e911cce806fd90eebeb"
+    },
+    {
+      "subframe": 310.0,
+      "source_time": 12.875,
+      "turn_degrees": 1.5379533752466539,
+      "deviation_m": 7.667628241518121e-07,
+      "index": 277
+    },
+    {
+      "subframe": 310.25,
+      "source_time": 12.885416666666666,
+      "turn_degrees": 1.4798563197750543,
+      "deviation_m": 5.828294193183385e-07,
+      "index": 278,
+      "sample": 208,
+      "hash": "235b2bc71053e16f48b66ecdf46aa37962b61041cb2a9dccbd47445f5b5d162f"
+    },
+    {
+      "subframe": 310.5,
+      "source_time": 12.895833333333334,
+      "turn_degrees": 1.4708374818628756,
+      "deviation_m": 5.111752161012081e-07,
+      "index": 279,
+      "sample": 209,
+      "hash": "6c502b78707259023de2b8061a429e5e857ceca83819a1eb12170c9205924b37"
+    },
+    {
+      "subframe": 310.75,
+      "source_time": 12.90625,
+      "turn_degrees": 1.4542472725340319,
+      "deviation_m": 7.635612952455654e-07,
+      "index": 280,
+      "sample": 210,
+      "hash": "a3e3f6419ec85314213f91a367a3a08d92956310c0294229098812524b0ce804"
+    },
+    {
+      "subframe": 311.0,
+      "source_time": 12.916666666666666,
+      "turn_degrees": 1.429274820267996,
+      "deviation_m": 7.581953728581156e-07,
+      "index": 281
+    },
+    {
+      "subframe": 311.25,
+      "source_time": 12.927083333333334,
+      "turn_degrees": 1.3965915113158387,
+      "deviation_m": 4.7300973769831103e-07,
+      "index": 282,
+      "sample": 211,
+      "hash": "801ef8246b07a7984628c1eb9c62c6ab2714c4b1f98435144ef0a15abbc9e91a"
+    },
+    {
+      "subframe": 311.5,
+      "source_time": 12.9375,
+      "turn_degrees": 1.3539064575412556,
+      "deviation_m": 5.361250896122364e-07,
+      "index": 283,
+      "sample": 212,
+      "hash": "d85199a42ea9835c3fa2609ebf8ecd671dece430358402be36784c42d39f4b51"
+    },
+    {
+      "subframe": 311.75,
+      "source_time": 12.947916666666666,
+      "turn_degrees": 1.3038419179770024,
+      "deviation_m": 6.713737224410123e-07,
+      "index": 284,
+      "sample": 213,
+      "hash": "c4cfcfcbba790bf1b514f991579f8d28d3d93784b412dc003a6e7cfa66390e22"
+    },
+    {
+      "subframe": 312.0,
+      "source_time": 12.958333333333334,
+      "turn_degrees": 1.348693422378949,
+      "deviation_m": 8.122701252841907e-07,
+      "index": 285
+    },
+    {
+      "subframe": 312.25,
+      "source_time": 12.96875,
+      "turn_degrees": 1.3999500433967809,
+      "deviation_m": 6.664909396573959e-07,
+      "index": 286,
+      "sample": 214,
+      "hash": "88970790f794aae27755d51874b6288a0f5e5c7a229e952a0c2793179ef5467c"
+    },
+    {
+      "subframe": 312.5,
+      "source_time": 12.979166666666666,
+      "turn_degrees": 1.4493952769023841,
+      "deviation_m": 5.884068614163627e-07,
+      "index": 287,
+      "sample": 215,
+      "hash": "2ad56cc999c65490d2fe3caf1b4f89b917b1f6c04386509cc526fe1e1ad3b8b0"
+    },
+    {
+      "subframe": 312.75,
+      "source_time": 12.989583333333334,
+      "turn_degrees": 1.4966855857248482,
+      "deviation_m": 8.2424526935003e-07,
+      "index": 288,
+      "sample": 216,
+      "hash": "fdfcda35863035281b4e58ff057d8c862d031ab6974648fbbf577880e23cff90"
+    },
+    {
+      "subframe": 313.0,
+      "source_time": 13.0,
+      "turn_degrees": 1.5420193655152212,
+      "deviation_m": 6.713737224410123e-07,
+      "index": 289
+    },
+    {
+      "subframe": 313.25,
+      "source_time": 13.010416666666666,
+      "turn_degrees": 1.5830943089146796,
+      "deviation_m": 7.229109233593262e-07,
+      "index": 290,
+      "sample": 217,
+      "hash": "09c09f1a0aaabe28529f4bd30352e43fe918aa2d1227ed4a07bb3c771de3792d"
+    },
+    {
+      "subframe": 313.5,
+      "source_time": 13.020833333333334,
+      "turn_degrees": 1.6216829567345477,
+      "deviation_m": 8.2424526935003e-07,
+      "index": 291,
+      "sample": 218,
+      "hash": "d686ab05d644599fd9d7817c9ae43fcc6edcc14cec8674839df8515ba11299c3"
+    },
+    {
+      "subframe": 313.75,
+      "source_time": 13.03125,
+      "turn_degrees": 1.6555965535109534,
+      "deviation_m": 7.407632639837407e-07,
+      "index": 292,
+      "sample": 219,
+      "hash": "b37e44e73aadd03c2de851cdf8cbbfc5c2379bdb84838f0455963750849fd93b"
+    },
+    {
+      "subframe": 314.0,
+      "source_time": 13.041666666666666,
+      "turn_degrees": 1.6855820444626615,
+      "deviation_m": 8.591698242466561e-07,
+      "index": 293
+    },
+    {
+      "subframe": 314.25,
+      "source_time": 13.052083333333334,
+      "turn_degrees": 1.7104734949540092,
+      "deviation_m": 9.460194753966221e-07,
+      "index": 294,
+      "sample": 220,
+      "hash": "3b332be9fcfc79704e5296e47659403e517c082b4a9f7d01227590e8644fa77e"
+    },
+    {
+      "subframe": 314.5,
+      "source_time": 13.0625,
+      "turn_degrees": 1.7295859650772918,
+      "deviation_m": 5.421831925194946e-07,
+      "index": 295,
+      "sample": 221,
+      "hash": "dacfbe8531e041d1d2bf17631b73745cc0a475d7b02705a4a0ace31a0edaa4d1"
+    },
+    {
+      "subframe": 314.75,
+      "source_time": 13.072916666666666,
+      "turn_degrees": 1.7426602278091654,
+      "deviation_m": 5.361250896122364e-07,
+      "index": 296,
+      "sample": 222,
+      "hash": "ebad15e0cac9db63f13d1e0cbe2966f69af1ffbbf2f3f8f407f26da4432856cf"
+    },
+    {
+      "subframe": 315.0,
+      "source_time": 13.083333333333334,
+      "turn_degrees": 1.749831819715973,
+      "deviation_m": 7.407632639837407e-07,
+      "index": 297
+    },
+    {
+      "subframe": 315.25,
+      "source_time": 13.09375,
+      "turn_degrees": 1.749831819715973,
+      "deviation_m": 8.853814458572928e-07,
+      "index": 298,
+      "sample": 223,
+      "hash": "8efbae0826e5abfde35553f341f3ab2e9206b5c42dbbb09a72e6c3003f23f016"
+    },
+    {
+      "subframe": 315.5,
+      "source_time": 13.104166666666666,
+      "turn_degrees": 1.7422110361495313,
+      "deviation_m": 4.3525001278366967e-07,
+      "index": 299,
+      "sample": 224,
+      "hash": "79bddfcba39d6468371163f0d6d48b4cb63be4f245ede632d6781e31c4612494"
+    },
+    {
+      "subframe": 315.75,
+      "source_time": 13.114583333333334,
+      "turn_degrees": 1.7282277179278112,
+      "deviation_m": 6.664909396573959e-07,
+      "index": 300,
+      "sample": 225,
+      "hash": "0a2763c47470264c2986e018f6fa93b67e3a60a6dccf79ce32897197f05f715b"
+    },
+    {
+      "subframe": 316.0,
+      "source_time": 13.125,
+      "turn_degrees": 1.7054324951814226,
+      "deviation_m": 4.0411949157714845e-07,
+      "index": 301
+    },
+    {
+      "subframe": 316.25,
+      "source_time": 13.135416666666666,
+      "turn_degrees": 1.6739329433897931,
+      "deviation_m": 6.516231004412671e-07,
+      "index": 302,
+      "sample": 226,
+      "hash": "c2164ecb35ee73e7941b9d11297f22dc8721611b63d8a392bfaa3a11e26ea0e3"
+    },
+    {
+      "subframe": 316.5,
+      "source_time": 13.145833333333334,
+      "turn_degrees": 1.6346625573133933,
+      "deviation_m": 6.102070506946526e-07,
+      "index": 303,
+      "sample": 227,
+      "hash": "ce1966945c236530664143b68daec3e2d75d38e9bce399e47279d2d877b7bef6"
+    },
+    {
+      "subframe": 316.75,
+      "source_time": 13.15625,
+      "turn_degrees": 1.5865514518517638,
+      "deviation_m": 9.036386541991577e-07,
+      "index": 304,
+      "sample": 228,
+      "hash": "160d19ac839cf75f2d2bd5556b5405154c46816e35a7daab2b06a58f9590858b"
+    },
+    {
+      "subframe": 317.0,
+      "source_time": 13.166666666666666,
+      "turn_degrees": 1.5292771140100336,
+      "deviation_m": 6.048306723195868e-07,
+      "index": 305
+    },
+    {
+      "subframe": 317.25,
+      "source_time": 13.177083333333334,
+      "turn_degrees": 1.463368456562055,
+      "deviation_m": 8.705000255673393e-07,
+      "index": 306,
+      "sample": 229,
+      "hash": "1801d43cb563a1c04ed509b0db7d55705f54e21178e0d8d56fa74acb6db90f78"
+    },
+    {
+      "subframe": 317.5,
+      "source_time": 13.1875,
+      "turn_degrees": 1.441815154305845,
+      "deviation_m": 6.312548256235971e-07,
+      "index": 307,
+      "sample": 230,
+      "hash": "1b499ac35a8f307deb5c289e2d1bb1ce8feb6fa2f8ce21d3dd17027c3583550c"
+    },
+    {
+      "subframe": 317.75,
+      "source_time": 13.197916666666666,
+      "turn_degrees": 1.4121965725786136,
+      "deviation_m": 7.624911317270252e-07,
+      "index": 308,
+      "sample": 231,
+      "hash": "1dae84f4d0e603db2a44e043ed0b2b6572047d5a3eab93879584f583facd7b32"
+    },
+    {
+      "subframe": 318.0,
+      "source_time": 13.208333333333334,
+      "turn_degrees": 1.3745606294262567,
+      "deviation_m": 7.919092395815824e-07,
+      "index": 309
+    },
+    {
+      "subframe": 318.25,
+      "source_time": 13.21875,
+      "turn_degrees": 1.328226226922477,
+      "deviation_m": 1.1111448959756112e-06,
+      "index": 310,
+      "sample": 232,
+      "hash": "dd556178fc1124ae638ed682159105cea484d19192d27ae8a485b58450212003"
+    },
+    {
+      "subframe": 318.5,
+      "source_time": 13.229166666666666,
+      "turn_degrees": 1.2734731893798332,
+      "deviation_m": 7.046064099599307e-07,
+      "index": 311,
+      "sample": 233,
+      "hash": "62b20f6986bb152213aeb9c5457d652c676248d638162fcbb8b59cdb2638a7db"
+    },
+    {
+      "subframe": 318.75,
+      "source_time": 13.239583333333334,
+      "turn_degrees": 1.209805367588148,
+      "deviation_m": 6.048306723195868e-07,
+      "index": 312,
+      "sample": 234,
+      "hash": "078ab0cef32d69b037a223eb7a25ee741aa5e98282c32bd509d41608453901ef"
+    },
+    {
+      "subframe": 319.0,
+      "source_time": 13.25,
+      "turn_degrees": 1.1371021660198877,
+      "deviation_m": 8.74244128977508e-07,
+      "index": 313
+    },
+    {
+      "subframe": 319.25,
+      "source_time": 13.260416666666666,
+      "turn_degrees": 1.0557211023894204,
+      "deviation_m": 3.3324546982869794e-07,
+      "index": 314,
+      "sample": 235,
+      "hash": "dc25d66d5e9b65c7e7728f2318ddda19d3ed80bfdde63581fa180ee04250c14c"
+    },
+    {
+      "subframe": 319.5,
+      "source_time": 13.270833333333334,
+      "turn_degrees": 0.9650891878584056,
+      "deviation_m": 3.959546197907912e-07,
+      "index": 315,
+      "sample": 236,
+      "hash": "c94da4ba000e803a9ae594698d63d0f8115eaa598e3610396c5911d172d4fb5d"
+    },
+    {
+      "subframe": 319.75,
+      "source_time": 13.28125,
+      "turn_degrees": 0.8695253964989655,
+      "deviation_m": 7.092268293680977e-07,
+      "index": 316,
+      "sample": 237,
+      "hash": "bfcb8e8239529b47a954c8cbebd9a3dd343386bba870b68c41b6c6b42aa81a49"
+    },
+    {
+      "subframe": 320.0,
+      "source_time": 13.291666666666666,
+      "turn_degrees": 0.7651459653551547,
+      "deviation_m": 5.111752161012081e-07,
+      "index": 317
+    },
+    {
+      "subframe": 320.25,
+      "source_time": 13.302083333333334,
+      "turn_degrees": 0.6549129020100842,
+      "deviation_m": 9.997364094860938e-07,
+      "index": 318,
+      "sample": 238,
+      "hash": "9a64f44a5c8541806e265a4efc5b49ff727f1dd70036975089b1879f033c056c"
+    },
+    {
+      "subframe": 320.5,
+      "source_time": 13.3125,
+      "turn_degrees": 0.5439249426791686,
+      "deviation_m": 8.082389831542969e-07,
+      "index": 319,
+      "sample": 239,
+      "hash": "5c7885ec31204e8d47b64fbd1f90d4ecd1f5ba05fe373d063e8ee596ed98893d"
+    },
+    {
+      "subframe": 320.75,
+      "source_time": 13.322916666666666,
+      "turn_degrees": 0.4476235442502201,
+      "deviation_m": 5.175254622673358e-07,
+      "index": 320,
+      "sample": 240,
+      "hash": "feac2f6b04d62608e9ce830f91095566ab7fc5d5ece7729db46dd050ef9116df"
+    },
+    {
+      "subframe": 321.0,
+      "source_time": 13.333333333333334,
+      "turn_degrees": 0.45283876720749505,
+      "deviation_m": 5.828294193183385e-07,
+      "index": 321
+    },
+    {
+      "subframe": 321.25,
+      "source_time": 13.34375,
+      "turn_degrees": 0.45799459953550264,
+      "deviation_m": 5.657672882080079e-07,
+      "index": 322,
+      "sample": 241,
+      "hash": "5d921e54ca8ed86b48dbb39ece0685e32abfe633f8b529fe20062e6522586a89"
+    },
+    {
+      "subframe": 321.5,
+      "source_time": 13.354166666666666,
+      "turn_degrees": 0.46309301558579985,
+      "deviation_m": 6.312548256235971e-07,
+      "index": 323,
+      "sample": 242,
+      "hash": "dc96e00f6af327727e1827b712c5adc015f50d278df095cbc3ed902caa4e8d61"
+    },
+    {
+      "subframe": 321.75,
+      "source_time": 13.364583333333334,
+      "turn_degrees": 0.4698049037449539,
+      "deviation_m": 3.959546197907912e-07,
+      "index": 324,
+      "sample": 243,
+      "hash": "9681cbf00852b141adc23c32a1a227cbbfd132935bdf20d161877e83188a253b"
+    },
+    {
+      "subframe": 322.0,
+      "source_time": 13.375,
+      "turn_degrees": 0.47642218311193263,
+      "deviation_m": 5.729382624505643e-07,
+      "index": 325
+    },
+    {
+      "subframe": 322.25,
+      "source_time": 13.385416666666666,
+      "turn_degrees": 0.478062228925529,
+      "deviation_m": 6.516231004412671e-07,
+      "index": 326,
+      "sample": 244,
+      "hash": "046ccababab78fdbd42f45d8ccb6aa7d579742d3dc9a7b7bb39bea422b8cc7ec"
+    },
+    {
+      "subframe": 322.5,
+      "source_time": 13.395833333333334,
+      "turn_degrees": 0.4861793217847074,
+      "deviation_m": 4.445314407348633e-07,
+      "index": 327,
+      "sample": 245,
+      "hash": "cc40c3832811a250d819a6d3f9b24373ee0afa20462c5bcf62b84fcf21eb17a8"
+    },
+    {
+      "subframe": 322.75,
+      "source_time": 13.40625,
+      "turn_degrees": 0.4909851602786047,
+      "deviation_m": 4.998682047430469e-07,
+      "index": 328,
+      "sample": 246,
+      "hash": "b6378144d3ae59ad94842712e469560df8f83f50bea3f26978f416dc9bd3c9c6"
+    },
+    {
+      "subframe": 323.0,
+      "source_time": 13.416666666666666,
+      "turn_degrees": 0.4941631192333647,
+      "deviation_m": 7.407632639837407e-07,
+      "index": 329
+    },
+    {
+      "subframe": 323.25,
+      "source_time": 13.427083333333334,
+      "turn_degrees": 0.4988920647382465,
+      "deviation_m": 4.849433898925782e-07,
+      "index": 330,
+      "sample": 247,
+      "hash": "18a2d823df8c2a8cb4b405fb6c0d3f1d388e6373fb218a88ab36ece7b8d8a5a0"
+    },
+    {
+      "subframe": 323.5,
+      "source_time": 13.4375,
+      "turn_degrees": 0.5051284543372913,
+      "deviation_m": 5.175254622673358e-07,
+      "index": 331,
+      "sample": 248,
+      "hash": "b415f3e41c533b28fdfb27223b0241f04a505f31ddd279d48acd294064ffd0f1"
+    },
+    {
+      "subframe": 323.75,
+      "source_time": 13.447916666666666,
+      "turn_degrees": 0.5097556940565634,
+      "deviation_m": 4.3525001278366967e-07,
+      "index": 332,
+      "sample": 249,
+      "hash": "2902d0b0454c38c7fe9c8d43cc1bdd5de58c5be7c79450fc57392f9c77548c31"
+    },
+    {
+      "subframe": 324.0,
+      "source_time": 13.458333333333334,
+      "turn_degrees": 0.515860762596644,
+      "deviation_m": 5.884068614163627e-07,
+      "index": 333
+    },
+    {
+      "subframe": 324.25,
+      "source_time": 13.46875,
+      "turn_degrees": 0.518886376316401,
+      "deviation_m": 5.361250896122364e-07,
+      "index": 334,
+      "sample": 250,
+      "hash": "6e958939e60380fdb220c69e230305a1e49a34fd8c4627e397fe44505732628f"
+    },
+    {
+      "subframe": 324.5,
+      "source_time": 13.479166666666666,
+      "turn_degrees": 0.5248852567592291,
+      "deviation_m": 3.959546197907912e-07,
+      "index": 335,
+      "sample": 251,
+      "hash": "18e5e4d7f8ed5bc96345332a772864920f79c3885a46d155cfaa06e6c17af381"
+    },
+    {
+      "subframe": 324.75,
+      "source_time": 13.489583333333334,
+      "turn_degrees": 0.5263742913591448,
+      "deviation_m": 5.361250896122364e-07,
+      "index": 336,
+      "sample": 252,
+      "hash": "fbe1f120ff2f81df2b41116c27d3c3e2bda0f39ba5267fe000e48afccead4574"
+    },
+    {
+      "subframe": 325.0,
+      "source_time": 13.5,
+      "turn_degrees": 0.5322888082935527,
+      "deviation_m": 5.421831925194946e-07,
+      "index": 337
+    },
+    {
+      "subframe": 325.25,
+      "source_time": 13.510416666666666,
+      "turn_degrees": 0.5352215741292798,
+      "deviation_m": 7.919092395815824e-07,
+      "index": 338,
+      "sample": 253,
+      "hash": "6d75f747219adad3f2349e5716f535454e392e03f7c118788b1ea4453af023bf"
+    },
+    {
+      "subframe": 325.5,
+      "source_time": 13.520833333333334,
+      "turn_degrees": 0.5395908141248253,
+      "deviation_m": 9.563212616304254e-07,
+      "index": 339,
+      "sample": 254,
+      "hash": "cc670099c0a165da968796542306e2ddb4a30630a1cec2c418dfc41c66cb3c0b"
+    },
+    {
+      "subframe": 325.75,
+      "source_time": 13.53125,
+      "turn_degrees": 0.5424840929294132,
+      "deviation_m": 9.425605260622774e-07,
+      "index": 340,
+      "sample": 255,
+      "hash": "3d61c96cfae8b75638d9b03a8831e5e0c219978f4e728cdade12a9699c9463c0"
+    },
+    {
+      "subframe": 326.0,
+      "source_time": 13.541666666666666,
+      "turn_degrees": 0.5439249426791686,
+      "deviation_m": 2.7998219669620965e-07,
+      "index": 341
+    },
+    {
+      "subframe": 326.25,
+      "source_time": 13.552083333333334,
+      "turn_degrees": 0.5482248135659561,
+      "deviation_m": 5.953051845360355e-07,
+      "index": 342,
+      "sample": 256,
+      "hash": "dbb341c62d0076c065f80caffcc422851b2f9fda69a04cc05f4913888424264b"
+    },
+    {
+      "subframe": 326.5,
+      "source_time": 13.5625,
+      "turn_degrees": 0.5496506689160492,
+      "deviation_m": 9.73248615791938e-07,
+      "index": 343,
+      "sample": 257,
+      "hash": "d1dac409451c9995dff5857014e8618e61950f984818d6015521928026e06d30"
+    },
+    {
+      "subframe": 326.75,
+      "source_time": 13.572916666666666,
+      "turn_degrees": 0.5539060902123787,
+      "deviation_m": 4.849433898925782e-07,
+      "index": 344,
+      "sample": 258,
+      "hash": "67496ecc2c2e83385d5757ab99190114e6b2638ccd705bd5b62397a81596857a"
+    },
+    {
+      "subframe": 327.0,
+      "source_time": 13.583333333333334,
+      "turn_degrees": 0.5553173246887797,
+      "deviation_m": 5.112750452626131e-07,
+      "index": 345
+    },
+    {
+      "subframe": 327.25,
+      "source_time": 13.59375,
+      "turn_degrees": 0.5567249839880369,
+      "deviation_m": 4.998682047430469e-07,
+      "index": 346,
+      "sample": 259,
+      "hash": "10dcae7f03c597c44800e726c87add2c52a6a18defbc09db9166a6eff2a7fb06"
+    },
+    {
+      "subframe": 327.5,
+      "source_time": 13.604166666666666,
+      "turn_degrees": 0.5595296304159735,
+      "deviation_m": 5.842287716791065e-07,
+      "index": 347,
+      "sample": 260,
+      "hash": "1bd0262bb080ae57e09311b4b60f365e0a2a6094ec6d9c540dc2139b96c8f455"
+    },
+    {
+      "subframe": 327.75,
+      "source_time": 13.614583333333334,
+      "turn_degrees": 0.5609267242663584,
+      "deviation_m": 6.048306723195868e-07,
+      "index": 348,
+      "sample": 261,
+      "hash": "b05f6d89b422727d84b697b6a4d9289001ac2ae72e3236bf697e73af831b2f4a"
+    },
+    {
+      "subframe": 328.0,
+      "source_time": 13.625,
+      "turn_degrees": 0.5623203496613055,
+      "deviation_m": 5.361250896122364e-07,
+      "index": 349
+    },
+    {
+      "subframe": 328.25,
+      "source_time": 13.635416666666666,
+      "turn_degrees": 0.5650972484457388,
+      "deviation_m": 5.842287716791065e-07,
+      "index": 350,
+      "sample": 262,
+      "hash": "9cb94f8f456c2716f5a78ad56dc91d9d2cd2946aa6b90759d7d1d17e31aaf78f"
+    },
+    {
+      "subframe": 328.5,
+      "source_time": 13.645833333333334,
+      "turn_degrees": 0.5637105066008147,
+      "deviation_m": 6.168616318844081e-07,
+      "index": 351,
+      "sample": 263,
+      "hash": "6c6bf68905d0119f98aa92fbb875377cf5d8aea98989df0fa44c994f35b6d77a"
+    },
+    {
+      "subframe": 328.75,
+      "source_time": 13.65625,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 3.627239776298109e-07,
+      "index": 352,
+      "sample": 264,
+      "hash": "6dcecfe2e0d0615d4329569710062f90510ef63977ad95e611ac3adff1a8e4e7"
+    },
+    {
+      "subframe": 329.0,
+      "source_time": 13.666666666666666,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 4.849433898925782e-07,
+      "index": 353
+    },
+    {
+      "subframe": 329.25,
+      "source_time": 13.677083333333334,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 6.102070506946526e-07,
+      "index": 354,
+      "sample": 265,
+      "hash": "57f836ecd8977619ff5800d9475c0db51a338e846d52996909eeb017a1b3d702"
+    },
+    {
+      "subframe": 329.5,
+      "source_time": 13.6875,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 5.063170607194366e-07,
+      "index": 355,
+      "sample": 266,
+      "hash": "58bde357c48c811ed833ebdfb77bafbc9ab7ab36a1496b757378d688d850d4a5"
+    },
+    {
+      "subframe": 329.75,
+      "source_time": 13.697916666666666,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 4.801045436034856e-07,
+      "index": 356,
+      "sample": 267,
+      "hash": "9dd053328358caac12fcac83206765cb101a91720ea8fc1168c3c2fb46e38119"
+    },
+    {
+      "subframe": 330.0,
+      "source_time": 13.708333333333334,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 4.140992533755665e-07,
+      "index": 357
+    },
+    {
+      "subframe": 330.25,
+      "source_time": 13.71875,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 3.750712770645015e-07,
+      "index": 358,
+      "sample": 268,
+      "hash": "0ed47e3af26975b85db29ff4423d994a4d51e600d2d5ed5a1c5eaa59ba286cfe"
+    },
+    {
+      "subframe": 330.5,
+      "source_time": 13.729166666666666,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 4.5899151068360634e-07,
+      "index": 359,
+      "sample": 269,
+      "hash": "72c544e214fc26ac6a06230b73941fa8431c1e42c0f70ac516b264d058555494"
+    },
+    {
+      "subframe": 330.75,
+      "source_time": 13.739583333333334,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 3.3324546982869794e-07,
+      "index": 360,
+      "sample": 270,
+      "hash": "65627f04bf3e2810f325c6b43882b3c35e8b09392ce3d5546597c84a19a8fb06"
+    },
+    {
+      "subframe": 331.0,
+      "source_time": 13.75,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 5.842287716791065e-07,
+      "index": 361
+    },
+    {
+      "subframe": 331.25,
+      "source_time": 13.760416666666666,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 4.5899151068360634e-07,
+      "index": 362,
+      "sample": 271,
+      "hash": "ca6700df0dc0e33d618d0e86dfc41662d9b3bd7f94dbe0420301bf04ecdc4e26"
+    },
+    {
+      "subframe": 331.5,
+      "source_time": 13.770833333333334,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 5.421831925194946e-07,
+      "index": 363,
+      "sample": 272,
+      "hash": "762305ce301f4e73bf7299e6326bb2d0b31a2da507926355cf1746a9a4094f46"
+    },
+    {
+      "subframe": 331.75,
+      "source_time": 13.78125,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 3.959546197907912e-07,
+      "index": 364,
+      "sample": 273,
+      "hash": "6080a959fbf6762574fdc843b63fa9f07960c8800eba85f2dc8f7ef99efaf038"
+    },
+    {
+      "subframe": 332.0,
+      "source_time": 13.791666666666666,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 5.842287716791065e-07,
+      "index": 365
+    },
+    {
+      "subframe": 332.25,
+      "source_time": 13.802083333333334,
+      "turn_degrees": 0.5650972484457388,
+      "deviation_m": 6.751827236984533e-07,
+      "index": 366,
+      "sample": 274,
+      "hash": "3c727b895b5235ed927800f3e3140b8e7b7a916f1af054d2ddb65be62e0e8f4b"
+    },
+    {
+      "subframe": 332.5,
+      "source_time": 13.8125,
+      "turn_degrees": 0.5637105066008147,
+      "deviation_m": 3.3324546982869794e-07,
+      "index": 367,
+      "sample": 275,
+      "hash": "988b6ebb36ff018dee5f8068f56b08631893d9f706fa0355f77d4c40ac42baf6"
+    },
+    {
+      "subframe": 332.75,
+      "source_time": 13.822916666666666,
+      "turn_degrees": 0.5637105066008147,
+      "deviation_m": 4.756994542373198e-07,
+      "index": 368,
+      "sample": 276,
+      "hash": "8b009a8d4b02879b0920ebde53580b8b5518ec2f028bf5a13ffb14bc839d7ba3"
+    },
+    {
+      "subframe": 333.0,
+      "source_time": 13.833333333333334,
+      "turn_degrees": 0.5623203496613055,
+      "deviation_m": 4.853641651473526e-07,
+      "index": 369
+    },
+    {
+      "subframe": 333.25,
+      "source_time": 13.84375,
+      "turn_degrees": 0.5595296304159735,
+      "deviation_m": 4.652861667332584e-07,
+      "index": 370,
+      "sample": 277,
+      "hash": "cfb9d1e259bbe502732550136246db45207ad706ac7365175577c3fe27290c62"
+    },
+    {
+      "subframe": 333.5,
+      "source_time": 13.854166666666666,
+      "turn_degrees": 0.5581290681101506,
+      "deviation_m": 4.046243256172995e-07,
+      "index": 371,
+      "sample": 278,
+      "hash": "63a54368f2cb91806d6b728c9c26b94ca99f15633416d3298db215ede5b47609"
+    },
+    {
+      "subframe": 333.75,
+      "source_time": 13.864583333333334,
+      "turn_degrees": 0.5553173246887797,
+      "deviation_m": 9.081456081138605e-07,
+      "index": 372,
+      "sample": 279,
+      "hash": "7799ca837b570fe91f8df83e4b0b171d7efed4a8af351dc0b069d7855317a15b"
+    },
+    {
+      "subframe": 334.0,
+      "source_time": 13.875,
+      "turn_degrees": 0.5567249839880369,
+      "deviation_m": 4.825168114175783e-07,
+      "index": 373
+    },
+    {
+      "subframe": 334.25,
+      "source_time": 13.885416666666666,
+      "turn_degrees": 0.5567249839880369,
+      "deviation_m": 3.881440967005019e-07,
+      "index": 374,
+      "sample": 280,
+      "hash": "6eea5a76509a20a33181d10a71018487cd3a5fb1dd9a9ebf04d63cc274c5e853"
+    },
+    {
+      "subframe": 334.5,
+      "source_time": 13.895833333333334,
+      "turn_degrees": 0.5609267242663584,
+      "deviation_m": 5.361250896122364e-07,
+      "index": 375,
+      "sample": 281,
+      "hash": "e905cc2e8be32c29f8673355de497bc72c9887004176237b56e07f76b9fae7f0"
+    },
+    {
+      "subframe": 334.75,
+      "source_time": 13.90625,
+      "turn_degrees": 0.5623203496613055,
+      "deviation_m": 6.858135189692677e-07,
+      "index": 376,
+      "sample": 282,
+      "hash": "81c95093b0b018d184d726a5f3b955885ba5ee619b1f919cbb2aa11fbab1f86b"
+    },
+    {
+      "subframe": 335.0,
+      "source_time": 13.916666666666666,
+      "turn_degrees": 0.5650972484457388,
+      "deviation_m": 7.057643506095695e-07,
+      "index": 377
+    },
+    {
+      "subframe": 335.25,
+      "source_time": 13.927083333333334,
+      "turn_degrees": 0.5650972484457388,
+      "deviation_m": 4.5899151068360634e-07,
+      "index": 378,
+      "sample": 283,
+      "hash": "54fcedbf2877990a3c386a2cff75312dced605e6deebade1cb61d18089cae18d"
+    },
+    {
+      "subframe": 335.5,
+      "source_time": 13.9375,
+      "turn_degrees": 0.5650972484457388,
+      "deviation_m": 4.12617677057294e-07,
+      "index": 379,
+      "sample": 284,
+      "hash": "c98048edb548794318a4db438d371ee83b31ae71db12663157bb01d3b9e09ec4"
+    },
+    {
+      "subframe": 335.75,
+      "source_time": 13.947916666666666,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 4.243254661560059e-07,
+      "index": 380,
+      "sample": 285,
+      "hash": "1789b36540a2d221e8b99d980d720c0b596cb75184e3abd26a4d53f3cc7b7f57"
+    },
+    {
+      "subframe": 336.0,
+      "source_time": 13.958333333333334,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 4.86624307895969e-07,
+      "index": 381
+    },
+    {
+      "subframe": 336.25,
+      "source_time": 13.96875,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 6.516231004412671e-07,
+      "index": 382,
+      "sample": 286,
+      "hash": "fe66283b466d1b53c78ba5fae2c7bc295cd38fb5e594b74e0d4a777d2cdc05e5"
+    },
+    {
+      "subframe": 336.5,
+      "source_time": 13.979166666666666,
+      "turn_degrees": 0.5664806285569308,
+      "deviation_m": 4.680475332117787e-07,
+      "index": 383,
+      "sample": 287,
+      "hash": "0a38ee8cba60e5a4e2142fec674a9f2c014d857ad5f30279734eb2a6d4f29efd"
+    },
+    {
+      "subframe": 336.75,
+      "source_time": 13.989583333333334,
+      "turn_degrees": 0.5678605935735378,
+      "deviation_m": 5.175254622673358e-07,
+      "index": 384,
+      "sample": 288,
+      "hash": "690a42b9e7c2f91dc1075f6aeddc08396803db61394b6c609bd394cf8bb1d95f"
+    }
+  ]
+}

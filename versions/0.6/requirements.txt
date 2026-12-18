@@ -1,0 +1,9 @@
+cffi==2.1.1
+numpy==2.4.6
+pillow==13.0.0
+pycparser==3.12
+scipy==1.17.1
+soundfile==0.14.0
+typing_extensions==4.16.0
+opencv-python-headless==5.1.0.95
+av==17.1.0

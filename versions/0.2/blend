@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+if [ -z "${BLENDER:-}" ]; then
+    if [ -x .tools/Blender.app/Contents/MacOS/Blender ]; then
+        BLENDER=.tools/Blender.app/Contents/MacOS/Blender
+    elif [ -x /Applications/Blender.app/Contents/MacOS/Blender ]; then
+        BLENDER=/Applications/Blender.app/Contents/MacOS/Blender
+    else
+        BLENDER=blender
+    fi
+fi
+exec "$BLENDER" -b --factory-startup "$@"

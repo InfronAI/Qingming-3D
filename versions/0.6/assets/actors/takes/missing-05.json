@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "serena",
+    "text": "那以后，我敲什么呀？",
+    "instruct": "年轻女孩疑惑地提问，语速稍快，普通话，语气自然。",
+    "seed": 10523699,
+    "temperature": 0.89
+  },
+  "seconds": 2.4,
+  "rate": 24000,
+  "elapsed": 1.1,
+  "hash": "00269c475b2cda40c340ed85d3f8663b934ca902429b7c02e21b5d31f2ebcceb"
+}

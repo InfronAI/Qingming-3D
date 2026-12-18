@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "vivian",
+    "text": "姐姐，给你钱！",
+    "instruct": "小男孩，童声清脆，好奇，普通话自然。小孩子急着递钱，开心。",
+    "seed": 90806828,
+    "temperature": 0.78
+  },
+  "seconds": 1.68,
+  "rate": 24000,
+  "elapsed": 1.227,
+  "hash": "743eb3092eaa63b4decde44128c93f38d97d7925573341274412a86e15e40abf"
+}

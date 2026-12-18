@@ -1,0 +1,21 @@
+{
+  "shot": "reel",
+  "name": "纸燕过虹桥  ·  14  线轮飞转",
+  "order": 14,
+  "frames": 96,
+  "objects": 141,
+  "actors": 12,
+  "meshes": 106,
+  "vertices": 359178,
+  "deformations": 26,
+  "limbs": {
+    "小满  ·  915": [
+      0.503,
+      2.7917,
+      0.7829,
+      3.125
+    ]
+  },
+  "external": [],
+  "sha256": "d3eaabfc17df1dc69feeb75a836b4565f9debbc320e7d70d9b6824b8f2708785"
+}

@@ -1,0 +1,6 @@
+Noto Serif CJK TC Bold (Version 2.003)
+Copyright 2017-2024 Adobe (http://www.adobe.com/).
+Noto is a trademark of Google Inc.
+
+Market.otf and Labels.otf are glyph subsets made for this project.
+Both are distributed under SIL Open Font License 1.1. See OFL.txt.

@@ -1,0 +1,320 @@
+{
+  "scripts": {
+    "Third-Note": {
+      "frames": 10800,
+      "shots": 63,
+      "cameras": 155,
+      "lines": 98,
+      "cast": 38,
+      "new_lines": 51,
+      "chapters": 6,
+      "cc": 127
+    },
+    "Third-Note-Story": {
+      "frames": 5760,
+      "shots": 26,
+      "cameras": 92,
+      "lines": 65,
+      "cast": 14,
+      "new_lines": 51,
+      "chapters": 5,
+      "cc": 93
+    }
+  },
+  "acting": {
+    "scenes": [
+      {
+        "id": "ant",
+        "beat_frames": [],
+        "whistle_or_air_frames": [],
+        "first": 217,
+        "frames": 360,
+        "cameras": 7,
+        "lines": [
+          "mine",
+          "try",
+          "tiny",
+          "ants",
+          "tease"
+        ],
+        "minimum_clearance_mm": 14.89,
+        "source": "32b6acb152e51e1b5a999896f9cdb1665cae2e636a81c28132d9061582ccca08"
+      },
+      {
+        "id": "pact",
+        "beat_frames": [
+          183,
+          194
+        ],
+        "whistle_or_air_frames": [
+          224
+        ],
+        "first": 1441,
+        "frames": 408,
+        "cameras": 6,
+        "lines": [
+          "crowd",
+          "two",
+          "three",
+          "wind",
+          "againthen"
+        ],
+        "minimum_clearance_mm": 7.542,
+        "source": "28ec4ba6102a777c33f149e59ca4925bc051924a0c88a38226f1f2bda3163d49"
+      },
+      {
+        "id": "buyer",
+        "beat_frames": [
+          89
+        ],
+        "whistle_or_air_frames": [],
+        "first": 2833,
+        "frames": 408,
+        "cameras": 7,
+        "lines": [
+          "fish",
+          "jump",
+          "ask",
+          "murmur",
+          "pardon",
+          "late",
+          "unsold"
+        ],
+        "minimum_clearance_mm": 7.935,
+        "source": "bd7983bc1182131b434e773e109a602272bd9fd8fba804a63e87119e5feb0cf6"
+      },
+      {
+        "id": "lane",
+        "beat_frames": [
+          173,
+          181
+        ],
+        "whistle_or_air_frames": [],
+        "first": 4273,
+        "frames": 336,
+        "cameras": 7,
+        "lines": [
+          "danger",
+          "coil",
+          "excuse",
+          "shout",
+          "move"
+        ],
+        "minimum_clearance_mm": 7.223,
+        "source": "9b420d6389c923bfaaafaa180a262687b14638703c1697881fbccf5374a3b9a2"
+      },
+      {
+        "id": "listen",
+        "beat_frames": [
+          96,
+          107
+        ],
+        "whistle_or_air_frames": [],
+        "first": 5833,
+        "frames": 336,
+        "cameras": 6,
+        "lines": [
+          "through",
+          "brother",
+          "onlycart",
+          "wait"
+        ],
+        "minimum_clearance_mm": 8.303,
+        "source": "7a8fea7e25e24f86cc6d167b5882257297f9952a0d5938361ea7469d6430e749"
+      },
+      {
+        "id": "other",
+        "beat_frames": [],
+        "whistle_or_air_frames": [
+          33
+        ],
+        "first": 6433,
+        "frames": 240,
+        "cameras": 4,
+        "lines": [
+          "wrong",
+          "yellow",
+          "there"
+        ],
+        "minimum_clearance_mm": null,
+        "source": "7f6bed459eb5e56d1d260a53733249cb5b8b4e6b0e5b6d10360e3115fd36e254"
+      },
+      {
+        "id": "answer",
+        "beat_frames": [
+          214,
+          225
+        ],
+        "whistle_or_air_frames": [
+          269
+        ],
+        "first": 6817,
+        "frames": 576,
+        "cameras": 12,
+        "lines": [
+          "quiet",
+          "just",
+          "hear",
+          "found",
+          "ran",
+          "iheard",
+          "ants2",
+          "laugh"
+        ],
+        "minimum_clearance_mm": 7.6,
+        "source": "a7d606acf2f3bf96178bba5a84d454af227d993c77a626509d88a7986fe95fdd"
+      },
+      {
+        "id": "sale",
+        "beat_frames": [
+          270,
+          279
+        ],
+        "whistle_or_air_frames": [
+          289
+        ],
+        "first": 9145,
+        "frames": 576,
+        "cameras": 12,
+        "lines": [
+          "hawker",
+          "same",
+          "streets",
+          "coin",
+          "reluctant",
+          "missing",
+          "voice",
+          "give",
+          "thanksqi"
+        ],
+        "minimum_clearance_mm": 7.569,
+        "source": "e83a05633c1293f1f8711949fe36c109e141ab9f1c52cbba4276a7cd6d1a4cf6"
+      },
+      {
+        "id": "again",
+        "beat_frames": [
+          18,
+          29,
+          209,
+          220
+        ],
+        "whistle_or_air_frames": [
+          69,
+          251
+        ],
+        "first": 10225,
+        "frames": 360,
+        "cameras": 9,
+        "lines": [
+          "yourturn",
+          "air",
+          "retry",
+          "call",
+          "yes"
+        ],
+        "minimum_clearance_mm": 6.601,
+        "source": "8b7595b24e532aa1cdee7e6032f01f8b4d59ff538370224b23a3adc10395ff0a"
+      }
+    ],
+    "new_seconds": 150,
+    "added_lines": 51,
+    "beats": 15,
+    "whistles_and_air": 6,
+    "sync_events": 24,
+    "front_facing_mouth_frames": 1763,
+    "speaking_frames": 1821,
+    "production_renders": true
+  },
+  "parent": {
+    "source": "b5056c3018c771cabaa3f23a1893d6d156f236efebca78c165d95c61ac884b19",
+    "frames": 7200,
+    "starts": [
+      0,
+      216,
+      360,
+      480,
+      624,
+      768,
+      936,
+      1080,
+      1248,
+      1416,
+      1536,
+      1680,
+      1800,
+      1944,
+      2064,
+      2208,
+      2352,
+      2472,
+      2640,
+      2784,
+      2880,
+      2976,
+      3096,
+      3192,
+      3288,
+      3360,
+      3480,
+      3576,
+      3672,
+      3768,
+      3888,
+      4008,
+      4104,
+      4200,
+      4320,
+      4464,
+      4584,
+      4728,
+      4848,
+      4992,
+      5112,
+      5280,
+      5424,
+      5568,
+      5688,
+      5880,
+      6024,
+      6192,
+      6336,
+      6480,
+      6600,
+      6744,
+      6864,
+      6984
+    ]
+  },
+  "voices": {
+    "lines": 98,
+    "smallest_gap_s": 0.035,
+    "minimum_margin_db": 10.63,
+    "minimum_mono_margin_db": 11.199,
+    "stem_error_lsb": 0,
+    "stereo_samples": 21600000,
+    "full": {
+      "lufs": -18.2,
+      "range_lu": 4.5,
+      "peak_dbtp": -2.1
+    },
+    "story": {
+      "lufs": -18.3,
+      "range_lu": 5.1,
+      "peak_dbtp": -2.1
+    }
+  },
+  "packet_check": {
+    "Third-Note": {
+      "bytes": 1045587556,
+      "sha256": "bde5e33cbd6e24f6c53707fd763ac66abe7f47ad999bb026b43ce03e2029d6a8",
+      "frames": 10800,
+      "preserved_frames": 7200
+    },
+    "Third-Note-Story": {
+      "bytes": 511619363,
+      "sha256": "ac706d14c2831799c17cae854475a2694a94607315312c9f179c8ad354372080",
+      "frames": 5760,
+      "preserved_frames": 2160
+    }
+  }
+}

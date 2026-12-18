@@ -1,0 +1,21 @@
+{
+  "shot": "rush",
+  "name": "纸燕过虹桥  ·  06  穿街",
+  "order": 6,
+  "frames": 120,
+  "objects": 389,
+  "actors": 23,
+  "meshes": 220,
+  "vertices": 645360,
+  "deformations": 49,
+  "limbs": {
+    "小满  ·  915": [
+      0.501,
+      3.9583,
+      0.7829,
+      3.125
+    ]
+  },
+  "external": [],
+  "sha256": "a44e14ca9c7134b6fe311ec0e08daaa9c6e67472bb39099b4eda07909692ad7e"
+}

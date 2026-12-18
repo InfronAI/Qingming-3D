@@ -1,0 +1,764 @@
+{
+  "uid": "0518223324d73702a272fbae1fac126e48914c587d156c08ff1cd3ae30c8d95f",
+  "slug": "balcony",
+  "source": {
+    "file": "38-balcony.blend",
+    "scene_sha256": "66b0ecb32cc26c14d7803ced40fff38548578d41990df4d88a4aeb306f2481ee",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1,
+  "last": 120,
+  "frames": 120,
+  "seconds": 232.891,
+  "bytes": 401880171,
+  "sha256": "39140831b2658295623c8a556c6df238b8153ac2e5ca3e491375e6c96d228eb5",
+  "decoded_sha256": "d03dde90b1a73d4a238b94fc64c0a7571066abe7a7d6b103a26f14836bc17d1f",
+  "exposures": [
+    {
+      "frame": 1,
+      "hash": "3517d53848892c6d0015abdefedae3cfcb0fbac22f5fd2a82b56d9f470326aec",
+      "time": 2.568,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 2,
+      "hash": "0fbab8ad02ed1683dfb07f8dc1f43327f898bd6d28bae60bd910688981a9714a",
+      "time": 1.891,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 3,
+      "hash": "386bb0f31419bf19487c26867023711873e47b7cf4fa636bfe90894a7d40df9a",
+      "time": 2.19,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 4,
+      "hash": "061fc974fd12dfb01e48ffb7b724392734b5b01c67446a6e14d7c20daca6525d",
+      "time": 2.041,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 5,
+      "hash": "38d48959454ba691faf3064507395905fa142ab436f1a543feab7089f9e56cfc",
+      "time": 2.065,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 6,
+      "hash": "be1b48737f6e52e0e60c0ed8d7c0b6f1c3be1c609d3c448b941868b2defc9bee",
+      "time": 1.956,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 7,
+      "hash": "b2b16b1ba45cc173686f76819b7c01957b745b627833b4c88f1f058f23ef74c1",
+      "time": 2.032,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 8,
+      "hash": "5bed17833986ffeb179ee194b85da1871cb2d75b04b2a8ca971e05db3d695c7c",
+      "time": 2.076,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 9,
+      "hash": "552b761706f13e1f0a7320eb95246f41a6808ee90a77c42ed13d25b91d222aca",
+      "time": 2.414,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 10,
+      "hash": "7a6936b5dcc40818e7c52fa2e3cf9a0ab918e143479fe85b67f18ede585fbd00",
+      "time": 2.004,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 11,
+      "hash": "3e6d816dd574960b5f68893a3e7a68bbc35b0e8c2ccd0b5445a84311afaefe2c",
+      "time": 2.13,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 12,
+      "hash": "88b10e29b8a8b44b2bddbe0a34a82f11f021fefebe10af3cd04126bf9599b5e9",
+      "time": 2.002,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 13,
+      "hash": "e9c683d395e3b647558b32efdc28e373a8556fa61ac8df912b8940f16072d60c",
+      "time": 2.248,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 14,
+      "hash": "73c958c2ce1696e4c8b829ed942fdc8345702916dfbf522577956a7d4e4d1875",
+      "time": 1.851,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 15,
+      "hash": "79fd8579b0adae4d84d6d14fc8078bf3b18e93e4df946be1d905c4fabe41f544",
+      "time": 1.825,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 16,
+      "hash": "7242f041c4278ef483e32740013dfb10968fb7f2c6e0e26707be8fceaaa36ceb",
+      "time": 1.857,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 17,
+      "hash": "de3cf0e0ccadcee615aca65fccd8aa8eba11755b0866094ae917b53c4747de0f",
+      "time": 1.792,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 18,
+      "hash": "cee0599c608da8a3801d20483f950bf78220b85aad8d95be8a2c82d6af6a4039",
+      "time": 1.778,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 19,
+      "hash": "77f16f254484295bf58cd4459c0b2be9d0e7f62d082e0447212e2cb43bbdf6c5",
+      "time": 1.758,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 20,
+      "hash": "872bb831e18b8f0d3f50a159d179e4ef68015047992357e02ae2f9562c424949",
+      "time": 1.71,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 21,
+      "hash": "debc6dcd88ebb0be6247d10acd8349cc61ee2f6403f534cd4649153822d93071",
+      "time": 1.805,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 22,
+      "hash": "cba2d62831672ed25809d2f8114521cae3ba7d458e5d86a28167e18888210621",
+      "time": 1.851,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 23,
+      "hash": "defb107e368313fff086af2dbbd95f343e1abe2b3e664701aa0608dfe21b5b8c",
+      "time": 1.997,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 24,
+      "hash": "1f634ad3aa5feb0a9472876a7843e8bc155c8cd2f9b2fcb0f9a48e375b1add63",
+      "time": 1.821,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 25,
+      "hash": "a37c5dc5ef7c7c892be77962557214519d5a70e2351c132a7e9d554f52237e44",
+      "time": 1.745,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 26,
+      "hash": "3e871da711606634637dc1f5608d888ec17f4995bc63e7bd26c23ce388d1910c",
+      "time": 1.708,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 27,
+      "hash": "92c36cb58ab1bc9713f283a8c566459563203c39152542c1f9bc017bf8ef91c2",
+      "time": 1.768,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 28,
+      "hash": "9638d8f76b6551d77983d328b0eb8e0059e20f4202d3eac3908d5610156c0a8f",
+      "time": 1.791,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 29,
+      "hash": "8142858593ac83f17b06639e38cd3d18d4bc57c117ab4701d53aa849d15fa29c",
+      "time": 1.784,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 30,
+      "hash": "e55c8aef6bfaf0f896ca7f165f6d15c592092c663775e6eac86aca4188b4d29c",
+      "time": 1.795,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 31,
+      "hash": "e93c0edfc14b7a8c2bf87faa4a0c761ad56ba67c7901cf62a63c5ce2087d2229",
+      "time": 1.721,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 32,
+      "hash": "bca71b0585afba06e7f11b466a81026736ae788a0c6170bc66b24468c2b78129",
+      "time": 1.724,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 33,
+      "hash": "21153f058eeaf13b7c71052a255f3e910f8410a5a957d0c8b49dfd093f5ec07d",
+      "time": 1.721,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 34,
+      "hash": "e6e3049c2197ef83fa0c7969930113447786f6dbe369aa87f5bb5eb335e50adf",
+      "time": 1.839,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 35,
+      "hash": "89e98a0bae9367bde64b1901908d89ddf244e978d43c4da546ccbf0e689ee15a",
+      "time": 1.913,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 36,
+      "hash": "ace97ccf6cd6d316c684148d6cd8da60757feecb33e4ac6ed945a9b10a29ccce",
+      "time": 1.928,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 37,
+      "hash": "1e7090e6c061181a11f6ccc945a247c52608a8acb0566f4997f05fa7e755bd4b",
+      "time": 1.882,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 38,
+      "hash": "2fcffb96f00631da46f25a60729259534cd982f9f6d5e3ea015c51c6e4973a8a",
+      "time": 1.947,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 39,
+      "hash": "289d479b2b591e0fff38bc6b26db8c21445b19e37a0b657291ead2fb11ec8e34",
+      "time": 1.773,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 40,
+      "hash": "17bab413c7e4f4cdc5e021504257dd816e48000692704c95237056b1154190c8",
+      "time": 1.791,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 41,
+      "hash": "942b66d26a23402076f62729d254ebffc204c9701b8008a6cd9802cf07340281",
+      "time": 1.755,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 42,
+      "hash": "b2d97eed988d9d7eb87ade74e49134c23c745441ab1a09aad121355413c918c4",
+      "time": 1.764,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 43,
+      "hash": "1f01b4f7819bdfed8cc1ee841a76d62eaa2fba631306324fb7205847c3ef8ded",
+      "time": 1.856,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 44,
+      "hash": "abe1e207c380342a8ce8f80b3c66b014e4350ea555f76aaac49cfdafacbf888f",
+      "time": 1.954,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 45,
+      "hash": "a959ac8f585179c648cf7c561e96b2b9c755001c141aa6a7cb77fe20782ed2a4",
+      "time": 2.081,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 46,
+      "hash": "0e4ec61fa812dc3c3a0db1bf8925dfa3a3c7a082a4f4de441a1415f723608dfe",
+      "time": 1.835,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 47,
+      "hash": "6982f9bc18420f2ea49f8a49cd0fe60426fdf03347aa5d8efbf4b8c168bc8189",
+      "time": 1.828,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 48,
+      "hash": "6563384fec53c99e8991887d91826b4a7fbbbde8b948eed6f1bf83fb13f76729",
+      "time": 1.654,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 49,
+      "hash": "8dd805ef7553e0fce69db27aa22747760c14943b773324fb4bf520550fdb494f",
+      "time": 1.683,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 50,
+      "hash": "99bf9dce246f83ed90a8223e5f8e2d7e85d03afdb0b7adcbb36479912f8d271e",
+      "time": 1.74,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 51,
+      "hash": "fc6a0da700b18c65f653150241bd2349421da22b6eade64e4cb73c8fc9b9386d",
+      "time": 1.792,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 52,
+      "hash": "909e4ed59601b62e26372eeba6032b1e45c3cd0ab3d9958d16af7616068a4466",
+      "time": 1.616,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 53,
+      "hash": "58e55e2512d94c7821b9b05d54bd1f4034098babd067bee87a6ac0326f8d02f6",
+      "time": 1.656,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 54,
+      "hash": "377f1dc3eb3c543cf399915b642e7d71acbf0e1656b6cc1a38642b001a26e342",
+      "time": 1.636,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 55,
+      "hash": "31af1719b60387e1dbf4075afc742c6d3767bcd9361ef783b7143e71f198cee6",
+      "time": 1.543,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 56,
+      "hash": "d6f501596906c8ac161fcf8fbe85c46b432402db895b9ec393c28df48ff0a22a",
+      "time": 1.535,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 57,
+      "hash": "00d7ba9efec9c53797acb78787f150beb03777d7b915bdcb7430d785598685c8",
+      "time": 1.573,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 58,
+      "hash": "9260101ee119c36017d94a81e5751474a6181d0278310ea2cd0f9747a0eaec43",
+      "time": 1.516,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 59,
+      "hash": "808428556b7947bc5806f8c78b9a6904c5405a1c41e975ecff78720fed28b655",
+      "time": 1.488,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 60,
+      "hash": "0d9c01c6be8fa70bd8ad9603b19c6453d61d80ac56d760fa01fb211b8eabac22",
+      "time": 1.492,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 61,
+      "hash": "5fadc7482823274bcf11da6da8dc95080666e143b3b84e7d28e15569987ca7c8",
+      "time": 1.515,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 62,
+      "hash": "1c609a0f4ee46bdf70b215adae9cd98e278bacac53317e6323c4af2c913091c7",
+      "time": 1.485,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 63,
+      "hash": "cc7043d631e24a02eb8b10349a2fc1b571ee313c474e29b96c8bf2950d60322e",
+      "time": 1.489,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 64,
+      "hash": "3b0f1ebdd4b0728f3210eccdb3a6835237cd14cd59d6de9e16c07a4b33306819",
+      "time": 1.473,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 65,
+      "hash": "87d2182f628db19a1deeaac86b2fbb285281d5f1ca47925f2093771fb87b3ac3",
+      "time": 1.472,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 66,
+      "hash": "456521f914279b2819fe852ace7076e8933c84779e8533356bea477c01b06dcb",
+      "time": 1.52,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 67,
+      "hash": "cb0a076b4aede9204a33c06899ec090c121420cf1626eb08cbbc11903369afff",
+      "time": 1.512,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 68,
+      "hash": "9c9c70437293b70034f1d18e3b4b81b2fddec273bcf1730a9e639034996e0efe",
+      "time": 1.443,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 69,
+      "hash": "75f23b48ba439f60c7aeec9e1f4811b95224367c455acf28cd8f47663a384193",
+      "time": 1.444,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 70,
+      "hash": "269cfb5e8828304fb956aafb4e6fa1789811dea3cdf08416499be0a5bfd8d44c",
+      "time": 1.433,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 71,
+      "hash": "aae43cec2e1563b2d2590178eee7789035992a7a04c6b58cf46adac4893d1a79",
+      "time": 1.478,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 72,
+      "hash": "761a012a5985936753138b358a1ae4ff5b0b803052ec548c711c735ee53ddb61",
+      "time": 1.43,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 73,
+      "hash": "af0832877cb3ea251911d275d0c36964cd7971a9ecc343a2a2459f01af7b6611",
+      "time": 1.402,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 74,
+      "hash": "f2bd7a5986fe8875bf1a71b49f6064fcddf554f2c8dc4416c4731c9fbfdc7932",
+      "time": 1.398,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 75,
+      "hash": "e3a592a624855d55219ae2d5292b01aa0ff5245ec7a26c270b8eda18fa91ac28",
+      "time": 1.414,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 76,
+      "hash": "bda4ba6b2f0cf027199451d0145489f8a294d305ef77094f565195c03f177657",
+      "time": 1.401,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 77,
+      "hash": "666380b7ea1575f06271f1b1921bdee0272ebc514ad85228033bc611ec928489",
+      "time": 1.431,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 78,
+      "hash": "60a58e2ebf3a442f00e54b3a55a2a2997ab0643b48442e6748b68415a20b1e88",
+      "time": 1.392,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 79,
+      "hash": "19157987cea7c7d74f28b9a5876481c34e8b03bec73f8691bbda00f51e12ed25",
+      "time": 1.413,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 80,
+      "hash": "4e757129197bf5961bd79351b3513efc4eccccf27a6acfd6d792f0557e3bca5a",
+      "time": 1.41,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 81,
+      "hash": "4dc4c71bb128230afeee1256239326c1f0e123f87dda0b8d530bf7f49228993c",
+      "time": 1.442,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 82,
+      "hash": "dab0d23e9c42324b0a9ca6a73f359139d914578bc108aa9b565bb95baf7f38fb",
+      "time": 1.573,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 83,
+      "hash": "3c2ff4ddc77be833092f8cd10d1b6706b15844ee7d747189c959eb812e8e1815",
+      "time": 1.581,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 84,
+      "hash": "14c3ec4dcde47e95203ca62c7fccceb6912e415b6389f6ada47f359bdaa7b501",
+      "time": 1.441,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 85,
+      "hash": "e0879af347857af87837463318cf946d3d62d559f2ac0c8a17a633642ed3f414",
+      "time": 1.538,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 86,
+      "hash": "6f8b93558e7e0222d2938196ffee460c1b22bf8eb44dd9756b916e91b0481f6a",
+      "time": 1.444,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 87,
+      "hash": "b25cfa5a1d5ed5cf9dd1b693ff47d08dadd644deb6ad791280d3a6b75967cbbf",
+      "time": 1.458,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 88,
+      "hash": "439e902b0e3366ef4cedc1379c864062c003b66468e3973cae915390d7c62774",
+      "time": 1.511,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 89,
+      "hash": "cabd0f13c8f326febc65e79150138710da74cc400ef20c4bd49c754d0ea77bfb",
+      "time": 1.623,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 90,
+      "hash": "d9190688af1415d55f33699dfee4d425afc7b24edf78e6d244aee59dc13ea75b",
+      "time": 1.401,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 91,
+      "hash": "6ac2beca8711b9fcce3f011d08635af17758c0977738b02c9ef9a2c4a6a8eab5",
+      "time": 1.425,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 92,
+      "hash": "b0f2378fb3f43876ffeeae7c43a479709ce48e24db3be1fd6e7f1d6b7d709f67",
+      "time": 1.404,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 93,
+      "hash": "e3d2eb73c06dcb926fcfa00271da7dac525e4e6f31b3a01fa1ba12ebce8e4592",
+      "time": 1.408,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 94,
+      "hash": "90b598445666efdd18ce0d20cbd0750425bb83c49143fb51483d67706b99cc6a",
+      "time": 1.432,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 95,
+      "hash": "55e6bc44df3e26b7c8be908d6f3e2d4750147bac593630b99e625480f49a6424",
+      "time": 1.442,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 96,
+      "hash": "edf35beb4eeda7a310236d8ced6184ec729f7adbcb4018e870af7ad8e24817fa",
+      "time": 1.438,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 97,
+      "hash": "4bc8205c46d0b41cd98777846c1b4bb496b915ca7a907a9349f2061e1c181ca4",
+      "time": 1.541,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 98,
+      "hash": "2436042ef50428cb24acd65a1afca7feea21fe1935ac5d379132f6700925a5b2",
+      "time": 1.402,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 99,
+      "hash": "cd57dee4c02fa1fa8c00fa92547c510bdc133de8b82ead4e1a1301d0306f6a04",
+      "time": 1.372,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 100,
+      "hash": "b19298647c403ae2f5ad9e0deed49984bcf172bcc2ff29f08eeca78ac8f0f28f",
+      "time": 1.506,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 101,
+      "hash": "c0cc4bafe5db1aba9470a272be04746e403182b2389d9ad04c4849b832b1c921",
+      "time": 1.329,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 102,
+      "hash": "5f1cc824ee853b2373882ab4b5e6e6d81a9e74a5685a09674cb74a4002d5c424",
+      "time": 1.317,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 103,
+      "hash": "39901cd4995ba56b9dbb4b43a76b2628b192060c09c26f6d18e372b678bd0c4c",
+      "time": 1.37,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 104,
+      "hash": "05052d2a288b02b1e4c0c7bf256086d586588729c4e069df4cd2b48ef19b866d",
+      "time": 1.337,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 105,
+      "hash": "7c34505ed8f66efacc9864db2e7c375ea671e98a4ddb3545534877a679df373b",
+      "time": 1.327,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 106,
+      "hash": "e1181d49030f99086bd2ae85c8332b467147cfb808c6a4f8c414cdc9864207a7",
+      "time": 1.361,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 107,
+      "hash": "86dfab38e11b8451b8f28db94437422edad9485670cab2a345e5c7750d8d5840",
+      "time": 1.505,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 108,
+      "hash": "f0707ea9616a1671d9eb758f697fb27ff9dc27d095b88ac3c51ec98b94ebfac3",
+      "time": 1.329,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 109,
+      "hash": "df0f09105d34eb1ff8d7e2b1c98f01751d3ee48192be8d7516209bb22d4e01de",
+      "time": 1.269,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 110,
+      "hash": "71adc66abdab041d3a0149387f03fdc9963ab3a79aee84485e0b576c24ccc79d",
+      "time": 1.295,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 111,
+      "hash": "312fc8f29642170581e816af88a724f25b8bc5920b401bfe6f57f70cc0c05c49",
+      "time": 1.298,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 112,
+      "hash": "611fd7b8e71fe140ad766459fca09331e5601c7cdb0e09e21f8b0fc0d3462991",
+      "time": 1.274,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 113,
+      "hash": "2ecdae240f8cab9d8df01a7018c998caed4b7e1c519f06f0aff166404610922c",
+      "time": 1.266,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 114,
+      "hash": "f4ccee7ae2b0cf5fe8d868a2f7ab4d2d5fcb82839f12365c9aad4128611f3503",
+      "time": 1.319,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 115,
+      "hash": "de989cb72dcd7ceae5a203825374b7a352cd5515a7597387585b5363eba8518d",
+      "time": 1.384,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 116,
+      "hash": "40ca211297dcbdf08fefcbe13b91ae6ed6482d994e5e377657bd17482886733b",
+      "time": 1.35,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 117,
+      "hash": "48917307623774b7735384559604474c43f4214e753e9a23bd69c6df24f2fbe3",
+      "time": 1.284,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 118,
+      "hash": "89fd5fd6c1cdcc141ba6e315e73e2b7c2b9e16d07a594565d299fc421f5b5426",
+      "time": 1.444,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 119,
+      "hash": "4ab0bfccc7c226dcfe03b09e9df7ebb9520839967def57963829f969d34d0149",
+      "time": 1.448,
+      "camera": "摄影机  ·  balcony"
+    },
+    {
+      "frame": 120,
+      "hash": "e200a3acd914a649eceb6e38000cefc14030b86071f50d15c892a06a12cc448b",
+      "time": 1.319,
+      "camera": "摄影机  ·  balcony"
+    }
+  ],
+  "streamed": {
+    "script": "stream_roll.py",
+    "sha256": "dfeb567d8e1c604e5dfc0183fddbe22e2acff7cd4b570f8f8156249341a23982",
+    "retained": 0
+  }
+}

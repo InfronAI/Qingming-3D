@@ -1,0 +1,4 @@
+interface:
+  display_name: "汴河剪辑 · 声画合成"
+  short_description: "用对白分轨、环境声和镜头素材合成故事片，验证字幕、帧数与声画同步"
+  default_prompt: "请用 $qingming-cut 从素材合成 17 秒样片和三套字幕，检查两声鼓与口哨的落点。"

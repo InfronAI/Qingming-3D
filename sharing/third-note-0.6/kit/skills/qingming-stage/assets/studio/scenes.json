@@ -1,0 +1,204 @@
+{
+  "ant": {
+    "frames": 360,
+    "first": 217,
+    "cuts": [
+      0,
+      50,
+      126,
+      188,
+      252,
+      286,
+      311
+    ],
+    "keys": [
+      "mine",
+      "try",
+      "tiny",
+      "ants",
+      "tease"
+    ],
+    "name": "蚂蚁听见了"
+  },
+  "pact": {
+    "frames": 408,
+    "first": 1441,
+    "cuts": [
+      0,
+      110,
+      172,
+      213,
+      265,
+      339
+    ],
+    "keys": [
+      "crowd",
+      "two",
+      "three",
+      "wind",
+      "againthen"
+    ],
+    "name": "两声鼓，一声哨"
+  },
+  "buyer": {
+    "frames": 408,
+    "first": 2833,
+    "cuts": [
+      0,
+      67,
+      122,
+      178,
+      222,
+      297,
+      357
+    ],
+    "keys": [
+      "fish",
+      "jump",
+      "ask",
+      "murmur",
+      "pardon",
+      "late",
+      "unsold"
+    ],
+    "name": "茶棚里的小客人"
+  },
+  "lane": {
+    "frames": 336,
+    "first": 4273,
+    "cuts": [
+      0,
+      66,
+      131,
+      168,
+      191,
+      256,
+      284
+    ],
+    "keys": [
+      "danger",
+      "coil",
+      "excuse",
+      "shout",
+      "move"
+    ],
+    "name": "把路让开"
+  },
+  "listen": {
+    "frames": 336,
+    "first": 5833,
+    "cuts": [
+      0,
+      79,
+      127,
+      161,
+      205,
+      275
+    ],
+    "keys": [
+      "through",
+      "brother",
+      "onlycart",
+      "wait"
+    ],
+    "name": "等不到的第三声"
+  },
+  "other": {
+    "frames": 240,
+    "first": 6433,
+    "cuts": [
+      0,
+      67,
+      133,
+      198
+    ],
+    "keys": [
+      "wrong",
+      "yellow",
+      "there"
+    ],
+    "name": "隔着一条街"
+  },
+  "answer": {
+    "frames": 576,
+    "first": 6817,
+    "cuts": [
+      0,
+      87,
+      118,
+      149,
+      200,
+      242,
+      284,
+      310,
+      346,
+      421,
+      488,
+      536
+    ],
+    "keys": [
+      "quiet",
+      "just",
+      "hear",
+      "found",
+      "ran",
+      "iheard",
+      "ants2",
+      "laugh"
+    ],
+    "name": "借一会儿清静"
+  },
+  "sale": {
+    "frames": 576,
+    "first": 9145,
+    "cuts": [
+      0,
+      91,
+      157,
+      223,
+      242,
+      266,
+      286,
+      342,
+      416,
+      478,
+      503,
+      535
+    ],
+    "keys": [
+      "hawker",
+      "same",
+      "streets",
+      "coin",
+      "reluctant",
+      "missing",
+      "voice",
+      "give",
+      "thanksqi"
+    ],
+    "name": "一文钱的买卖"
+  },
+  "again": {
+    "frames": 360,
+    "first": 10225,
+    "cuts": [
+      0,
+      33,
+      59,
+      95,
+      140,
+      189,
+      238,
+      291,
+      322
+    ],
+    "keys": [
+      "yourturn",
+      "air",
+      "retry",
+      "call",
+      "yes"
+    ],
+    "name": "爹，再来一回"
+  }
+}

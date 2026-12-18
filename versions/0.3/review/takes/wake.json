@@ -1,0 +1,615 @@
+{
+  "uid": "77d4770d304ef010f4d519c67f53d79f6c41b76371eb8c09dd93e84e44f02532",
+  "slug": "wake",
+  "source": {
+    "file": "Crossing.blend",
+    "scene_sha256": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1465,
+  "last": 1560,
+  "frames": 96,
+  "seconds": 248.884,
+  "bytes": 329583350,
+  "sha256": "f1287097a43cbd2c2f4d14115dbb7738dc71dd440958e8b18cd29c45446fb4d0",
+  "decoded_sha256": "598d521e061a745c27903f2adc55cc4111e227ffbda09afb5e4fe8bfc07e9f63",
+  "exposures": [
+    {
+      "frame": 1465,
+      "hash": "7bc740ce5901488e1d7a44ee2fcea7f547cddeeae2a51c2d18f87ffa6d65fc6c",
+      "time": 2.559,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1466,
+      "hash": "ca55dd7e9a94620e79d52e5554ca432937848c6c5565335411c7a0f12e6e9cfd",
+      "time": 2.29,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1467,
+      "hash": "03762383b7e88bd1fe5909ce7da9691425aeb566ad408ec12accbf8daf70473f",
+      "time": 2.298,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1468,
+      "hash": "a13bc48b0197d651ccd7aee369418914641ae082104c60633a69beacd9ac21a6",
+      "time": 2.515,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1469,
+      "hash": "08a9be41cdae0b38a535d02aafe8ea614d3b0be3a0255765a82875bc68f72241",
+      "time": 2.752,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1470,
+      "hash": "a47cf3aa1ea67141ac081cd04c57c43098c8e299ebc55f53538f4a167959ecd1",
+      "time": 2.469,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1471,
+      "hash": "aea56d1e42f9eebee3dcf6547af8aac23571348ef69567b5693b71831416cc4c",
+      "time": 2.31,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1472,
+      "hash": "3193a9aaa204c1a473d9c4272ac9d82bdf0f8c467ed3caf11fd8a4bad740cf0f",
+      "time": 2.407,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1473,
+      "hash": "a06225fa5403a58debf587dee852876a79b0b768ecb34aa4e8d3b92f61a7c612",
+      "time": 2.309,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1474,
+      "hash": "6bd792700dbc2db643aa5c684bbaeaf61e213c275c21a60b7f4902264c876853",
+      "time": 2.525,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1475,
+      "hash": "52fb229488bead47cea293340b19b3629caf22a8fe6c5ababd71e4c067f28b73",
+      "time": 3.151,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1476,
+      "hash": "eb6aa8c9cacf5a42d114d8d8f554bf34cce9d3b3db4856dbcbcaf8f8c6fb0985",
+      "time": 2.421,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1477,
+      "hash": "2aa96995579a179b60586d2dd614fca26d1e49dcb104f18ca75bf87af1d4a618",
+      "time": 2.294,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1478,
+      "hash": "69379bf9d1c9d8dc468192e4cca624643746dc829415dc2df2e648af9ded4359",
+      "time": 2.29,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1479,
+      "hash": "81d9f9169cfecc526f9bf95e97b91801fc8836debf0d0937c00900a9ea38536f",
+      "time": 2.417,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1480,
+      "hash": "94b44739d20920f45804a163a6f4171a5df6266de5ad1f174bbb8081084c9673",
+      "time": 2.326,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1481,
+      "hash": "19f8b559878e5fb6673943c0b78ec454b15f5dc4a1e90d3c053dbf4884e7ae29",
+      "time": 2.397,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1482,
+      "hash": "e5f5887858826a86e0d5ac5c2e1cb5bddc1b41f468d42b1d8d43c81acf8cb19e",
+      "time": 2.767,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1483,
+      "hash": "f30c8ef572b4ea8bc9657fd6fe3b8c339410279a94846b91a552e1dab98de214",
+      "time": 2.635,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1484,
+      "hash": "0c62a1123c71d1d9e5e4fd91cfdbeae9710fb3c78e2705fb06d2d832e878f7d4",
+      "time": 2.715,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1485,
+      "hash": "b452915e39082ed456494c99cbc68dda230ef2155f587124e84e6ef95e1a0e52",
+      "time": 2.312,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1486,
+      "hash": "de637c5113c36a9cf230adbe933524a67f0c0b14368dca05924e1a730e2ef0b6",
+      "time": 2.282,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1487,
+      "hash": "97138ad77cd52db9847cc14532ec279b1d7d578488bc61760905618decbc5233",
+      "time": 2.258,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1488,
+      "hash": "02b877f488d6b9d4d16ce7f6b7ee8356fd015b8f711fd8e3e7a7a3efe165bc63",
+      "time": 2.242,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1489,
+      "hash": "72b095027272ec5cdb49b01a097bb2d99e2d4df7f02097d545278ac76efb303a",
+      "time": 2.236,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1490,
+      "hash": "aeaea6929927427d01bfe265fa0b27ccfb88dd6bfb638f84f68d64fcf1b2ef20",
+      "time": 2.357,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1491,
+      "hash": "a9a21b519156f5596d3cd86e4f6e83d28fecc63d85bd8e52b4f7f7e1c86aafbb",
+      "time": 2.297,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1492,
+      "hash": "e27c04205f9cb915aa87edc366d8a7ba54446a81cbd573de79e0a36de156af53",
+      "time": 2.262,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1493,
+      "hash": "96fcee3406e141abcaefcdf1c6aa08d4bb593b87144f83c3b222a216d865db1a",
+      "time": 2.252,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1494,
+      "hash": "9c66e3e02073f305792628b0670a88ba3743d428ca65bbd51e49e32a27ca8cb4",
+      "time": 2.246,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1495,
+      "hash": "462f49512bfcadf86e86687d894e139f16958d22610aa090359ad47986a7df11",
+      "time": 2.288,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1496,
+      "hash": "62f26c54d67711c00ab56b9bd026b7913a118b4463bb6caaa41059320273ad0a",
+      "time": 2.246,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1497,
+      "hash": "909aca9eb2572f82abe060d2e9345da615ececb7f3e7caf8e6837e08bec212ad",
+      "time": 2.253,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1498,
+      "hash": "61bc3650ee58a98f1168cd366ad891398e61adb1c55f5b52b51a56233e40767f",
+      "time": 2.29,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1499,
+      "hash": "2bb64e4e412eda7bb8620ebd99a5afce0f2721dc8f5f3b78c76ddb54561dee39",
+      "time": 2.272,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1500,
+      "hash": "94df1b56a93c7a9a89dfe60a8e38a2b0881bf3a1c9a7992b60a2176158c9d074",
+      "time": 2.275,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1501,
+      "hash": "b2c0352f381eeedeeec8ffa66faf676a9520ec7cdf0a7921523da527ad4b451e",
+      "time": 2.28,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1502,
+      "hash": "343ad971cb6b276a49725932bdd6c54fad129379b4b3d923d47b8205fa498ec9",
+      "time": 2.291,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1503,
+      "hash": "a75859bc3d65bb4538816e64e40aeca1043dd650288419e4b050a7ad22e40c61",
+      "time": 2.436,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1504,
+      "hash": "29a200243f74cd09341637729bf9e0ad4781f0b6907914efb2bd41ef72a20dcc",
+      "time": 2.362,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1505,
+      "hash": "e60ef479cc3c16abeabba4a1ef7ca0130c4064ec02fabdf154be2a422c31d9b2",
+      "time": 2.256,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1506,
+      "hash": "c39c7d8fab84f529e66092569d97d24dc16aa6378aacd26f00764b9a5997db00",
+      "time": 2.23,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1507,
+      "hash": "ee457dad2286e00718ba21ed04a0b1ca639e023f8c11466710f2ae1665764562",
+      "time": 2.24,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1508,
+      "hash": "9ad4551b9a087cb041adcffb42f74c5a32407369f441a6bef669497971b7c2e9",
+      "time": 2.226,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1509,
+      "hash": "c978192b4806efc11b6472206d28e0421a0f634caaf2fe27aa62b67715624a86",
+      "time": 2.207,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1510,
+      "hash": "cb62096d41584acb966d06a9e74e88dff427f61e1b57fdfebe7dac696e30a3a7",
+      "time": 2.229,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1511,
+      "hash": "fb47c641a50c9e7a60634e87fb9160dfaf2cfef9ac4a95e40c6ea72c88a69c4e",
+      "time": 2.233,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1512,
+      "hash": "3b8f3b33204f88b4b968c133f579e72d8ac30f631b29c0d747a1586d5a87d4ec",
+      "time": 2.245,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1513,
+      "hash": "56c59638f8c4c00676bab6f2522440979aa80e9a1377c5b254d33e6fdc3fb34c",
+      "time": 2.31,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1514,
+      "hash": "42f66fdf2bb6159fabb8bd7e9ee70e0e4862c79a6dfea28006154dc37d5cfd05",
+      "time": 2.284,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1515,
+      "hash": "58a3dd49e013df28862395fb159550c702ef67c235418bacf53cd10970a7df81",
+      "time": 2.303,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1516,
+      "hash": "f90cda98d67b858baca5bf370c71808545b9c0fbf7277a40ac4ef5f903ca99fa",
+      "time": 2.341,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1517,
+      "hash": "36640ce06353faec366ea36c6efdb7ec85bd43fca4e21f789d8eb20c1799d1a7",
+      "time": 2.296,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1518,
+      "hash": "f544b2c78f39a2c250a6b060494854e83ea34164906ee11d9c09ebee4452c276",
+      "time": 2.239,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1519,
+      "hash": "9b11ae1aee2036d4462ce245df5a45a286dd6a403e638cc46d24a24401790a9c",
+      "time": 2.23,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1520,
+      "hash": "2c8666ef3a82cc12c7be2cb34e950811c2eb341e8050782638687fb3905e1e8e",
+      "time": 2.29,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1521,
+      "hash": "0bb865c0a7c6b2aa251b879bf9716660ec7341501f29c9e5d3df75f368c7c88b",
+      "time": 2.27,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1522,
+      "hash": "6fa5bb0dd4f291c20f1691a17a72cf2329f8f6db8a3632c92d61b7500084aa4d",
+      "time": 2.314,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1523,
+      "hash": "26742e8ad033bbc08a0dff4a886a9d8b1254104e00773bb71371df26c77625ad",
+      "time": 2.48,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1524,
+      "hash": "236c498846d13fb7929291ebfc389eadcba9a56ca7fe96b7f0cd8fddcb0b49d8",
+      "time": 2.518,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1525,
+      "hash": "ac5e4a025e53e3ce82ca71ea1c0ff1e60e5790cab98714b382d18650e49692ca",
+      "time": 2.42,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1526,
+      "hash": "a8a992230b4554e9d5d0f33c93d4ce4effa6b86d88eb2d60b522b2517edd4a54",
+      "time": 2.297,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1527,
+      "hash": "e0b31440244f3ac1453295c042eb900da639fe1ff54bbc229ed6c7b135f484f9",
+      "time": 2.541,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1528,
+      "hash": "95b39464d687545161ce27b35ed4baeddb94f1ca15627958861bb24b44a8f47c",
+      "time": 2.236,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1529,
+      "hash": "635dbfb964de9de56d0dea62ef538566395d96b0f4674ca087504a943b4401d6",
+      "time": 2.282,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1530,
+      "hash": "cd767e4701f17d7357f3aefcf9b3ab1d4d80dff3da413959291d93b4cd10fb27",
+      "time": 2.249,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1531,
+      "hash": "303180dd28570b7aeec2f4bf00d2b50aa31d07f4c51b15000155ddf5748ef058",
+      "time": 2.204,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1532,
+      "hash": "5b5727ca2c6bd595f933bd513fde460e07e9db025dd9f04ea976738ab429aafc",
+      "time": 2.477,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1533,
+      "hash": "0602d1c889622f03f2ea8fc29093bda7292d08d68df5fc78df1d5178653dce05",
+      "time": 2.386,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1534,
+      "hash": "3caf1dbaa8b068800876d11a9681ea538b039244dad724308ce8e3d3888dae4d",
+      "time": 2.29,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1535,
+      "hash": "e5a39bee0242434b260c32dfc25cb9788d5824856360b2587597992cf0a7b2b4",
+      "time": 2.339,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1536,
+      "hash": "1b0ada64c6d53a055e891363943d24d92d0abf64ebdbf9123485b2962a4f7090",
+      "time": 2.503,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1537,
+      "hash": "75cbb46bc9aa19de563170a8ea74c8c749e3e35883a9fe0eaffea3934ca8c1ca",
+      "time": 2.597,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1538,
+      "hash": "bc85abe80508e74c31167fab072d2c38d9660a48881e4ce0e007563cf626cb54",
+      "time": 2.721,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1539,
+      "hash": "3e50106ec0e1ab46536f2b2fa7afb599d4eaa2b8fdebd4cb3a816eda722c35db",
+      "time": 2.477,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1540,
+      "hash": "c54c3ad45ace1fb59c71289674d91b9afa09e446013231915ed4810f60456a8f",
+      "time": 2.216,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1541,
+      "hash": "0251d207e61197e50a90c437d0d07104038c77408692a6f192a17457a1934f03",
+      "time": 2.224,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1542,
+      "hash": "b77bdc53b32150964ca5cb20385908870f210bb5e657b6038c00030c47475cd4",
+      "time": 2.246,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1543,
+      "hash": "e5b108c749bd242fa5ed67b1b7c4aa155914b7916481f2e7fb6b9e34ab6c40e2",
+      "time": 2.299,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1544,
+      "hash": "f81bca6b7719ea5a3236ce4ed5086eb9008049c872db4e53b2a9efadc5508208",
+      "time": 2.37,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1545,
+      "hash": "572982d0972b0883168e6963d8fc4ae028bcc4223ce6790cffdc3faaa7ac3c5a",
+      "time": 2.27,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1546,
+      "hash": "e56d9c18cafc2f09d6d36d35bac2e269e29333e6bb9b6f5815ac77a74c8e1018",
+      "time": 2.251,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1547,
+      "hash": "c84468f881b7e885087500564fde50853ac3e524490c8792c8d47570730f1547",
+      "time": 2.251,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1548,
+      "hash": "15ad965adea1193dcd37b341d10910d4fc79212c818f12b60109c9ef6b691e85",
+      "time": 2.246,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1549,
+      "hash": "17658e0b877ae7aed0ab59aa76dba7b15cae6b546c01faeeecdf2f2ba8e61504",
+      "time": 2.266,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1550,
+      "hash": "bd903fbf28a1bb099d39866e32fc2ae23b5080cfabaae025fdde04030c433a33",
+      "time": 2.238,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1551,
+      "hash": "674a11ee7b4c206bfb2f23071405f94366edc78f3711b33a1bbb6dd8374b2cb0",
+      "time": 2.23,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1552,
+      "hash": "eb9a1be0cc592a178bd36ab352a65b69d8864f7c179c917d1d1a4d87b1668b3e",
+      "time": 2.398,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1553,
+      "hash": "0b52ec29c3d1bae4e60b494b4dcb01105a9ab821edca9158aea2833a1d0486da",
+      "time": 2.528,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1554,
+      "hash": "8f9192f540c39edc8f6b90c2e723c0326dac3b84576779a10d370f1b16f48c76",
+      "time": 2.416,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1555,
+      "hash": "ee10ca910ca2cde02b672f5728eb8f5636ba4fdbaa7a9caf34e64f5c2c7419f6",
+      "time": 2.358,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1556,
+      "hash": "fa2426aaa1914cde395228cd4207aa1fb7daa0a857e59d3b0609b0a78a18b942",
+      "time": 2.218,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1557,
+      "hash": "5a4e917a8465b70c43a7f6c3380976b015cbef96e11f7e4d55b8e601d06d37ec",
+      "time": 2.339,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1558,
+      "hash": "e372cf8b7103f67f097d57a7fb359f6047c20d0d4acbf526546af361ff504d23",
+      "time": 2.307,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1559,
+      "hash": "b219e02bbd114507049954021128ed83e6f89ab5dbf535c5d31a01d3cd67fc79",
+      "time": 2.385,
+      "camera": "CAM 15  余波   •   wake"
+    },
+    {
+      "frame": 1560,
+      "hash": "95335a97167c194cc9f2455b53e937612871663fc13334fd96e345291847a4ce",
+      "time": 2.225,
+      "camera": "CAM 15  余波   •   wake"
+    }
+  ]
+}

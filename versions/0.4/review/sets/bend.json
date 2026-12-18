@@ -1,0 +1,14 @@
+{
+  "shot": "bend",
+  "name": "清明上河图  ·  39  河湾",
+  "order": 39,
+  "frames": 144,
+  "objects": 470,
+  "actors": 48,
+  "meshes": 385,
+  "vertices": 939981,
+  "deformations": 116,
+  "limbs": {},
+  "external": [],
+  "sha256": "7cd7acd85029253e697211e534d66bd23238bb19b4e94b1cc5f44dde4f4644dd"
+}

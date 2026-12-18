@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0e1b19">
+<title>汴水一日 · 三维短片</title>
+<style><!--STYLE--></style>
+</head>
+<body>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4Q6 2 8 3L21 11Q22.5 12 21 13L8 21Q6 22 6 20Z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3h5v18H5zm9 0h5v18h-5z"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8a6 6 0 010 8M19 5a10 10 0 010 14"/></symbol>
+  <symbol id="i-mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6l-6 6"/></symbol>
+  <symbol id="i-frame" viewBox="0 0 24 24"><path d="M5 4l11 8-11 8zM20 4v16"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5l5 5 5-5M4 16v4h16v-4"/></symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></symbol>
+  <symbol id="i-contract" viewBox="0 0 24 24"><path d="M9 4v5H4m11-5v5h5m-5 11v-5h5M9 20v-5H4"/></symbol>
+  <symbol id="i-photo" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><circle cx="9" cy="9.5" r="1.5"/><path d="M3 18l5-5 3 3 5-6 6 7"/></symbol>
+  <symbol id="i-loop" viewBox="0 0 24 24"><path d="M17 2l4 4-4 4m4-4H7a4 4 0 00-4 4v1m4 11l-4-4 4-4m-4 4h14a4 4 0 004-4v-1"/></symbol>
+  <symbol id="i-cc" viewBox="0 0 24 24"><rect x="1.5" y="4" width="21" height="16" rx="2.5"/><path d="M10 10a2.5 2.5 0 00-4.5 1.5v1A2.5 2.5 0 0010 14m8-4a2.5 2.5 0 00-4.5 1.5v1A2.5 2.5 0 0018 14"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4"/><path d="M9 9a3 3 0 116 0c0 2-3 2-3 4m0 3.5v.2"/></symbol>
+</svg>
+<main>
+  <header>
+    <div class="brand">
+      <svg class="seal" aria-hidden="true" viewBox="0 0 44 44">
+        <rect x="1" y="1" width="42" height="42" rx="4" fill="#b15136"/>
+        <g fill="none" stroke="#ffedc6" stroke-width="1.65" stroke-linecap="round">
+          <path d="M6 26Q22 8 38 26M6 31Q22 12 38 31M10 25v-7m6 3v-7m6 6v-8m6 9v-7m6 11v-7"/>
+          <path d="M11 32q4 1 7 0t7 0 7 0m-16 4q4-1 7 0t5 0"/>
+        </g>
+        <circle cx="13" cy="9.5" r="2.2" fill="#ffedc6"/>
+      </svg>
+      <h1>汴水一日</h1>
+    </div>
+    <nav id="modes" aria-label="全片版本">
+      <button data-mode="master" aria-pressed="true">精修版</button>
+      <button data-mode="old" aria-pressed="false">初版</button>
+      <button data-mode="pair" aria-pressed="false">两版对照</button>
+    </nav>
+    <nav id="takes" aria-label="独立短镜" hidden>
+      <button id="returnFilm"><svg class="flip"><use href="#i-arrow"/></svg>全片</button>
+      <button data-take="city">虹桥</button>
+      <button data-take="coin">铜钱</button>
+      <button data-take="ducks">双鸭</button>
+    </nav>
+    <div class="links">
+      <button id="help" class="icon" title="操作说明" aria-label="操作说明"><svg><use href="#i-help"/></svg></button>
+      <a class="save" id="save" href="output/Bian-River.mp4" download><svg><use href="#i-download"/></svg>保存影片</a>
+    </div>
+  </header>
+  <div class="cinema" id="cinema">
+    <div class="watch">
+      <div id="player" aria-label="影片播放器" role="region">
+        <div id="picture">
+          <video id="film" controls playsinline preload="metadata" poster="output/gallery/cover.jpg" src="output/Bian-River.mp4" aria-label="汴水一日 精修版"></video>
+          <canvas id="hold" aria-hidden="true" hidden></canvas>
+          <button class="splash" id="start" aria-label="开始播放"><svg><use href="#i-play"/></svg></button>
+          <p role="alert" id="message" hidden>影片未能载入。请完整解压文件夹，或用本机播放器打开 MP4。</p>
+        </div>
+        <div class="controls">
+          <div class="seek" id="seek">
+            <div class="rail"><div id="filled"></div><div id="cuts"></div></div>
+            <input type="range" id="scrub" value="0" min="0" max="1439" step="1" aria-label="影片进度">
+            <span class="tooltip" id="hover" hidden></span>
+          </div>
+          <div class="bar">
+            <button class="icon" id="play" aria-label="播放" title="播放（空格）"><svg><use href="#i-play"/></svg></button>
+            <button class="icon" id="prev" aria-label="上一帧" title="上一帧（←）"><svg class="flip"><use href="#i-frame"/></svg></button>
+            <button class="icon" id="next" aria-label="下一帧" title="下一帧（→）"><svg><use href="#i-frame"/></svg></button>
+            <div class="time"><span id="clock">00:00:00</span><span class="total"> / <span id="end">01:00:00</span></span></div>
+            <span class="flex"></span>
+            <button class="icon" id="rate" title="更改播放速度" aria-label="播放速度 1 倍">1×</button>
+            <button class="icon" id="loop" aria-label="循环当前镜头" aria-pressed="false" title="循环当前镜头（L）"><svg><use href="#i-loop"/></svg></button>
+            <button class="icon" id="cc" aria-label="画面与声音说明" aria-pressed="false" title="画面与声音说明（C）"><svg><use href="#i-cc"/></svg></button>
+            <button class="icon" id="sound" aria-label="静音" title="静音（M）"><svg><use href="#i-sound"/></svg></button>
+            <button class="icon" id="full" aria-label="全屏" title="全屏（F）"><svg><use href="#i-expand"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <section class="note" aria-label="镜头细节">
+        <div class="heading"><span id="shotNo">01</span><h2 id="title">柳湾初醒</h2><span id="local">001 / 120 帧</span>
+          <button id="photo"><svg><use href="#i-photo"/></svg>4K 剧照</button>
+        </div>
+        <div class="take-bar" id="stageBar" role="group" aria-label="虹桥搭景阶段" hidden>
+          <span>同帧对照</span>
+          <button data-stage="gray">灰模</button>
+          <button data-stage="environment">空景</button>
+          <button data-stage="city">成片</button>
+        </div>
+        <div class="take-bar" id="coinBar" role="group" aria-label="递钱机位" hidden>
+          <span>第 43 帧落掌</span>
+          <button data-stage="coin">原速</button>
+          <button data-stage="slowcoin">1/12 速特写</button>
+        </div>
+        <p id="desc"></p>
+        <div id="moments" role="group" aria-label="定位到动作帧"></div>
+      </section>
+    </div>
+    <aside aria-labelledby="listTitle">
+      <div class="aside-head"><h2 id="listTitle">镜头目录</h2><span id="position">01 / 14</span></div>
+      <div id="entries"><!--CHAPTERS--></div>
+      <div id="beats" hidden></div>
+      <div id="mapView" hidden>
+        <div id="riverMap">
+          <img src="output/gallery/plan.jpg" width="768" height="1152" draggable="false" alt="从下方近舟经过木拱桥到达上游的摄影机路径">
+          <svg class="routeSvg" viewBox="0 0 1000 1500" aria-hidden="true">
+            <polyline id="trackShadow" stroke="#122520" stroke-width="16" fill="none"/>
+            <polyline id="track" stroke="#fff7dc" stroke-width="7" stroke-dasharray="11 14" fill="none"/>
+            <polyline id="covered" stroke="#ffe093" stroke-width="9" fill="none"/>
+            <g id="sensor">
+              <path d="M0 0L-101-129Q0-191 101-129Z" fill="#fff1bd66" stroke="#ffefbc" stroke-width="3"/>
+              <circle r="23" fill="#ae482e" stroke="#fff7dc" stroke-width="6"/>
+            </g>
+          </svg>
+          <div id="stops" role="group" aria-label="定位摄影机"></div>
+        </div>
+        <div class="mapNote">
+          <p>从下游往上看，点图定位到对应帧。</p>
+          <p>俯视底图定格于第 120 帧。</p>
+        </div>
+      </div>
+    </aside>
+  </div>
+  <section class="direct" aria-label="影片和剧照">
+    <div class="direct-links"><!--FILES--></div>
+    <h2>4K 剧照</h2>
+    <div class="direct-grid"><!--STILLS--></div>
+  </section>
+  <section class="studies" aria-labelledby="studio">
+    <div class="section-label"><h2 id="studio">独立短镜</h2><span></span><button id="gallery">全部剧照 <svg><use href="#i-arrow"/></svg></button></div>
+    <div id="reels">
+      <button data-mode="city" aria-pressed="false"><img src="output/gallery/city.jpg" alt=""><span><svg><use href="#i-play"/></svg>舟过虹桥<time>00:10</time></span></button>
+      <button data-mode="coin" aria-pressed="false"><img src="output/gallery/coin.jpg" alt=""><span><svg><use href="#i-play"/></svg>掌中钱<small>含慢镜</small><time>00:03</time></span></button>
+      <button data-mode="ducks" aria-pressed="false"><img src="output/gallery/ducks.jpg" alt=""><span><svg><use href="#i-play"/></svg>双鸭戏水<small>番外</small><time>00:05</time></span></button>
+    </div>
+  </section>
+  <footer>
+    <p>取意于《清明上河图》的河桥段，沿汴水入市，与故人举杯。</p>
+    <p>1920 × 1080　·　24 帧 / 秒　·　立体声</p>
+  </footer>
+</main>
+<dialog id="guide" aria-labelledby="guideTitle">
+  <div class="dialog-head"><h2 id="guideTitle">放映说明</h2><button class="icon close" aria-label="关闭说明" autofocus><svg><use href="#i-close"/></svg></button></div>
+  <p>切换全片版本时会保留当前帧。点按镜头标题跳到开头，点按动作名称可暂停在动作发生的那一帧。</p>
+  <p>独立短镜「虹桥」可以切换灰模、空景和成片。点俯视图跳到沿河的任一机位。灰模和空景为无声预览。</p>
+  <p>在「铜钱」中切换原速和 1/12 速特写。两段都在第 43 帧落掌，切换时保留帧号。慢镜头由三维场景另行渲染，只有画面。</p>
+  <p>播放器显示分、秒、帧，从零计时。标题旁是镜头内的帧号，从 1 开始，与 Blender 一致。</p>
+  <div class="keys">
+    <div><kbd>空格</kbd>播放或暂停</div><div><kbd>←</kbd><kbd>→</kbd>逐帧查看</div>
+    <div><kbd>L</kbd>循环本镜</div><div><kbd>F</kbd>全屏</div>
+    <div><kbd>C</kbd>画面与声音说明</div><div><kbd>M</kbd>静音</div>
+  </div>
+  <p>精修版和三段短镜附中文字幕。所有 4K 剧照均由精修版的三维场景单独渲染，点图可按原尺寸查看。</p>
+  <div class="tracks">下载字幕 <a href="output/Bian-River.zh-Hans.vtt" download>全片</a><a href="output/city.zh-Hans.vtt" download>虹桥</a><a href="output/coin.zh-Hans.vtt" download>铜钱</a><a href="output/ducks.zh-Hans.vtt" download>双鸭</a></div>
+</dialog>
+<dialog id="lightbox" aria-labelledby="stillName">
+  <div class="dialog-head">
+    <h2 id="stillName"></h2><span id="stillFrame"></span><span class="flex"></span>
+    <button id="zoom" aria-pressed="false">原尺寸</button>
+    <a id="stillSave" class="icon" href="output/stills/01-creek.png" download title="保存 PNG" aria-label="保存剧照"><svg><use href="#i-download"/></svg></a>
+    <button class="icon close" aria-label="关闭剧照" autofocus><svg><use href="#i-close"/></svg></button>
+  </div>
+  <div id="pan"><img id="large" alt="" draggable="false"></div>
+  <div class="switch">
+    <button id="back" class="icon" aria-label="上一张"><svg class="flip"><use href="#i-arrow"/></svg></button>
+    <span id="page"></span>
+    <button id="forth" class="icon" aria-label="下一张"><svg><use href="#i-arrow"/></svg></button>
+  </div>
+</dialog>
+<script type="application/json" id="data"><!--DATA--></script>
+<script><!--CODE--></script>
+</body>
+</html>

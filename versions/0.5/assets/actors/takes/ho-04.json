@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "uncle_fu",
+    "text": "嘿哟！",
+    "instruct": "壮年汉子拉绳子，突然用力，高声喊劳动号子，喊得粗犷有力。",
+    "seed": 32547748,
+    "temperature": 0.78
+  },
+  "seconds": 1.2,
+  "rate": 24000,
+  "elapsed": 3.554,
+  "hash": "089f060734fe6ca555e8f77e28a061de7dbb1f5f9091b29579a1422fd2d5cda1"
+}

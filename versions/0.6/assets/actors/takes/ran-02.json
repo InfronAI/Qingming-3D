@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "我沿街吹了一路。",
+    "instruct": "年轻男子，明朗温和的哥哥，普通话自然亲切。刚跑过来，喘着气，心里踏实下来。",
+    "seed": 249069314,
+    "temperature": 0.69
+  },
+  "seconds": 1.6,
+  "rate": 24000,
+  "elapsed": 0.894,
+  "hash": "2dccddddcbd6fc9f612277aaa67814d4e2013bc7bd9a44bdae858ceb0e2ba664"
+}

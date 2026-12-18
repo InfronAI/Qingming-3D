@@ -1,0 +1,982 @@
+[
+  {
+    "key": "mine",
+    "centre": 0.36,
+    "gain": 0.941797,
+    "fresh": true,
+    "dialogue": -21.368,
+    "bed": -32.469,
+    "margin": 11.101,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "try",
+    "centre": 0.36,
+    "gain": 0.917916,
+    "fresh": true,
+    "dialogue": -21.256,
+    "bed": -32.574,
+    "margin": 11.318,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "tiny",
+    "centre": 0.36,
+    "gain": 0.580292,
+    "fresh": true,
+    "dialogue": -24.162,
+    "bed": -38.323,
+    "margin": 14.161,
+    "mono_margin": 15.24
+  },
+  {
+    "key": "ants",
+    "centre": 0.36,
+    "gain": 0.868695,
+    "fresh": true,
+    "dialogue": -20.454,
+    "bed": -37.779,
+    "margin": 17.326,
+    "mono_margin": 18.281
+  },
+  {
+    "key": "tease",
+    "centre": 0.36,
+    "gain": 0.828841,
+    "fresh": true,
+    "dialogue": -20.186,
+    "bed": -33.008,
+    "margin": 12.822,
+    "mono_margin": 12.241
+  },
+  {
+    "key": "easy",
+    "centre": 0.36,
+    "gain": 0.799449,
+    "fresh": false,
+    "dialogue": -20.954,
+    "bed": -32.506,
+    "margin": 11.551,
+    "mono_margin": 11.201
+  },
+  {
+    "key": "road",
+    "centre": 0.36,
+    "gain": 0.978497,
+    "fresh": false,
+    "dialogue": -20.618,
+    "bed": -31.444,
+    "margin": 10.825,
+    "mono_margin": 11.201
+  },
+  {
+    "key": "willows",
+    "centre": 0.36,
+    "gain": 0.936329,
+    "fresh": false,
+    "dialogue": -20.381,
+    "bed": -31.357,
+    "margin": 10.976,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "pace",
+    "centre": 0.36,
+    "gain": 0.830524,
+    "fresh": false,
+    "dialogue": -20.508,
+    "bed": -31.897,
+    "margin": 11.388,
+    "mono_margin": 11.201
+  },
+  {
+    "key": "stride",
+    "centre": 0.36,
+    "gain": 0.881268,
+    "fresh": false,
+    "dialogue": -21.435,
+    "bed": -32.48,
+    "margin": 11.045,
+    "mono_margin": 11.201
+  },
+  {
+    "key": "even",
+    "centre": 0.36,
+    "gain": 0.804251,
+    "fresh": false,
+    "dialogue": -21.444,
+    "bed": -32.799,
+    "margin": 11.355,
+    "mono_margin": 11.204
+  },
+  {
+    "key": "crowd",
+    "centre": 0.36,
+    "gain": 0.871268,
+    "fresh": true,
+    "dialogue": -21.171,
+    "bed": -32.321,
+    "margin": 11.15,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "two",
+    "centre": 0.36,
+    "gain": 0.815817,
+    "fresh": true,
+    "dialogue": -20.484,
+    "bed": -32.136,
+    "margin": 11.652,
+    "mono_margin": 11.374
+  },
+  {
+    "key": "three",
+    "centre": 0.36,
+    "gain": 0.87266,
+    "fresh": true,
+    "dialogue": -21.749,
+    "bed": -32.964,
+    "margin": 11.216,
+    "mono_margin": 11.335
+  },
+  {
+    "key": "wind",
+    "centre": 0.36,
+    "gain": 0.871136,
+    "fresh": true,
+    "dialogue": -20.704,
+    "bed": -31.777,
+    "margin": 11.073,
+    "mono_margin": 11.214
+  },
+  {
+    "key": "againthen",
+    "centre": 0.36,
+    "gain": 0.864351,
+    "fresh": true,
+    "dialogue": -20.923,
+    "bed": -32.109,
+    "margin": 11.185,
+    "mono_margin": 11.355
+  },
+  {
+    "key": "where",
+    "centre": 0.36,
+    "gain": 1.018267,
+    "fresh": false,
+    "dialogue": -20.796,
+    "bed": -31.504,
+    "margin": 10.708,
+    "mono_margin": 11.202
+  },
+  {
+    "key": "stack",
+    "centre": 0.36,
+    "gain": 0.959471,
+    "fresh": false,
+    "dialogue": -20.657,
+    "bed": -31.662,
+    "margin": 11.005,
+    "mono_margin": 11.201
+  },
+  {
+    "key": "soft",
+    "centre": 0.36,
+    "gain": 0.755002,
+    "fresh": false,
+    "dialogue": -21.721,
+    "bed": -33.125,
+    "margin": 11.404,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "rest",
+    "centre": 0.36,
+    "gain": 0.90414,
+    "fresh": false,
+    "dialogue": -21.416,
+    "bed": -32.908,
+    "margin": 11.492,
+    "mono_margin": 11.585
+  },
+  {
+    "key": "later",
+    "centre": 0.36,
+    "gain": 0.795601,
+    "fresh": false,
+    "dialogue": -21.898,
+    "bed": -33.221,
+    "margin": 11.323,
+    "mono_margin": 11.202
+  },
+  {
+    "key": "cups",
+    "centre": 0.36,
+    "gain": 0.91117,
+    "fresh": false,
+    "dialogue": -20.15,
+    "bed": -31.466,
+    "margin": 11.316,
+    "mono_margin": 11.202
+  },
+  {
+    "key": "window",
+    "centre": 0.36,
+    "gain": 0.912042,
+    "fresh": false,
+    "dialogue": -20.867,
+    "bed": -32.171,
+    "margin": 11.304,
+    "mono_margin": 11.202
+  },
+  {
+    "key": "fish",
+    "centre": 0.36,
+    "gain": 0.792547,
+    "fresh": true,
+    "dialogue": -21.07,
+    "bed": -32.803,
+    "margin": 11.733,
+    "mono_margin": 11.201
+  },
+  {
+    "key": "jump",
+    "centre": 0.36,
+    "gain": 0.892036,
+    "fresh": true,
+    "dialogue": -21.426,
+    "bed": -32.497,
+    "margin": 11.071,
+    "mono_margin": 11.202
+  },
+  {
+    "key": "ask",
+    "centre": 0.36,
+    "gain": 0.95936,
+    "fresh": true,
+    "dialogue": -20.288,
+    "bed": -32.475,
+    "margin": 12.186,
+    "mono_margin": 12.42
+  },
+  {
+    "key": "murmur",
+    "centre": 0.36,
+    "gain": 0.553871,
+    "fresh": true,
+    "dialogue": -24.532,
+    "bed": -37.547,
+    "margin": 13.016,
+    "mono_margin": 14.137
+  },
+  {
+    "key": "pardon",
+    "centre": 0.36,
+    "gain": 0.925551,
+    "fresh": true,
+    "dialogue": -20.916,
+    "bed": -34.304,
+    "margin": 13.388,
+    "mono_margin": 13.327
+  },
+  {
+    "key": "late",
+    "centre": 0.36,
+    "gain": 0.928908,
+    "fresh": true,
+    "dialogue": -21.912,
+    "bed": -33.196,
+    "margin": 11.284,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "unsold",
+    "centre": 0.36,
+    "gain": 0.535779,
+    "fresh": true,
+    "dialogue": -24.716,
+    "bed": -35.797,
+    "margin": 11.081,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "line",
+    "centre": 0.36,
+    "gain": 1.032357,
+    "fresh": false,
+    "dialogue": -18.69,
+    "bed": -29.319,
+    "margin": 10.63,
+    "mono_margin": 11.203
+  },
+  {
+    "key": "heard",
+    "centre": 0.36,
+    "gain": 0.821128,
+    "fresh": false,
+    "dialogue": -21.331,
+    "bed": -32.255,
+    "margin": 10.924,
+    "mono_margin": 11.206
+  },
+  {
+    "key": "heave",
+    "centre": 0.36,
+    "gain": 0.680659,
+    "fresh": false,
+    "dialogue": -22.803,
+    "bed": -35.196,
+    "margin": 12.392,
+    "mono_margin": 11.203
+  },
+  {
+    "key": "ho",
+    "centre": 0.36,
+    "gain": 0.924745,
+    "fresh": false,
+    "dialogue": -19.92,
+    "bed": -30.712,
+    "margin": 10.792,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "danger",
+    "centre": 0.36,
+    "gain": 0.900883,
+    "fresh": true,
+    "dialogue": -21.787,
+    "bed": -33.193,
+    "margin": 11.406,
+    "mono_margin": 11.201
+  },
+  {
+    "key": "coil",
+    "centre": 0.36,
+    "gain": 0.937013,
+    "fresh": true,
+    "dialogue": -20.652,
+    "bed": -33.645,
+    "margin": 12.993,
+    "mono_margin": 13.071
+  },
+  {
+    "key": "excuse",
+    "centre": 0.36,
+    "gain": 0.846607,
+    "fresh": true,
+    "dialogue": -21.856,
+    "bed": -33.4,
+    "margin": 11.544,
+    "mono_margin": 11.73
+  },
+  {
+    "key": "shout",
+    "centre": 0.36,
+    "gain": 0.838357,
+    "fresh": true,
+    "dialogue": -20.458,
+    "bed": -32.414,
+    "margin": 11.956,
+    "mono_margin": 11.202
+  },
+  {
+    "key": "move",
+    "centre": 0.36,
+    "gain": 0.987552,
+    "fresh": true,
+    "dialogue": -19.576,
+    "bed": -30.364,
+    "margin": 10.788,
+    "mono_margin": 11.201
+  },
+  {
+    "key": "mast",
+    "centre": 0.36,
+    "gain": 0.987264,
+    "fresh": false,
+    "dialogue": -20.219,
+    "bed": -33.046,
+    "margin": 12.827,
+    "mono_margin": 13.169
+  },
+  {
+    "key": "rope",
+    "centre": 0.51,
+    "gain": 0.932256,
+    "fresh": false,
+    "dialogue": -20.758,
+    "bed": -33.683,
+    "margin": 12.925,
+    "mono_margin": 13.073
+  },
+  {
+    "key": "here",
+    "centre": 0.36,
+    "gain": 1.097858,
+    "fresh": false,
+    "dialogue": -19.738,
+    "bed": -30.689,
+    "margin": 10.951,
+    "mono_margin": 11.203
+  },
+  {
+    "key": "catch",
+    "centre": 0.36,
+    "gain": 0.951693,
+    "fresh": false,
+    "dialogue": -20.195,
+    "bed": -31.222,
+    "margin": 11.027,
+    "mono_margin": 11.206
+  },
+  {
+    "key": "furl",
+    "centre": 0.36,
+    "gain": 0.859461,
+    "fresh": false,
+    "dialogue": -22.476,
+    "bed": -33.52,
+    "margin": 11.044,
+    "mono_margin": 11.203
+  },
+  {
+    "key": "brace",
+    "centre": 0.36,
+    "gain": 1.007603,
+    "fresh": false,
+    "dialogue": -20.723,
+    "bed": -31.628,
+    "margin": 10.906,
+    "mono_margin": 11.201
+  },
+  {
+    "key": "hold",
+    "centre": 0.36,
+    "gain": 1.175651,
+    "fresh": false,
+    "dialogue": -18.166,
+    "bed": -30.324,
+    "margin": 12.157,
+    "mono_margin": 12.791
+  },
+  {
+    "key": "down",
+    "centre": 0.36,
+    "gain": 1.281277,
+    "fresh": false,
+    "dialogue": -17.675,
+    "bed": -31.015,
+    "margin": 13.34,
+    "mono_margin": 13.25
+  },
+  {
+    "key": "thanks",
+    "centre": 0.36,
+    "gain": 0.975042,
+    "fresh": false,
+    "dialogue": -19.677,
+    "bed": -30.479,
+    "margin": 10.802,
+    "mono_margin": 11.201
+  },
+  {
+    "key": "farewell",
+    "centre": 0.36,
+    "gain": 0.840962,
+    "fresh": false,
+    "dialogue": -20.987,
+    "bed": -32.445,
+    "margin": 11.459,
+    "mono_margin": 11.201
+  },
+  {
+    "key": "safe",
+    "centre": 0.36,
+    "gain": 0.748761,
+    "fresh": false,
+    "dialogue": -21.799,
+    "bed": -32.678,
+    "margin": 10.879,
+    "mono_margin": 11.201
+  },
+  {
+    "key": "through",
+    "centre": 0.36,
+    "gain": 0.921981,
+    "fresh": true,
+    "dialogue": -20.628,
+    "bed": -31.941,
+    "margin": 11.313,
+    "mono_margin": 11.201
+  },
+  {
+    "key": "brother",
+    "centre": 0.36,
+    "gain": 0.767669,
+    "fresh": true,
+    "dialogue": -22.174,
+    "bed": -33.215,
+    "margin": 11.042,
+    "mono_margin": 11.202
+  },
+  {
+    "key": "onlycart",
+    "centre": 0.36,
+    "gain": 0.736498,
+    "fresh": true,
+    "dialogue": -21.875,
+    "bed": -32.98,
+    "margin": 11.105,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "wait",
+    "centre": 0.36,
+    "gain": 0.764571,
+    "fresh": true,
+    "dialogue": -21.908,
+    "bed": -32.662,
+    "margin": 10.754,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "wheel",
+    "centre": 0.51,
+    "gain": 0.792313,
+    "fresh": false,
+    "dialogue": -21.023,
+    "bed": -34.397,
+    "margin": 13.374,
+    "mono_margin": 13.071
+  },
+  {
+    "key": "close",
+    "centre": 0.36,
+    "gain": 0.854358,
+    "fresh": false,
+    "dialogue": -22.712,
+    "bed": -34.025,
+    "margin": 11.313,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "wrong",
+    "centre": 0.36,
+    "gain": 0.93178,
+    "fresh": true,
+    "dialogue": -20.537,
+    "bed": -31.431,
+    "margin": 10.894,
+    "mono_margin": 11.201
+  },
+  {
+    "key": "yellow",
+    "centre": 0.36,
+    "gain": 0.886343,
+    "fresh": true,
+    "dialogue": -21.196,
+    "bed": -32.708,
+    "margin": 11.512,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "there",
+    "centre": 0.36,
+    "gain": 0.896462,
+    "fresh": true,
+    "dialogue": -21.086,
+    "bed": -32.467,
+    "margin": 11.381,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "quiet",
+    "centre": 0.36,
+    "gain": 1.084451,
+    "fresh": true,
+    "dialogue": -20.802,
+    "bed": -31.946,
+    "margin": 11.144,
+    "mono_margin": 11.464
+  },
+  {
+    "key": "just",
+    "centre": 0.36,
+    "gain": 0.963744,
+    "fresh": true,
+    "dialogue": -19.552,
+    "bed": -32.499,
+    "margin": 12.947,
+    "mono_margin": 13.362
+  },
+  {
+    "key": "hear",
+    "centre": 0.13,
+    "gain": 0.412492,
+    "fresh": true,
+    "dialogue": -25.509,
+    "bed": -41.361,
+    "margin": 15.852,
+    "mono_margin": 12.638
+  },
+  {
+    "key": "found",
+    "centre": 0.36,
+    "gain": 0.931178,
+    "fresh": true,
+    "dialogue": -19.559,
+    "bed": -31.135,
+    "margin": 11.576,
+    "mono_margin": 11.204
+  },
+  {
+    "key": "ran",
+    "centre": 0.36,
+    "gain": 0.984279,
+    "fresh": true,
+    "dialogue": -19.618,
+    "bed": -30.607,
+    "margin": 10.989,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "iheard",
+    "centre": 0.36,
+    "gain": 0.797312,
+    "fresh": true,
+    "dialogue": -24.12,
+    "bed": -35.25,
+    "margin": 11.13,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "ants2",
+    "centre": 0.36,
+    "gain": 0.969402,
+    "fresh": true,
+    "dialogue": -19.958,
+    "bed": -31.823,
+    "margin": 11.865,
+    "mono_margin": 11.923
+  },
+  {
+    "key": "laugh",
+    "centre": 0.36,
+    "gain": 0.932446,
+    "fresh": true,
+    "dialogue": -19.505,
+    "bed": -32.608,
+    "margin": 13.104,
+    "mono_margin": 13.446
+  },
+  {
+    "key": "rush",
+    "centre": 0.36,
+    "gain": 0.918853,
+    "fresh": false,
+    "dialogue": -20.224,
+    "bed": -33.145,
+    "margin": 12.921,
+    "mono_margin": 12.896
+  },
+  {
+    "key": "hot",
+    "centre": 0.13,
+    "gain": 0.944119,
+    "fresh": false,
+    "dialogue": -20.016,
+    "bed": -33.315,
+    "margin": 13.299,
+    "mono_margin": 13.597
+  },
+  {
+    "key": "watch",
+    "centre": 0.36,
+    "gain": 0.895134,
+    "fresh": false,
+    "dialogue": -20.583,
+    "bed": -31.603,
+    "margin": 11.019,
+    "mono_margin": 11.201
+  },
+  {
+    "key": "ripple",
+    "centre": 0.13,
+    "gain": 0.884653,
+    "fresh": false,
+    "dialogue": -19.408,
+    "bed": -31.699,
+    "margin": 12.29,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "see",
+    "centre": 0.36,
+    "gain": 0.854633,
+    "fresh": false,
+    "dialogue": -22.743,
+    "bed": -34.043,
+    "margin": 11.3,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "camel",
+    "centre": 0.36,
+    "gain": 0.780061,
+    "fresh": false,
+    "dialogue": -21.454,
+    "bed": -33.261,
+    "margin": 11.807,
+    "mono_margin": 11.202
+  },
+  {
+    "key": "pass",
+    "centre": 0.36,
+    "gain": 0.944811,
+    "fresh": false,
+    "dialogue": -22.191,
+    "bed": -33.245,
+    "margin": 11.054,
+    "mono_margin": 11.204
+  },
+  {
+    "key": "order",
+    "centre": 0.36,
+    "gain": 0.84437,
+    "fresh": false,
+    "dialogue": -21.672,
+    "bed": -33.502,
+    "margin": 11.83,
+    "mono_margin": 11.201
+  },
+  {
+    "key": "serve",
+    "centre": 0.36,
+    "gain": 0.951902,
+    "fresh": false,
+    "dialogue": -20.951,
+    "bed": -36.728,
+    "margin": 15.777,
+    "mono_margin": 15.89
+  },
+  {
+    "key": "enough",
+    "centre": 0.36,
+    "gain": 0.856368,
+    "fresh": false,
+    "dialogue": -22.555,
+    "bed": -35.227,
+    "margin": 12.672,
+    "mono_margin": 12.23
+  },
+  {
+    "key": "enjoy",
+    "centre": 0.36,
+    "gain": 1.011443,
+    "fresh": false,
+    "dialogue": -19.719,
+    "bed": -32.893,
+    "margin": 13.173,
+    "mono_margin": 13.337
+  },
+  {
+    "key": "hawker",
+    "centre": 0.36,
+    "gain": 1.029383,
+    "fresh": true,
+    "dialogue": -19.179,
+    "bed": -31.158,
+    "margin": 11.979,
+    "mono_margin": 11.953
+  },
+  {
+    "key": "same",
+    "centre": 0.36,
+    "gain": 0.905353,
+    "fresh": true,
+    "dialogue": -20.879,
+    "bed": -32.314,
+    "margin": 11.435,
+    "mono_margin": 11.202
+  },
+  {
+    "key": "streets",
+    "centre": 0.36,
+    "gain": 0.97341,
+    "fresh": true,
+    "dialogue": -20.122,
+    "bed": -31.095,
+    "margin": 10.973,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "coin",
+    "centre": 0.36,
+    "gain": 0.901203,
+    "fresh": true,
+    "dialogue": -21.501,
+    "bed": -33.231,
+    "margin": 11.73,
+    "mono_margin": 11.941
+  },
+  {
+    "key": "reluctant",
+    "centre": 0.36,
+    "gain": 0.841104,
+    "fresh": true,
+    "dialogue": -21.218,
+    "bed": -32.477,
+    "margin": 11.259,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "missing",
+    "centre": 0.36,
+    "gain": 0.816233,
+    "fresh": true,
+    "dialogue": -21.359,
+    "bed": -32.898,
+    "margin": 11.539,
+    "mono_margin": 11.594
+  },
+  {
+    "key": "voice",
+    "centre": 0.36,
+    "gain": 0.822545,
+    "fresh": true,
+    "dialogue": -20.954,
+    "bed": -32.398,
+    "margin": 11.444,
+    "mono_margin": 11.201
+  },
+  {
+    "key": "give",
+    "centre": 0.36,
+    "gain": 0.964115,
+    "fresh": true,
+    "dialogue": -20.56,
+    "bed": -31.602,
+    "margin": 11.042,
+    "mono_margin": 11.206
+  },
+  {
+    "key": "thanksqi",
+    "centre": 0.36,
+    "gain": 0.832892,
+    "fresh": true,
+    "dialogue": -20.675,
+    "bed": -32.429,
+    "margin": 11.754,
+    "mono_margin": 11.205
+  },
+  {
+    "key": "makeway",
+    "centre": 0.36,
+    "gain": 0.897391,
+    "fresh": false,
+    "dialogue": -20.244,
+    "bed": -31.549,
+    "margin": 11.305,
+    "mono_margin": 11.202
+  },
+  {
+    "key": "letting",
+    "centre": 0.36,
+    "gain": 0.918502,
+    "fresh": false,
+    "dialogue": -21.999,
+    "bed": -32.753,
+    "margin": 10.755,
+    "mono_margin": 11.201
+  },
+  {
+    "key": "help",
+    "centre": 0.36,
+    "gain": 0.896862,
+    "fresh": false,
+    "dialogue": -20.958,
+    "bed": -32.158,
+    "margin": 11.2,
+    "mono_margin": 11.199
+  },
+  {
+    "key": "lift",
+    "centre": 0.36,
+    "gain": 0.939149,
+    "fresh": false,
+    "dialogue": -20.695,
+    "bed": -32.991,
+    "margin": 12.296,
+    "mono_margin": 12.951
+  },
+  {
+    "key": "place",
+    "centre": 0.36,
+    "gain": 0.864345,
+    "fresh": false,
+    "dialogue": -21.292,
+    "bed": -35.686,
+    "margin": 14.393,
+    "mono_margin": 14.283
+  },
+  {
+    "key": "done",
+    "centre": 0.36,
+    "gain": 0.995903,
+    "fresh": false,
+    "dialogue": -20.298,
+    "bed": -35.105,
+    "margin": 14.808,
+    "mono_margin": 15.151
+  },
+  {
+    "key": "yourturn",
+    "centre": 0.51,
+    "gain": 0.947486,
+    "fresh": true,
+    "dialogue": -22.93,
+    "bed": -35.727,
+    "margin": 12.797,
+    "mono_margin": 13.071
+  },
+  {
+    "key": "air",
+    "centre": 0.51,
+    "gain": 0.968601,
+    "fresh": true,
+    "dialogue": -20.416,
+    "bed": -33.34,
+    "margin": 12.924,
+    "mono_margin": 13.403
+  },
+  {
+    "key": "retry",
+    "centre": 0.36,
+    "gain": 0.91087,
+    "fresh": true,
+    "dialogue": -19.777,
+    "bed": -31.045,
+    "margin": 11.268,
+    "mono_margin": 11.2
+  },
+  {
+    "key": "call",
+    "centre": 0.36,
+    "gain": 0.868216,
+    "fresh": true,
+    "dialogue": -20.345,
+    "bed": -31.833,
+    "margin": 11.488,
+    "mono_margin": 11.203
+  },
+  {
+    "key": "yes",
+    "centre": 0.36,
+    "gain": 0.861759,
+    "fresh": true,
+    "dialogue": -23.528,
+    "bed": -35.012,
+    "margin": 11.484,
+    "mono_margin": 11.201
+  }
+]

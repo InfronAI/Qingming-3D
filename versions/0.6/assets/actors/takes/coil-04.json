@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "阿梨，在红伞底下等我！",
+    "instruct": "年轻男子，明朗温和的哥哥，普通话自然亲切。着急叮嘱妹妹，干脆响亮。",
+    "seed": 191367804,
+    "temperature": 0.78
+  },
+  "seconds": 2.32,
+  "rate": 24000,
+  "elapsed": 1.081,
+  "hash": "f2f50bb3ed274a7f051c1057f75742416eaa4cf39a88b95047f808d9900f3218"
+}

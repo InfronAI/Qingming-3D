@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "uncle_fu",
+    "text": "轻点儿。",
+    "instruct": "年长男人，看见东西要落地了，轻声提醒一句。",
+    "seed": 260715827,
+    "temperature": 0.95
+  },
+  "seconds": 1.28,
+  "rate": 24000,
+  "elapsed": 0.687,
+  "hash": "3c3f2c4e206a862e9701df5ca15f665feba19c293dd3529c0018c3067da86670"
+}

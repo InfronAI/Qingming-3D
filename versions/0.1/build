@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+if [ "$1" = slowcoin ]; then
+  exec ./blend coin.blend --python-exit-code 1 -P scripts/slowcoin.py
+fi
+if [ "$1" = ducks ]; then
+  exec ./blend creek.blend --python-exit-code 1 -P scripts/ducks.py
+fi
+exec ./blend --python-exit-code 1 -P build_scene.py -- "$1"

@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "uncle_fu",
+    "text": "可算过去了。",
+    "instruct": "上了年纪的男声，对身边人小声感叹，语速自然，松了口气。",
+    "seed": 262420555,
+    "temperature": 0.95
+  },
+  "seconds": 1.52,
+  "rate": 24000,
+  "elapsed": 0.984,
+  "hash": "2cceeaabc92b25084af8d2e49e1a615429c08d22afdfeb8a4dabc8a072ea062f"
+}

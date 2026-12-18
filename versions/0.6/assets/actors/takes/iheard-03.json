@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "serena",
+    "text": "这一声，我听见了。",
+    "instruct": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。笑中带点委屈，重音在这一声，松一口气，温柔自然。",
+    "seed": 88140650,
+    "temperature": 0.95
+  },
+  "seconds": 2.72,
+  "rate": 24000,
+  "elapsed": 1.378,
+  "hash": "400d6d0086efd68376da83188bfa4b4812f7046af3589be2cc9b37e2c730d5fc"
+}

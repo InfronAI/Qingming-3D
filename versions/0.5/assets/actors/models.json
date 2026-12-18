@@ -1,0 +1,130 @@
+{
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-4bit",
+  "revision": "f35faf19b0cc2160865af64ecf0f22f83d335135",
+  "source": "https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-4bit",
+  "tree": [
+    {
+      "type": "directory",
+      "oid": "8f3aec276b0528061530b27f969f64cf2ab39368",
+      "size": 0,
+      "path": "speech_tokenizer"
+    },
+    {
+      "type": "file",
+      "oid": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "2d32f7469e6c7f7f4ef83a394e705365162bbb95",
+      "size": 1068,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "fd311e0d463cff37b16dd0cf947da91a35741cd5",
+      "size": 6058,
+      "path": "config.json"
+    },
+    {
+      "type": "file",
+      "oid": "1872b16d4535564abf2db5d6debe6cddd82b7f2e",
+      "size": 245,
+      "path": "generation_config.json"
+    },
+    {
+      "type": "file",
+      "oid": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+      "size": 1671839,
+      "path": "merges.txt"
+    },
+    {
+      "type": "file",
+      "oid": "5e9967bdc380b61b999fcf60c0f4d35478869922",
+      "size": 1625226859,
+      "lfs": {
+        "oid": "45a5b5ccd3cc473b9d3890ea922937036b56b948e8bd8c678e725329abdd1d00",
+        "size": 1625226859,
+        "pointerSize": 135
+      },
+      "xetHash": "1c2f339e3160ec7c56c5180ba8f3e9eccf61b74760a04e87c50b86ce1b68e427",
+      "path": "model.safetensors"
+    },
+    {
+      "type": "file",
+      "oid": "914561eb3f7e5e8db03e88a1b47e77c243dacc22",
+      "size": 71786,
+      "path": "model.safetensors.index.json"
+    },
+    {
+      "type": "file",
+      "oid": "0525dd953bb9241912f7147666f0d535165d5d4f",
+      "size": 127,
+      "path": "preprocessor_config.json"
+    },
+    {
+      "type": "file",
+      "oid": "06cc8dc4c5ec8a1929086b71b98c313020d9268b",
+      "size": 2336,
+      "path": "speech_tokenizer/config.json"
+    },
+    {
+      "type": "file",
+      "oid": "ab58e2eaf53cd14a1a2a7527d9261ceea93a24cd",
+      "size": 76,
+      "path": "speech_tokenizer/configuration.json"
+    },
+    {
+      "type": "file",
+      "oid": "026d66bfb5d730dcfd56450c5e9e51b3ef4e0712",
+      "size": 682293092,
+      "lfs": {
+        "oid": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258",
+        "size": 682293092,
+        "pointerSize": 134
+      },
+      "xetHash": "7aa53fdcc3e45f61e82ffc7bceea9098fdd5af143033df2dc722f91c67d17020",
+      "path": "speech_tokenizer/model.safetensors"
+    },
+    {
+      "type": "file",
+      "oid": "ba40914f4f49ab98a8ca545d4892ef7291a39592",
+      "size": 234,
+      "path": "speech_tokenizer/preprocessor_config.json"
+    },
+    {
+      "type": "file",
+      "oid": "6ff9fd60cc623bb54bbd603cbd418c97a11528d7",
+      "size": 7344,
+      "path": "tokenizer_config.json"
+    },
+    {
+      "type": "file",
+      "oid": "4783fe10ac3adce15ac8f358ef5462739852c569",
+      "size": 2776833,
+      "path": "vocab.json"
+    }
+  ],
+  "alignment": {
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17.tar.bz2",
+    "files": {
+      "model.int8.onnx": {
+        "sha256": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51",
+        "bytes": 239233841
+      },
+      "LICENSE": {
+        "sha256": "221c6df10b0931a5629adad671ea48fb7747e034c414b6d2bfa275bc3dd4ea17",
+        "bytes": 71
+      },
+      "tokens.txt": {
+        "sha256": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc",
+        "bytes": 315894
+      },
+      "README.md": {
+        "sha256": "763991a00edaea534ab36bf1b7cf89e61e911666dcfabbba71f91f9f7c593a63",
+        "bytes": 104
+      }
+    }
+  }
+}

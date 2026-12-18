@@ -1,0 +1,759 @@
+{
+  "uid": "16fb6404a035623a25fa009ffba1f8f484f098538b9f32c5d67591f0e1b6ce07",
+  "slug": "sew",
+  "source": {
+    "file": "53-sew.blend",
+    "scene_sha256": "3cf9f58f48e953d67cff659dd11662675be28c68c27cca09d3799e982aad3f17",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1,
+  "last": 120,
+  "frames": 120,
+  "seconds": 188.646,
+  "bytes": 299555228,
+  "sha256": "5fbe635e0f71cfb0920d9a3c2bd255c20aee517d33f2f5bb5ae3b4d29bda16f5",
+  "decoded_sha256": "beab60a9b660bf3ae73b5f0decf6750597795ef3cf6cf7d9a3e59107e4a7b718",
+  "exposures": [
+    {
+      "frame": 1,
+      "hash": "5094d6ca72b9c1136a64b61f63bbdaf5a63329f9571fa6bf0042461a96beaafb",
+      "time": 1.748,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 2,
+      "hash": "b01cc53c5b7e5607903dd9d2c22d11e2d3a246371d5f95ca7b6d5a1bf80d6a80",
+      "time": 1.426,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 3,
+      "hash": "6e8a2341f34e6803155ab584e579e7baf31a6964dc6069268feb0d0ca68b0d4b",
+      "time": 1.391,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 4,
+      "hash": "d6fef3e97693afb09518bae329611031a1d680aff848c2545ba40fb2953fe312",
+      "time": 1.391,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 5,
+      "hash": "8acf477054fc346f309f95533563e64b2e25dc63f4c2c2ed45e4fcc0e32ca16e",
+      "time": 1.395,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 6,
+      "hash": "672130aea1a9b3e4bdb7dc04a9714e338f043166efeb15fe2b4e76b677ee8aa0",
+      "time": 1.38,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 7,
+      "hash": "09a4927d3ba9e03e590bd8633f89f8f222d78ca318723bc4a4447814b1a4f52d",
+      "time": 1.372,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 8,
+      "hash": "2efa99ecf84feaedc4f014f1d288a93fe4007367c3ecaef61da73db552e07302",
+      "time": 1.411,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 9,
+      "hash": "03fd3e4ba61caf2e1df1a53ce30531f0bc0fefc4fb45f2ea222eac48a57ca760",
+      "time": 1.367,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 10,
+      "hash": "9304b9c2f63c45cc8de193b5f1839de7d548293e1270ac8cba9e6d21eaf411dc",
+      "time": 1.388,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 11,
+      "hash": "665809c1ced658707146495dff842fdd02ee54710b81721daf527f5c51a5d188",
+      "time": 1.365,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 12,
+      "hash": "ff6457160425aec705f2c141b697353981cb116176f94da34eaa431c8cc7e08a",
+      "time": 1.4,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 13,
+      "hash": "05a952a8f79a29746cb3b295995befa126e5c32299a2f5c6e6f5eceec809e19e",
+      "time": 1.361,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 14,
+      "hash": "aa9cfdfa4976bb93bbba8b43465dafa450812338872e9c4c63ef00b24f88c383",
+      "time": 1.354,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 15,
+      "hash": "a08ee7a7002416d6ecc70fda1ac4e4c47c6c6b1dd5ce9d92f359cae510a8fa8b",
+      "time": 1.374,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 16,
+      "hash": "9b2f2b28f5470f97e19a47c433786038615ca5d2bf43dc910ccb80419fa79797",
+      "time": 1.38,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 17,
+      "hash": "39697ee6b435dc9c0dedd0b536a70bddf4545ac24d5e178c4235952478aa7ca1",
+      "time": 1.366,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 18,
+      "hash": "30f688e6e28c294d07d52765e9d8286c631a6789ca29671296a2641a25d87f07",
+      "time": 1.356,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 19,
+      "hash": "23ca6034c6321f3b85c0b017780fd5de177257169a7cc34bd1c35f83b6912bdb",
+      "time": 1.352,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 20,
+      "hash": "4af5cc43334f6415f3f59a6ea2cbcdfecbbbb88b68b77765206d82ea7425490d",
+      "time": 1.391,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 21,
+      "hash": "71c6e1b09f968d074da0d28a34416c71e615b9b06cecc09e3439aef9cbec36a6",
+      "time": 1.35,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 22,
+      "hash": "5e90133ca889e231353e6594fb81c938496bf5c6f29f48d52132e71a79497d40",
+      "time": 1.362,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 23,
+      "hash": "16ee6bb3a0e16e7c4a9b31e038c570e0710bd539b9696de3d329f47a5a0e0050",
+      "time": 1.377,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 24,
+      "hash": "fed421815c226446ac3ff41e7d405637a4f00f83ffec0e2eeb095710d551c1c4",
+      "time": 1.371,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 25,
+      "hash": "6666951cc2fbb3b1f3e90f6567996e72fc92e11f6f0cc57409948977fcb698bf",
+      "time": 1.366,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 26,
+      "hash": "59fa81d6129d398a90a5c1fccb720985451a3bb514263f82dda9c63a5bb62f3d",
+      "time": 1.36,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 27,
+      "hash": "dd80299af0438b0b875eafdf28745bc87b5ba1a4b5a36a41796e7370b70cf6d1",
+      "time": 1.37,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 28,
+      "hash": "c16435b7daf7bd2af1aab4ac4162ab4d99bb4031125912a629ea31f5cac32830",
+      "time": 1.392,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 29,
+      "hash": "4b28d5916a3c3fce9227a4e266e57bd898073a4af84f3855e43f714d56382e7a",
+      "time": 1.361,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 30,
+      "hash": "4b930b91193b7992626da424cf14275ee80d3e4e44b2c8899b8550c75f74cd39",
+      "time": 1.361,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 31,
+      "hash": "a3a5b214fdb86b4813d3aef666fd2d42d1e3d850ab9b917f95e2748e52a5fec6",
+      "time": 1.37,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 32,
+      "hash": "05be553e6313c1c6bb8217dd4179643ea3bf774ec64bc9bc027fed4d94ea59ac",
+      "time": 1.361,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 33,
+      "hash": "a253e6fee118ba0bca4bb1a443e7182c29af1edde3660d7ec31c9de56bb466db",
+      "time": 1.377,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 34,
+      "hash": "9c5ec3d39b24ad8a5532e2c6e3ad587abca63b82aa86915455be2606905619c8",
+      "time": 1.365,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 35,
+      "hash": "a6ab9d774fab244ad903e8f2a3dca22d4fdcee14608e7f2a760c83a2639cca42",
+      "time": 1.373,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 36,
+      "hash": "2c465c657ce39ec62e935533945b5d27723fcb6b092e881de7a9805db2c84c76",
+      "time": 1.354,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 37,
+      "hash": "3a341552f1902c0bfb1541fbf9c9e3b58503771a35388a1bdca2c3aa52c1f5f1",
+      "time": 1.355,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 38,
+      "hash": "2f1265a08d302a32c76da078e26bbc14971d8bbe5883c522e532d768cc6692f1",
+      "time": 1.343,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 39,
+      "hash": "82d717ea52ee0bc4b7dc8070a64428f13ee5dbe1d0a1954c0d6a189a8d64a13b",
+      "time": 1.361,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 40,
+      "hash": "7f77937ff02676c3504df87f4dd9ff236eb2b200126b2972d941f6b288dfc755",
+      "time": 1.348,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 41,
+      "hash": "affc8d806bf1f66c512d87f45650083cddba7f0102dcf1d9d187b07c2267cd79",
+      "time": 1.37,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 42,
+      "hash": "73d5407e969c9662f10780e5dc49b0bf64c4ddcb6d34f4236dd25466a82cadd7",
+      "time": 1.341,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 43,
+      "hash": "cf81510bea9dc02f7066c4ddc1b19bf0c20b9523cd46f770f3c0ac0c7c3f5aba",
+      "time": 1.333,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 44,
+      "hash": "9b7f19f26f9ec10b592814d0f275ab836537bcfba0f975a1872fab4c783ec762",
+      "time": 1.346,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 45,
+      "hash": "e2526069af0afdba2922c77a2031ddc519fca45c56a617db2f039e62e2c468fa",
+      "time": 1.356,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 46,
+      "hash": "43671ac096680b3f5a0bd6195512d47009b2360e3e5baafd9018ce6f1496c939",
+      "time": 1.353,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 47,
+      "hash": "eb76d4a15776b77f60e3a4f5a1d28f0c5decddb021915a3fbac53aace378139f",
+      "time": 1.357,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 48,
+      "hash": "17466776df6f26241e671a5435a2a2a64a6f9bedfb1edb1a2b9ea26815b7786e",
+      "time": 1.36,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 49,
+      "hash": "2cd8e85b6ecf4514e88d8ab9061ce9134825411ef6d90428867964951db093ea",
+      "time": 1.352,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 50,
+      "hash": "8dc5f21417408faa4f420f903fdeabaa28f52f19329e9c7eead4ebd98c9c19b7",
+      "time": 1.38,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 51,
+      "hash": "55ff90f4a67c63008b9c3476cbd93810e45229c72bccf76a26af378e571f5db3",
+      "time": 1.404,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 52,
+      "hash": "a0df7f299cecd6fab41412172fe590e1139fc57e16732201da02bb7d0d39812f",
+      "time": 1.36,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 53,
+      "hash": "e0ae5116a355580acc4fe41a801b7a06d4367464ddf7d9c44d89ee09dde05a3f",
+      "time": 1.355,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 54,
+      "hash": "7d479af50543b2dd86e053c807dbb2241c6cfe5e1d409d4a6049b21ed1a63cf9",
+      "time": 1.401,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 55,
+      "hash": "96862b3c60b8dbef03bf8ed16c95a4b958caed0a08066b9912efd1eb20fb7678",
+      "time": 1.383,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 56,
+      "hash": "c5899995f80c1bc337f13230c872184bc0604e8a905003ffe7548267655083f4",
+      "time": 1.349,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 57,
+      "hash": "5cbe912da221ef3f37b07e85699b78a4d4062c9251eb24961f390d508b40f3d8",
+      "time": 1.342,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 58,
+      "hash": "d93dbb23d69fabceb00954dffd0581402ef58af9142370d780f905564a898df2",
+      "time": 1.391,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 59,
+      "hash": "9b22d07599a1613369de2449915d1b8e2cd81a5fd8d74f581d4601e8ea63555c",
+      "time": 1.349,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 60,
+      "hash": "bf79d51d61831acc46cb08c03387bc4873a538a22cb921e2dc68ae66179948ba",
+      "time": 1.338,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 61,
+      "hash": "84e6cbaf6023961b43a07b464f1cfe9699e982c3155b7774fe1212b8e2554cd2",
+      "time": 1.346,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 62,
+      "hash": "3e51e6d8c006e09ea439b4f2b78850f50534b4b8b9ec34c48a37aad0efa999dc",
+      "time": 1.315,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 63,
+      "hash": "6871d488558a05c55ed477e0a49e05e346de310dd7a69daec042e23d29428ac1",
+      "time": 1.342,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 64,
+      "hash": "59aceb3900493141968d8ad28826617b3cc9fa1c50edc21ed61a9e32d9a46880",
+      "time": 1.39,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 65,
+      "hash": "c44a4ef0480f48e27ceb54d0278716a8cc3de6af717da9a64628e7823f023b71",
+      "time": 1.346,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 66,
+      "hash": "9c7a127b534754cf89f1a93a8cba3e5b444a69cfe6657f24642b310a8db47e81",
+      "time": 1.371,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 67,
+      "hash": "d6152329bd3369b0848f173791cfe302dc491a05c32392b4bc24b0e9ed9de8ab",
+      "time": 1.326,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 68,
+      "hash": "6487979f9c604b9209af02ff63390f11c38d7ba898047c2cd61aae03ec390167",
+      "time": 1.333,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 69,
+      "hash": "13a3fc77a8909f56e7bfa664af43a68bbe655559b6afdbc1f6a71d6f95eb3182",
+      "time": 1.362,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 70,
+      "hash": "a34808ade00cbd65f7928d27a6bc502364ca474c2c211ff3960f31ae8bf1840a",
+      "time": 1.323,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 71,
+      "hash": "9066918b6cdf403722803e7d5e0bc634329a93f6b0b26ca9e4d20bb6e407d02e",
+      "time": 1.365,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 72,
+      "hash": "a2513223987e2cd78bc5f83c858850ecf9723abae9f096ef264d8399c7cf84be",
+      "time": 1.345,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 73,
+      "hash": "2ce420b3ae7e6afef0d9e25485bd2f653c4f3232b735e78782e7cc0fd8d10855",
+      "time": 1.353,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 74,
+      "hash": "647d560d03cd78b86975fbc7ab05a10239f3399804aa0f641b6db970e2e31d6f",
+      "time": 1.345,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 75,
+      "hash": "e15cbe1ee147c736b331954b25537b3160c78e8bde8982bcb074c20216c45e88",
+      "time": 1.399,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 76,
+      "hash": "719a03c9ad386f1b3497bc2ea49c4cd2d9d99248e8bfa196cbaf06a25177c504",
+      "time": 1.351,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 77,
+      "hash": "43b84edcfdaa05d964003e5e8c42e86909fcd1bcc891182cdd730c27b5c1f5f1",
+      "time": 1.379,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 78,
+      "hash": "1709cd516ea818039bad1a5086b7d6ee0996e085fabec8940feb5c3d70635303",
+      "time": 1.348,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 79,
+      "hash": "ad92beee82170245c1e1a8f69931dc5602df2e606d09c374572763bf9a23f716",
+      "time": 1.377,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 80,
+      "hash": "3b247f6c3b3e4bc777e8213bcdde00f36eacc93547ce706cdf5b8d796347941e",
+      "time": 1.398,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 81,
+      "hash": "9e2ba0dcf3a8df941f5b0d8072cb0508ef68f33d3608e572bfe72e2a43db2b60",
+      "time": 1.38,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 82,
+      "hash": "c3182ee5793d898e510339f2be665cac34e7512df6f6f45f7458fb3a3cabdc48",
+      "time": 1.353,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 83,
+      "hash": "7323d68a438c1be6a13293235d7975e8a69407f3f7e513a56e35df79a45472f9",
+      "time": 1.353,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 84,
+      "hash": "8579a20d04e9f4c0498d0ecbc1753fa14db1aaa3d39690ba40aa031043ed9e61",
+      "time": 1.351,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 85,
+      "hash": "8785f1fc716999c7d2fe51d5a75801b4de64a70564729f3b7dd58e03551e77ac",
+      "time": 1.335,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 86,
+      "hash": "bc5f170fe31d8d3258b11f384a21d8b1857214053a15e76d2dbc3316af30c6d7",
+      "time": 1.367,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 87,
+      "hash": "81445625950ebb3860435cd20470d3ef58997b43e6c2fde72a78a595bd6ee665",
+      "time": 1.35,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 88,
+      "hash": "295e6e4b0c8207723d7360d5be839f8c9414e6b6c98b8df3ff1e48833b427f46",
+      "time": 1.373,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 89,
+      "hash": "f42d6e5395f0924b12c50b4952f47a09ab5b377a6d80c340cf0f29732162bec1",
+      "time": 1.355,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 90,
+      "hash": "9b43cd1fa122ad856ea951f477f1783c40947ecaa9a98bcf91632c6a0b4bc618",
+      "time": 1.348,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 91,
+      "hash": "afc12c471fdcab8ef9ca9fb3490b540190e90bbf27187e57566dc2c53529022e",
+      "time": 1.321,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 92,
+      "hash": "38550663e87034355b6e53b66df5426352a5b27f82f8dde495c7e78ab55d96a8",
+      "time": 1.315,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 93,
+      "hash": "29c1fd3d128e45d865858b8827a926227b6775d5ade539b64741ee23d2d7aa8b",
+      "time": 1.311,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 94,
+      "hash": "c16c4e096c50652a51ed1396e3fc77b9d736a9a76f3c915117e391ea79779747",
+      "time": 1.317,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 95,
+      "hash": "ab0f43fd7a5584db7794278f174bc9bc749a082ea1afad15f5f1b1188129c77a",
+      "time": 1.34,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 96,
+      "hash": "daa36faa0722abfbbb85fd5fe234ee43f16d3583123ea626206f0c477b6708c3",
+      "time": 1.324,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 97,
+      "hash": "71593317ed1000995e59b6bfdccb674d455767f9996d43c483eb2798669c51a8",
+      "time": 1.308,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 98,
+      "hash": "acc4a2cd2a92f0099207b78763897815f101df1ce8e116e6187a1a80c295e2f8",
+      "time": 1.329,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 99,
+      "hash": "852e17dedde2aa505af77378b9f0a81e436230782af1b3c9851b6d6210ebdea6",
+      "time": 1.318,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 100,
+      "hash": "f864311c20bb2d12c2001119d2e6fe27d382659bcdd6fffe275ca58d0866d8af",
+      "time": 1.33,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 101,
+      "hash": "e16569a5a7993a080cbfa0ae43e1deef72b1840db2c029729c8a8568af9c8d6a",
+      "time": 1.33,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 102,
+      "hash": "fa45332b078080f980fd6e9bb8fd2e3a59ae69dc4d37f78f485b5ab7d7e42462",
+      "time": 1.305,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 103,
+      "hash": "c08e17bd34c4bbf69607281b9544cdb7298795240c9ca888961758c9d308fdfc",
+      "time": 1.313,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 104,
+      "hash": "297b6f24b9f41c3a5c6a6b68725943f1ded8e2bdeab98bcba5c1b0b65ab17b48",
+      "time": 1.313,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 105,
+      "hash": "2cd9a62aaa6ae0bc51db63c564e99140c249ea08892ad488437add4e111a97b6",
+      "time": 1.306,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 106,
+      "hash": "63f40787f3e0c21f208c076f0645239841450df99f67cf646750ef338c427922",
+      "time": 1.303,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 107,
+      "hash": "ee0d5efd2e7c4f54e17d8354144e0a45e1cf9c241177500f5c29c6328ce400dc",
+      "time": 1.296,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 108,
+      "hash": "1f61bda302bcc2a05697e86aa44f506b6ae3c65e25f6004f60d0d78be2ed133a",
+      "time": 1.289,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 109,
+      "hash": "4734bc363e84108e60f17d895714ff79c34af1cad1a3820c26cc5e65d4c0283e",
+      "time": 1.327,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 110,
+      "hash": "e9d2e48bbde9e0afeb258ee24a4b30688031d96f3c9757fbe5ca6a860a777db1",
+      "time": 1.278,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 111,
+      "hash": "4ac72a9fdcdd2481365082cad67affe5243b6533299370794ef1f7975bc201cf",
+      "time": 1.294,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 112,
+      "hash": "7adca5235a3c969423d5a3f94b42188c507c17e0b3ee3a2b5571f3ca97b52161",
+      "time": 1.297,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 113,
+      "hash": "7026d63aa14f3cb82cb271081fe24b9004b86a400cd0f52a30b1f6aa8b3c1f12",
+      "time": 1.297,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 114,
+      "hash": "af8d09f056fa0c5caab2c491dc314ac961fe21c318ea6b938764657af5da31f0",
+      "time": 1.264,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 115,
+      "hash": "2e3a661db1f06751f8f780bae2604ae1c4daf20698d12e54352b86c2ad155875",
+      "time": 1.288,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 116,
+      "hash": "23c2902098c5f38fb317003773c24fa2493c997b2475835ed0b16d2f4ff465f7",
+      "time": 1.282,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 117,
+      "hash": "5e64eaaa509827f070aa45c0d581236da1b66a86fbfb7439ed8d08e3e3b48342",
+      "time": 1.258,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 118,
+      "hash": "76134f6cc5b4155573f7210a1c2b244f1a9cb297604721f463cacd249efdafa5",
+      "time": 1.291,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 119,
+      "hash": "870a2afb74f8d0fa201e3bcfe67822ecb01128cc48eff28d4d4e8a272ecc2760",
+      "time": 1.297,
+      "camera": "摄影机  ·  sew"
+    },
+    {
+      "frame": 120,
+      "hash": "d6148c9ff04627921f14478e42b80fdef1fb6fac3cda12402613047ba6a83fb9",
+      "time": 1.265,
+      "camera": "摄影机  ·  sew"
+    }
+  ]
+}

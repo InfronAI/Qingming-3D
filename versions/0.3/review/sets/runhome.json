@@ -1,0 +1,21 @@
+{
+  "shot": "runhome",
+  "name": "纸燕过虹桥  ·  56  奔向埠头",
+  "order": 56,
+  "frames": 120,
+  "objects": 297,
+  "actors": 16,
+  "meshes": 154,
+  "vertices": 577140,
+  "deformations": 36,
+  "limbs": {
+    "小满  ·  915": [
+      0.4413,
+      4.4167,
+      0.7824,
+      3.25
+    ]
+  },
+  "external": [],
+  "sha256": "98c0725afe6dc4eb74ea44aea97e3987a5db5caf2ba48bae5a5b2fc0326e6164"
+}

@@ -1,0 +1,21 @@
+{
+  "shot": "echo",
+  "name": "纸燕过虹桥  ·  55  听见了",
+  "order": 55,
+  "frames": 120,
+  "objects": 244,
+  "actors": 16,
+  "meshes": 156,
+  "vertices": 579112,
+  "deformations": 38,
+  "limbs": {
+    "小满  ·  915": [
+      0.4837,
+      2.2083,
+      0.7671,
+      4.9167
+    ]
+  },
+  "external": [],
+  "sha256": "f723de55a69340f22186bbf35831e0b32d3c96479f16a99493caa78e41d26772"
+}

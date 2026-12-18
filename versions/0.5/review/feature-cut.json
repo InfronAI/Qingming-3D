@@ -1,0 +1,1904 @@
+[
+  {
+    "index": 1,
+    "name": "野水疏林",
+    "slug": "brook",
+    "chapter": 1,
+    "start": 1,
+    "end": 216,
+    "in_point": "00:00:00:00",
+    "out_point": "00:00:09:00",
+    "scene": "01-brook.blend",
+    "local_frame": 1,
+    "seconds": 9,
+    "action": "野水上一座小桥。隔着疏林，一行驮畜沿田埂走来。",
+    "visible": "卷首的树下横着小桥，桥后有一行驮畜。",
+    "added": "由桥面移到远处的土路。",
+    "sound": "水声，鸟鸣，弦音渐起",
+    "reference": [
+      "S01",
+      "R01"
+    ],
+    "region": [
+      35134,
+      330,
+      2460,
+      1230
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 2,
+    "name": "五驴上路",
+    "slug": "train",
+    "chapter": 1,
+    "start": 217,
+    "end": 360,
+    "in_point": "00:00:09:00",
+    "out_point": "00:00:15:00",
+    "scene": "02-train.blend",
+    "local_frame": 1,
+    "seconds": 6,
+    "action": "五头驴一头跟一头，赶脚人跟在队尾。",
+    "visible": "沿树干两侧数过去，驴队排成一线，人跟在后头。",
+    "added": "驴队沿路走来，赶脚人招呼它们慢些。",
+    "sound": "蹄声渐近",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      35966,
+      544,
+      1032,
+      516
+    ],
+    "picture": "0.5",
+    "camera": [
+      286
+    ],
+    "lines": [
+      1
+    ],
+    "voices": [
+      "output/voices/01-easy.m4a"
+    ]
+  },
+  {
+    "index": 3,
+    "name": "驮筐",
+    "slug": "hoof",
+    "chapter": 1,
+    "start": 361,
+    "end": 480,
+    "in_point": "00:00:15:00",
+    "out_point": "00:00:20:00",
+    "scene": "03-hoof.blend",
+    "local_frame": 1,
+    "seconds": 5,
+    "action": "蹄子踏过土路，驮筐里的货物随步子轻轻颠动。",
+    "visible": "驴背两边挂着编筐，货物高过筐口。",
+    "added": "贴着土路抬高视线，让驮筐随步子起伏。",
+    "sound": "蹄子踏土，竹筐窸窣",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      36060,
+      632,
+      592,
+      296
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [
+      2
+    ],
+    "voices": [
+      "output/voices/02-road.m4a"
+    ]
+  },
+  {
+    "index": 4,
+    "name": "茅檐深处",
+    "slug": "hamlet",
+    "chapter": 1,
+    "start": 481,
+    "end": 624,
+    "in_point": "00:00:20:00",
+    "out_point": "00:00:26:00",
+    "scene": "04-hamlet.blend",
+    "local_frame": 1,
+    "seconds": 6,
+    "action": "土路穿过茅屋和篱墙。树干一遮，驴队隐入村后。",
+    "visible": "路边的茅屋、树干和篱墙错落相接。",
+    "added": "挑担人问路，篱边人指向那排老柳。",
+    "sound": "蹄声远去",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      33050,
+      142,
+      2320,
+      1160
+    ],
+    "picture": "0.5",
+    "camera": [
+      534
+    ],
+    "lines": [
+      2,
+      3
+    ],
+    "voices": [
+      "output/voices/02-road.m4a"
+    ]
+  },
+  {
+    "index": 5,
+    "name": "截柳",
+    "slug": "copse",
+    "chapter": 1,
+    "start": 625,
+    "end": 768,
+    "in_point": "00:00:26:00",
+    "out_point": "00:00:32:00",
+    "scene": "05-copse.blend",
+    "local_frame": 1,
+    "seconds": 6,
+    "action": "老柳抽出密密的细枝，树后有行人经过。",
+    "visible": "老柳顶端分出一丛丛细枝，穿过树隙能看见村路。",
+    "added": "从树的近处望向轿子来的方向。",
+    "sound": "风过柳梢",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      31360,
+      432,
+      1808,
+      904
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 6,
+    "name": "轿前轿后",
+    "slug": "sedan",
+    "chapter": 1,
+    "start": 769,
+    "end": 936,
+    "in_point": "00:00:32:00",
+    "out_point": "00:00:39:00",
+    "scene": "06-sedan.blend",
+    "local_frame": 1,
+    "seconds": 7,
+    "action": "小轿上插着枝条，两个轿夫一前一后抬着走。",
+    "visible": "小轿的顶上插了枝条，前后各有轿夫。",
+    "added": "后轿夫喊了一声，两人调齐步子。",
+    "sound": "脚步，轿杆轻响",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      30422,
+      236,
+      976,
+      488
+    ],
+    "picture": "0.5",
+    "camera": [
+      840,
+      908
+    ],
+    "lines": [
+      4,
+      5,
+      6
+    ],
+    "voices": [
+      "output/voices/03-pace.m4a"
+    ]
+  },
+  {
+    "index": 7,
+    "name": "随行",
+    "slug": "retinue",
+    "chapter": 1,
+    "start": 937,
+    "end": 1080,
+    "in_point": "00:00:39:00",
+    "out_point": "00:00:45:00",
+    "scene": "07-retinue.blend",
+    "local_frame": 1,
+    "seconds": 6,
+    "action": "挑担的跟上轿子，骑驴的人还在后头。",
+    "visible": "轿后有人挑担，有人骑着驴。",
+    "added": "跟着前面的担子走，待后面的人赶上。",
+    "sound": "脚步里夹着驴蹄声",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      30336,
+      30,
+      1240,
+      620
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 8,
+    "name": "村路出柳",
+    "slug": "byway",
+    "chapter": 1,
+    "start": 1081,
+    "end": 1248,
+    "in_point": "00:00:45:00",
+    "out_point": "00:00:52:00",
+    "scene": "08-byway.blend",
+    "local_frame": 1,
+    "seconds": 7,
+    "action": "树下又一队人牵着牲口迎面而来。路从屋角拐向河岸。",
+    "visible": "另一队人从村舍旁经过，近处有人牵着驮畜。",
+    "added": "两队人错身时，视线越过屋角去找水面。",
+    "sound": "人声渐近",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      29344,
+      880,
+      1840,
+      920
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 9,
+    "name": "水口",
+    "slug": "inlet",
+    "chapter": 2,
+    "start": 1249,
+    "end": 1416,
+    "in_point": "00:00:52:00",
+    "out_point": "00:00:59:00",
+    "scene": "09-inlet.blend",
+    "local_frame": 1,
+    "seconds": 7,
+    "action": "岸边的柳枝让开，临河的棚子和几艘篷船露了出来。",
+    "visible": "岸上的棚屋和水边篷船挨在一起。",
+    "added": "从柳梢后露出船舱和通往岸上的跳板。",
+    "sound": "水拍船舷",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      26630,
+      364,
+      2440,
+      1220
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 10,
+    "name": "系舟",
+    "slug": "rope",
+    "chapter": 2,
+    "start": 1417,
+    "end": 1536,
+    "in_point": "00:00:59:00",
+    "out_point": "00:01:04:00",
+    "scene": "10-rope.blend",
+    "local_frame": 1,
+    "seconds": 5,
+    "action": "船身随水起落，缆绳在岸桩上时紧时松。",
+    "visible": "绳索从船上斜伸到岸边，旁边是一块窄板。",
+    "added": "水面起伏，系在木桩上的绳子随之松紧。",
+    "sound": "缆绳绷紧，木板吱响",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      27324,
+      796,
+      936,
+      468
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 11,
+    "name": "跳板",
+    "slug": "plank",
+    "chapter": 2,
+    "start": 1537,
+    "end": 1680,
+    "in_point": "00:01:04:00",
+    "out_point": "00:01:10:00",
+    "scene": "11-plank.blend",
+    "local_frame": 1,
+    "seconds": 6,
+    "action": "跳板搭上河岸，背着大包的脚夫踏板而上。",
+    "visible": "从两船之间伸出的跳板，一头搭在岸上。",
+    "added": "脚夫扛着货包，抬头问往哪儿放。",
+    "sound": "脚步落在跳板上",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      27472,
+      740,
+      1312,
+      656
+    ],
+    "picture": "0.5",
+    "camera": [
+      1612
+    ],
+    "lines": [
+      7
+    ],
+    "voices": [
+      "output/voices/04-where.m4a"
+    ]
+  },
+  {
+    "index": 12,
+    "name": "卸包",
+    "slug": "stack",
+    "chapter": 2,
+    "start": 1681,
+    "end": 1800,
+    "in_point": "00:01:10:00",
+    "out_point": "00:01:15:00",
+    "scene": "12-stack.blend",
+    "local_frame": 1,
+    "seconds": 5,
+    "action": "岸上已有两排货包。脚夫弯腰，把这一包放在旁边。",
+    "visible": "有人弓背扛包，地上已经码好几排。",
+    "added": "点货人指了指身旁的空地。",
+    "sound": "麻布摩擦，货包落地",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      27748,
+      682,
+      728,
+      364
+    ],
+    "picture": "0.5",
+    "camera": [
+      1729
+    ],
+    "lines": [
+      8,
+      9,
+      10
+    ],
+    "voices": [
+      "output/voices/04-where.m4a"
+    ]
+  },
+  {
+    "index": 13,
+    "name": "点货",
+    "slug": "tally",
+    "chapter": 2,
+    "start": 1801,
+    "end": 1944,
+    "in_point": "00:01:15:00",
+    "out_point": "00:01:21:00",
+    "scene": "13-tally.blend",
+    "local_frame": 1,
+    "seconds": 6,
+    "action": "有人坐在货堆上指点，脚夫回身去接下一趟。",
+    "visible": "货包上坐着一个伸手比划的人。",
+    "added": "点货人劝他歇歇，脚夫笑着往回走。",
+    "sound": "岸上传来招呼声",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      27488,
+      496,
+      1032,
+      516
+    ],
+    "picture": "0.5",
+    "camera": [
+      1840,
+      1912
+    ],
+    "lines": [
+      10,
+      11
+    ],
+    "voices": [
+      "output/voices/04-where.m4a"
+    ]
+  },
+  {
+    "index": 14,
+    "name": "棚下歇脚",
+    "slug": "tables",
+    "chapter": 2,
+    "start": 1945,
+    "end": 2064,
+    "in_point": "00:01:21:00",
+    "out_point": "00:01:26:00",
+    "scene": "14-tables.blend",
+    "local_frame": 1,
+    "seconds": 5,
+    "action": "方桌、条凳一字排开。有人端着两只盏从棚边走来。",
+    "visible": "临河的敞棚下放着方桌和条凳。",
+    "added": "茶客举手招呼，伙计端着两盏茶转身。",
+    "sound": "杯盏轻碰",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      26916,
+      380,
+      1288,
+      644
+    ],
+    "picture": "0.5",
+    "camera": [
+      2008
+    ],
+    "lines": [
+      12,
+      13
+    ],
+    "voices": [
+      "output/voices/05-cups.m4a"
+    ]
+  },
+  {
+    "index": 15,
+    "name": "首尾相接",
+    "slug": "moored",
+    "chapter": 2,
+    "start": 2065,
+    "end": 2208,
+    "in_point": "00:01:26:00",
+    "out_point": "00:01:32:00",
+    "scene": "15-moored.blend",
+    "local_frame": 1,
+    "seconds": 6,
+    "action": "沿水面看过去，近岸一排船的舱篷高低相间。",
+    "visible": "沿岸的船首尾相望，篷顶有高有低。",
+    "added": "顺水面穿过一排停船。",
+    "sound": "水声近了，船木轻响",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      24704,
+      102,
+      2352,
+      1176
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 16,
+    "name": "理索",
+    "slug": "rigging",
+    "chapter": 2,
+    "start": 2209,
+    "end": 2352,
+    "in_point": "00:01:32:00",
+    "out_point": "00:01:38:00",
+    "scene": "16-rigging.blend",
+    "local_frame": 1,
+    "seconds": 6,
+    "action": "船边摊着成圈的粗绳。船工俯身将绳索理顺。",
+    "visible": "几艘船挨在一起，桅杆下方盘着粗索。",
+    "added": "理好了绳索，船工朝岸上喊话。",
+    "sound": "麻绳擦过甲板",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      23282,
+      382,
+      1480,
+      740
+    ],
+    "picture": "0.5",
+    "camera": [
+      2275
+    ],
+    "lines": [
+      14
+    ],
+    "voices": [
+      "output/voices/06-line.m4a"
+    ]
+  },
+  {
+    "index": 17,
+    "name": "长纤",
+    "slug": "cable",
+    "chapter": 2,
+    "start": 2353,
+    "end": 2472,
+    "in_point": "00:01:38:00",
+    "out_point": "00:01:43:00",
+    "scene": "17-cable.blend",
+    "local_frame": 1,
+    "seconds": 5,
+    "action": "一根纤绳从桅上斜出去，越过旁船的篷顶。",
+    "visible": "一根长线越过船篷，从桅上一直牵向岸边。",
+    "added": "顺着绳索望过去，岸上有人应声。",
+    "sound": "缆索受力作响",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      22460,
+      0,
+      1832,
+      916
+    ],
+    "picture": "0.5",
+    "camera": [],
+    "lines": [
+      15
+    ],
+    "voices": [
+      "output/voices/06-line.m4a"
+    ]
+  },
+  {
+    "index": 18,
+    "name": "柳下行纤",
+    "slug": "pull",
+    "chapter": 2,
+    "start": 2473,
+    "end": 2640,
+    "in_point": "00:01:43:00",
+    "out_point": "00:01:50:00",
+    "scene": "18-pull.blend",
+    "local_frame": 1,
+    "seconds": 7,
+    "action": "岸边的人伏低了身子，肩上的绳子绷直了。",
+    "visible": "岸柳下几个人俯着身，肩头接着长纤。",
+    "added": "号子一起，四个人俯身拉紧了长纤。",
+    "sound": "脚步和短促的号子",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      21276,
+      468,
+      1848,
+      924
+    ],
+    "picture": "0.5",
+    "camera": [
+      2594
+    ],
+    "lines": [
+      16,
+      17
+    ],
+    "voices": [
+      "output/voices/07-heave.m4a"
+    ]
+  },
+  {
+    "index": 19,
+    "name": "汴水来舟",
+    "slug": "reach",
+    "chapter": 3,
+    "start": 2641,
+    "end": 2784,
+    "in_point": "00:01:50:00",
+    "out_point": "00:01:56:00",
+    "scene": "Crossing.blend",
+    "local_frame": 1,
+    "seconds": 6,
+    "action": "汴水入画，篷船沿岸驶来。",
+    "visible": "沿汴河岸线望去，篷船和瓦屋排成两列。",
+    "added": "从水面重新交代漕船的位置。",
+    "sound": "汴水声，弦音再起",
+    "reference": [
+      "S01",
+      "S05",
+      "R10",
+      "V02",
+      "R01"
+    ],
+    "region": [
+      22494,
+      72,
+      2712,
+      1356
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 20,
+    "name": "牵缆",
+    "slug": "tow",
+    "chapter": 3,
+    "start": 2785,
+    "end": 2880,
+    "in_point": "00:01:56:00",
+    "out_point": "00:02:00:00",
+    "scene": "Crossing.blend",
+    "local_frame": 145,
+    "seconds": 4,
+    "action": "一队纤夫在柳下躬身使力。",
+    "visible": "长纤的另一头连到柳下的纤夫。",
+    "added": "将相隔一段水路的牵缆和过桥接成一趟行程。",
+    "sound": "脚步压着号子",
+    "reference": [
+      "S01",
+      "S05",
+      "S08",
+      "R04",
+      "V03",
+      "V09"
+    ],
+    "region": [
+      21612,
+      632,
+      1280,
+      640
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 21,
+    "name": "橹声",
+    "slug": "hull",
+    "chapter": 3,
+    "start": 2881,
+    "end": 2976,
+    "in_point": "00:02:00:00",
+    "out_point": "00:02:04:00",
+    "scene": "Crossing.blend",
+    "local_frame": 241,
+    "seconds": 4,
+    "action": "船首分水，木橹一前一后探进河面。",
+    "visible": "斜船舷边伸出几柄长木，船工分立两处。",
+    "added": "贴近船舷看两柄木橹交替入水。挥桨的节奏由动画补足。",
+    "sound": "木橹轮番入水",
+    "reference": [
+      "S01",
+      "S02",
+      "S05",
+      "V09",
+      "R11"
+    ],
+    "region": [
+      19314,
+      402,
+      1344,
+      672
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 22,
+    "name": "赶集",
+    "slug": "street",
+    "chapter": 3,
+    "start": 2977,
+    "end": 3096,
+    "in_point": "00:02:04:00",
+    "out_point": "00:02:09:00",
+    "scene": "Crossing.blend",
+    "local_frame": 337,
+    "seconds": 5,
+    "action": "桥头，挑担、货摊和驮畜挤在一处。",
+    "visible": "挑担的人、货摊和驮畜挤在桥头。",
+    "added": "让人从伞边和担子之间错身而过。",
+    "sound": "人声和脚步拥上来",
+    "reference": [
+      "S01",
+      "S03",
+      "S06",
+      "R12",
+      "R13",
+      "V05",
+      "R01"
+    ],
+    "region": [
+      17552,
+      214,
+      2020,
+      1010
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 23,
+    "name": "望水",
+    "slug": "look",
+    "chapter": 3,
+    "start": 3097,
+    "end": 3192,
+    "in_point": "00:02:09:00",
+    "out_point": "00:02:13:00",
+    "scene": "Crossing.blend",
+    "local_frame": 457,
+    "seconds": 4,
+    "action": "有人停在桥边，抬臂示意船工。",
+    "visible": "栏杆边的行人向水面探身。",
+    "added": "桥上有人指着桅杆，朝船家喊话。",
+    "sound": "桥上传来一声招呼",
+    "reference": [
+      "S01",
+      "S04",
+      "S02",
+      "R04",
+      "R20",
+      "R01"
+    ],
+    "region": [
+      18982,
+      0,
+      1048,
+      524
+    ],
+    "picture": "0.5",
+    "camera": [],
+    "lines": [
+      18,
+      19
+    ],
+    "voices": [
+      "output/voices/08-mast.m4a"
+    ]
+  },
+  {
+    "index": 24,
+    "name": "抵篙",
+    "slug": "bow",
+    "chapter": 3,
+    "start": 3193,
+    "end": 3288,
+    "in_point": "00:02:13:00",
+    "out_point": "00:02:17:00",
+    "scene": "Crossing.blend",
+    "local_frame": 553,
+    "seconds": 4,
+    "action": "漕船斜向桥孔，舱顶的人举起长篙。",
+    "visible": "一根长篙从舱顶伸向桥身。",
+    "added": "船头的人扬手，示意绳索扔向这边。",
+    "sound": "舱顶脚步，绳子扬起",
+    "reference": [
+      "S01",
+      "S02",
+      "R04",
+      "R21",
+      "V01",
+      "R01"
+    ],
+    "region": [
+      19380,
+      224,
+      976,
+      488
+    ],
+    "picture": "0.5",
+    "camera": [
+      3253
+    ],
+    "lines": [
+      20,
+      21
+    ],
+    "voices": [
+      "output/voices/08-mast.m4a"
+    ]
+  },
+  {
+    "index": 25,
+    "name": "绳下",
+    "slug": "coil",
+    "chapter": 3,
+    "start": 3289,
+    "end": 3360,
+    "in_point": "00:02:17:00",
+    "out_point": "00:02:20:00",
+    "scene": "Crossing.blend",
+    "local_frame": 649,
+    "seconds": 3,
+    "action": "桥上的绳圈向水面垂落。",
+    "visible": "长索从栏边向船上垂下。",
+    "added": "递绳人喊了一声，将绳圈抛过栏杆。",
+    "sound": "放绳声，长篙碰上木梁",
+    "reference": [
+      "S01",
+      "S02",
+      "S04",
+      "R04",
+      "R05",
+      "V01"
+    ],
+    "region": [
+      18968,
+      152,
+      944,
+      472
+    ],
+    "picture": "0.5",
+    "camera": [],
+    "lines": [
+      21
+    ],
+    "voices": [
+      "output/voices/08-mast.m4a"
+    ]
+  },
+  {
+    "index": 26,
+    "name": "虹桥一霎",
+    "slug": "scroll",
+    "chapter": 3,
+    "start": 3361,
+    "end": 3480,
+    "in_point": "00:02:20:00",
+    "out_point": "00:02:25:00",
+    "scene": "Crossing.blend",
+    "local_frame": 721,
+    "seconds": 5,
+    "action": "行人俯身，橹手低头，桅杆斜指河岸。",
+    "visible": "桥上人群俯身，漕船斜向桥孔，桅杆正在放低。",
+    "added": "从高处取景，让两岸、斜船和桥栏同时入画。",
+    "sound": "桥上桥下互相呼应",
+    "reference": [
+      "S01",
+      "S02",
+      "S03",
+      "R04",
+      "R05",
+      "V01",
+      "R01"
+    ],
+    "region": [
+      18156,
+      0,
+      2592,
+      1296
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [
+      22
+    ],
+    "voices": [
+      "output/voices/09-furl.m4a"
+    ]
+  },
+  {
+    "index": 27,
+    "name": "合力",
+    "slug": "haul",
+    "chapter": 3,
+    "start": 3481,
+    "end": 3576,
+    "in_point": "00:02:25:00",
+    "out_point": "00:02:29:00",
+    "scene": "Crossing.blend",
+    "local_frame": 841,
+    "seconds": 4,
+    "action": "船工收放帆索，长桅继续落下。",
+    "visible": "桅杆附近站着数名船工，手边是牵引的绳索。",
+    "added": "两名船工彼此照应，稳住手里的绳。",
+    "sound": "拉索声，船工齐声用力",
+    "reference": [
+      "S01",
+      "S02",
+      "S05",
+      "R10",
+      "V10"
+    ],
+    "region": [
+      19284,
+      240,
+      1184,
+      592
+    ],
+    "picture": "0.5",
+    "camera": [
+      3532
+    ],
+    "lines": [
+      23,
+      24
+    ],
+    "voices": [
+      "output/voices/09-furl.m4a"
+    ]
+  },
+  {
+    "index": 28,
+    "name": "桅落",
+    "slug": "step",
+    "chapter": 3,
+    "start": 3577,
+    "end": 3672,
+    "in_point": "00:02:29:00",
+    "out_point": "00:02:33:00",
+    "scene": "Crossing.blend",
+    "local_frame": 937,
+    "seconds": 4,
+    "action": "桅梢掠过船尾，轻轻颤了一下。",
+    "visible": "桅梢斜向船尾，与拱口的梁木相接近。",
+    "added": "让长桅缓缓落稳，末端略有回弹。",
+    "sound": "接连两声木响",
+    "reference": [
+      "S01",
+      "S02",
+      "R04",
+      "R10",
+      "V10",
+      "R01"
+    ],
+    "region": [
+      19366,
+      96,
+      1524,
+      762
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 29,
+    "name": "转舵",
+    "slug": "align",
+    "chapter": 3,
+    "start": 3673,
+    "end": 3768,
+    "in_point": "00:02:33:00",
+    "out_point": "00:02:37:00",
+    "scene": "Crossing.blend",
+    "local_frame": 1033,
+    "seconds": 4,
+    "action": "船身渐渐顺直，进入拱影。",
+    "visible": "船身和桥栏斜交，舱顶紧贴着桥影。",
+    "added": "从上方看船身如何转向，逐渐摆正。",
+    "sound": "舵木转动，水声变沉",
+    "reference": [
+      "S01",
+      "S02",
+      "R05",
+      "V01",
+      "V06"
+    ],
+    "region": [
+      18714,
+      132,
+      1920,
+      960
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [
+      25
+    ],
+    "voices": [
+      "output/voices/10-down.m4a"
+    ]
+  },
+  {
+    "index": 30,
+    "name": "过梁",
+    "slug": "belly",
+    "chapter": 3,
+    "start": 3769,
+    "end": 3888,
+    "in_point": "00:02:37:00",
+    "out_point": "00:02:42:00",
+    "scene": "Crossing.blend",
+    "local_frame": 1129,
+    "seconds": 5,
+    "action": "船上仰望，长短交替的梁木从头顶掠过。",
+    "visible": "桥腹露出两组交替排列的木梁。",
+    "added": "从甲板向上望，推演船从梁底通过时的视野。",
+    "sound": "桨声在桥下回荡",
+    "reference": [
+      "S01",
+      "S02",
+      "R07",
+      "R08",
+      "R22",
+      "V04",
+      "V07",
+      "V08"
+    ],
+    "region": [
+      18632,
+      44,
+      1368,
+      684
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [
+      25
+    ],
+    "voices": [
+      "output/voices/10-down.m4a"
+    ]
+  },
+  {
+    "index": 31,
+    "name": "见光",
+    "slug": "out",
+    "chapter": 3,
+    "start": 3889,
+    "end": 4008,
+    "in_point": "00:02:42:00",
+    "out_point": "00:02:47:00",
+    "scene": "Crossing.blend",
+    "local_frame": 1249,
+    "seconds": 5,
+    "action": "船头从桥下出来，日光重新照到舱篷上。",
+    "visible": "画中留住了船将入拱的瞬间。",
+    "added": "船头出了桥，领航人回身挥手致谢。",
+    "sound": "水声重新敞开",
+    "reference": [
+      "S01",
+      "S02",
+      "S05",
+      "R06",
+      "V04"
+    ],
+    "region": [
+      17974,
+      24,
+      2140,
+      1070
+    ],
+    "picture": "0.5",
+    "camera": [
+      3916
+    ],
+    "lines": [
+      26
+    ],
+    "voices": [
+      "output/voices/11-thanks.m4a"
+    ]
+  },
+  {
+    "index": 32,
+    "name": "回头",
+    "slug": "relief",
+    "chapter": 3,
+    "start": 4009,
+    "end": 4104,
+    "in_point": "00:02:47:00",
+    "out_point": "00:02:51:00",
+    "scene": "Crossing.blend",
+    "local_frame": 1369,
+    "seconds": 4,
+    "action": "有人从栏边起身，桥上的买卖又热闹起来。",
+    "visible": "桥面人群中，有人回头，有人仍俯身看水。",
+    "added": "桥上传来一声祝愿，老客松了口气。",
+    "sound": "街市声渐近",
+    "reference": [
+      "S01",
+      "S04",
+      "R20",
+      "V05"
+    ],
+    "region": [
+      17934,
+      0,
+      1828,
+      914
+    ],
+    "picture": "0.5",
+    "camera": [],
+    "lines": [
+      27,
+      28
+    ],
+    "voices": [
+      "output/voices/11-thanks.m4a"
+    ]
+  },
+  {
+    "index": 33,
+    "name": "余波",
+    "slug": "wake",
+    "chapter": 3,
+    "start": 4105,
+    "end": 4200,
+    "in_point": "00:02:51:00",
+    "out_point": "00:02:55:00",
+    "scene": "Crossing.blend",
+    "local_frame": 1465,
+    "seconds": 4,
+    "action": "船尾的桨舵划开水面，弧纹慢慢散开。",
+    "visible": "长木伸到水面，船边勾着一层层水纹。",
+    "added": "从船尾贴近舵面，看水纹如何散开。",
+    "sound": "舵后水花翻起",
+    "reference": [
+      "S01",
+      "S05",
+      "R05",
+      "V11"
+    ],
+    "region": [
+      19136,
+      354,
+      1288,
+      644
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 34,
+    "name": "远行",
+    "slug": "part",
+    "chapter": 3,
+    "start": 4201,
+    "end": 4320,
+    "in_point": "00:02:55:00",
+    "out_point": "00:03:00:00",
+    "scene": "Crossing.blend",
+    "local_frame": 1561,
+    "seconds": 5,
+    "action": "越过瓦屋和柳梢，望见漕船继续向城中驶去。",
+    "visible": "岸边有屋瓦、柳枝和廊棚，远处仍有行船。",
+    "added": "由漕船退回两岸，把视线交还给桥头的人。",
+    "sound": "水声和曲尾渐远",
+    "reference": [
+      "S01",
+      "S07",
+      "S08",
+      "R01",
+      "V02",
+      "V03"
+    ],
+    "region": [
+      17152,
+      0,
+      3352,
+      1676
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 35,
+    "name": "桥堍",
+    "slug": "landing",
+    "chapter": 4,
+    "start": 4321,
+    "end": 4464,
+    "in_point": "00:03:00:00",
+    "out_point": "00:03:06:00",
+    "scene": "35-landing.blend",
+    "local_frame": 1,
+    "seconds": 6,
+    "action": "镜头回到桥脚。伞下摆开货摊，担子从中间穿过。",
+    "visible": "桥脚的伞盖下面摆开货摊，担子穿行其间。",
+    "added": "从桥脚降到街面，跟上推车的人。",
+    "sound": "人声，摊边招呼声",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      17432,
+      572,
+      1700,
+      850
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 36,
+    "name": "独轮",
+    "slug": "barrow",
+    "chapter": 4,
+    "start": 4465,
+    "end": 4584,
+    "in_point": "00:03:06:00",
+    "out_point": "00:03:11:00",
+    "scene": "36-barrow.blend",
+    "local_frame": 1,
+    "seconds": 5,
+    "action": "驴在前头拉，人扶着车把在后面推。",
+    "visible": "桥头两辆独轮车，牲口在前拉，人在后推。",
+    "added": "推车人出声提醒，过客侧身避开车轴。",
+    "sound": "驴蹄踏地，木轴吱呀",
+    "reference": [
+      "S01",
+      "R04"
+    ],
+    "region": [
+      17268,
+      1116,
+      1112,
+      556
+    ],
+    "picture": "0.5",
+    "camera": [
+      4485,
+      4531,
+      4547
+    ],
+    "lines": [
+      29,
+      30
+    ],
+    "voices": [
+      "output/voices/12-wheel.m4a"
+    ]
+  },
+  {
+    "index": 37,
+    "name": "脚店",
+    "slug": "inn",
+    "chapter": 4,
+    "start": 4585,
+    "end": 4728,
+    "in_point": "00:03:11:00",
+    "out_point": "00:03:17:00",
+    "scene": "37-inn.blend",
+    "local_frame": 1,
+    "seconds": 6,
+    "action": "另一辆车从脚店门前经过。彩楼高架，幌子迎风。",
+    "visible": "路边高高搭起彩楼，旁边立着脚店招牌。",
+    "added": "另一辆车从门前经过，视线抬向彩楼。",
+    "sound": "店前喧闹，杯盏相碰",
+    "reference": [
+      "S01",
+      "R04"
+    ],
+    "region": [
+      16184,
+      896,
+      1792,
+      896
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 38,
+    "name": "楼上看河",
+    "slug": "balcony",
+    "chapter": 4,
+    "start": 4729,
+    "end": 4848,
+    "in_point": "00:03:17:00",
+    "out_point": "00:03:22:00",
+    "scene": "38-balcony.blend",
+    "local_frame": 1,
+    "seconds": 5,
+    "action": "楼上有人倚着栏杆。凭栏望出去，又见一带河湾。",
+    "visible": "二层窗格外有一段临河的栏杆。",
+    "added": "借栏边人的视线，从楼上再望一次河面。",
+    "sound": "市声落远，水声转近",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      15512,
+      732,
+      1840,
+      920
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 39,
+    "name": "河湾",
+    "slug": "bend",
+    "chapter": 4,
+    "start": 4849,
+    "end": 4992,
+    "in_point": "00:03:22:00",
+    "out_point": "00:03:28:00",
+    "scene": "39-bend.blend",
+    "local_frame": 1,
+    "seconds": 6,
+    "action": "船头朝向各不相同。沿河的路在树后转了个弯。",
+    "visible": "河面转弯处，几艘大小不一的船散开停泊。",
+    "added": "从篷顶掠过，沿岸边的路转入街巷。",
+    "sound": "近处浪花拍船",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      13984,
+      0,
+      2636,
+      1318
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 40,
+    "name": "檐下",
+    "slug": "canopy",
+    "chapter": 4,
+    "start": 4993,
+    "end": 5112,
+    "in_point": "00:03:28:00",
+    "out_point": "00:03:33:00",
+    "scene": "40-canopy.blend",
+    "local_frame": 1,
+    "seconds": 5,
+    "action": "临街的铺子敞着门。屋檐下摆着几张桌案，有人坐着歇脚。",
+    "visible": "一排低檐下放着几张桌案，客人隔桌而坐。",
+    "added": "饮茶人放下盏，笑着请邻桌尝一口。",
+    "sound": "青盏轻落在桌上",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      13610,
+      672,
+      1400,
+      700
+    ],
+    "picture": "0.5",
+    "camera": [
+      5042,
+      5075
+    ],
+    "lines": [
+      31,
+      32
+    ],
+    "voices": [
+      "output/voices/13-rush.m4a"
+    ]
+  },
+  {
+    "index": 41,
+    "name": "牛车上街",
+    "slug": "cartroad",
+    "chapter": 4,
+    "start": 5113,
+    "end": 5280,
+    "in_point": "00:03:33:00",
+    "out_point": "00:03:40:00",
+    "scene": "41-cartroad.blend",
+    "local_frame": 1,
+    "seconds": 7,
+    "action": "盖着篷的大车缓缓转上街，车辕随着牛步一晃一晃。",
+    "visible": "牛车覆着篷，长辕伸向前方的牛。",
+    "added": "把牛步、车轮和车辕的起伏接起来。",
+    "sound": "沉重的蹄声，车轮滚动",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      12234,
+      864,
+      1580,
+      790
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [
+      32
+    ],
+    "voices": [
+      "output/voices/13-rush.m4a"
+    ]
+  },
+  {
+    "index": 42,
+    "name": "街口",
+    "slug": "crossroad",
+    "chapter": 5,
+    "start": 5281,
+    "end": 5424,
+    "in_point": "00:03:40:00",
+    "out_point": "00:03:46:00",
+    "scene": "42-crossroad.blend",
+    "local_frame": 1,
+    "seconds": 6,
+    "action": "两路来车在街口错开，行人贴着树下走过。",
+    "visible": "交叉的路面上，几辆载货车各朝一个方向。",
+    "added": "由上方望下去，看两辆车怎样让路。",
+    "sound": "轮声和人声交错",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      9364,
+      432,
+      2224,
+      1112
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 43,
+    "name": "车帘",
+    "slug": "screen",
+    "chapter": 5,
+    "start": 5425,
+    "end": 5568,
+    "in_point": "00:03:46:00",
+    "out_point": "00:03:52:00",
+    "scene": "43-screen.blend",
+    "local_frame": 1,
+    "seconds": 6,
+    "action": "隔着车帘和挑担，前面一座低桥横跨水沟。",
+    "visible": "路边的大车挡了一部分视线，近处另有低桥。",
+    "added": "从车帘后露出一副担子，引出桥边的人。",
+    "sound": "车帘窸窣，水声渐近",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      8278,
+      672,
+      1836,
+      918
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 44,
+    "name": "平桥",
+    "slug": "footbridge",
+    "chapter": 5,
+    "start": 5569,
+    "end": 5688,
+    "in_point": "00:03:52:00",
+    "out_point": "00:03:57:00",
+    "scene": "44-footbridge.blend",
+    "local_frame": 1,
+    "seconds": 5,
+    "action": "桥栏边几个人俯身望水。挑夫已经走到对岸。",
+    "visible": "平桥边几个人倚着桥栏，俯身看向水面。",
+    "added": "顺着手指望去，水纹一圈圈荡开。",
+    "sound": "桥上几声短语",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      7980,
+      1020,
+      1560,
+      780
+    ],
+    "picture": "0.5",
+    "camera": [
+      5606,
+      5649
+    ],
+    "lines": [
+      33,
+      34,
+      35
+    ],
+    "voices": [
+      "output/voices/14-watch.m4a"
+    ]
+  },
+  {
+    "index": 45,
+    "name": "城门楼",
+    "slug": "tower",
+    "chapter": 5,
+    "start": 5689,
+    "end": 5880,
+    "in_point": "00:03:57:00",
+    "out_point": "00:04:05:00",
+    "scene": "45-tower.blend",
+    "local_frame": 1,
+    "seconds": 8,
+    "action": "高墙上露出飞檐。敞开的门洞里，一头骆驼探出头来。",
+    "visible": "城墙折转，城门楼从瓦屋和树梢上方露出。",
+    "added": "从屋檐落到敞开的门洞，接住驼队。",
+    "sound": "风声，远处驼铃",
+    "reference": [
+      "S01",
+      "R01"
+    ],
+    "region": [
+      5660,
+      72,
+      2820,
+      1410
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [
+      35
+    ],
+    "voices": [
+      "output/voices/14-watch.m4a"
+    ]
+  },
+  {
+    "index": 46,
+    "name": "出城",
+    "slug": "outside",
+    "chapter": 5,
+    "start": 5881,
+    "end": 6024,
+    "in_point": "00:04:05:00",
+    "out_point": "00:04:11:00",
+    "scene": "46-outside.blend",
+    "local_frame": 1,
+    "seconds": 6,
+    "action": "驼队向城外走，赶驴的和挑担的从旁经过。",
+    "visible": "驮着货物的骆驼从门洞向城外走。",
+    "added": "驼队出城，挑担人摆手请他们先过。",
+    "sound": "驼铃和蹄声靠近",
+    "reference": [
+      "S01",
+      "R01"
+    ],
+    "region": [
+      6862,
+      810,
+      1312,
+      656
+    ],
+    "picture": "0.5",
+    "camera": [
+      5941,
+      5993
+    ],
+    "lines": [
+      36,
+      37
+    ],
+    "voices": [
+      "output/voices/15-camel.m4a"
+    ]
+  },
+  {
+    "index": 47,
+    "name": "门里门外",
+    "slug": "inside",
+    "chapter": 5,
+    "start": 6025,
+    "end": 6192,
+    "in_point": "00:04:11:00",
+    "out_point": "00:04:18:00",
+    "scene": "47-inside.blend",
+    "local_frame": 1,
+    "seconds": 7,
+    "action": "从门洞往城里望，后面的骆驼驮着货物跟上来。",
+    "visible": "城墙里外都有驮着货物的骆驼。",
+    "added": "镜头逆着驼队穿门而入，转向城内街面。",
+    "sound": "铃声在门洞里回响",
+    "reference": [
+      "S01",
+      "R01"
+    ],
+    "region": [
+      5560,
+      866,
+      1432,
+      716
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 48,
+    "name": "正店",
+    "slug": "wine",
+    "chapter": 6,
+    "start": 6193,
+    "end": 6336,
+    "in_point": "00:04:18:00",
+    "out_point": "00:04:24:00",
+    "scene": "48-wine.blend",
+    "local_frame": 1,
+    "seconds": 6,
+    "action": "穿过门洞，酒楼前的彩楼欢门从人群上方显出来。",
+    "visible": "穿过城门，街旁又有高架彩楼，招牌上写着“正店”。",
+    "added": "穿过往来行人，抬头看彩楼欢门。",
+    "sound": "街声变响，杯盏轻碰",
+    "reference": [
+      "S01",
+      "R01"
+    ],
+    "region": [
+      3774,
+      156,
+      2192,
+      1096
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [
+      38
+    ],
+    "voices": [
+      "output/voices/16-order.m4a"
+    ]
+  },
+  {
+    "index": 49,
+    "name": "案上杯盘",
+    "slug": "counter",
+    "chapter": 6,
+    "start": 6337,
+    "end": 6480,
+    "in_point": "00:04:24:00",
+    "out_point": "00:04:30:00",
+    "scene": "49-counter.blend",
+    "local_frame": 1,
+    "seconds": 6,
+    "action": "店前一张小案上摆着杯盘。来客在伞下驻足。",
+    "visible": "店前伞盖下的小桌上摆着饮食器皿。",
+    "added": "客人抬手说够了，店家收壶、推盏。",
+    "sound": "细流入盏，壶底触案",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      3878,
+      580,
+      1080,
+      540
+    ],
+    "picture": "0.5",
+    "camera": [
+      6372,
+      6405
+    ],
+    "lines": [
+      38,
+      39,
+      40,
+      41
+    ],
+    "voices": [
+      "output/voices/16-order.m4a"
+    ]
+  },
+  {
+    "index": 50,
+    "name": "过街",
+    "slug": "chairs",
+    "chapter": 6,
+    "start": 6481,
+    "end": 6600,
+    "in_point": "00:04:30:00",
+    "out_point": "00:04:35:00",
+    "scene": "50-chairs.blend",
+    "local_frame": 1,
+    "seconds": 5,
+    "action": "两乘小轿沿街而过，挑担的人迎面走来。",
+    "visible": "两乘轿子沿街经过，挑担的人从近处穿行。",
+    "added": "跟着轿杆一起移动，让迎面的人先行。",
+    "sound": "密密的脚步和轿杆声",
+    "reference": [
+      "S01",
+      "R01"
+    ],
+    "region": [
+      3660,
+      830,
+      1780,
+      890
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  },
+  {
+    "index": 51,
+    "name": "伞下人声",
+    "slug": "stalls",
+    "chapter": 6,
+    "start": 6601,
+    "end": 6744,
+    "in_point": "00:04:35:00",
+    "out_point": "00:04:41:00",
+    "scene": "51-stalls.blend",
+    "local_frame": 1,
+    "seconds": 6,
+    "action": "街口围着一圈人，有人回头，又让开一条路。",
+    "visible": "几柄伞盖遮着摊位，路口的人聚成圈。",
+    "added": "听见提醒，看客转身招呼挑担人。",
+    "sound": "街坊交谈，远处吆喝",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      2276,
+      452,
+      1888,
+      944
+    ],
+    "picture": "0.5",
+    "camera": [
+      6646,
+      6697
+    ],
+    "lines": [
+      42,
+      43
+    ],
+    "voices": [
+      "output/voices/17-makeway.m4a"
+    ]
+  },
+  {
+    "index": 52,
+    "name": "井台",
+    "slug": "well",
+    "chapter": 6,
+    "start": 6745,
+    "end": 6864,
+    "in_point": "00:04:41:00",
+    "out_point": "00:04:46:00",
+    "scene": "52-well.blend",
+    "local_frame": 1,
+    "seconds": 5,
+    "action": "两个人在井边弯下腰去，水桶升到井口。",
+    "visible": "树下四个方井口连在一起，旁边摆着几只木桶。",
+    "added": "等水人问要不要帮忙，小伙应声提桶。",
+    "sound": "井绳擦过石沿",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      1602,
+      588,
+      900,
+      450
+    ],
+    "picture": "0.5",
+    "camera": [
+      6801,
+      6843
+    ],
+    "lines": [
+      44,
+      45
+    ],
+    "voices": [
+      "output/voices/18-help.m4a"
+    ]
+  },
+  {
+    "index": 53,
+    "name": "汲水",
+    "slug": "pail",
+    "chapter": 6,
+    "start": 6865,
+    "end": 6984,
+    "in_point": "00:04:46:00",
+    "out_point": "00:04:51:00",
+    "scene": "53-pail.blend",
+    "local_frame": 1,
+    "seconds": 5,
+    "action": "水桶在井台上落稳，旁边还排着几只木桶。",
+    "visible": "木桶、井索和井台都在这几步路之间。",
+    "added": "同伴叮嘱别洒了，小伙放下桶才答话。",
+    "sound": "水滴落井，木桶触石",
+    "reference": [
+      "S01"
+    ],
+    "region": [
+      1604,
+      648,
+      696,
+      348
+    ],
+    "picture": "0.5",
+    "camera": [
+      6917,
+      6957
+    ],
+    "lines": [
+      46,
+      47
+    ],
+    "voices": [
+      "output/voices/18-help.m4a"
+    ]
+  },
+  {
+    "index": 54,
+    "name": "街巷未尽",
+    "slug": "avenue",
+    "chapter": 6,
+    "start": 6985,
+    "end": 7200,
+    "in_point": "00:04:51:00",
+    "out_point": "00:05:00:00",
+    "scene": "54-avenue.blend",
+    "local_frame": 1,
+    "seconds": 9,
+    "action": "树影掠过屋檐，肩挑背负的人还在往来。",
+    "visible": "井台一边是“趙太丞家”，另一边还能看见伞下的人群。",
+    "added": "拉远到整条街，留住画卷收笔时仍在往来的人。",
+    "sound": "街声渐远，弦音收住",
+    "reference": [
+      "S01",
+      "R04"
+    ],
+    "region": [
+      826,
+      372,
+      2168,
+      1084
+    ],
+    "picture": "0.4",
+    "camera": [],
+    "lines": [],
+    "voices": []
+  }
+]

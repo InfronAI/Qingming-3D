@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "傻丫头，喊我一声啊。",
+    "instruct": "年轻男子，明朗温和的哥哥，普通话自然亲切。笑着轻声安慰，温柔真挚，不夸张。",
+    "seed": 133914457,
+    "temperature": 0.89
+  },
+  "seconds": 2.4,
+  "rate": 24000,
+  "elapsed": 1.426,
+  "hash": "81642aaa2fa659a7db895c6972cf9098297f5a918a94a22d27df77c0b5561ddc"
+}

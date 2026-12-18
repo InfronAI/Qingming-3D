@@ -1,0 +1,21 @@
+{
+  "shot": "tails",
+  "name": "纸燕过虹桥  ·  10  双环结",
+  "order": 10,
+  "frames": 120,
+  "objects": 21,
+  "actors": 1,
+  "meshes": 16,
+  "vertices": 98705,
+  "deformations": 4,
+  "limbs": {
+    "小满  ·  915": [
+      0.3913,
+      3.8333,
+      0.7502,
+      3.25
+    ]
+  },
+  "external": [],
+  "sha256": "e9b5d5e362c218020f360e7616a383c67b7f7755a9b2df8a5066b8ad43c2efef"
+}

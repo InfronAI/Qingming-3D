@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "ryan",
+    "text": "船上还等着我呢！",
+    "instruct": "年轻男声，边往远处走边笑着回话，尾音略高，带点气喘。",
+    "seed": 201570663,
+    "temperature": 0.89
+  },
+  "seconds": 1.92,
+  "rate": 24000,
+  "elapsed": 0.886,
+  "hash": "680f84c628a8551738867251ab392edb1e64e597f54acc47a9ce1dca51a02024"
+}

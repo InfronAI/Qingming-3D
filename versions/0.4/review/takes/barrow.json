@@ -1,0 +1,764 @@
+{
+  "uid": "f43fd3fae4b0b79ad2bacd7884775ca806236db5da1f33d2f8645ce494524a1f",
+  "slug": "barrow",
+  "source": {
+    "file": "36-barrow.blend",
+    "scene_sha256": "d05a5c35eae464834a2ee1558ce414ef5d811e779c61201dc363de12cf3a792e",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1,
+  "last": 120,
+  "frames": 120,
+  "seconds": 271.511,
+  "bytes": 422880065,
+  "sha256": "adfaa7ad9badfbe57f43ccd41eced02691fd5304626c0146a4e5e2dac3390645",
+  "decoded_sha256": "c0d0d889d6eb6d74702fb32a5b3df9aee33dde2980582082b22a04965eec8679",
+  "exposures": [
+    {
+      "frame": 1,
+      "hash": "61aa1bbe4c6a0132d07a7b44108bbe7317f8e9b0bace301a28722aea5d30f987",
+      "time": 2.123,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 2,
+      "hash": "c901e3a596bd654a1e57c4d4707a816c54a13b68b8286c1304e4434b0eff018a",
+      "time": 1.62,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 3,
+      "hash": "2d81052038adf155a0e8303074523b339c3de5635bb4012775d2a8eaf489ed65",
+      "time": 1.637,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 4,
+      "hash": "d4385c35f5a8eb746ca34b21f19bdea91fb46ed9d20a25ea9c3d7b548f28e8f7",
+      "time": 1.427,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 5,
+      "hash": "505d6d0c39bfb48bd01bbff945f46f7ecd9e8753ee4f9e394db6caaa31b69fe1",
+      "time": 1.499,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 6,
+      "hash": "506485c56af90b4bc246173aebe815b631f5a00cc032dd047377b61a04e1f2cf",
+      "time": 1.759,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 7,
+      "hash": "386181c7179d006a4b29f369a7c8b5b48596e9b68bf42da4b69928124ca9394e",
+      "time": 1.58,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 8,
+      "hash": "38184fa2b8ef0d54610778e760e9709185651b797c648d1bb0a9c44b6abcb134",
+      "time": 1.678,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 9,
+      "hash": "dff21e20c403ea2768b73ef849531f1066ae995c207f502b18252ffcbc3d3f15",
+      "time": 1.696,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 10,
+      "hash": "4ced4ba8837c9167091157bd5b43d5e5745b735b57829353682ac88fc337514a",
+      "time": 1.906,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 11,
+      "hash": "1c004190d2faf44846b4177ea95648c71df5092bd18a340ea53a61535dd9c31b",
+      "time": 1.942,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 12,
+      "hash": "c0a5acf1b6057b4306264a795ec470a5c4ce57981410411940afcb8477ad2bf1",
+      "time": 1.665,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 13,
+      "hash": "e2ac1a97c9b5d0c9a4e58ebfe2d60668002c29a61d32998908c6b0643a182829",
+      "time": 1.617,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 14,
+      "hash": "f22a023793c19641c861c35100965c9623552f25fd89a9591fd9581f7ca2bd18",
+      "time": 1.625,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 15,
+      "hash": "cdc98da56b4eabd970559731f21868065245ba49a4715e36bf79e79a024339e4",
+      "time": 1.579,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 16,
+      "hash": "f8bea82ef927d38d7e9710120c5bf6b5f3b6d8d59e8f86f6597adb508f049400",
+      "time": 1.828,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 17,
+      "hash": "530bb0e202c089cb24eb09dd2d6072da0d227969843707e8388e121261aa45f7",
+      "time": 1.813,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 18,
+      "hash": "4eca9ac22ff7623cca64873b59b902447781af95c6b0e742c9520af4b89a4976",
+      "time": 1.763,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 19,
+      "hash": "462bce9d7c8e85e114a262179fa5f6ab41effb14857585be87c56a4f3f663aad",
+      "time": 1.559,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 20,
+      "hash": "2eaec3926483b4e325c68000c66c7c063be354d5945708bbb4cc479a2976bd4d",
+      "time": 1.668,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 21,
+      "hash": "9869d9dc634ef34cb41f7e2b16f4bae13eab2498ca5d3bf289baf02176d553b1",
+      "time": 1.575,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 22,
+      "hash": "edbd1e16c13207c8359b23d1473a51e3fc75c7c99c2b152fffc4dd34f8d77fa5",
+      "time": 1.422,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 23,
+      "hash": "687d911da8b79de17b12332277704ae06883543e37884d02caadc03107a0f1f9",
+      "time": 1.575,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 24,
+      "hash": "9467f2c64d51eb9bc3934e241c2679e0629b2e554d0c407bfaf6718de59274a6",
+      "time": 1.551,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 25,
+      "hash": "bdff35bbe500a28f4063e09eb987b196e12640f3f1c01b426f6e0f128e01d1b2",
+      "time": 1.636,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 26,
+      "hash": "521631f43f1c7683d1cabc1f9ca530bc4bd9e245ccb0577ee7972fe7549ce5ce",
+      "time": 1.743,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 27,
+      "hash": "fc997ccf51dfdc4f191b63beac0e5dc560650b6221f7473d803b147e9601911f",
+      "time": 1.825,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 28,
+      "hash": "b456facb592718f2e81a24efccffa45a5312c22c2a122dc387d3e67a9aeb9971",
+      "time": 1.806,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 29,
+      "hash": "cc86ed99485b59edbfb54c170c3f224b2ed367965edd9444b48c99667410064f",
+      "time": 1.996,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 30,
+      "hash": "df805eff23e674eedbd3a25eaf0ea9a5983caea292d02588f196a6bf840a4150",
+      "time": 1.634,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 31,
+      "hash": "f8c1da434f7d2c2b0e724cbb9986c0c382d4fe1b6d251b332b18da5c0abfb676",
+      "time": 1.476,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 32,
+      "hash": "e32e1ac83e5f3b70b7b4b21487d4a047fd8df46ce20b4ea70d24f5e9aca31b44",
+      "time": 1.753,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 33,
+      "hash": "da339e27e4e4c77c65615fce23a5079ebb18bbb023b61bc7d8115a6cd53b49ae",
+      "time": 1.748,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 34,
+      "hash": "4e5a3074a0ed437a98a1788f9ba1837768d656c72abf8b81df2d49073b71d98f",
+      "time": 1.97,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 35,
+      "hash": "e2bbca2757b92884dff6db833a94b9de92065438d4545e51146985e7eb904d24",
+      "time": 1.529,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 36,
+      "hash": "0450736c3b7f96b28b4b36e1a67e7978957b13c4f79512b8d9c8be4f22779b49",
+      "time": 1.457,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 37,
+      "hash": "01c00be14f4e298ff52dd8764ce2606fd1e630aed783ada69039917fd59c5a27",
+      "time": 1.82,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 38,
+      "hash": "3afe282db10c9c24560856d7b9a46c8e8f41dac0beaa74dd8057cefd3d033b51",
+      "time": 1.584,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 39,
+      "hash": "679dd3a2313a07b29792ac25dbaa55d00d0fea0be6906287f037d07abcd90e1a",
+      "time": 1.76,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 40,
+      "hash": "7bf34609c0e190ef7e3e360dbb1ec03c7e3215473c177aab79394d324321d56a",
+      "time": 1.762,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 41,
+      "hash": "67cfc4205cd5da092b2b004520a262bc204108bea87d6d053c1c9c39f4e5d268",
+      "time": 1.386,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 42,
+      "hash": "242ed365501897f7259da32c390453c77f9dd3b93a7183a2baac297966c9e7f7",
+      "time": 1.701,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 43,
+      "hash": "b2d81c7e9fb23eec8a518da8f817ba1e31b347404abb85bb201f171154dbcdb7",
+      "time": 1.633,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 44,
+      "hash": "fdfacaad9b261c08796f9dcd0c4a1c8325593e83a89ecd46486eac9fbca6234d",
+      "time": 1.664,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 45,
+      "hash": "48e6fa62c4d9401cf20cfdefc905dee5c308548b733437bdc5b3b800c1dc0bcb",
+      "time": 1.453,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 46,
+      "hash": "8aa4a02b1452619624e8dccd6314b58fafb11ada6637e8137ae8711f513532ee",
+      "time": 1.832,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 47,
+      "hash": "5187fe9d2f4919aabac43efa1ba3f2014151d6ea7bd3b84b43f9ec212ee3db78",
+      "time": 1.579,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 48,
+      "hash": "5ec1e46e3afdbb9d4b681623abb99acd763d4e976e8ce6fd4f21809772228f7c",
+      "time": 1.507,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 49,
+      "hash": "8e85f8a94bb20ffc3a624cb4e40019f2985c653cba3319d129d4946b899d1c10",
+      "time": 1.488,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 50,
+      "hash": "88a667ec13ee7c92f681a2ecc85026dcd9120286ae3a6d0d6f3fd6ef8c09334b",
+      "time": 1.646,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 51,
+      "hash": "ecb7534296f0ffeef17cdbc230ac5c8646add71669f5514b468d13c1f0add4e7",
+      "time": 1.566,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 52,
+      "hash": "fccad14b8862295a3515c9481eee89c50a81e74dade3264c4ba02baa5fba774b",
+      "time": 1.429,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 53,
+      "hash": "f4ad6e7b8f16d090d4e40147c89c75ce358dea8b3016b5ae1d338964bfe16b81",
+      "time": 1.5,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 54,
+      "hash": "0dfcf9dc639ec7d902f5ddf435cfa9619cec55b133ac561e97ccb818eb9490e3",
+      "time": 1.417,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 55,
+      "hash": "e8edbe2e8c993d576da37975e3a0e16925c5fe5df110bd4c25f08a4ee8cea187",
+      "time": 1.634,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 56,
+      "hash": "585d7fefbbf70eb5891057d122ab437201161722a2bf522cc8425d9510bd9933",
+      "time": 1.701,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 57,
+      "hash": "ef7ecbdce2136197abd5e89f03a0ec6ccf17c49f852f2fd90b1ebe7a6f44f5f5",
+      "time": 1.644,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 58,
+      "hash": "a3759b50a77214104f0052cdfede50eab125dbd23f2f402a2c41044f84b722bb",
+      "time": 1.62,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 59,
+      "hash": "7a1a084bf4c52c77c25c42881c273b3d119b3841fc9917c1ae3e8c4520d6c4c5",
+      "time": 1.58,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 60,
+      "hash": "641f1c172584a4434fd56312438980e3058048783656fef169f07d4a8d575874",
+      "time": 1.718,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 61,
+      "hash": "ce85ccc4544bea702d550814c8a8d64f1622488a89bc14414e0ca641214fc499",
+      "time": 1.732,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 62,
+      "hash": "41874c49ff380554b95ea583de0782a2d8496304ac236f3bbf1ffdbdc122774f",
+      "time": 1.569,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 63,
+      "hash": "ddfc5d0d99da4e3013bbfe7d89e6ff582896236fecd5f922da60616d155d7c11",
+      "time": 1.449,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 64,
+      "hash": "2156ffdfa69370a6e4dbb0d5ba5afc448eced2431688214bac736fc02e150e30",
+      "time": 1.488,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 65,
+      "hash": "3aa97c5e7d89b41015213e92363def338eb4972d1757d39c66c83dca1d3edea9",
+      "time": 1.804,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 66,
+      "hash": "dc3bee636a9ee7b7864d37950a24abd0e5b723eb4605eb8299179c82b33a0b51",
+      "time": 1.733,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 67,
+      "hash": "a803e5063cbc6578bc0c523ffd090954511a49ef6c7842d06122e1cb98a6e152",
+      "time": 1.817,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 68,
+      "hash": "8bae58730e3a57fff8d209da3ebf0f520eeffd6c6d4c81b1a2bc282a11cea40b",
+      "time": 1.495,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 69,
+      "hash": "dcf17cf1e64c839960b542df609ba3f08329bdecd211e0c27f501baec39ea219",
+      "time": 1.891,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 70,
+      "hash": "0f33944a63abf7c47abdb34d022aa62b4af72263fb009c8a5974cddb3c112180",
+      "time": 1.943,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 71,
+      "hash": "acdc95b088e9c71b35f228c5272bb5b772e17960077a54f1206dbdd8ad61c544",
+      "time": 1.674,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 72,
+      "hash": "f53088a57a717a894d8f08810b0f066aeeec675006435ef2feb2e5a6aab50bdd",
+      "time": 1.438,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 73,
+      "hash": "6bd024a8f2f34e37f9ebc8b728eaf6afe2e4ef0543d2f0184d03b2b5ca68c0b4",
+      "time": 1.934,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 74,
+      "hash": "da89f88d439c2414314f54237d63da423bcb1b05ec756896371e9509aa9f1043",
+      "time": 2.083,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 75,
+      "hash": "132084dada23338db699b013e5eaecd5f576d78c94c377113719c3121a0bbd2c",
+      "time": 1.7,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 76,
+      "hash": "628db9d3fc827c898e59b1359b94598588d36a7084fcf563661324313ca20615",
+      "time": 1.861,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 77,
+      "hash": "d4bb7ab518f5f0e693b9901efe4b27da53e57aefbfac9b293b25ac687f742f41",
+      "time": 1.628,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 78,
+      "hash": "14495c6ccbb461c91bf2c9d5d3d2a7166427785981b2ac8a55b00a92f19224ed",
+      "time": 1.563,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 79,
+      "hash": "8ddb6130d9586ec90e6de04d51a7933484f2011b4e37047457007b5ee17d40bb",
+      "time": 1.633,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 80,
+      "hash": "069d09a69fe70e1dcef3e7ebd0c379fe2b3b8222b2a236dc127f7eead1b9b5a4",
+      "time": 1.677,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 81,
+      "hash": "9e8c69ba643c06f639166426ed6594cc29980ca175b82215913ccac4c1017874",
+      "time": 1.53,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 82,
+      "hash": "1f228abdf7610f43b0140c2f54de0dc5ced170cd794bbc8023ea9a9c125157ac",
+      "time": 1.541,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 83,
+      "hash": "1bc79c68d7a39c40261688aa6bba291fa8ad25ccf96faa0ad84578da837bfb48",
+      "time": 1.592,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 84,
+      "hash": "0daef7bf72e8fa5bcf61f20f429a8094b95a54c4c2b85681f89cc1d290ed44dd",
+      "time": 1.695,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 85,
+      "hash": "65783166f898b28a9020d3ff8127e6738913d62bc3f45ce8c8ad4d686ec142b3",
+      "time": 1.865,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 86,
+      "hash": "307cbdab874c99ca5c88adc4436a1f9b38634d760940bb81c42c9c4f2f079128",
+      "time": 1.545,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 87,
+      "hash": "a6535f32e903a2576cfc65fbe59bc985effbc9d90032038c8055925398a760d9",
+      "time": 1.53,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 88,
+      "hash": "c5366569f8dc7509d3579827422832f9f84f9c125d60eee8d9341ef66245bb8f",
+      "time": 1.485,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 89,
+      "hash": "1e0a884ce356e8ef7efd067ea7e438824c823ec2f2c8cf79b6cb6ce5e251463a",
+      "time": 1.593,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 90,
+      "hash": "bf4125c9a45200cbc3f690d807b2702d731ee80279eabe900cb821361f64f24c",
+      "time": 1.561,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 91,
+      "hash": "03d2d5b8fe9690acd098d713d483d642bc5223bb8abf508bd84658d4d9fd94eb",
+      "time": 1.671,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 92,
+      "hash": "b51abe8ffcf5aadf8fa45c9effde910ea05b7189fc6d2f29187929f9cf729c1a",
+      "time": 1.551,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 93,
+      "hash": "d14294f7be01aa55427768b2376749d9faada65c4a09df6a187b6b54e7fd3905",
+      "time": 1.763,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 94,
+      "hash": "3888c7c3d288a7752110d2545e0f94f511c0066091ec8277bed8bc655ba479a3",
+      "time": 1.787,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 95,
+      "hash": "4ae918ea06418cd07b97ab7cbde7ba5db1fd510199abb3bbd03f0c55cb8ac025",
+      "time": 1.69,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 96,
+      "hash": "9629d72d2e02a82851d373ab4ed43b0d95b1a0c5c54c07b206de0b7b3afded45",
+      "time": 1.65,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 97,
+      "hash": "e30c984e25ee9b8157e5452836712ee2c3d78be23b84d1e4be9cd8fd5e0f904b",
+      "time": 1.482,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 98,
+      "hash": "b2ca7f5d917f083ca23a183dab456441da0c2e78c1d3dc07b48dcc0eef6c5788",
+      "time": 1.678,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 99,
+      "hash": "3fb9d4e85043cd3fe4366044c95a84d4df8d884295193ef84cef24660ede12cf",
+      "time": 1.57,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 100,
+      "hash": "10f107fd1ffdc74cc859666066f2f49ec2ed7cf222049d7320be68bbd281f18f",
+      "time": 1.995,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 101,
+      "hash": "8ad39ec29405d719f745313ba5a9bc231bab36b31e856ca25372e0cd211094b4",
+      "time": 2.044,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 102,
+      "hash": "5671b8e7167560f97bb14a26ab12ad29dbc8f4a496fd59759522f9c96b2a6e30",
+      "time": 2.038,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 103,
+      "hash": "56dcb6dd754078cb514034318f22ca4c7b26e91ac4928af86703793b3fbf7aa8",
+      "time": 1.736,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 104,
+      "hash": "693d247aa2dc6b77899e256255c36b37868585511547d4a8a30173ba256cec9a",
+      "time": 1.611,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 105,
+      "hash": "4ba2c0dec45362bed7d62590cd91336a05aa474fda75eeea945f1ddfe99f09d4",
+      "time": 2.226,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 106,
+      "hash": "0dc90148c3af7652aecdffcfef0c38d9c725aea3d780d66ca4d639a4f4d0947d",
+      "time": 2.113,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 107,
+      "hash": "0da0cb58690ad6bc73af32a11751eea6991b92dfb3000011a6f34dce7531fd9a",
+      "time": 1.781,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 108,
+      "hash": "e11af3adf744ad1bf1470065aae21d9bd30b1a43872b0c4c2e3152f4a3327231",
+      "time": 1.449,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 109,
+      "hash": "df7777f92492054cd08d53713567bc55fed5fd317fb594429303940eb3a5e108",
+      "time": 1.656,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 110,
+      "hash": "a1c47fcb8f513513c8a65e5c02de61dff6177749f2c4264a26546c11f8d96599",
+      "time": 1.531,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 111,
+      "hash": "6bf9b569a69b8b92db51347e1a98a84e0cf4be8316bbaf8127ea4fb6e3b0c195",
+      "time": 1.646,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 112,
+      "hash": "85ae9f00c5560f5064ac67b3e474bf196e096412173bfd7c93421fa267621255",
+      "time": 1.639,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 113,
+      "hash": "e62a96ece1a2a0f608ed6a017afb03244ad160bbfc6a0c49333fafc18f740c83",
+      "time": 1.822,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 114,
+      "hash": "320818bee3abb7981193384a3b031878150e06724e904746e1da91ad8a999320",
+      "time": 1.7,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 115,
+      "hash": "871adca052752cc0097fd6ca59096183836067c637dc4d6255dc0b953c947aae",
+      "time": 1.585,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 116,
+      "hash": "f8deb21cc17d82420891419bdbbe3cc1e3822dfe2378f64a55f99012dcb8e27d",
+      "time": 1.483,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 117,
+      "hash": "5dbb78f6d5d7f97eb1e3c23f438899cdea2687b183636d6d0f7f06d2e516e97c",
+      "time": 1.546,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 118,
+      "hash": "2ee88d2c554a7559f27a4afbba684249ed7d2a97df24f1ba2c9f1ea4ea0f5e29",
+      "time": 1.603,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 119,
+      "hash": "782bd89e7b94121db6d157784d4136e940c86a6799f5843491550f0c3ee7725b",
+      "time": 1.576,
+      "camera": "摄影机  ·  barrow"
+    },
+    {
+      "frame": 120,
+      "hash": "09d905adb6c26642a04fb8f2a6020f57e96260069154c37f0cc47ff2b5aba71c",
+      "time": 1.542,
+      "camera": "摄影机  ·  barrow"
+    }
+  ],
+  "streamed": {
+    "script": "stream_roll.py",
+    "sha256": "dfeb567d8e1c604e5dfc0183fddbe22e2acff7cd4b570f8f8156249341a23982",
+    "retained": 0
+  }
+}

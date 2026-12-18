@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "serena",
+    "text": "哦，看见了！",
+    "instruct": "年轻女子忽然明白了，尾音带笑，亲切自然。",
+    "seed": 212076541,
+    "temperature": 0.78
+  },
+  "seconds": 1.6,
+  "rate": 24000,
+  "elapsed": 1.513,
+  "hash": "db58e35c388176f9aab0c42def440dfea87a13d2a2c28fc6a8dc360c5ac30e1d"
+}

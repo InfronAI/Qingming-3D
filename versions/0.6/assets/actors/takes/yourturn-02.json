@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "vivian",
+    "text": "爹，该你了！",
+    "instruct": "小男孩，童声清脆，好奇，普通话自然。等爸爸吹口哨，迫不及待，轻快短促。",
+    "seed": 39491525,
+    "temperature": 0.69
+  },
+  "seconds": 1.44,
+  "rate": 24000,
+  "elapsed": 0.76,
+  "hash": "06594d687c437252d19895c56d7ecfed8d5223fe24bf6f2d2d7e3cd92935638d"
+}

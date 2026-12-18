@@ -1,0 +1,21 @@
+{
+  "shot": "train",
+  "name": "清明上河图  ·  02  五驴上路",
+  "order": 2,
+  "frames": 144,
+  "objects": 142,
+  "actors": 5,
+  "meshes": 114,
+  "vertices": 902999,
+  "deformations": 28,
+  "limbs": {
+    "赶脚人  ·  3360": [
+      0.4807,
+      0.5833,
+      0.7357,
+      5.9583
+    ]
+  },
+  "external": [],
+  "sha256": "5628697b43a63b91032cf4197e8f189c6e122472c27bb7d6a122cf1191f1c45d"
+}

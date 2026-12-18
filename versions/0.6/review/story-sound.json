@@ -1,0 +1,96 @@
+{
+  "source": "3ad1ddaf94b2282bd7c17415c861ac93a93bd14ee7c48c298b53df637424ced3",
+  "sha256": "690895f0c1f8959290902dba92cb42a7daff49735359fa3b052d688b00e0380c",
+  "spans": [
+    {
+      "start": 0,
+      "source_in": 0,
+      "source_out": 30,
+      "samples": 1440000,
+      "peak": 0.62763,
+      "gain": 1.0
+    },
+    {
+      "start": 30,
+      "source_in": 60,
+      "source_out": 77,
+      "samples": 816000,
+      "peak": 0.67479,
+      "gain": 1.0
+    },
+    {
+      "start": 47,
+      "source_in": 113,
+      "source_out": 135,
+      "samples": 1056000,
+      "peak": 0.75115,
+      "gain": 1.0
+    },
+    {
+      "start": 69,
+      "source_in": 159,
+      "source_out": 165,
+      "samples": 288000,
+      "peak": 0.54848,
+      "gain": 1.0
+    },
+    {
+      "start": 75,
+      "source_in": 173,
+      "source_out": 234,
+      "samples": 2928000,
+      "peak": 0.76031,
+      "gain": 1.0
+    },
+    {
+      "start": 136,
+      "source_in": 243,
+      "source_out": 257,
+      "samples": 672000,
+      "peak": 0.48066,
+      "gain": 1.0
+    },
+    {
+      "start": 150,
+      "source_in": 268,
+      "source_out": 278,
+      "samples": 480000,
+      "peak": 0.66002,
+      "gain": 1.0
+    },
+    {
+      "start": 160,
+      "source_in": 284,
+      "source_out": 308,
+      "samples": 1152000,
+      "peak": 0.78758,
+      "gain": 0.99998
+    },
+    {
+      "start": 184,
+      "source_in": 348,
+      "source_out": 356,
+      "samples": 384000,
+      "peak": 0.688,
+      "gain": 1.0
+    },
+    {
+      "start": 192,
+      "source_in": 381,
+      "source_out": 405,
+      "samples": 1152000,
+      "peak": 0.70957,
+      "gain": 1.0
+    },
+    {
+      "start": 216,
+      "source_in": 426,
+      "source_out": 450,
+      "samples": 1152000,
+      "peak": 0.63893,
+      "gain": 1.0
+    }
+  ],
+  "voices": "6c45bbb61a86419fe99c6b543cf612e754538f68a5a76deae4dfe41b77ba1161",
+  "bed": "e16205c14f03423cbcbaee22b7d0cf1c09779d872cec895e2c4d912a6bc11300"
+}

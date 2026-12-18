@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "成。先吆喝一声，听听。",
+    "instruct": "年轻男子，明朗温和的哥哥，普通话自然亲切。笑着鼓励妹妹，轻松。",
+    "seed": 141154015,
+    "temperature": 0.69
+  },
+  "seconds": 2.48,
+  "rate": 24000,
+  "elapsed": 1.266,
+  "hash": "308c4fd61ba400fa3d40453de0721cee07fc7698b123e69642555889e5950323"
+}

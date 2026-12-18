@@ -1,0 +1,47 @@
+{
+  "file": "One-Minute.mp4",
+  "sha256": "a87197b032e5dcbdb9c50e323a21af298fcf269e331528fcb86e8c14592e3f35",
+  "bytes": 34735480,
+  "width": 1440,
+  "height": 720,
+  "frames": 1440,
+  "seconds": 60,
+  "aac_hz": 48000,
+  "chapters": 0,
+  "captions": [],
+  "keys": 30,
+  "cuts_on_keys": 6,
+  "ink": {
+    "captions": 18,
+    "boundaries": 72,
+    "minimum_contrast": 184.549,
+    "maximum_background": 3.062
+  },
+  "order": [
+    [
+      "ant",
+      0,
+      352
+    ],
+    [
+      "pact",
+      0,
+      352
+    ],
+    [
+      "lane",
+      0,
+      321
+    ],
+    [
+      "bow",
+      60,
+      108
+    ],
+    [
+      "listen",
+      0,
+      257
+    ]
+  ]
+}

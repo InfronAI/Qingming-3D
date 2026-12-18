@@ -1,0 +1,78 @@
+{
+  "title": "虹桥一霎",
+  "frames": 1680,
+  "files": [
+    {
+      "format": ".mp4",
+      "sha256": "4fd6e323a3f7841cf0373fa94b28a6df9bf913ae388cbc502159aea0b2a4d74e",
+      "bytes": 232810493,
+      "fps": 24,
+      "frames": 1680,
+      "video": "h264",
+      "profile": "High",
+      "pixels": "yuv420p",
+      "dimensions": [
+        2160,
+        1080
+      ],
+      "color": [
+        "bt709",
+        "iec61966-2-1",
+        "bt709"
+      ],
+      "keyframes": 38,
+      "rate": 26278911,
+      "audio": "aac",
+      "seconds": 70,
+      "chapters": 16,
+      "sound": {
+        "length": 3360000,
+        "rate": 48000,
+        "correlation": 0.9998336882667526,
+        "max_residual": 0.031507253646850586,
+        "measured": {
+          "i": -17.54,
+          "tp": -2.32,
+          "lra": 4.7,
+          "thresh": -27.64
+        }
+      }
+    },
+    {
+      "format": ".mov",
+      "sha256": "df922e4c9a8bd8d3f09e7f2265932c85f984cdf1ad28248a3afecb76ac12fe8a",
+      "bytes": 1755294439,
+      "fps": 24,
+      "frames": 1680,
+      "video": "prores",
+      "profile": "HQ",
+      "pixels": "yuv422p10le",
+      "dimensions": [
+        2160,
+        1080
+      ],
+      "color": [
+        "bt709",
+        "iec61966-2-1",
+        "bt709"
+      ],
+      "keyframes": 1680,
+      "rate": 198298822,
+      "audio": "pcm_s24le",
+      "seconds": 70,
+      "chapters": 16,
+      "sound": {
+        "length": 3360000,
+        "rate": 48000,
+        "correlation": 1.0,
+        "max_residual": 0.0,
+        "measured": {
+          "i": -17.52,
+          "tp": -2.31,
+          "lra": 4.7,
+          "thresh": -27.61
+        }
+      }
+    }
+  ]
+}

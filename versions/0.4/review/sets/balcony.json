@@ -1,0 +1,21 @@
+{
+  "shot": "balcony",
+  "name": "清明上河图  ·  38  楼上看河",
+  "order": 38,
+  "frames": 120,
+  "objects": 1155,
+  "actors": 140,
+  "meshes": 980,
+  "vertices": 1712099,
+  "deformations": 311,
+  "limbs": {
+    "倚槛  ·  6448": [
+      0.5086,
+      0.0,
+      0.7302,
+      0.6667
+    ]
+  },
+  "external": [],
+  "sha256": "66b0ecb32cc26c14d7803ced40fff38548578d41990df4d88a4aeb306f2481ee"
+}

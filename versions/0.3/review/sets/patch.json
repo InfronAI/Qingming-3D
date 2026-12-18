@@ -1,0 +1,21 @@
+{
+  "shot": "patch",
+  "name": "纸燕过虹桥  ·  52  裁青布",
+  "order": 52,
+  "frames": 144,
+  "objects": 20,
+  "actors": 1,
+  "meshes": 14,
+  "vertices": 64601,
+  "deformations": 5,
+  "limbs": {
+    "船工  ·  爹  ·  024": [
+      0.5948,
+      5.9583,
+      0.6844,
+      3.25
+    ]
+  },
+  "external": [],
+  "sha256": "2ac08e09a433075b0e442b35cdb82b7942c5ba9e64f5e49116c43f12dd1bbc98"
+}

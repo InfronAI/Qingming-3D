@@ -1,0 +1,494 @@
+{
+  "rate": 24,
+  "feature": 7200,
+  "short": 1680,
+  "distinct": 7200,
+  "takes": {
+    "reach": {
+      "slug": "reach",
+      "take": "review/takes/reach.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 144,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "44b81b20d27a8be3da39e7a55dbac0cea2f7cf70d2ccdb42d332eee1735c0d1f",
+      "pixels": "4abbb35c4cf1af93e19c03d99a460a5e462849da9f979fc2804157b3c73cc403"
+    },
+    "tow": {
+      "slug": "tow",
+      "take": "review/takes/tow.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 96,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "6e51377db823784f36536c0103581b5b222b12754864b1501ca4d0965c9d5c3c",
+      "pixels": "fe0dbfaf2f4d05ff0710a32ab3e0525a975e2b03d30d6809ff46560ea2305961"
+    },
+    "hull": {
+      "slug": "hull",
+      "take": "review/takes/hull.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 96,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "1823775bfff6aec7b89791eccd088852034d891963ec14cb940e9c19f9279f97",
+      "pixels": "ee178057a1339f337ecf43adf826a5bd2b83f985aa29429f5ee7737c5f7a4423"
+    },
+    "street": {
+      "slug": "street",
+      "take": "review/takes/street.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 120,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "0e3e01ec61a74e92fcbaeda8e00d917e50e611adfcc03b87f96a869787d588f3",
+      "pixels": "043a15a3a5ce268990bec2e355f77ad5467df7f5828fdcff1122edd30e718ee4"
+    },
+    "look": {
+      "slug": "look",
+      "take": "review/takes/look.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 96,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "ce750fe7edbc8dcda55af8e12a6e7d8bb21bb648a1dba6b65131b14aa575ee3a",
+      "pixels": "3c63803c70ed494cacd985081b450188e34e99cb0ae7313166b032fb4ef14cf6"
+    },
+    "bow": {
+      "slug": "bow",
+      "take": "review/takes/bow.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 96,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "2f6b238da37f23df7cc925f0af1a5d07b5684dc183a5d9f4002d9b0374e5bc47",
+      "pixels": "5fe174e9f9e94af895fd6678bcdd0765f53ddaf8524215fa9fa40a8ab8dc3da6"
+    },
+    "coil": {
+      "slug": "coil",
+      "take": "review/takes/coil.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 72,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "e143f3c59b0c60637dcfb04a1155aac33b127ac997a37d5824d70b056a15ac70",
+      "pixels": "b05fd044067fa9b3e944b1cc9d18888989736cd64f03b335b30e215536a7fc95"
+    },
+    "scroll": {
+      "slug": "scroll",
+      "take": "review/takes/scroll.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 120,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "73cf6f8192c3e8bf267439ff259d119da4e7d183d548d0486918529fc2ca9a2e",
+      "pixels": "79c0a2216c520cf4cfd5962b86d49364aa76e02ea891eb83abad2748487dbe80"
+    },
+    "haul": {
+      "slug": "haul",
+      "take": "review/takes/haul.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 96,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "01e8a010eb0f1a0d4b5541710e41802e50524dbf1ea02051b2904cab5fd380b4",
+      "pixels": "c154317850726070f61f16f956ec4049191fb6119be0e6705a5007d2954014fb"
+    },
+    "step": {
+      "slug": "step",
+      "take": "review/takes/step.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 96,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "7fc127e30f52d4d81a51a3b7db11fd1e1f5b01d9307526178e530b30616dbe2f",
+      "pixels": "dc01501c8077153a70e1ba61047fc81484a24f0afce4840ac4297eef1e820b24"
+    },
+    "align": {
+      "slug": "align",
+      "take": "review/takes/align.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 96,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "f03db10b96fb595e78766f1573cb35b81ca66df3304b819b94c8e32b955487c1",
+      "pixels": "6447523dfa6bb2d3dcce36fdd7e2d125400cba315ccae380995956cb0f36ca3a"
+    },
+    "belly": {
+      "slug": "belly",
+      "take": "review/takes/belly.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 120,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "353cab20a9b445a9cc6d2eee47a2d3dcbbe430c29330d6701e182bee233b8980",
+      "pixels": "693c65bfc6d52aef00096a446ccc966995a9a07e089da57f6ead8de3f65f0ce6"
+    },
+    "out": {
+      "slug": "out",
+      "take": "review/takes/out.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 120,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "1169f74a029dd98b1284b4db0e88628b14112262f2755ef6874cb42f8d44e257",
+      "pixels": "c664933763156caecb3005978417bb6b9927a4740f2dc76a56f4413aadde463e"
+    },
+    "relief": {
+      "slug": "relief",
+      "take": "review/takes/relief.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 96,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "b5b43aab84443f941d70e025795ccc4e1dc9b76d5d9d54b7479b858bbbe621ea",
+      "pixels": "1ae4ca7d8ba0606a54926640c496a0a17538518650445bfc1c9f70101c91a6be"
+    },
+    "wake": {
+      "slug": "wake",
+      "take": "review/takes/wake.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 96,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "f1287097a43cbd2c2f4d14115dbb7738dc71dd440958e8b18cd29c45446fb4d0",
+      "pixels": "598d521e061a745c27903f2adc55cc4111e227ffbda09afb5e4fe8bfc07e9f63"
+    },
+    "part": {
+      "slug": "part",
+      "take": "review/takes/part.json",
+      "path": "scenes/Crossing.blend",
+      "frames": 120,
+      "source_sha": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "sha256": "a6a3c7198f48681c442305fefda3fe3dd1ed68521340dffa822e65a74a1730a0",
+      "pixels": "53a315b07415ae0811926aa81d541ffa13360f12562cc21e91b7ebee90f286f4"
+    },
+    "brook": {
+      "slug": "brook",
+      "take": "review/takes/brook.json",
+      "path": "scenes/01-brook.blend",
+      "frames": 216,
+      "source_sha": "f6c671aa509dc453bdc7471e54d1c0ca7cfdb8d0fea270ec726bdd5deef32465",
+      "sha256": "1e12e05b6b423387ca3e04e13ddfd2c791a047a7129ca02d5e172197143649bd",
+      "pixels": "54f4a32ffd9217682106155f94a323a3e6601476666cf7d639ae72576cc3f338"
+    },
+    "train": {
+      "slug": "train",
+      "take": "review/takes/train.json",
+      "path": "scenes/02-train.blend",
+      "frames": 144,
+      "source_sha": "5628697b43a63b91032cf4197e8f189c6e122472c27bb7d6a122cf1191f1c45d",
+      "sha256": "3ac3d6e319eac84fbb38bda26e30b1e72bfb760ae856324420adf22d89f20143",
+      "pixels": "cbb6ed2560b325c22cc5448836197c95d2a047f73cbf8c5cd671fef66d5be8af"
+    },
+    "hoof": {
+      "slug": "hoof",
+      "take": "review/takes/hoof.json",
+      "path": "scenes/03-hoof.blend",
+      "frames": 120,
+      "source_sha": "230035c140aabc5a58759a172c5a838b6724d350ef5c2a67642844515500256e",
+      "sha256": "5353b04a9b5aadae8dbb7fb21555f0e62bba7d66ae25bbd9d520d8948b7bbf33",
+      "pixels": "e298c75ea883f0d7ed43e85f847143aff08c554277aa4f2ddc9e37857951e2c8"
+    },
+    "hamlet": {
+      "slug": "hamlet",
+      "take": "review/takes/hamlet.json",
+      "path": "scenes/04-hamlet.blend",
+      "frames": 144,
+      "source_sha": "f095190d4c925319c5093307772d5718cad69c9fd7684602e0cb35772bd3e7a3",
+      "sha256": "431a341bda0083ce989a648c8c937f07224886e9789b11a1d8ad3d50000943cb",
+      "pixels": "2eb3144b15d75262840dae1a02b94631b77f11946b956b6126bd9b3eb984787a"
+    },
+    "copse": {
+      "slug": "copse",
+      "take": "review/takes/copse.json",
+      "path": "scenes/05-copse.blend",
+      "frames": 144,
+      "source_sha": "c27cee94d0448fdb62b25cb1176c1616294360629a437039b247e5d45b6134e7",
+      "sha256": "0248a0446089eb3298e880c782f76954c72ddf680076da9858bd22b218395167",
+      "pixels": "a82512060658cb89a7204750357c6e0345b6f1164e78718104e9320e48288e41"
+    },
+    "sedan": {
+      "slug": "sedan",
+      "take": "review/takes/sedan.json",
+      "path": "scenes/06-sedan.blend",
+      "frames": 168,
+      "source_sha": "b97e628f14c7a7d5ec8f7ec57128b5fdae510fb5100c2e4b9874939d4c0a0c79",
+      "sha256": "875c71a2ecff7c818e2e11d5ec2d7cb7d4f92cf1e62a8b49d8b442135253c305",
+      "pixels": "d02788d525d1bd850f4976e8cf39fc2eb1a50b24d1affa131af3fb5f7afcd5ea"
+    },
+    "retinue": {
+      "slug": "retinue",
+      "take": "review/takes/retinue.json",
+      "path": "scenes/07-retinue.blend",
+      "frames": 144,
+      "source_sha": "5daf33420afd9107cbbfd8501dd5e85e2cebc9aaf781c1ffd03c4886bb019426",
+      "sha256": "c8eec99af7937991602ffbd3fbbf734cec11b49ed7186d06afadc1def8d7a7f1",
+      "pixels": "8634249b12eee6b2c3288449f949c989fb722567815216cef9b609db180714da"
+    },
+    "byway": {
+      "slug": "byway",
+      "take": "review/takes/byway.json",
+      "path": "scenes/08-byway.blend",
+      "frames": 168,
+      "source_sha": "379e823f416b41392daae874074c9e132b463d2984d6ba41b864598a1d0c5336",
+      "sha256": "4e2678680f42d3752cde1e1ca6098df07ed35db5bb0634c5f347c34577aa73d8",
+      "pixels": "2087d9970b16ff43889d7fd26b68e3b3a5558adfc931ea5958383088559c3b9d"
+    },
+    "inlet": {
+      "slug": "inlet",
+      "take": "review/takes/inlet.json",
+      "path": "scenes/09-inlet.blend",
+      "frames": 168,
+      "source_sha": "f56f94c37e93ecb0aaa858b30f39eb133cf3de2585c9b496ae8f7d8628a32648",
+      "sha256": "ad56a1c6de6016319ecbceec2f9fc35b10c9282ea55fc82238ec26ec487e8409",
+      "pixels": "fd1dfbe4fd65751ad145c2379661579ea2e2a6eb09084bd448738060c02d011e"
+    },
+    "rope": {
+      "slug": "rope",
+      "take": "review/takes/rope.json",
+      "path": "scenes/10-rope.blend",
+      "frames": 120,
+      "source_sha": "e1ba1068d83f354ae7089d0c128eb2f380a72f1be803db17877cdc0a8432c955",
+      "sha256": "0eb9cf60fe9c42d357da76929c631c3c1dccbf8bcd0d9448354801775fec3b1d",
+      "pixels": "da6f90de1d5df8276598bb38c3446735c9d0e542b47a77fb6e6781c6dda36530"
+    },
+    "plank": {
+      "slug": "plank",
+      "take": "review/takes/plank.json",
+      "path": "scenes/11-plank.blend",
+      "frames": 144,
+      "source_sha": "32b46c22f0f38f2596ff554a8fc060cf7f8d2713a71dc259cd706a072aad6874",
+      "sha256": "4dd2600f7e459133adc41bfa8ae019c57056780ec1ea3e6baad1f467434b6425",
+      "pixels": "bd4ff94a00e380307bb9f777dac1e9f32e9ccca1670f96b1e1aaa6f195827286"
+    },
+    "stack": {
+      "slug": "stack",
+      "take": "review/takes/stack.json",
+      "path": "scenes/12-stack.blend",
+      "frames": 120,
+      "source_sha": "237ee917f99b1814b92b087e43ec94b63397e29566063a5e75c1b038a9f97931",
+      "sha256": "e70d56e952b2dded531b9f00c5408452a42336ed0f33104dbeeadd5ec3bfcd23",
+      "pixels": "65ff9d11f009f182e06fd56a197c6dc4cd1b24858b2f3682ef8046d25f9dc179"
+    },
+    "tally": {
+      "slug": "tally",
+      "take": "review/takes/tally.json",
+      "path": "scenes/13-tally.blend",
+      "frames": 144,
+      "source_sha": "6c2f6b6cc40dbae4fc708c17397a901d92f9282772c512a937fc07eee62e6094",
+      "sha256": "7b8a81d3fe4ffd40c12f1108f23ad4ea87c61297d2d327efd211bf9871df320d",
+      "pixels": "e4ce76d1aff8aba7f50f6920fa4aa5ca3d1d0d2f895f4725dc6ccb293724e649"
+    },
+    "tables": {
+      "slug": "tables",
+      "take": "review/takes/tables.json",
+      "path": "scenes/14-tables.blend",
+      "frames": 120,
+      "source_sha": "d73ecdc7e4a23676b29448ec3ff76a0807d4b2b0cf65db7a45c7ffb682a8c8d6",
+      "sha256": "efd4d9859b033e60a957589617dcea9fd06a7e5273a709a99ad3ce5f70865194",
+      "pixels": "8a4a857e9d17131813126f2eec4b8a91514d4f09cbe33b16a8994162b5671b4f"
+    },
+    "moored": {
+      "slug": "moored",
+      "take": "review/takes/moored.json",
+      "path": "scenes/15-moored.blend",
+      "frames": 144,
+      "source_sha": "dfe852d1739a1d069045d8b33f0b06bc6ce018440eb39d400e413318966814b9",
+      "sha256": "f318a2f74634d4c4dd9d0808ebe95ff66e69ff97efd0a09447bd5d336df1c35c",
+      "pixels": "5e88fa7f8746ad0e48a47eafe0350d94ce1bc42277f6748c354ffd2b53522da2"
+    },
+    "rigging": {
+      "slug": "rigging",
+      "take": "review/takes/rigging.json",
+      "path": "scenes/16-rigging.blend",
+      "frames": 144,
+      "source_sha": "65eda8fddcce4b88790d0076f4372f34e6d6d4b90dc8f0ac8bb8ee78ffc72a75",
+      "sha256": "8c4ddc0afe977575ab45fba6afe5b82e76f15431318028efd18b4bb6c0a106b2",
+      "pixels": "5d05102415494a20f042fb7a7ac3cb5030454e28b73f60d2edb0422009fc7c54"
+    },
+    "cable": {
+      "slug": "cable",
+      "take": "review/takes/cable.json",
+      "path": "scenes/17-cable.blend",
+      "frames": 120,
+      "source_sha": "2725235815e8cf3dc0a5b78ff6020b7ac7cedf8a9d6dbdb124ee0f142c062149",
+      "sha256": "db3dfbe6797d14bacb97c3cc0f698392aa186ea2cc09b723dc3d181a198cbc73",
+      "pixels": "49a0cc51a909fefe946a084c3d860ea2d35fcf75a8b5c13468213e7ccd4d8b84"
+    },
+    "pull": {
+      "slug": "pull",
+      "take": "review/takes/pull.json",
+      "path": "scenes/18-pull.blend",
+      "frames": 168,
+      "source_sha": "12a521887b12c404037a9dbae1bd04b602a2b5a71dec67293d2599e691bdca71",
+      "sha256": "139d91497f065c3cf19683acc0cea7ee6d57e67d9bc5ed32f7bf9f7682f528e4",
+      "pixels": "19fddbf5ea7ccc9bf9335904cece63e4d0a8816c916f21cac77c1b4790c7ae02"
+    },
+    "landing": {
+      "slug": "landing",
+      "take": "review/takes/landing.json",
+      "path": "scenes/35-landing.blend",
+      "frames": 144,
+      "source_sha": "726bce1aa09b7347f6e7c95c01de971067de942b50c1bead8599530a7c123a83",
+      "sha256": "cd71f049fd0ed4a236b3e600ca52fa178da767f4e298dcf1ba15fbeba17e63ab",
+      "pixels": "70e9466a30110dc7ea0d1ba74553730beef496be0dea25a6e5d53cd13cd0e786"
+    },
+    "barrow": {
+      "slug": "barrow",
+      "take": "review/takes/barrow.json",
+      "path": "scenes/36-barrow.blend",
+      "frames": 120,
+      "source_sha": "d05a5c35eae464834a2ee1558ce414ef5d811e779c61201dc363de12cf3a792e",
+      "sha256": "adfaa7ad9badfbe57f43ccd41eced02691fd5304626c0146a4e5e2dac3390645",
+      "pixels": "c0d0d889d6eb6d74702fb32a5b3df9aee33dde2980582082b22a04965eec8679"
+    },
+    "inn": {
+      "slug": "inn",
+      "take": "review/takes/inn.json",
+      "path": "scenes/37-inn.blend",
+      "frames": 144,
+      "source_sha": "25a94688328442b01c99b46ffb77ccf5f1a81a02f3fc298a5be1cec0f0570d92",
+      "sha256": "9795e410084fbf09b423b75e44d3767e8f6b1682c080ffc4dfc845cb5b9ed8d2",
+      "pixels": "3df435ed2007eafd20b768af8879feb243b59f9659e7e432cebfef1d9c1b03d7"
+    },
+    "balcony": {
+      "slug": "balcony",
+      "take": "review/takes/balcony.json",
+      "path": "scenes/38-balcony.blend",
+      "frames": 120,
+      "source_sha": "66b0ecb32cc26c14d7803ced40fff38548578d41990df4d88a4aeb306f2481ee",
+      "sha256": "39140831b2658295623c8a556c6df238b8153ac2e5ca3e491375e6c96d228eb5",
+      "pixels": "d03dde90b1a73d4a238b94fc64c0a7571066abe7a7d6b103a26f14836bc17d1f"
+    },
+    "bend": {
+      "slug": "bend",
+      "take": "review/takes/bend.json",
+      "path": "scenes/39-bend.blend",
+      "frames": 144,
+      "source_sha": "7cd7acd85029253e697211e534d66bd23238bb19b4e94b1cc5f44dde4f4644dd",
+      "sha256": "ab3e22609b5e2d137d2e84e2fad0dc1f7e504c59abc92e1b3cc5426ebc91b1ea",
+      "pixels": "c9b7adb22002cc8f9eb8e4f29a5237cdd5adf654664e8c43d0d5a7e64e3a5b9c"
+    },
+    "canopy": {
+      "slug": "canopy",
+      "take": "review/takes/canopy.json",
+      "path": "scenes/40-canopy.blend",
+      "frames": 120,
+      "source_sha": "b5330eb20831229b177b2a54927268a4b6b465773d7a715363b74f1bf684bb77",
+      "sha256": "a139dce0fb342bef6de2c33ac639a178695da132709f162157552888d596e2d1",
+      "pixels": "d7196b91515a2db6354c43acccfdbba274b551bd32ef2d5b2bb7e1051e87cb64"
+    },
+    "cartroad": {
+      "slug": "cartroad",
+      "take": "review/takes/cartroad.json",
+      "path": "scenes/41-cartroad.blend",
+      "frames": 168,
+      "source_sha": "b109606b87150a3d4c8997dee10247885f8fd12fb5690d64e59b4e2d93c595fe",
+      "sha256": "23146702934464ce2de9d24ac7a35b75a6f7a378af47254457b3a7fd842b6381",
+      "pixels": "47b8299bf2f3b91a0d0443e9487af94178533108fb19e434b34b7b1d6f6a4804"
+    },
+    "crossroad": {
+      "slug": "crossroad",
+      "take": "review/takes/crossroad.json",
+      "path": "scenes/42-crossroad.blend",
+      "frames": 144,
+      "source_sha": "1b196925b8be3b6fe3784b55783a754d7deee8275391aae11572301727c1a850",
+      "sha256": "f03a55f4fde16d5c67de312d453314f43debd4126d17217b190eb0340d98920a",
+      "pixels": "be555a2333a0c54333c583fb02eefd54de5f1e912b4edd12cebde0b303b6aa71"
+    },
+    "screen": {
+      "slug": "screen",
+      "take": "review/takes/screen.json",
+      "path": "scenes/43-screen.blend",
+      "frames": 144,
+      "source_sha": "65652cef1501a675d338a61cdaad9e915994a7d54b107b6fd6b5a65ffddbcca0",
+      "sha256": "71ef762a824bf4da7e7faf887be52b6a78c36bfc6493cfe25a56010b6cf79958",
+      "pixels": "50cb22ed5b727134e787e8c38cf01c0768b6dbd8507d8b3a30396ba054af6156"
+    },
+    "footbridge": {
+      "slug": "footbridge",
+      "take": "review/takes/footbridge.json",
+      "path": "scenes/44-footbridge.blend",
+      "frames": 120,
+      "source_sha": "3dc60f0b6fb372c6a9254e7987ae76ad1ebf79396cdcd3735a9977ea4926f416",
+      "sha256": "f741fc80e65c2830eab0bf89f7155ede62e55e8df75d458f69f70f9b872a036d",
+      "pixels": "ee5327e811248d58788b7c673db2b017a710811ca505fe19e8723ef05209f2b8"
+    },
+    "tower": {
+      "slug": "tower",
+      "take": "review/takes/tower.json",
+      "path": "scenes/45-tower.blend",
+      "frames": 192,
+      "source_sha": "5c503501d639a1832e5024de209d2df0971b5f44ebbf67f9b892cc4484378635",
+      "sha256": "6a8d67b01d0f8697ba82ab9d8d05006c60b468bd84e040b2782c717072fa8aab",
+      "pixels": "a3af50fed72a0dc796ea971225630df931ab34b311ff036591ae1baa79959117"
+    },
+    "outside": {
+      "slug": "outside",
+      "take": "review/takes/outside.json",
+      "path": "scenes/46-outside.blend",
+      "frames": 144,
+      "source_sha": "a85cdb84cc16f8d2917d9d42fa41c09168170b9fa88e0cbd7f8e7d8279a88918",
+      "sha256": "551d01a30e797c65572fe1d4d014f4380bd23cc33390c4c7fdc692dbb2506599",
+      "pixels": "80705a74cfc8ec8b136c663ba591edc38f454808c4defc9c5c3cedf5cc946e6c"
+    },
+    "inside": {
+      "slug": "inside",
+      "take": "review/takes/inside.json",
+      "path": "scenes/47-inside.blend",
+      "frames": 168,
+      "source_sha": "237ae92f45bb64cb2f308c04d9bc7d4519b93e4e2d54ee783bbee0128a2c8548",
+      "sha256": "829705c1a5cfd22e7e3a33cfaa28dd95570e2875bb981e42e579b86a1fc2da63",
+      "pixels": "9b6a54c4086eb95eec678a1cf1953731fe26cfe14e1e4e78a69704c1251f1b2b"
+    },
+    "wine": {
+      "slug": "wine",
+      "take": "review/takes/wine.json",
+      "path": "scenes/48-wine.blend",
+      "frames": 144,
+      "source_sha": "725a178fb8a0501702d2eb4589500c9197728a7a6d5c12d5c1bd0eca7a37e62d",
+      "sha256": "d2e6538f22d15b4f1b5b255f85cf6abff86e886775b91429235a43ce8e6db446",
+      "pixels": "dc9357ce4b3797f9a88639a7ebf2e5c63c9774c013645d29a3b9fde1035ce5d3"
+    },
+    "counter": {
+      "slug": "counter",
+      "take": "review/takes/counter.json",
+      "path": "scenes/49-counter.blend",
+      "frames": 144,
+      "source_sha": "f3a209844f0ab8480cdc9d70d627b3afe51af22fccfba896bb7934c5be022e4e",
+      "sha256": "3f7167f222b52c6d6d6db15faec9f8b69f5caca43b4c48c64063f9813e6f048d",
+      "pixels": "1a0eab14865debfa7445e01e279f5c032bc8970ced0d59b4f4c269713ad1b72e"
+    },
+    "chairs": {
+      "slug": "chairs",
+      "take": "review/takes/chairs.json",
+      "path": "scenes/50-chairs.blend",
+      "frames": 120,
+      "source_sha": "6571602955feba10fa0501e96879a9b15b1429a67d4fcaa205263786f8f75f7f",
+      "sha256": "57d64be98eb948230765385bf30d1ed038b347169a885acb9398dfe08e58d322",
+      "pixels": "832df1139d74389541b78ca47e08909a19baf447c1366e4a328df3092b1fe013"
+    },
+    "stalls": {
+      "slug": "stalls",
+      "take": "review/takes/stalls.json",
+      "path": "scenes/51-stalls.blend",
+      "frames": 144,
+      "source_sha": "6d3c752604700aebd8b38b9d6adafb614696782775c179328adc39c94c153396",
+      "sha256": "6b10890ffef278bfc0ce84c458001da2351d6d669ddc8d627e3174fbece2dc0c",
+      "pixels": "6e0a35f6709b3bd7fb29c57864b97f9942e835df4fdaf1b5842a4eaabe477140"
+    },
+    "well": {
+      "slug": "well",
+      "take": "review/takes/well.json",
+      "path": "scenes/52-well.blend",
+      "frames": 120,
+      "source_sha": "baaa26a1458c926de9352998981438f15170bb317a4510784397b168b9ef8068",
+      "sha256": "3a0b8fd96bde6e976f0a6c56e88c1654ef5b24a3f7da5dbefcbcfcdbed37383e",
+      "pixels": "d09acbf6f7a3438215ff1cd720cd4103ee83b81c3e39344be87c19f009eac6d9"
+    },
+    "pail": {
+      "slug": "pail",
+      "take": "review/takes/pail.json",
+      "path": "scenes/53-pail.blend",
+      "frames": 120,
+      "source_sha": "aa628960f23b9f68543801fc2465119ac04d614e455144362ba3ba679e38ff29",
+      "sha256": "ba21ed122409ca7cfe6fbb04a58b3d85945501213d37a7030797aafeb036b803",
+      "pixels": "116b7f9f4027e14bfcd5ebe4de183359c28257b64d72307f26a9e64901b20cb7"
+    },
+    "avenue": {
+      "slug": "avenue",
+      "take": "review/takes/avenue.json",
+      "path": "scenes/54-avenue.blend",
+      "frames": 216,
+      "source_sha": "aa0bcafc61bc7e6b55afb79ab7208db0c6a4513aa8fdd2b3343f32a1bcc54846",
+      "sha256": "c93b21579950c5a4a15c7ddbfed0130f13c4192018b4e3f5192cdc9773991e99",
+      "pixels": "572f7637a45371aed016dd129ca2fba368e0215b9b46159cd0afe6df64688345"
+    }
+  }
+}

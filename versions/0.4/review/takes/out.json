@@ -1,0 +1,759 @@
+{
+  "uid": "77dc41b3a2023c1fd82d5549e3c0e98d30b5b0ec0f7c9540a563d6c64f12038d",
+  "slug": "out",
+  "source": {
+    "file": "Crossing.blend",
+    "scene_sha256": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1249,
+  "last": 1368,
+  "frames": 120,
+  "seconds": 293.315,
+  "bytes": 571566450,
+  "sha256": "1169f74a029dd98b1284b4db0e88628b14112262f2755ef6874cb42f8d44e257",
+  "decoded_sha256": "c664933763156caecb3005978417bb6b9927a4740f2dc76a56f4413aadde463e",
+  "exposures": [
+    {
+      "frame": 1249,
+      "hash": "f02ae38b370af518b41c12249dfefceb05cb07d1f1b5c860c5da48e5a31b4f19",
+      "time": 2.726,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1250,
+      "hash": "f15858c321a09ba9428735f2b80629934ef789230ea24819463a279951544d19",
+      "time": 2.188,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1251,
+      "hash": "7e3fe972dd7c6410a15e4ce15fc941d6d407d1ca16718278d16b8a067bc25204",
+      "time": 2.05,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1252,
+      "hash": "4695df69f8ade1282665b1832f99ef8f2620d81846b1b05e1083c421046b5007",
+      "time": 2.108,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1253,
+      "hash": "1d9ade2d68cee0003b04ec74a264d195ff4e4646a71117a2dcf806fb619a62bc",
+      "time": 2.109,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1254,
+      "hash": "b86455cf1f89772ed1482abe55bc038f55ef6b02e8829028611c8379f7d51a13",
+      "time": 2.035,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1255,
+      "hash": "13bb008f4d02e6fac279cbfca4a5be7a8544cb3c3192df3c530301efad9c888a",
+      "time": 2.072,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1256,
+      "hash": "b81354f180c63b9e3918132eb0268013f28803a03bf1b32e8c5feb8f302eba71",
+      "time": 2.105,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1257,
+      "hash": "6e5128c686e498d504e077401ef096446d05c2aec94ec9e9a841a6bef44fbb5a",
+      "time": 2.313,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1258,
+      "hash": "6045dc03fcbaaa339a479aa4bb0a8a18f6dd8d0a8895c09f82a01ed8cc797f49",
+      "time": 2.125,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1259,
+      "hash": "d970c75b89096a30b076a9e13d8afd21d0031658ceb35a0f5d1d567d01394944",
+      "time": 2.087,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1260,
+      "hash": "2688026a2d7253e9afd26fdbc1c1f839ec3f40e6725579348bac450f569a8b47",
+      "time": 2.132,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1261,
+      "hash": "087a889d69944cc878355a34144c9416a0f6779baad3efc6ba017b26f718eb32",
+      "time": 2.081,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1262,
+      "hash": "38970118e2c3fa7be63022078a886361512a44191314c5472180e422a2e39eda",
+      "time": 2.085,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1263,
+      "hash": "e9d543e3a107659b496c150549b0565cf2a4b481f44fe362dc995b96b035ea30",
+      "time": 2.132,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1264,
+      "hash": "1481a4907688484a2987813d7b61ace8f1e7d8e3ed3bdc7fed5de2bdf1d44780",
+      "time": 2.09,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1265,
+      "hash": "2927deb4f48b58e2baf0309e0c2cf8e81772f79f74226c68e89802cfbd9c21b6",
+      "time": 2.156,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1266,
+      "hash": "030621d280083518b5dcc6e02f745f7a606a5e7223d3ba448f40ec549248a54b",
+      "time": 2.298,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1267,
+      "hash": "88df85ecf76ade68e34191b164ebf99191146d292091a99127c7148ac25c612c",
+      "time": 2.26,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1268,
+      "hash": "30713923cd8d89c7355e809bd4dffbd6e531570527881bcba81e4545323d33e3",
+      "time": 2.124,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1269,
+      "hash": "7302f71b40b7be2b240475de8e07332a8294044dc6d54bbdca31fc64b2d2fe4d",
+      "time": 2.125,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1270,
+      "hash": "9b929f7835c433c176be73f64ceb8c1e768d1844662a3b495311a13c4201a99f",
+      "time": 2.089,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1271,
+      "hash": "f01aed84ac8d3ccb5d6cd4932beda6132133477c719566e89084f6266b718c6a",
+      "time": 2.162,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1272,
+      "hash": "0746c3bd23344d91e7160aacccce8e4696b21d9dd9bdfba261d134b01e3c68aa",
+      "time": 2.094,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1273,
+      "hash": "50b1adc7619903227fbc7e6d83ddaa8de2a2e5de01068524f1f61bf23bd13857",
+      "time": 2.085,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1274,
+      "hash": "52140908c984d897713110bbf4feb339ff643d23b4edf667304b8554d1522864",
+      "time": 2.206,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1275,
+      "hash": "16d5cbad8cce5a663442dde2ee985abb3d042b3b8ec92e9ad1a887dbada37891",
+      "time": 2.176,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1276,
+      "hash": "3e97170c7ce38b1f1198ec42ad0475dd22ba083d93d3948ccb3797d01779cdb7",
+      "time": 2.096,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1277,
+      "hash": "f6c0467b5cb8a73773c2403e0ec1fc295fb3118d52a1fdb165581817b51d59a6",
+      "time": 2.12,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1278,
+      "hash": "bfdf5160011b81abb9c29e822d8b372af3d8d14a5084cd1c6771d7432538df65",
+      "time": 2.143,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1279,
+      "hash": "bed07199a5934e1b5593443ecc1e0841dde32a17868ef9278a4c65c7d1c19100",
+      "time": 2.234,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1280,
+      "hash": "a3b8e94daf57320ed2ee233d416cea91282c84cccaaccaac6eca7d159991eeda",
+      "time": 2.112,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1281,
+      "hash": "23bd002c53e454c3bf3a7d2d326189cc7cbfc02dc3ed2219771c1b317bd2ee45",
+      "time": 2.322,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1282,
+      "hash": "035089215a81b1737b8f3d448567bc04e014854bb321dd7fa12b5007c01c59e8",
+      "time": 2.263,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1283,
+      "hash": "df8f741c2f035f44f4e17e7285bd0f31c94e9cc30ed1cf6b6b283d245af5dbea",
+      "time": 2.105,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1284,
+      "hash": "7341d61ac0a6dbadc4e8b8202cb49341f30d779bf9c42e462b60eaa9cac34a95",
+      "time": 2.145,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1285,
+      "hash": "f43d8758b9aa4df92ac0f3eebea85e25254cc2a05b19c5dc620df3e428426561",
+      "time": 2.135,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1286,
+      "hash": "e5d214a8f11bc9f8dd71cc3ddae71a8e795e39268ef72908e3cb251410810d1c",
+      "time": 2.274,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1287,
+      "hash": "ad333ba4b4feda161e8cd23e211396d1b85ac87ebd29153253c57a5047eee20f",
+      "time": 2.125,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1288,
+      "hash": "9c2bd6913fa016dd4ec0de4a68cc9d53eec8b9a99589eb4a2e444df4b9b32aa6",
+      "time": 2.272,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1289,
+      "hash": "f49126aa56e7c0f7804ef332b6731d1526a3932c81ce2191bf41f245a0148910",
+      "time": 2.437,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1290,
+      "hash": "1d04bc2d6813f5846c9145bd88f5355600dc0cb972aa6482670eaf0809b7e5db",
+      "time": 2.484,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1291,
+      "hash": "e62621ce2a01fd77a499f907a67ac60f62e882667fabb769494a5bbf707c92c4",
+      "time": 2.307,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1292,
+      "hash": "dbe63e9a21555b2c292d4f335139718f19d983175193672a90d4d71286308b05",
+      "time": 2.191,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1293,
+      "hash": "17e9bd51891e52cdfc71f2691f834dd2602dea33775c7bceee4522a936829190",
+      "time": 2.117,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1294,
+      "hash": "3d7f376ea3c9c7e16b4fc276cf6ae54a97ff4bec5af7cbf81f7dd68938e42aeb",
+      "time": 2.37,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1295,
+      "hash": "e99d672ced67ad91c66cce4a473c15ee47d5077f3233185b0c32bef005aab3c6",
+      "time": 2.089,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1296,
+      "hash": "58d2e856c8b5beb8256e75017ebfaebe32e0f84b4295739703d1b90955936a1a",
+      "time": 2.073,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1297,
+      "hash": "4c30fea95b418baec30ca58c9a30375e3ebe957f0bb9a84c7950f020abe2da7f",
+      "time": 2.095,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1298,
+      "hash": "712d5fd624059f04b918addd4ce06ae9ab8aaa9ca9860107d0652e8a45d189cb",
+      "time": 2.102,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1299,
+      "hash": "c04e02abefe8de6ab0406e80a77f54e772f247fb44c1f072108b38efa302b603",
+      "time": 2.071,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1300,
+      "hash": "6377363fadc8592f9d3b8e69cb6ece89a14be7e9b79276b87701d45185b28be0",
+      "time": 2.068,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1301,
+      "hash": "94aae5baabd9e94a56954cb1e526247016122ec3a8b9b3e35814591681bc8203",
+      "time": 2.065,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1302,
+      "hash": "ad2940b004d4bba552c0cc1d6797d2134d209127b40f6ffc8205a1f35c6b35fd",
+      "time": 2.094,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1303,
+      "hash": "3db4208032311ed0be8ad85ce0f505de856fadc3e83d9a9f8a8ee5949d4d299e",
+      "time": 2.213,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1304,
+      "hash": "a2ae03d776e29d4f0326d15eb9b743a8aaf2e4828862631bbd0ca629e50c9780",
+      "time": 2.13,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1305,
+      "hash": "cae5027504cfd21bf7d470dbdf5eed3ab0709a00445fd3fd74976f7524d38340",
+      "time": 2.096,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1306,
+      "hash": "bc5aa39c7483789a600ad821506c04daff747610e8e1b029266938f799c5ac9b",
+      "time": 2.108,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1307,
+      "hash": "6dd8ef98ce6253c11e8164741d7dda60194477eba27e2ad96df7e62771fc88dc",
+      "time": 2.076,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1308,
+      "hash": "b9a32b61a7496a45f15c02773d09e9995a46c03d955eb4f30a3d6281cb4b40e1",
+      "time": 2.204,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1309,
+      "hash": "32899b183ba9bc1266c94eaeb8200353b27f1c32fd771fcbb14fbd1a130794d2",
+      "time": 2.369,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1310,
+      "hash": "00169ec62d4d8e1aa4467b2a88d1d1fbc524ee94cbd02a3476c908bd939f9c34",
+      "time": 2.084,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1311,
+      "hash": "abf7d8f8b9c6eb3341ba3dd08e4e684f75d56d9e1bc5d3377518f9cbf1e419a0",
+      "time": 2.234,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1312,
+      "hash": "afed8710955543ff301bcac01e3a61010634f4df47c36424c2eee57f37b0325a",
+      "time": 2.549,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1313,
+      "hash": "88825b11d324740b99c64bbddaefb7e9db6e44369c98d28191062ecfefd0e2f8",
+      "time": 2.838,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1314,
+      "hash": "606066b02ac7338f013ac46c14b773bd7963f5fc46b50d5ba41a2bc256a02176",
+      "time": 2.257,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1315,
+      "hash": "61621df06a559b0bd68d97bedccb23dca1c10570a5fc119e5d39797cbca9072c",
+      "time": 2.077,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1316,
+      "hash": "d50a179640b3edbd2983739296b4d3604a0faf509121d34c5aac6367aec9f034",
+      "time": 2.133,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1317,
+      "hash": "34395bb14a72c6f6045efa826cfaf5afb07ccdec983f27018845e04a3c3585a8",
+      "time": 2.147,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1318,
+      "hash": "445dcbdeacafef56af316e93becc422a2a9b038baf6e083473e2df8c1911dc6e",
+      "time": 2.555,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1319,
+      "hash": "212fdb6c25a378cd2aeac09598dd55da3034167fb4eb6ba1cc6dec05f999fc27",
+      "time": 2.186,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1320,
+      "hash": "360410d5b937b1eb0495821bd99fe2dee47d306f3f3a1bb3211d6a7c7acccc5b",
+      "time": 2.067,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1321,
+      "hash": "929898ceaddf3c05742f4cea267a06f68c09c1a242e4ba4ae129d215596fa5e2",
+      "time": 2.051,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1322,
+      "hash": "6e1650b5c87e8b51a6b1a0d29443ab5f8c3829adac10c6fe231d1428cebd4e02",
+      "time": 2.106,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1323,
+      "hash": "1d6babeaeb3bdf43fbed7a3beec6ef85c4f9cbbff6f6cea5364d12401850ec8b",
+      "time": 2.416,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1324,
+      "hash": "9781549c51b7f7a01002f1963ae5dbe501b2bf470007495fdeaea8c9a1bd3f95",
+      "time": 2.03,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1325,
+      "hash": "39c8c51df42e2213bcf5185fce8647847f7b5da98f5b1facf44b6dcb5d4e48ca",
+      "time": 2.072,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1326,
+      "hash": "dcf357263f1daa256a3bfe004e8454b1aa1c782a63f1f03ae709fdf87f4f61d8",
+      "time": 2.119,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1327,
+      "hash": "e492b5d7bf89eb620f8322d15c1fa4743215a27f3c7a34ce4fe005e7e85f173c",
+      "time": 2.196,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1328,
+      "hash": "f0a3c2346fd44823aa5ceb8c5f9f45c2242b4c035b3a59161aa8d91ec87e89cb",
+      "time": 2.416,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1329,
+      "hash": "78e1e4822e527f5c5e811663ca37aeb007fae8aaec75869875e4f1b156618e78",
+      "time": 2.041,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1330,
+      "hash": "8ce06bda37c99917e234b1e7cf99c2afbee35ca667a22c93097a1ba3b00f12b7",
+      "time": 2.068,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1331,
+      "hash": "1eb9145976affb342c569dd376ade3f2548b67b9700a8bfadb4890b5461666bf",
+      "time": 2.142,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1332,
+      "hash": "0cb784d0fab79a7cec4095dc68c6b0b03428ea4e6864d23eebb92f78125f8d2c",
+      "time": 2.286,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1333,
+      "hash": "3bffc432b78ec5745cfc20d3dce9481b1df79cd336be091b34a74a26eb71cfb3",
+      "time": 2.239,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1334,
+      "hash": "684ee706e408f24ef86665affabb8ad6e0ef96b014b37ffefc115524bd3298fa",
+      "time": 2.091,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1335,
+      "hash": "ca93e8a455b30acf906630b6599b8038afb9fa2d8d18bcb755d89ecbcbf6d52a",
+      "time": 2.06,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1336,
+      "hash": "72cf5cd455988cc845587623d24c2a44b53dd4a6486615058abcaae39407bcdb",
+      "time": 2.068,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1337,
+      "hash": "ac55cc8fbbddcc71187f5f05444b98a9173a6b3eff42415216a6198e3d511958",
+      "time": 2.079,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1338,
+      "hash": "7d6800ca192c8da99f9a279c58c760d3395e66e35effc3011ceabba614d0378c",
+      "time": 2.054,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1339,
+      "hash": "0c7f516e432623c63bfbb9a89330bbcaeec99e7a6605810f25577be5fd08f9d4",
+      "time": 2.077,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1340,
+      "hash": "472c7b1b0ea481750b2f7934f12213554197f8697dab0b4dbc95568f215e7b62",
+      "time": 2.066,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1341,
+      "hash": "89c0b44a88fd46adc81c8aca1d13472f1a8b77ee5440610e1ad9d982d20f9f83",
+      "time": 2.076,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1342,
+      "hash": "d9b642788380dcaac49d2690b193b1ef6991cf247754bb4d4e1975ca87540697",
+      "time": 2.067,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1343,
+      "hash": "f537a82b877bbbf21dd6578e5d7a2124ab745a89f7eea6aed28347c81d4421a3",
+      "time": 2.045,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1344,
+      "hash": "501119da9a75c61d907091fe0b8c9af7a511cd0f0473b083a30f254472c5843b",
+      "time": 2.046,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1345,
+      "hash": "fbc7be80021ce000ee6fc1f59d246906f79faeb2c353100a3832e6972d3a29b3",
+      "time": 2.059,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1346,
+      "hash": "0ec07e7b121d4b2c62410c5d944592f1ad57eca2c8814a468c1f55160654cc39",
+      "time": 2.075,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1347,
+      "hash": "dc0200278b7446f0f11e7661576f97a251c66d1abdbba9f39d5012a55e3085e8",
+      "time": 2.055,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1348,
+      "hash": "a2012ce4113060d4fde1633f366b7fabd9eaa89ef153c567ab03c785aab9a2de",
+      "time": 2.112,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1349,
+      "hash": "13b9e57f41ad7558d334950d7f140dc6de6024b737d82a9ca57831151e3cd02e",
+      "time": 2.079,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1350,
+      "hash": "ca33cfa4571800b884359e80432a547bc88c9bdb98865de784e35828371bb53c",
+      "time": 2.129,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1351,
+      "hash": "b7ddc5d9e6591bbf242cd8c824cad86d0ac88ae74fa47955f14491cfdc2b251b",
+      "time": 2.047,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1352,
+      "hash": "60bd11b64e9deecdfd3d5389a74ca5fed205663ef2f3038cd0024143055f57e9",
+      "time": 2.053,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1353,
+      "hash": "b557303c5e9cf73f68ceed1091d0ed96aa4d2148ac1ddaddbce11f281e55cf23",
+      "time": 2.041,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1354,
+      "hash": "6c956c7f5c4e314c36dd1205208625473bfba5bb7a5623e2b50a3ed88bf00be0",
+      "time": 2.095,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1355,
+      "hash": "987040911a02dc5f5d488d0be24900c0127fb8858d4fac9d064fd4db9ab4bd36",
+      "time": 2.096,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1356,
+      "hash": "6d0eb75d56cda0b0ec64d24c338967821736bdb40756fa0ab2f38599eef0feec",
+      "time": 2.091,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1357,
+      "hash": "188c8dcdeb9349f3701d9fe531ecf5b6930319697af9a6a543235fd3aabcb389",
+      "time": 2.095,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1358,
+      "hash": "4450696f07efdc7109310ceeb296dc51628c180cc11a04c7ca110842b9be291d",
+      "time": 2.089,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1359,
+      "hash": "82cd72a8e2496f2e55917f626d8450b5e323618826dbc00c35b644651d5ac387",
+      "time": 2.091,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1360,
+      "hash": "78688924aee9c170744e7cdbd059838c53de652155c0e155a7a5e738f56bfa8a",
+      "time": 2.087,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1361,
+      "hash": "d4cb23eced0ae01d6fecb2db728ce230452ad6bdd4eae628c087bbd6e3f737f8",
+      "time": 2.094,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1362,
+      "hash": "d79b50660b5200b86071d5e6d09bccb5d513630c81fdfe664754df75c67016d7",
+      "time": 2.103,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1363,
+      "hash": "231d474977787a38b4666496a1f0090eb016277440ad6fb2f54c7bc03fad1042",
+      "time": 2.164,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1364,
+      "hash": "90a8274d1a9d334384dc9d7452b6d98991e6a923cf7501d30ccdb34ab0141540",
+      "time": 2.285,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1365,
+      "hash": "02a4f5e29082ec660628037f43aeec38cc7e7d169517353fa8d3834851756a70",
+      "time": 2.108,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1366,
+      "hash": "163bfa41351f7ebbe6b45fe4119f2c5e39c611dec5374e655d05dad431493844",
+      "time": 2.095,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1367,
+      "hash": "279870c9c4977711d8e5e1f8d3a825e87996fb311465540630a22e1155dcf098",
+      "time": 2.088,
+      "camera": "CAM 13  见光   •   out"
+    },
+    {
+      "frame": 1368,
+      "hash": "b61adc30e2ce2d2283e8931067cd7c86d52d1c0d6f9815857f05e4369360310b",
+      "time": 2.06,
+      "camera": "CAM 13  见光   •   out"
+    }
+  ]
+}

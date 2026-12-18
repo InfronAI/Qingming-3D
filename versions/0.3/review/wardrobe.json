@@ -1,0 +1,873 @@
+{
+  "sleeves": 98,
+  "exposures_between_keys": 2358,
+  "minimum_ratio": 0.958966,
+  "shots": {
+    "skim": [],
+    "willow": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 49,
+        "inbetweens": 95,
+        "minimum_ratio": 0.999807,
+        "worst_frame": 38
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 49,
+        "inbetweens": 95,
+        "minimum_ratio": 0.999891,
+        "worst_frame": 53
+      }
+    ],
+    "knock": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 96,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 96,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "promise": [
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 0,
+        "keys": 73,
+        "inbetweens": 71,
+        "minimum_ratio": 0.995129,
+        "worst_frame": 100
+      },
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 1,
+        "keys": 73,
+        "inbetweens": 71,
+        "minimum_ratio": 0.998715,
+        "worst_frame": 100
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 49,
+        "inbetweens": 95,
+        "minimum_ratio": 0.999854,
+        "worst_frame": 81
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 49,
+        "inbetweens": 95,
+        "minimum_ratio": 0.999813,
+        "worst_frame": 81
+      }
+    ],
+    "sign": [
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 0,
+        "keys": 61,
+        "inbetweens": 59,
+        "minimum_ratio": 0.997229,
+        "worst_frame": 28
+      },
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 1,
+        "keys": 61,
+        "inbetweens": 59,
+        "minimum_ratio": 0.999815,
+        "worst_frame": 18
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 61,
+        "inbetweens": 59,
+        "minimum_ratio": 0.99997,
+        "worst_frame": 28
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 61,
+        "inbetweens": 59,
+        "minimum_ratio": 0.994576,
+        "worst_frame": 22
+      }
+    ],
+    "rush": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "shop": [
+      {
+        "actor": "阿公  ·  946",
+        "side": 0,
+        "keys": 73,
+        "inbetweens": 71,
+        "minimum_ratio": 0.998341,
+        "worst_frame": 42
+      },
+      {
+        "actor": "阿公  ·  946",
+        "side": 1,
+        "keys": 73,
+        "inbetweens": 71,
+        "minimum_ratio": 0.999496,
+        "worst_frame": 46
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 73,
+        "inbetweens": 71,
+        "minimum_ratio": 0.999084,
+        "worst_frame": 76
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 73,
+        "inbetweens": 71,
+        "minimum_ratio": 0.999034,
+        "worst_frame": 70
+      }
+    ],
+    "ribs": [
+      {
+        "actor": "阿公  ·  946",
+        "side": 0,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "阿公  ·  946",
+        "side": 1,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "brush": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 85,
+        "inbetweens": 83,
+        "minimum_ratio": 0.996177,
+        "worst_frame": 10
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 85,
+        "inbetweens": 83,
+        "minimum_ratio": 0.999827,
+        "worst_frame": 144
+      }
+    ],
+    "tails": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 61,
+        "inbetweens": 59,
+        "minimum_ratio": 0.997596,
+        "worst_frame": 8
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 61,
+        "inbetweens": 59,
+        "minimum_ratio": 0.997594,
+        "worst_frame": 8
+      }
+    ],
+    "reveal": [
+      {
+        "actor": "阿公  ·  946",
+        "side": 0,
+        "keys": 61,
+        "inbetweens": 59,
+        "minimum_ratio": 0.998382,
+        "worst_frame": 22
+      },
+      {
+        "actor": "阿公  ·  946",
+        "side": 1,
+        "keys": 61,
+        "inbetweens": 59,
+        "minimum_ratio": 0.999047,
+        "worst_frame": 30
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 41,
+        "inbetweens": 79,
+        "minimum_ratio": 0.999233,
+        "worst_frame": 80
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 41,
+        "inbetweens": 79,
+        "minimum_ratio": 0.989178,
+        "worst_frame": 90
+      }
+    ],
+    "carry": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "launch": [
+      {
+        "actor": "阿公  ·  946",
+        "side": 0,
+        "keys": 73,
+        "inbetweens": 71,
+        "minimum_ratio": 0.958966,
+        "worst_frame": 56
+      },
+      {
+        "actor": "阿公  ·  946",
+        "side": 1,
+        "keys": 73,
+        "inbetweens": 71,
+        "minimum_ratio": 0.960127,
+        "worst_frame": 58
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 144,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 144,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "reel": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 96,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 96,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "wind": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "aloft": [],
+    "scan": [
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 0,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 1,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "higher": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 49,
+        "inbetweens": 47,
+        "minimum_ratio": 0.998206,
+        "worst_frame": 72
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 49,
+        "inbetweens": 47,
+        "minimum_ratio": 0.998501,
+        "worst_frame": 74
+      }
+    ],
+    "gust": [],
+    "strain": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "snap": [],
+    "escape": [],
+    "pursuit": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "spill": [
+      {
+        "actor": "卖果人  ·  964",
+        "side": 0,
+        "keys": 49,
+        "inbetweens": 47,
+        "minimum_ratio": 0.996617,
+        "worst_frame": 68
+      },
+      {
+        "actor": "卖果人  ·  964",
+        "side": 1,
+        "keys": 49,
+        "inbetweens": 47,
+        "minimum_ratio": 0.998724,
+        "worst_frame": 60
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 96,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 96,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "choice": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "卖果人  ·  964",
+        "side": 0,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "卖果人  ·  964",
+        "side": 1,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "caught": [],
+    "find": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 73,
+        "inbetweens": 71,
+        "minimum_ratio": 0.99961,
+        "worst_frame": 18
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 73,
+        "inbetweens": 71,
+        "minimum_ratio": 0.999597,
+        "worst_frame": 20
+      }
+    ],
+    "call": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 96,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 96,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "purchase": [],
+    "listen": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 96,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 96,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "loose": [],
+    "fall": [
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 0,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 1,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "spot": [
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 0,
+        "keys": 96,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 1,
+        "keys": 96,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "rescue": [
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 0,
+        "keys": 144,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 1,
+        "keys": 144,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "recognize": [
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 0,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 1,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "patch": [
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 0,
+        "keys": 144,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 1,
+        "keys": 144,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "sew": [
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 0,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 1,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "answer": [
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 0,
+        "keys": 168,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 1,
+        "keys": 168,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "echo": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "runhome": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 120,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "return": [
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 0,
+        "keys": 144,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 1,
+        "keys": 144,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 144,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 144,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "embrace": [
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 0,
+        "keys": 144,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 1,
+        "keys": 144,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 144,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 144,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "blue": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 96,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 96,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 0,
+        "keys": 96,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 1,
+        "keys": 96,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "together": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 144,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 144,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 0,
+        "keys": 144,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      },
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 1,
+        "keys": 144,
+        "inbetweens": 0,
+        "minimum_ratio": 1.0,
+        "worst_frame": null
+      }
+    ],
+    "home": [
+      {
+        "actor": "小满  ·  915",
+        "side": 0,
+        "keys": 73,
+        "inbetweens": 71,
+        "minimum_ratio": 0.999801,
+        "worst_frame": 122
+      },
+      {
+        "actor": "小满  ·  915",
+        "side": 1,
+        "keys": 73,
+        "inbetweens": 71,
+        "minimum_ratio": 0.999854,
+        "worst_frame": 4
+      },
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 0,
+        "keys": 73,
+        "inbetweens": 71,
+        "minimum_ratio": 0.999888,
+        "worst_frame": 78
+      },
+      {
+        "actor": "船工  ·  爹  ·  024",
+        "side": 1,
+        "keys": 73,
+        "inbetweens": 71,
+        "minimum_ratio": 0.999851,
+        "worst_frame": 6
+      }
+    ]
+  }
+}

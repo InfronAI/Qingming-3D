@@ -1,0 +1,21 @@
+{
+  "shot": "answer",
+  "name": "纸燕过虹桥  ·  54  回音",
+  "order": 54,
+  "frames": 168,
+  "objects": 149,
+  "actors": 7,
+  "meshes": 89,
+  "vertices": 365581,
+  "deformations": 29,
+  "limbs": {
+    "船工  ·  爹  ·  024": [
+      0.4854,
+      0.5,
+      0.719,
+      0.6667
+    ]
+  },
+  "external": [],
+  "sha256": "f67485f1c9131c9a953e1f4d611f55b0fd63da34ccadfdc638174ca651536642"
+}

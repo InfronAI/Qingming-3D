@@ -1,0 +1,1191 @@
+{
+  "uid": "5947d0489a81c40dfe9b7ca8123086b8952234b2994e0ed8e3dc0c21b5635174",
+  "slug": "tower",
+  "source": {
+    "file": "45-tower.blend",
+    "scene_sha256": "5c503501d639a1832e5024de209d2df0971b5f44ebbf67f9b892cc4484378635",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1,
+  "last": 192,
+  "frames": 192,
+  "seconds": 330.804,
+  "bytes": 945513838,
+  "sha256": "6a8d67b01d0f8697ba82ab9d8d05006c60b468bd84e040b2782c717072fa8aab",
+  "decoded_sha256": "a3af50fed72a0dc796ea971225630df931ab34b311ff036591ae1baa79959117",
+  "exposures": [
+    {
+      "frame": 1,
+      "hash": "ece56fac30d93e792c20f34f0980e09e012072cae021720eb9845d9a984670d3",
+      "time": 2.01,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 2,
+      "hash": "c1f9cef3d2820765630c9fe4f015b3401e13729023179c8df424387c678132fa",
+      "time": 1.414,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 3,
+      "hash": "f951e88a24ad59ef26765a524ebfbfefd2a24af52a0a7bb0ff9d70b6db957efd",
+      "time": 1.409,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 4,
+      "hash": "75aede78294dfac9ef52099530ba2dc5d8b8cc3d64ff9f1c937f70b25537eb72",
+      "time": 1.242,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 5,
+      "hash": "9108ec373187c3525c698a4325369f0fc07cf22093b97bf88b188eb83964b046",
+      "time": 1.454,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 6,
+      "hash": "8833bdbf616384849fa8fa311a70b2d9bd0dc16f6732a578fd314639a7deb19c",
+      "time": 1.723,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 7,
+      "hash": "ce7dcd5dbc2e92d585e4c344cfefcb0fac54a562cd2c5b11640c97f5a7764cb8",
+      "time": 1.688,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 8,
+      "hash": "5fc5740a3294d80bcba7642dee9e841751a0b154e2216eb05cda460435c18726",
+      "time": 1.329,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 9,
+      "hash": "16b5e6819733d721f7763ae486c4a28f57d94a126f90b49595c5e9a9aa37a6da",
+      "time": 1.518,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 10,
+      "hash": "fe616870c1839c24a2bb7a52faceda8889933010bd2556751dc86f421b9012eb",
+      "time": 1.711,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 11,
+      "hash": "ba5dcb6db3b7ecaf52b43a463a5beea110948cd2b0ae794a819b3b3855fb7767",
+      "time": 1.532,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 12,
+      "hash": "7e6716a51590ad838230923e5a7db09cc7b34432761297fee91d4dc5a63acabc",
+      "time": 1.552,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 13,
+      "hash": "22446d7f96a4274ef7bd2688ed7c48afc0f6737048b58826a773717368bfa84e",
+      "time": 1.687,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 14,
+      "hash": "5437fe2313c563445e39f1e88302de845722164282f7bef04efb834d2b9cc5d7",
+      "time": 1.274,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 15,
+      "hash": "05048b1e7200f5ac7624fc34d162fcdabacf0a70ff65c745419576052e74b12f",
+      "time": 1.397,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 16,
+      "hash": "c9e26dc838db2ca678e0f41494b107f14c5dd9d9d91d5f244b85cdb871472c9f",
+      "time": 1.492,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 17,
+      "hash": "da202827390d6f7609fd7614950fc410c1b8a67e619d3f00db070d6f7f26b2c0",
+      "time": 1.348,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 18,
+      "hash": "e02ed6bec1dc74f5e37c9057352be79588d71e888eec1866c9d1064dc2a25bef",
+      "time": 1.178,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 19,
+      "hash": "85898ad7d34766057e3564fead7e936eb480ca866d1b6e7146d3145b7ec07691",
+      "time": 1.204,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 20,
+      "hash": "81e192b7006fd81da535d33c07087eb8ae254b05b799ec8c4d3d11a93bdc4a89",
+      "time": 1.245,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 21,
+      "hash": "a89ff109bac3a3a75975cb95c9be3883eaed20aaf427232cee3791080f0c34b3",
+      "time": 1.142,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 22,
+      "hash": "10ad22fcfe099c0abd73b291c71841a57f83f3ad61e99d3ae91edd9c4703a81d",
+      "time": 1.114,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 23,
+      "hash": "852993478124a3a6bd0b8c9d9982918b217ab98cc905179f0baa17e0e8c1e629",
+      "time": 1.101,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 24,
+      "hash": "7822b65bb5a2d7e8ae34bdeb5a9285dc75e442f90c958f68b09cd7cab4f38970",
+      "time": 1.167,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 25,
+      "hash": "487d5afe5e5002fa855e80987211895daff8a5537777a547002a1c6d470f3c19",
+      "time": 1.077,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 26,
+      "hash": "844be7e8bbe3f3332e1447b247304f2ffddc3a095f8028a05560c84f6771367f",
+      "time": 1.186,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 27,
+      "hash": "1f087ec9599fd37051c310beb54e4197ed9550799293ae3d23fb802fa5f1941f",
+      "time": 1.255,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 28,
+      "hash": "2518035dd84a2bc20dd1de31f16553e57d81ae0d97f49f30a3ee05463f597c08",
+      "time": 1.157,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 29,
+      "hash": "d7423fdfc1e95609892ec76232bd84af41ca5faad44c7a786b7601c43df12f10",
+      "time": 1.229,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 30,
+      "hash": "195a21097f837a1da7dddcf63ffbf17a35a1c15a08759b316ae2e54b72ade3d8",
+      "time": 1.204,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 31,
+      "hash": "b9eb55c54f690cde2898127ccd60268e23172fbab57460ecab56555072b728da",
+      "time": 1.09,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 32,
+      "hash": "50132fb743c6ccb8d55903c62faaaa408dc67ed0973293de0f52ba9aa25678a6",
+      "time": 1.131,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 33,
+      "hash": "5740cce193a9ad1d23486f29b13c826836028a75544c16618027584186e57ec7",
+      "time": 1.191,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 34,
+      "hash": "20d076da22d7baf741e837a35e80f4b62ac62bca45add8af2395f863ea8a902b",
+      "time": 1.148,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 35,
+      "hash": "80f5d5e4ed9c1b5d42e74e1d85a747bee3dc55d595721fa5ca9ad7e4c7a0e1b9",
+      "time": 1.149,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 36,
+      "hash": "a2ab38a957f4cfdf7c3ab4b93e933676e0e503f818c0405a97d19b8ad6d6dfb5",
+      "time": 1.227,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 37,
+      "hash": "f92c1b527bf228b25f08c4f5c4e6868edb2d9e516ce55d7483552aadb97226ac",
+      "time": 1.199,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 38,
+      "hash": "1ebfbee4c5fd198ae1ffad5072b30da1116b619a15347ca821ecb784ad90d6ba",
+      "time": 1.275,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 39,
+      "hash": "d3b57f5c7556acec5093561fe0eecc0286b5f64e2af5f900b11bdb5aed59c058",
+      "time": 1.297,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 40,
+      "hash": "d15e2db8abc0e93b0ae34b273c7e6ebb3574bd2ba2ca56d70b2e9156735555cc",
+      "time": 1.312,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 41,
+      "hash": "9b84466eda79bb7c21c14e4dfb1fb8b09677afdd259bd788a8dc55c1a51ee608",
+      "time": 1.235,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 42,
+      "hash": "2912041f48c7dcfa7b77d7bce539763de0c89b3bacb642bca13900ad98f159f8",
+      "time": 1.258,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 43,
+      "hash": "871a28647d64e433afa2539fdb620fb66a30bb8fd02469aaed496a00a35952f2",
+      "time": 1.299,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 44,
+      "hash": "f3f0f4e9f1041054b7a2abc0f3481eac288a24c549c5144ef53ffce8fc2a0094",
+      "time": 1.289,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 45,
+      "hash": "47a002d8dea8e06fab9916772b0dd26bee9b31e6867e7c63e17ea811eb49df14",
+      "time": 1.402,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 46,
+      "hash": "bcb3e66aaadd35db2f84376dee6844ff2ca73162bd1678fcd17c328f0f6b7cb5",
+      "time": 1.306,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 47,
+      "hash": "2dac37e4fc0e513294a8269052114d8e5016a050bf9aa6e89a3bb1552f8f0920",
+      "time": 1.298,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 48,
+      "hash": "11128cfae1459bd874c9248a3acdf23bb0fa00f961aa229e0f660651ecd845af",
+      "time": 1.174,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 49,
+      "hash": "273bc1c27d1ece3546c6cd162f6c0e2286020ea010b32c49dced77eaf5791635",
+      "time": 1.288,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 50,
+      "hash": "23eccab052608c101118c2a5136ee00cc4860ffe3c9b88ae249e400772186ba1",
+      "time": 1.299,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 51,
+      "hash": "442d6bfc9c68dbf881953be5492dcb0e319383d74603d43401e2e68b4416712d",
+      "time": 1.223,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 52,
+      "hash": "89ef8dc2bd261f0d53f71d3989e06d1f3cf9ec53c00dc8db86d00e31e8d96dd2",
+      "time": 1.212,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 53,
+      "hash": "6b8f74c2129e170fd69faa785cd14a22f3d148fe20125082dc97226af90c1692",
+      "time": 1.211,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 54,
+      "hash": "647d170c561cc937aa40d62cc5169787239c65a463bbb2bad9a79109ce0ffffe",
+      "time": 1.207,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 55,
+      "hash": "5ed25dae08c48d31053a12b91f223af38ceed127cc1d8f70dbe340e0eed09d07",
+      "time": 1.161,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 56,
+      "hash": "69fe4b08f228e789d9d5b810e30d5681aeb4e66b84c373db779b4c9224b13fec",
+      "time": 1.195,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 57,
+      "hash": "d601478e053c52db9736f08b251e5819b0956a05f074617f621595eee665b42e",
+      "time": 1.221,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 58,
+      "hash": "bf6617309f1fed5b59b9083d77d591da68822357f446e0a33b063a06af9f596e",
+      "time": 1.491,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 59,
+      "hash": "2dafa5b411f13ef9038ee68728ab8b30bc759cc112ca1085e7c87d63cffd447b",
+      "time": 1.279,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 60,
+      "hash": "a66b34d86369ca507ca3e6575f07a502b795f64f1dbe2f0ab80741d0d3b8ff40",
+      "time": 1.28,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 61,
+      "hash": "ce17b9c603af4c653e87ab257762b2108f73850c3a46992a7cf71760727c5145",
+      "time": 1.284,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 62,
+      "hash": "b42aff777b812c768fd4eee571a826aa9e12e31de683629dec17d8fa374f1fde",
+      "time": 1.735,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 63,
+      "hash": "b9da4d4210e2799158b72b2d6114d57fcbfaa1d0b0819c8b35ee25e6a23c0c20",
+      "time": 1.395,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 64,
+      "hash": "e9a5dcbdaf5dcdb9b78ad446b6472d036ab221d26d578c72cdcd0c8af80fd5cd",
+      "time": 1.223,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 65,
+      "hash": "f2a2d81898fdf197e4da6d818223794d5971c8da3da877e3cfe146365cb659e1",
+      "time": 1.263,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 66,
+      "hash": "bc642570d10ae7788c8d00a4b879c78ca2aa6776942bca4db11e20a4d4418dba",
+      "time": 1.38,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 67,
+      "hash": "4f1ba40497665f45114e61804b5f72d6e8bb752d848acdf186d5d8b4bf19af5d",
+      "time": 1.395,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 68,
+      "hash": "f5eea6240ee563b878bf85e5bc05ed584856325d10dd4255fc711bc7064b17b9",
+      "time": 1.271,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 69,
+      "hash": "cf74a5b71cf1043c2d62e0159a8ca3c1f9c714a0b7e06db0598a24a0b0ef1d51",
+      "time": 1.269,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 70,
+      "hash": "c686df53601c67a24b3d173ededb1560245a31b2013f2446fea3589957d5de09",
+      "time": 1.201,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 71,
+      "hash": "fadd2c108c5f2104864dd0cba99d2b5f780b52e8b3e13511a637355aa55ebbc7",
+      "time": 1.22,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 72,
+      "hash": "3b94a7f92fb713e878819eb9f17d0786e6365247f963eb5a6de997caf3bba1f8",
+      "time": 1.368,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 73,
+      "hash": "872776259dd6753cfad99ca838b5df3f1c78daf8c2be3be761f4205d3cb0e42d",
+      "time": 1.259,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 74,
+      "hash": "04a9505b0767615edce395074a2a591804f77c948d48f28455fda0274002a3ef",
+      "time": 1.209,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 75,
+      "hash": "fa861f9e7ed10211c97708579f5423168128d99c7273804175f65c15ba54efd7",
+      "time": 1.273,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 76,
+      "hash": "3c38bb31ed4d5e269a28b586cc8c22c7f3a9cd41785bb2eb5ede4e5b9e155af9",
+      "time": 1.209,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 77,
+      "hash": "845621589fb3a8d088873b5231db2603b6fbf78c0662118397812b9adc85075e",
+      "time": 1.201,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 78,
+      "hash": "bcc2c940f4b0f10d9a65c72c0e32138f675d4935f5d40f518de2f3ce78e2969c",
+      "time": 1.466,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 79,
+      "hash": "24a55ed1747200b00dfe726140ea3aadabeb2733bbe444f74edf5acb41ba8ab4",
+      "time": 1.322,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 80,
+      "hash": "4bdf3a313bf25598ed15c4b26572fb43847eccf471d2741eeea281929d4c817d",
+      "time": 1.203,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 81,
+      "hash": "cf5dbcce7c4e15d3e8d12a6fe203453e8b662203d2d6a0a0e0efcf6c667babfd",
+      "time": 1.198,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 82,
+      "hash": "fedf0153bc992f0c65264a0f24a591c2dfe5ac35fe59b8c1b00b034598df5128",
+      "time": 1.19,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 83,
+      "hash": "f383cd7cc720d08d4f7c446ebaa828d298655ff796e859e98fa015ffb2ce5d84",
+      "time": 1.241,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 84,
+      "hash": "e2ca38242ea4651768467d4c7508b7b2248a9a20ce10b421484f16c62ed3ebf8",
+      "time": 1.223,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 85,
+      "hash": "b753ffde418349fbbef1e4be3b863f70cf5a7c19222df6b58f938b3d5ec52490",
+      "time": 1.285,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 86,
+      "hash": "525bcd2d2ebc1ce95067e67bdb4eebc13465b69a50b329bfc1b029361cd7df8e",
+      "time": 1.319,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 87,
+      "hash": "bab87aa4a495779d8d22c2ac9a11e9b1d662a3fd3c28a2cdef022cda329b4a7f",
+      "time": 1.402,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 88,
+      "hash": "d0567c8239920f8df8201cd4fd2ec3b9b85f8253b7143679c48ca1218f6c9948",
+      "time": 1.232,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 89,
+      "hash": "9436954532707dc60e4f3bd5859ca9343db7743b28572f3a53804deaa453938a",
+      "time": 1.221,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 90,
+      "hash": "1d32dac7a38ba7735c09cbdbcc74c6410245ead2e407db09819e6da7a3ba5261",
+      "time": 1.217,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 91,
+      "hash": "f616d3a768d2e0bb4eef45ced21e1fd30406b8c791cf48c21aef62fddb4eaac5",
+      "time": 1.316,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 92,
+      "hash": "8b5da1792733c0ff4b5119517d06d464dad31288febd412f4e3c7ab80aad616f",
+      "time": 1.281,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 93,
+      "hash": "a3c0c73e1a89cafc7f10c9ddea139dcffa47270d39efc05674e979640894d9a0",
+      "time": 1.245,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 94,
+      "hash": "e3570183eb9513ce106120452c12329ddc225f5506224aed5e4769a6c4af7aaf",
+      "time": 1.246,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 95,
+      "hash": "25b7c6fbeb57a8dae13d33b9f65b0909cc1d3ad4871e3db361867ff2d0fbf80a",
+      "time": 1.293,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 96,
+      "hash": "62d01f19cc0e5b544d3285e972952d55f0a1dc48a3f9032b11309a4a86c75178",
+      "time": 1.297,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 97,
+      "hash": "13cd8bacd92314f6dcc4f0764b361aafffe8fc70a08d0939633f0c8f5be188c0",
+      "time": 1.252,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 98,
+      "hash": "d6f695b4cff86e453a40fcdf179d2c8c785e7696f8e89f9496d91a44077c50f2",
+      "time": 1.367,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 99,
+      "hash": "09c95c7e17cee15820b1aa11340a7be4e1e3ca0a1f6950d16c08246b4a87165e",
+      "time": 1.235,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 100,
+      "hash": "f59afe6df1f28aca6a410b547c9de4ef3eb7c11bb1185a1cd5872fe080716106",
+      "time": 1.241,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 101,
+      "hash": "3ed16eedfb775e316c561a17a8d4a61b5037075ac61b171f36f73a62d757c41e",
+      "time": 1.248,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 102,
+      "hash": "13d67c0d7ff86f9eb7f4dd8c79b4042360d98774f3086f6ccd10827ab553ef12",
+      "time": 1.21,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 103,
+      "hash": "817bda617ef299554af5fa41044d730ccd2b59742090f73793da41b557027308",
+      "time": 1.212,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 104,
+      "hash": "24ddc19e9ecda4b8f304d5bda503fa5866940309815b099de511df62ea456387",
+      "time": 1.237,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 105,
+      "hash": "c4c30ef881ddff1ae04626c789d80af68e659ca2c7f151b07b168a5c29b22dfb",
+      "time": 1.231,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 106,
+      "hash": "cf00b2f2092ed0bf434f0b8e65db158f49bd683c31a2cd15a75a2c847c4aa33e",
+      "time": 1.304,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 107,
+      "hash": "3bfccb8137a95df29cef81ad9ee81cc29260638e4a5969521925cb851ad8768c",
+      "time": 1.316,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 108,
+      "hash": "fa67bbe98bc2cd141308b6e2704236532b62316ff85c26a7e796ba60098ba59b",
+      "time": 1.264,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 109,
+      "hash": "6d9e668832781a9e26ce445708fc34169c3ce18a29ebd6ee9475e8fad0fa9a66",
+      "time": 1.263,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 110,
+      "hash": "75a8cc23c7bbf4bbbf24c1b7dcdc67227ccb942846b50a55f23371125a78c803",
+      "time": 1.303,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 111,
+      "hash": "41a5e7fc4c446e417ff7c0f14ed47e0a28684c9d150729d38aea4d1dd164fc87",
+      "time": 1.258,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 112,
+      "hash": "a06ce904c306b1bf175c6cfe2b473c022aa6ed1ddbd86954ac456c10594a827c",
+      "time": 1.274,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 113,
+      "hash": "c0fc3088c7d6403fa8da745cd16e43097eabf237b79439f7d46820c63238de6f",
+      "time": 1.267,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 114,
+      "hash": "89b6af991da10d3d3f3bb185ecb775d350c9bf61fd4718940b590fbbc662f48c",
+      "time": 1.311,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 115,
+      "hash": "f8c1129ede731b53e434d6af398f315dad75872717db7300e2b44759fb458dca",
+      "time": 1.298,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 116,
+      "hash": "0f305e2bc19060428870cd6338da3f694122a2797e7f99f8eecb4ba016de9b78",
+      "time": 1.28,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 117,
+      "hash": "1d364d24adf4487bac6882bed4c0824b55c632339990f339bf4953ca71a2e9b0",
+      "time": 1.293,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 118,
+      "hash": "aa9ff4445f1f0e270b55afe0e9240645366d6ba6447490bc65e43fb44ee8b98a",
+      "time": 1.299,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 119,
+      "hash": "f6cd113a5beb78ecf79f7be723eff68c48cd69fd2ee9c342b2346b693b6c4d7c",
+      "time": 1.298,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 120,
+      "hash": "b0f8987c0d39de64f41a0b8698491eba0d20d03e90f93aec446c72f06d36f1ee",
+      "time": 1.405,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 121,
+      "hash": "bc5dca7d07fe66def2cc9f8e91d6a999040b52a2583963ebc90cd56050f4ca21",
+      "time": 1.541,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 122,
+      "hash": "de02cea45a9f8c76afa0f2ca439646990a27416e0662cc76b66795d2e925e6a0",
+      "time": 1.627,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 123,
+      "hash": "9963bc6c53b95efe87a60ff99d0bb614399e8e53c9086073ce290ea1d7caf5be",
+      "time": 1.333,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 124,
+      "hash": "a4f19089bdddc2ae840f790519973cc4dd5a5877e0c83e87402c50e48f62d5cd",
+      "time": 1.298,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 125,
+      "hash": "274e344d03bcfec0931d8bb13e514170ba8ff979d56b19a09c42abefbb872a40",
+      "time": 1.369,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 126,
+      "hash": "22ab5408bedfb5af615da1cfe0161a820a082e4f78bc3f76ae5fdd8e806ad6b4",
+      "time": 1.334,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 127,
+      "hash": "81b985d57b46ae2942ee24be60cf9882cfa86bde6726f099cab33ee200bb66ee",
+      "time": 1.339,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 128,
+      "hash": "a22d0e4bf6dd742bd757a5e3ca955b521d6fcdf697cefeddcb203b2271a4821f",
+      "time": 1.435,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 129,
+      "hash": "5d6cfb4a81af5798de8cb2d61ef21bce35caea393ded1161db9f606b659b75e9",
+      "time": 1.437,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 130,
+      "hash": "7fa15afeda96b96ee8174f4e20deabd7591122d690d0bd5e5a9c2dd3ea802211",
+      "time": 1.437,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 131,
+      "hash": "c6cd90d28b09189516c8e6729b2252224d932125fc0689e04f6fed6c6adf386e",
+      "time": 1.414,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 132,
+      "hash": "28adecdbb290b15fc100f52f09e16e5c39ee475c784ffd3098308c69c61cc47f",
+      "time": 1.391,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 133,
+      "hash": "b3d75f4f35d7a4e175ad9bb002cacb39a84eb5d62963a6a2b7f181dd3e77ba30",
+      "time": 1.561,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 134,
+      "hash": "6ee805c78d29fa6ae444d9c5c8e46065522dc47aa03a7b3ec6d3b03e3e7d4e18",
+      "time": 1.391,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 135,
+      "hash": "c178a0bdf11cf5233d0e3c01c54f415edb9287b9860ba994e597a8aaea3b3999",
+      "time": 1.392,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 136,
+      "hash": "050c0a68aa8719263d8ffed5ddc695f99218b6ef30023b886010a2b7ce9e88ac",
+      "time": 1.407,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 137,
+      "hash": "c2c1b9fb2ed310e38db804d0bd9c5ccea0f93bed8ff852566041bd2157d48c55",
+      "time": 1.447,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 138,
+      "hash": "0ee2eefb2c3e645e895a880cd7b64668634119b1c01db18d671f4c43a34cc126",
+      "time": 1.464,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 139,
+      "hash": "11d6f93846849c1fa902f78c6126184646136300e1508bd8eaeafb5b09d6df90",
+      "time": 1.61,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 140,
+      "hash": "f79541324f4150897d1fb1f32177234d1830571b923d48850567a36e61a4af41",
+      "time": 1.481,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 141,
+      "hash": "d8d502464fc2fba3e6ef6d2754ca4591e1b79e28f968d55ed1b89dbf26487e0a",
+      "time": 1.351,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 142,
+      "hash": "c1a45516ccbc1c65e554b377eba516c98b99163fa44d5339ac8f811090a18ec2",
+      "time": 1.371,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 143,
+      "hash": "09f68b0b9fe61d38aeaa7092bc726ffdec88df95a46de36ebb306837ca0e53b9",
+      "time": 1.38,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 144,
+      "hash": "49af0df9778fce47d5e69f118ebe1b54f0c2e23448289d654d6d6da078f77862",
+      "time": 1.399,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 145,
+      "hash": "014e1b40172fa2eee04fbf5ea6ce7ee4dbe243818c915d61824ac29d03b4e268",
+      "time": 1.399,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 146,
+      "hash": "a5fc2437d1ee0bf78d32e5d39060495b9cc60c24f1acc447875a1625b7ced685",
+      "time": 1.414,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 147,
+      "hash": "eb823a0043b12d59681cc0bd56804c24a29cf6b4020ef925e8b866417b302115",
+      "time": 1.407,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 148,
+      "hash": "fd9c176c29981b51c4e5bd07098e5c9fd2745e0bd4b982aefcf987472ce75d92",
+      "time": 1.418,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 149,
+      "hash": "5617bde680679be90470367a6a2d334d7842c067ae155117fd5076585b14e605",
+      "time": 1.414,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 150,
+      "hash": "b3ac7e66c08b3fa4af831c192aec74a2aff33006ba0d780a48cd53682b1875c5",
+      "time": 1.422,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 151,
+      "hash": "ab12b8bca582532a7daeb92b1ce3b106f2b309700606c87e138121a81256f652",
+      "time": 1.467,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 152,
+      "hash": "ffb6f9f217e06e1035ef00f777bd5e1dcdf40b41f5e8c1d70f78dfc8df18974b",
+      "time": 1.43,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 153,
+      "hash": "1bda413f48f017ad421aa5a5a3a55c6d0be7de50cd2704a2a077783c43b314d0",
+      "time": 1.452,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 154,
+      "hash": "307b76bce475a4aabe02a5b638a45fb25a1b4169a392cb4f92bf4e9c01968da1",
+      "time": 1.487,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 155,
+      "hash": "48bca2faba58d4b4371e6536410151e748d52e946a1db3955e0ab511eaec194a",
+      "time": 1.453,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 156,
+      "hash": "17e80a1ec5fc63005e4e0a0a33a53fa0788526a4870ec016281c765e4262e60b",
+      "time": 1.492,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 157,
+      "hash": "d21e5974a51188b4ee78fefb3b0fc2624c80c968df351927d1f4d3ed88209c95",
+      "time": 1.419,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 158,
+      "hash": "2c545bbb1cb53a9c91883a23237c616dc7e2985359aef6768148596ab611b339",
+      "time": 1.441,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 159,
+      "hash": "d202602b77d2194fa89ebeeaa133a58d3dcfd37617d17f0bc5e4cbcec4bc5531",
+      "time": 1.538,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 160,
+      "hash": "d8634eec3725c3c4d1b97ee451a7c41173c8f942ed4e1486bed90e41d65690cc",
+      "time": 1.556,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 161,
+      "hash": "73113644d9a5324b6db04e475d0296ad89afc575370544941646db7114db9766",
+      "time": 1.519,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 162,
+      "hash": "f0b22b5cadffcb1f626e365a6296c6e3885827e3fbac0c4d127898f055ef49c9",
+      "time": 1.444,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 163,
+      "hash": "2f85d8df1e2856fe9e5bd36ebb9954c2c03b88a3bd7d2f1db0abe1ded48c519e",
+      "time": 1.479,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 164,
+      "hash": "54e0a4a901d14aea6ff587217b3e68f7354b57ae6d890fff877ce082a0e29688",
+      "time": 1.467,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 165,
+      "hash": "4ecbbd7c3d77bb58b8e7631afaecdc3e100a51873f74914bf7cb8af1f9a1d811",
+      "time": 1.507,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 166,
+      "hash": "145e8eccf89b41caadeacabca334717d6dc8e002a3555889c7e8551395223344",
+      "time": 1.502,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 167,
+      "hash": "3f3684658c7405059eabd3c7667b1c032282154251c621e38fc082c1ba1348cd",
+      "time": 1.6,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 168,
+      "hash": "eb134b26867f6da8448025aef19ba431bdf57a0dc6c6485ec0ce66d46fe36f45",
+      "time": 1.466,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 169,
+      "hash": "f00ad44808512c0d910b93118f1d234ce6e107a2a27cc843ccda1755b8390474",
+      "time": 1.499,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 170,
+      "hash": "f890381aa7b26c9f1d480bea8723b8fb05412d1e831db383609f50f9b513312f",
+      "time": 1.522,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 171,
+      "hash": "0ebf111ee01981c5c68bee2be8f500c7621a26c9743eaa1a228e9cd890cab0a8",
+      "time": 1.671,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 172,
+      "hash": "79914c7d19644517b57653e5d0aecfeab58c546a0b5eb2e73dded7e812257a0b",
+      "time": 1.518,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 173,
+      "hash": "3db293d4f0dc657dc75836ba68ad15eb77b99021256005db0c54bf125d6deb01",
+      "time": 1.536,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 174,
+      "hash": "09cb32235d9ac2ad098fe12cb389249076216b4ef32c989b885f6b34dc1c3cce",
+      "time": 1.517,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 175,
+      "hash": "cf3cc113710933fe2eb3ab25b65a5392fb8d77e41ec1a385a6b22b121eb66e30",
+      "time": 1.538,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 176,
+      "hash": "11c03dabf1c32ddf164086be45ffe050f0beda6314e4a6d050b4e4616f13d44f",
+      "time": 1.532,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 177,
+      "hash": "24fa9d623fb60f757e09605f03b7ad8961d371f8d3116728a6c8b646551bac3a",
+      "time": 1.59,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 178,
+      "hash": "796c3a13688003a0bbd72e3bbaff758ed76a0b074a3c229cb83a805db6debf32",
+      "time": 1.564,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 179,
+      "hash": "0aee97a40f5c477fb6fd1f41613683f05959221ddfd099a3c343b354d98bed4e",
+      "time": 1.505,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 180,
+      "hash": "32e356a3b7a93b63941972df49da7d050ab474a6e5c99f7dc2a9f9b3e004c30f",
+      "time": 1.518,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 181,
+      "hash": "b0187ebce2f9503fb2bd254437a015c73f04b38fa567bee3ee501ae262362f69",
+      "time": 1.594,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 182,
+      "hash": "7eea3b21ad1591aeb56de125ae014398f9201a4cf17f701d688fd389083fd1ee",
+      "time": 1.508,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 183,
+      "hash": "edaef20eec7e6f5e5e5a7afe6d5042ee949094195f05164f51a48f058cc4c6a5",
+      "time": 1.695,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 184,
+      "hash": "831b675e3645e9de7241396757bde8dca87429b360c4e76b5d3374dfc89a6da4",
+      "time": 1.74,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 185,
+      "hash": "0794bf43c15e5f81b47b1956d4b3ebe998b487b0fee7a6dcfa431e1377fc2cba",
+      "time": 1.623,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 186,
+      "hash": "e4ceedec755f58586a2047b2e5cadf8b96efc2a461f7ac40a33f660495f0b561",
+      "time": 1.493,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 187,
+      "hash": "4d7087a8781c2e1542e56d4afbf8986877a17b6812f642e06154cf1f0257f637",
+      "time": 1.466,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 188,
+      "hash": "5689e50151747e2ccc19acb8c2edb5c9bf8d1625f3e885b6d255ba69ea896641",
+      "time": 1.524,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 189,
+      "hash": "c88e5df2e2d97e3b3ae7d1f48d5274d39e92cea279b04534c35a5ce18aee00e5",
+      "time": 1.527,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 190,
+      "hash": "28c2c79a4892ab0c6628275b6f6f90f99e23dc2e729376d1cbe3e9af78a356a8",
+      "time": 1.512,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 191,
+      "hash": "c71c9620b3fada63e3677a525e77951a3f663f4c3f530cb7f85e7cd9c0924a95",
+      "time": 1.472,
+      "camera": "摄影机  ·  tower"
+    },
+    {
+      "frame": 192,
+      "hash": "218f402ce6834ab55e3bae43652ddffa7aa96a430cc738ba04a659170b254563",
+      "time": 1.499,
+      "camera": "摄影机  ·  tower"
+    }
+  ]
+}

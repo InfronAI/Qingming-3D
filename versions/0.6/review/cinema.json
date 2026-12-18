@@ -1,0 +1,173 @@
+[
+  {
+    "file": "First-Call.mp4",
+    "sha256": "dc517f3b7f7c527e17ea20e7ab357645e754902e651995fe73d0b602dd024773",
+    "bytes": 9863027,
+    "width": 1440,
+    "height": 720,
+    "frames": 408,
+    "seconds": 17,
+    "aac_hz": 48000,
+    "chapters": 0,
+    "captions": [],
+    "keys": 8,
+    "cuts_on_keys": 6,
+    "ink": {
+      "captions": 5,
+      "boundaries": 20,
+      "minimum_contrast": 184.979,
+      "maximum_background": 2.919
+    }
+  },
+  {
+    "file": "One-Minute.mp4",
+    "sha256": "a87197b032e5dcbdb9c50e323a21af298fcf269e331528fcb86e8c14592e3f35",
+    "bytes": 34735480,
+    "width": 1440,
+    "height": 720,
+    "frames": 1440,
+    "seconds": 60,
+    "aac_hz": 48000,
+    "chapters": 0,
+    "captions": [],
+    "keys": 30,
+    "cuts_on_keys": 6,
+    "ink": {
+      "captions": 18,
+      "boundaries": 72,
+      "minimum_contrast": 184.549,
+      "maximum_background": 3.062
+    },
+    "order": [
+      [
+        "ant",
+        0,
+        352
+      ],
+      [
+        "pact",
+        0,
+        352
+      ],
+      [
+        "lane",
+        0,
+        321
+      ],
+      [
+        "bow",
+        60,
+        108
+      ],
+      [
+        "listen",
+        0,
+        257
+      ]
+    ]
+  },
+  {
+    "file": "Third-Note-Story.mp4",
+    "sha256": "ac706d14c2831799c17cae854475a2694a94607315312c9f179c8ad354372080",
+    "bytes": 511619363,
+    "width": 2160,
+    "height": 1080,
+    "frames": 5760,
+    "seconds": 240,
+    "aac_hz": 48000,
+    "chapters": 5,
+    "captions": [
+      "zh",
+      "en",
+      "cc"
+    ],
+    "keys": 161,
+    "cuts_on_keys": 90,
+    "sound": {
+      "samples": 11520000,
+      "decoded_snr_db": 35.945,
+      "correlation": 0.9998742,
+      "worst_second": 0.999202,
+      "decoded_encoder_padding": 0,
+      "levels": {
+        "lufs": -18.3,
+        "range_lu": 5.1,
+        "peak_dbtp": -2.1
+      }
+    },
+    "cadence": "76e99bc6d601793b5bb1eb04a663cf01e455d1af0f75f5a04e80e2e669b12cbf"
+  },
+  {
+    "file": "Third-Note-Story-Share.mp4",
+    "sha256": "b901715018509ad963e23a85c70b86ec2cca7cacf550286831db33b4b8476b49",
+    "bytes": 93170992,
+    "width": 1440,
+    "height": 720,
+    "frames": 5760,
+    "seconds": 240,
+    "aac_hz": 48000,
+    "chapters": 5,
+    "captions": [],
+    "keys": 117,
+    "cuts_on_keys": 92,
+    "ink": {
+      "captions": 65,
+      "boundaries": 260,
+      "minimum_contrast": 182.837,
+      "maximum_background": 13.056
+    },
+    "audio_packets": "f7e7b16231c753d5559d1147bc4b82351879e4a4a7394e3b86acc5a6fc64fcbc"
+  },
+  {
+    "file": "Third-Note.mp4",
+    "sha256": "bde5e33cbd6e24f6c53707fd763ac66abe7f47ad999bb026b43ce03e2029d6a8",
+    "bytes": 1045587556,
+    "width": 2160,
+    "height": 1080,
+    "frames": 10800,
+    "seconds": 450,
+    "aac_hz": 48000,
+    "chapters": 6,
+    "captions": [
+      "zh",
+      "en",
+      "cc"
+    ],
+    "keys": 275,
+    "cuts_on_keys": 129,
+    "sound": {
+      "samples": 21600000,
+      "decoded_snr_db": 34.747,
+      "correlation": 0.9998345,
+      "worst_second": 0.9991068,
+      "decoded_encoder_padding": 0,
+      "levels": {
+        "lufs": -18.2,
+        "range_lu": 4.5,
+        "peak_dbtp": -2.1
+      }
+    },
+    "cadence": "f3358290b7d22abd23c39fc5097a73988ef9d538ab6842ccf68ad90378217988"
+  },
+  {
+    "file": "Third-Note-Share.mp4",
+    "sha256": "044299498882eec4a53ab379bcd72f86241dd3553bcd449d127a9ddae854798a",
+    "bytes": 97652459,
+    "width": 1280,
+    "height": 640,
+    "frames": 10800,
+    "seconds": 450,
+    "aac_hz": 48000,
+    "chapters": 6,
+    "captions": [],
+    "keys": 211,
+    "cuts_on_keys": 155,
+    "ink": {
+      "captions": 98,
+      "boundaries": 392,
+      "minimum_contrast": 180.557,
+      "maximum_background": 13.536
+    },
+    "audio_packets": "b2c4145b7df9ac0d97e4f005152c7a791fe1d475b13e877bdd5c4f23f445516f"
+  }
+]

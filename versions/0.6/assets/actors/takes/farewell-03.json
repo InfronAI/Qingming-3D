@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "serena",
+    "text": "一路顺风啊！",
+    "instruct": "年轻女子，声音清亮，带着笑意向远去的朋友大声喊。",
+    "seed": 216534401,
+    "temperature": 0.95
+  },
+  "seconds": 4.88,
+  "rate": 24000,
+  "elapsed": 2.296,
+  "hash": "b258458b1c4f959f843c2f9c8a70d0dc201be05c158a10ba83deba4d8e784ddf"
+}

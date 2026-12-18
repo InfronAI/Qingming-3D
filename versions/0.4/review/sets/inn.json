@@ -1,0 +1,21 @@
+{
+  "shot": "inn",
+  "name": "清明上河图  ·  37  脚店",
+  "order": 37,
+  "frames": 144,
+  "objects": 741,
+  "actors": 94,
+  "meshes": 631,
+  "vertices": 1125049,
+  "deformations": 206,
+  "limbs": {
+    "推车  ·  6182": [
+      0.4694,
+      5.75,
+      0.7385,
+      5.9583
+    ]
+  },
+  "external": [],
+  "sha256": "25a94688328442b01c99b46ffb77ccf5f1a81a02f3fc298a5be1cec0f0570d92"
+}

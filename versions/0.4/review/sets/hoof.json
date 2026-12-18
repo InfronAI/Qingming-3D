@@ -1,0 +1,14 @@
+{
+  "shot": "hoof",
+  "name": "清明上河图  ·  03  驮筐",
+  "order": 3,
+  "frames": 120,
+  "objects": 137,
+  "actors": 5,
+  "meshes": 109,
+  "vertices": 666442,
+  "deformations": 24,
+  "limbs": {},
+  "external": [],
+  "sha256": "230035c140aabc5a58759a172c5a838b6724d350ef5c2a67642844515500256e"
+}

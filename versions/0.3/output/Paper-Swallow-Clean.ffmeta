@@ -1,0 +1,35 @@
+;FFMETADATA1
+title=纸燕过虹桥
+album=汴河 · 0.3
+comment=清明上河图 · 汴河 ｜ 原创三维动画短片
+genre=Animation
+[CHAPTER]
+TIMEBASE=1/24
+START=0
+END=1200
+title=01  三声为约
+[CHAPTER]
+TIMEBASE=1/24
+START=1200
+END=2280
+title=02  一双红尾
+[CHAPTER]
+TIMEBASE=1/24
+START=2280
+END=3288
+title=03  追风
+[CHAPTER]
+TIMEBASE=1/24
+START=3288
+END=5256
+title=04  虹桥一霎
+[CHAPTER]
+TIMEBASE=1/24
+START=5256
+END=6288
+title=05  拾燕
+[CHAPTER]
+TIMEBASE=1/24
+START=6288
+END=7200
+title=06  两人一线

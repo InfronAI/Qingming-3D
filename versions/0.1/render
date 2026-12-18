@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+shot="$1"
+shift
+./blend "$shot.blend" --python-exit-code 1 -P scripts/render.py -- "$@"

@@ -1,0 +1,118 @@
+{
+  "scene": "汴河   •   虹桥一霎",
+  "version": "0.2",
+  "stage": "world",
+  "scene_key": "d3fb4eb636a2500e5af6e117ebe235a44d40671dd90babf8781d66cdb2db754b",
+  "blender": "4.5.17 LTS",
+  "objects": 2387,
+  "meshes": 1721,
+  "vertices": 3255755,
+  "faces": 2748499,
+  "actors": 259,
+  "cameras": 16,
+  "frames": 1680,
+  "timing": {
+    "reach": [
+      1,
+      144
+    ],
+    "tow": [
+      145,
+      240
+    ],
+    "hull": [
+      241,
+      336
+    ],
+    "street": [
+      337,
+      456
+    ],
+    "look": [
+      457,
+      552
+    ],
+    "bow": [
+      553,
+      648
+    ],
+    "coil": [
+      649,
+      720
+    ],
+    "scroll": [
+      721,
+      840
+    ],
+    "haul": [
+      841,
+      936
+    ],
+    "step": [
+      937,
+      1032
+    ],
+    "align": [
+      1033,
+      1128
+    ],
+    "belly": [
+      1129,
+      1248
+    ],
+    "out": [
+      1249,
+      1368
+    ],
+    "relief": [
+      1369,
+      1464
+    ],
+    "wake": [
+      1465,
+      1560
+    ],
+    "part": [
+      1561,
+      1680
+    ]
+  },
+  "materials": 224,
+  "shape_keys": 600,
+  "external": [],
+  "sha256": "71eafa2fd4a509fe6c4a79a15c7c80eaa0ea2383af75be6a9e8f5d2a37e5aa33",
+  "inputs": {
+    "assets/Signs.otf": "d3ac5fb96dbc087bf888709aab3c4b0606d680538829dc88d6523dfe72a89c4a",
+    "edit.json": "1dabfb140f82da5f11048fe8a8b1d6dfdb77927f619eb623be1759f03327e5c7",
+    "production.json": "766836c63b432f7bb14a3111570e46091e375b3904d781a36f5f04506420db0e",
+    "src/arch.py": "c41e999b8132f4813a96a9cc4a77073cefc27a805e505002c3a0e03c4e665c58",
+    "src/banks.py": "e482e03972c757e10de1bbc2bd69da13fc4f04eec84715c82b4139cf54d424a8",
+    "src/bazaar.py": "40050191a963e51eed54d8e7667b49d4155248f68b478d8b692752f6a737c466",
+    "src/build.py": "b10a4d97e167fd549e8413204739bb1cb6904cea1bb005ea6c83b6a35ec96619",
+    "src/caravan.py": "59189644c6d05fa9f6235ef5100053fde1a091155f6bf6954743254b6dca8631",
+    "src/cues.py": "17ff364e61f0eef5a8fbeed83021810ab0a21accac3bfe0cd2c1f489eb838567",
+    "src/deck.py": "a4cae436ee249efcaaed1f746790bbf23c73b820c23132193d586a54d33d922e",
+    "src/face.py": "d2696392501a86ef6ad741a4d627da9d85208377c38342dd9786f4c255fe1635",
+    "src/fields.py": "402528f208ffe1e9a39386d088550263a01f81d0a53009674b6158681a653512",
+    "src/figure.py": "fd1ce8f1e6c278a8686a6364c9e3988c5ba0a2671a279018dbd60c685a58738d",
+    "src/fleet.py": "7f5db79c41c2068cf0dd1f73ce1f70ded3b2b6b14adc945303bdcb96f635c890",
+    "src/form.py": "73b57111dfd95c33a8d89a17a8758c72c35316ddf5722af2c78115eef2232027",
+    "src/junk.py": "765aae43976026619e3c1697d99d408395b61755bbc40b10812365c9d3dd55e1",
+    "src/kinetic.py": "e9f954497bca798bbd9ecc8661fbf53207783989ec709b5862a1a18cb7cc2009",
+    "src/lens.py": "0db17bef00206023982be1de0cf9adbad6074de16dbfc381dffeddacdab859ed",
+    "src/outskirts.py": "e698004a02b111512c8ad5509da3a227b645a50bab7520e0b778518482a7dbd1",
+    "src/paint.py": "e6d25f54978e7c71d2182e8e4161e7facc881cd36c3b36c145657da529f7ecf9",
+    "src/plan.py": "0b03c9dafcb736f657d26a6481bf591341c50b877cfc31b3a78b06bdf2fcd0c9",
+    "src/quay.py": "aae0fd3ff4792ef60d88d59c4b358d02a1d723aff0976e755cc22b0911b09e45",
+    "src/river.py": "df58c478fe1c9cdf4a5b7e8de12429c4cbbe168517e0f6e30b45d4dd68addd0d",
+    "src/silk.py": "e1c6fece76e1c5253176a4bc95e7359c9a3a969b516d314b9d650850be93d085",
+    "src/spring.py": "920e03a0288430994a15706ad52fe1d15112809f95ca1897d4e5c32481d6d613",
+    "src/stride.py": "76a86a194c31b65642b562ff67df2f4319598a7f840c41f317091d1bd61812e7",
+    "src/swallows.py": "6a16b2b2772b18a7c8ae60993481e0c9f4d4586f5d4ff738b4290fd351a4835f",
+    "src/tow.py": "5609a514630116d75c65b9f18e3dfa24410bfa0fdecbd92c6534ae470f9375b4",
+    "src/town.py": "3ff6143e814d08415da0c839ad4d7fdd8aa15447e7f25ed1e640359ed3b09f42",
+    "src/traffic.py": "6492ea08d0902532dc5a286d6551fb3ca848514c9e186b86ad14ee8489e2c781",
+    "src/wake.py": "734d7ba042d77a904bbffd7e7d2858503fb4177a714b11f3d873d4e73309bd9b",
+    "src/watch.py": "4a7c6e66468a5af0062347a22e94231bc6140c559b723824568e605876d3def4"
+  }
+}

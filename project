@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+base=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+python="$base/.tools/venv/bin/python"
+test -x "$python" || python=python3
+exec "$python" -B "$base/tools/editions.py" "$@"

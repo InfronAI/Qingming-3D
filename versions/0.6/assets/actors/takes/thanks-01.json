@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "ryan",
+    "text": "桥上的，多谢啦！",
+    "instruct": "成年汉子从水上朝桥上高声道谢，松了口气，声音明亮有笑意，最后一字拖一点长音。",
+    "seed": 115686780,
+    "temperature": 0.89
+  },
+  "seconds": 2.72,
+  "rate": 24000,
+  "elapsed": 1.245,
+  "hash": "aa5ca929a0dd33c882bf65bee5358de994b2200cfd3a34dac0c1d61bcfb702c2"
+}

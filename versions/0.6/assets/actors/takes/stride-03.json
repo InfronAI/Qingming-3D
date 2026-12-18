@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "ryan",
+    "text": "好嘞！这回呢？",
+    "instruct": "干活的壮年汉子，爽快答应，接着回头问一句，普通话，有些气喘。",
+    "seed": 174017227,
+    "temperature": 0.95
+  },
+  "seconds": 2.08,
+  "rate": 24000,
+  "elapsed": 1.03,
+  "hash": "1ba5c3d8c22faa09d817219b6029b0d583556990cd646d358c84e76727fd2c43"
+}

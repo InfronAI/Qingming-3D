@@ -1,0 +1,168 @@
+<!doctype html>
+<!-- editions:generated -->
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>汴河 · 清明上河图三维影像</title>
+<meta name="description" content="从一幅长卷走进汴京。浏览《清明上河图》三维短片、原画局部与可拆分模型。">
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f5efdf;--tea:#cfbea0;--deep:#162d28;--pine:#28483d;--umber:#883728;--gold:#ebc27f;--song:"Songti SC","Noto Serif CJK SC",STSong,SimSun,serif;--small:ui-monospace,"SFMono-Regular",Consolas,monospace;color:var(--deep);background:#e7e0d0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif}
+body,h1,h2,h3,p,article,nav{margin:0}
+body{background:linear-gradient(90deg,#d8c7ab36,transparent 26%,transparent 70%,#d8c7ab3b),var(--paper);min-height:100vh;padding:0 clamp(19px,5vw,88px)}
+header,main,footer{max-width:1670px;margin:auto}
+header,footer,header>div,.edition,nav{display:flex;align-items:center}
+header,footer{justify-content:space-between;gap:17px}
+header{padding:clamp(24px,3.3vw,54px) 0}
+h1,h2,h3,strong{font-family:var(--song);font-weight:700;letter-spacing:.08em}
+h1{font-size:clamp(25px,2.7vw,53px)}
+header strong{display:inline-block;color:#fff7df;background:var(--umber);box-shadow:0 0 0 2px var(--umber);outline:1px solid #ecdcc6;border-radius:2px;padding:.13em .17em;letter-spacing:.02em;font-size:17px;line-height:1.07;transform:rotate(-2deg);margin-right:19px}
+header .link{color:var(--pine);letter-spacing:.11em;font:16px var(--song)}
+header small{letter-spacing:.1em;font:16px var(--song);display:inline-block;margin-left:16px;padding-left:20px;border-left:1px solid #a18a66}
+article{position:relative;isolation:isolate;display:grid}
+.art,.art img{display:block;width:100%;height:100%}
+.art{overflow:hidden;position:relative;background:var(--pine)}
+.art img{object-fit:cover;transition:transform 1.4s ease}
+.art:hover img{transform:scale(1.022)}
+a{color:inherit;text-decoration:none;text-underline-offset:.3em}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid #d0682b;outline-offset:4px}
+.empty{display:grid;place-items:center;min-height:180px;height:100%;font:25px var(--song);color:var(--tea);letter-spacing:.42em}
+.now{background:var(--deep);color:var(--paper);grid-template-columns:minmax(292px,.83fr) minmax(0,1.94fr);min-height:clamp(328px,32.2vw,587px)}
+.now .art{grid-column:2;grid-row:1}
+.now .art img{position:absolute;object-position:44% 50%}
+.text{display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.now .text{grid-column:1;grid-row:1;padding:clamp(21px,2.7vw,47px) clamp(25px,2.85vw,48px);container-type:inline-size}
+.edition{font-size:13px;line-height:1.4;color:var(--umber);gap:15px;letter-spacing:.18em}
+.number{font:500 16px var(--small);letter-spacing:.1em}
+.edition span+span{border-left:1px solid;padding-left:16px}
+.now .edition{color:var(--gold)}
+h2{font-size:clamp(33px,3.8vw,67px);line-height:1.36;margin:.41em 0 .35em}
+h2>span{display:inline-block;max-width:100%;text-wrap:pretty}
+.desc{font:18px/2 var(--song);text-wrap:pretty;max-width:25em}
+.now h2{font-size:clamp(33px,3.72vw,67px);letter-spacing:.05em;text-wrap:balance}
+.now .desc{color:#e2e6d9;font-size:clamp(15px,1.32vw,19px);line-height:1.88;text-wrap:balance}
+.spec{font:13px/2 var(--small);margin:10px 0;color:var(--pine)}
+.now .spec{color:#adc3b6;font-size:clamp(11px,4cqi,13px);word-break:keep-all;text-wrap:balance}
+nav{flex-wrap:wrap;gap:14px 22px;font-size:14px;color:var(--umber);margin-top:clamp(14px,2vw,40px)}
+.now nav{color:#efdebf}
+nav a{display:inline-block}
+nav .open{display:inline-flex;align-items:center;gap:18px;justify-content:center;min-height:42px;padding:8px 21px;color:var(--paper);background:var(--pine);letter-spacing:.1em}
+nav .open:hover{text-decoration:none;background:var(--deep)}
+.now .open{background:var(--gold);color:var(--deep)}
+.now .open:hover{background:var(--paper)}
+section{margin-top:clamp(38px,4.7vw,80px)}
+h3{font-size:23px;line-height:1.5;padding-bottom:15px}
+h3 small{font:13px var(--small);color:var(--umber)}
+.old{grid-template-columns:minmax(240px,37%) 1fr;gap:clamp(30px,4.5vw,90px);border-top:1px solid var(--tea);padding:33px 0}
+.old h2{font-size:clamp(29px,2.7vw,53px)}
+.old .art{aspect-ratio:1.96;align-self:center}
+.old .text{padding-block:10px}
+.old nav{margin-top:14px}
+footer{margin-top:16px;padding:28px 0;border-top:1px solid var(--tea);color:#596754;font-size:13px}
+@media(min-width:1001px),(max-width:378px){
+.now nav{display:grid;grid-template-columns:repeat(3,max-content);width:100%;justify-content:space-between;gap:12px 6px;margin-top:clamp(10px,1.1vw,20px)}
+.now nav .open{grid-column:1 / -1}
+}
+@media(min-width:1001px){
+.now h2{font-size:min(18.3cqi,67px)}
+}
+@media(min-width:1001px) and (max-width:1139px){
+.now .text{padding:20px 22px}
+.now h2{font-size:clamp(37px,3.7vw,43px)}
+.now .desc{line-height:1.72}
+.now .spec{margin:6px 0}
+.now nav{row-gap:8px}
+}
+@media(max-width:1120px){.desc{font-size:16px}}
+@media(max-width:1000px){
+.now{display:flex;flex-direction:column;gap:0}
+.now .art{aspect-ratio:2;height:auto}
+.now .text{padding:26px 27px 28px}
+.now h2{font-size:36px}
+.now .desc{max-width:none;font-size:16px}
+.now .spec{font-size:13px;margin:3px 0}
+.now nav{gap:12px 18px}
+}
+@media(max-width:840px){
+.old{display:flex;flex-direction:column;gap:0}.old .art{aspect-ratio:1.92;height:auto}
+.old .text{padding:24px 0 0}.old{padding-block:24px}
+h2{font-size:36px}.desc{max-width:none}.spec{margin:3px 0}.edition{font-size:12px}.now nav{gap:12px 18px}nav .open{padding:9px 17px}
+}
+@media(max-width:530px){
+header .link{display:none}header small{padding-left:11px;margin-left:8px;font-size:14px}
+header strong{font-size:13px;margin-right:14px}.now .text{padding:22px 20px 25px}
+.now .desc{text-wrap:pretty}
+.now nav{gap:12px 17px}nav .open{gap:8px}nav{font-size:13px}
+}
+@media(max-width:348px){.now .spec,.spec{font-size:11.5px}}
+@media(max-width:535px){
+.now nav:has(a[href$="-Story.mp4"]){display:grid;grid-template-columns:repeat(3,max-content);width:100%;justify-content:space-between;gap:12px 6px}
+.now nav:has(a[href$="-Story.mp4"]) .open{grid-column:1/-1}
+}
+@media(prefers-reduced-motion:reduce){.art img{transition:none}}
+</style>
+</head>
+<body>
+<header><div><strong aria-hidden="true">上<br>河</strong><h1>汴河</h1><small>清明上河图 · 三维影像</small></div><a class="link" href="README.md">项目说明 ↗</a></header>
+<main>
+<article class="now">
+    <a class="art" href="versions/0.6/index.html" aria-label="打开《清明上河图 · 第三声》"><img src="versions/0.6/review/cover.jpg" alt="《清明上河图 · 第三声》画面"></a>
+    <div class="text">
+      <div class="edition"><span class="number">0.6</span><span>当前工作版</span></div>
+      <h2><span>清明上河图</span> <span>· 第三声</span></h2>
+      <p class="desc">头一回进城卖小鼓，阿梨和哥哥约好，走散了就敲两声，他会回一声口哨。虹桥上的船过去了，她却只听见一阵车轮响。</p>
+      <p class="spec">故事版 04:00　·　长卷版 07:30　·　普通话对白</p>
+      <nav aria-label="清明上河图 · 第三声"><a class="open" href="versions/0.6/index.html">进入放映 <span>↗</span></a> <a href="versions/0.6/output/Third-Note-Story.mp4">故事版 MP4</a> <a href="versions/0.6/output/Third-Note.mp4">长卷版 MP4</a> <a href="versions/0.6/review/One-Minute.mp4">一分钟预告</a></nav>
+    </div>
+    </article><section><h3>历次版本 <small>／ 05</small></h3><article class="old">
+    <div class="art"><span class="empty">新卷待启</span></div>
+    <div class="text">
+      <div class="edition"><span class="number">0.5</span><span>工作版</span></div>
+      <h2><span>清明上河图</span> <span>· 汴河人声</span></h2>
+      <p class="desc">制作准备中。</p>
+      <p class="spec"></p>
+      <nav aria-label="清明上河图 · 汴河人声"><a href="versions/0.5/research/index.html">读卷</a> <a href="versions/0.5/studio/index.html">桥船工坊</a></nav>
+    </div>
+    </article><article class="old">
+    <a class="art" href="versions/0.4/index.html" aria-label="打开《清明上河图》"><img src="versions/0.4/review/cover.jpg" alt="《清明上河图》画面"></a>
+    <div class="text">
+      <div class="edition"><span class="number">0.4</span><span>工作版</span></div>
+      <h2>清明上河图</h2>
+      <p class="desc">城外小桥后，一队驴驮着货物走来。沿汴河看脚夫卸货、漕船落桅过虹桥，再穿过城门，走进汴京街市。</p>
+      <p class="spec">5 分钟　·　2160 × 1080　·　24 帧/秒</p>
+      <nav aria-label="清明上河图"><a class="open" href="versions/0.4/index.html">进入放映 <span>↗</span></a> <a href="versions/0.4/output/Qingming.mp4">正片 MP4</a> <a href="versions/0.4/research/index.html">读卷</a> <a href="versions/0.4/studio/index.html">桥船工坊</a></nav>
+    </div>
+    </article><article class="old">
+    <a class="art" href="versions/0.3/index.html" aria-label="打开《纸燕过虹桥》"><img src="versions/0.3/review/cover.jpg" alt="《纸燕过虹桥》画面"></a>
+    <div class="text">
+      <div class="edition"><span class="number">0.3</span><span>工作版</span></div>
+      <h2>纸燕过虹桥</h2>
+      <p class="desc">小满扎了一只红尾纸燕，等爹的船过虹桥。风向一转，手里的线断了。</p>
+      <p class="spec">5 分钟　·　2160 × 1080　·　24 帧/秒</p>
+      <nav aria-label="纸燕过虹桥"><a class="open" href="versions/0.3/index.html">进入放映 <span>↗</span></a> <a href="versions/0.3/output/Paper-Swallow.mp4">正片 MP4</a> <a href="versions/0.3/research/index.html">读卷</a> <a href="versions/0.3/studio/index.html">桥船工坊</a></nav>
+    </div>
+    </article><article class="old">
+    <a class="art" href="versions/0.2/index.html" aria-label="打开《虹桥一霎》"><img src="versions/0.2/review/pages/scroll.jpg" alt="《虹桥一霎》画面"></a>
+    <div class="text">
+      <div class="edition"><span class="number">0.2</span><span>工作版</span></div>
+      <h2>虹桥一霎</h2>
+      <p class="desc">桥上人探身投绳，桥下漕船落桅。七十秒，跟一条船穿过虹桥。</p>
+      <p class="spec">70 秒　·　2160 × 1080　·　24 帧/秒</p>
+      <nav aria-label="虹桥一霎"><a class="open" href="versions/0.2/index.html">进入放映 <span>↗</span></a> <a href="versions/0.2/output/Rainbow-Bridge.mp4">正片 MP4</a> <a href="versions/0.2/research/index.html">读卷</a> <a href="versions/0.2/studio/index.html">桥船工坊</a></nav>
+    </div>
+    </article><article class="old">
+    <a class="art" href="versions/0.1/index.html" aria-label="打开《汴水一日》"><img src="catalog/covers/0.1.jpg" alt="《汴水一日》画面"></a>
+    <div class="text">
+      <div class="edition"><span class="number">0.1</span><span>归档</span></div>
+      <h2>汴水一日</h2>
+      <p class="desc">从柳湾到茶楼，汴河边的一天。</p>
+      <p class="spec"></p>
+      <nav aria-label="汴水一日"><a class="open" href="versions/0.1/index.html">进入放映 <span>↗</span></a> <a href="versions/0.1/output/Bian-River.mp4">正片 MP4</a></nav>
+    </div>
+    </article></section>
+</main>
+<footer><span>清明上河图 · 三维影像</span><a href="README.md">版本与制作说明 ↗</a></footer>
+</body>
+</html>

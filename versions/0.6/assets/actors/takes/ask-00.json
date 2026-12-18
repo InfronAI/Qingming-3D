@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "uncle_fu",
+    "text": "小娘子，怎么卖呀？",
+    "instruct": "疼爱孩子的中年男子，声音略低，口语化的普通话。亲切地询价，语速自然。",
+    "seed": 136768943,
+    "temperature": 0.78
+  },
+  "seconds": 2.0,
+  "rate": 24000,
+  "elapsed": 2.052,
+  "hash": "c6398eb2ae71a4816ecb2d93f0d18957f09fddbd14d46cd859189c9d26264f0e"
+}

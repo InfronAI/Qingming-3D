@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "vivian",
+    "text": "爹！是那条鱼！",
+    "instruct": "小男孩，童声清脆，好奇，普通话自然。兴奋极了，突然大喊，清晰。",
+    "seed": 206635264,
+    "temperature": 0.95
+  },
+  "seconds": 2.0,
+  "rate": 24000,
+  "elapsed": 1.295,
+  "hash": "95bcfeb4fd097ab1e648766e0d5023a56c0b8438fb32fc0d297b07ea2fb66924"
+}

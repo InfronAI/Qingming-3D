@@ -1,0 +1,21 @@
+{
+  "shot": "knock",
+  "name": "纸燕过虹桥  ·  03  一声，两声",
+  "order": 3,
+  "frames": 96,
+  "objects": 29,
+  "actors": 1,
+  "meshes": 20,
+  "vertices": 95052,
+  "deformations": 3,
+  "limbs": {
+    "小满  ·  915": [
+      0.3651,
+      1.7917,
+      0.7502,
+      3.25
+    ]
+  },
+  "external": [],
+  "sha256": "681fe89ad077e18499d5a862dadbf0e15a4fc9f0e6a3b8ac47f091c8fa8fcf13"
+}

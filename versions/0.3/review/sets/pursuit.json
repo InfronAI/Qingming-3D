@@ -1,0 +1,21 @@
+{
+  "shot": "pursuit",
+  "name": "纸燕过虹桥  ·  23  追燕",
+  "order": 23,
+  "frames": 120,
+  "objects": 359,
+  "actors": 18,
+  "meshes": 194,
+  "vertices": 654313,
+  "deformations": 40,
+  "limbs": {
+    "小满  ·  915": [
+      0.5837,
+      2.25,
+      0.783,
+      0.625
+    ]
+  },
+  "external": [],
+  "sha256": "a83c8b44044bfaefb224c1d07781f43ff376e6a6c7ea335794cd39a725114809"
+}

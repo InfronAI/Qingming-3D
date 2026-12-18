@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "serena",
+    "text": "就一小会儿！",
+    "instruct": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。真诚地大声恳求，尾音带点着急。",
+    "seed": 77594783,
+    "temperature": 0.78
+  },
+  "seconds": 1.52,
+  "rate": 24000,
+  "elapsed": 1.756,
+  "hash": "ec758895bed03306b28240ee61f959f4d2f98013dbb809470e3fe85d3d8fe9de"
+}

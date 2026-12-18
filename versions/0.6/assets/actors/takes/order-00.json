@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "uncle_fu",
+    "text": "店家，来一盏！",
+    "instruct": "成年男人在铺子外笑着招呼店家，亲切爽朗，语速快。",
+    "seed": 86611559,
+    "temperature": 0.78
+  },
+  "seconds": 1.44,
+  "rate": 24000,
+  "elapsed": 1.394,
+  "hash": "cf536ff3c8db2c7bbb2605cd53bbe5acf10355d6fd2869ff61e1ab7cd67bce2d"
+}

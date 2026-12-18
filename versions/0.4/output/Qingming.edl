@@ -1,0 +1,219 @@
+TITLE: QINGMING 0.4
+FCM: NON-DROP FRAME
+
+001  QINGMING V     C        00:00:00:00 00:00:09:00 00:00:00:00 00:00:09:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: brook
+
+002  QINGMING V     C        00:00:09:00 00:00:15:00 00:00:09:00 00:00:15:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: train
+
+003  QINGMING V     C        00:00:15:00 00:00:20:00 00:00:15:00 00:00:20:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: hoof
+
+004  QINGMING V     C        00:00:20:00 00:00:26:00 00:00:20:00 00:00:26:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: hamlet
+
+005  QINGMING V     C        00:00:26:00 00:00:32:00 00:00:26:00 00:00:32:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: copse
+
+006  QINGMING V     C        00:00:32:00 00:00:39:00 00:00:32:00 00:00:39:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: sedan
+
+007  QINGMING V     C        00:00:39:00 00:00:45:00 00:00:39:00 00:00:45:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: retinue
+
+008  QINGMING V     C        00:00:45:00 00:00:52:00 00:00:45:00 00:00:52:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: byway
+
+009  QINGMING V     C        00:00:52:00 00:00:59:00 00:00:52:00 00:00:59:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: inlet
+
+010  QINGMING V     C        00:00:59:00 00:01:04:00 00:00:59:00 00:01:04:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: rope
+
+011  QINGMING V     C        00:01:04:00 00:01:10:00 00:01:04:00 00:01:10:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: plank
+
+012  QINGMING V     C        00:01:10:00 00:01:15:00 00:01:10:00 00:01:15:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: stack
+
+013  QINGMING V     C        00:01:15:00 00:01:21:00 00:01:15:00 00:01:21:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: tally
+
+014  QINGMING V     C        00:01:21:00 00:01:26:00 00:01:21:00 00:01:26:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: tables
+
+015  QINGMING V     C        00:01:26:00 00:01:32:00 00:01:26:00 00:01:32:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: moored
+
+016  QINGMING V     C        00:01:32:00 00:01:38:00 00:01:32:00 00:01:38:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: rigging
+
+017  QINGMING V     C        00:01:38:00 00:01:43:00 00:01:38:00 00:01:43:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: cable
+
+018  QINGMING V     C        00:01:43:00 00:01:50:00 00:01:43:00 00:01:50:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: pull
+
+019  QINGMING V     C        00:01:50:00 00:01:56:00 00:01:50:00 00:01:56:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: reach
+
+020  QINGMING V     C        00:01:56:00 00:02:00:00 00:01:56:00 00:02:00:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: tow
+
+021  QINGMING V     C        00:02:00:00 00:02:04:00 00:02:00:00 00:02:04:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: hull
+
+022  QINGMING V     C        00:02:04:00 00:02:09:00 00:02:04:00 00:02:09:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: street
+
+023  QINGMING V     C        00:02:09:00 00:02:13:00 00:02:09:00 00:02:13:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: look
+
+024  QINGMING V     C        00:02:13:00 00:02:17:00 00:02:13:00 00:02:17:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: bow
+
+025  QINGMING V     C        00:02:17:00 00:02:20:00 00:02:17:00 00:02:20:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: coil
+
+026  QINGMING V     C        00:02:20:00 00:02:25:00 00:02:20:00 00:02:25:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: scroll
+
+027  QINGMING V     C        00:02:25:00 00:02:29:00 00:02:25:00 00:02:29:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: haul
+
+028  QINGMING V     C        00:02:29:00 00:02:33:00 00:02:29:00 00:02:33:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: step
+
+029  QINGMING V     C        00:02:33:00 00:02:37:00 00:02:33:00 00:02:37:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: align
+
+030  QINGMING V     C        00:02:37:00 00:02:42:00 00:02:37:00 00:02:42:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: belly
+
+031  QINGMING V     C        00:02:42:00 00:02:47:00 00:02:42:00 00:02:47:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: out
+
+032  QINGMING V     C        00:02:47:00 00:02:51:00 00:02:47:00 00:02:51:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: relief
+
+033  QINGMING V     C        00:02:51:00 00:02:55:00 00:02:51:00 00:02:55:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: wake
+
+034  QINGMING V     C        00:02:55:00 00:03:00:00 00:02:55:00 00:03:00:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: part
+
+035  QINGMING V     C        00:03:00:00 00:03:06:00 00:03:00:00 00:03:06:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: landing
+
+036  QINGMING V     C        00:03:06:00 00:03:11:00 00:03:06:00 00:03:11:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: barrow
+
+037  QINGMING V     C        00:03:11:00 00:03:17:00 00:03:11:00 00:03:17:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: inn
+
+038  QINGMING V     C        00:03:17:00 00:03:22:00 00:03:17:00 00:03:22:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: balcony
+
+039  QINGMING V     C        00:03:22:00 00:03:28:00 00:03:22:00 00:03:28:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: bend
+
+040  QINGMING V     C        00:03:28:00 00:03:33:00 00:03:28:00 00:03:33:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: canopy
+
+041  QINGMING V     C        00:03:33:00 00:03:40:00 00:03:33:00 00:03:40:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: cartroad
+
+042  QINGMING V     C        00:03:40:00 00:03:46:00 00:03:40:00 00:03:46:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: crossroad
+
+043  QINGMING V     C        00:03:46:00 00:03:52:00 00:03:46:00 00:03:52:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: screen
+
+044  QINGMING V     C        00:03:52:00 00:03:57:00 00:03:52:00 00:03:57:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: footbridge
+
+045  QINGMING V     C        00:03:57:00 00:04:05:00 00:03:57:00 00:04:05:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: tower
+
+046  QINGMING V     C        00:04:05:00 00:04:11:00 00:04:05:00 00:04:11:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: outside
+
+047  QINGMING V     C        00:04:11:00 00:04:18:00 00:04:11:00 00:04:18:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: inside
+
+048  QINGMING V     C        00:04:18:00 00:04:24:00 00:04:18:00 00:04:24:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: wine
+
+049  QINGMING V     C        00:04:24:00 00:04:30:00 00:04:24:00 00:04:30:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: counter
+
+050  QINGMING V     C        00:04:30:00 00:04:35:00 00:04:30:00 00:04:35:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: chairs
+
+051  QINGMING V     C        00:04:35:00 00:04:41:00 00:04:35:00 00:04:41:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: stalls
+
+052  QINGMING V     C        00:04:41:00 00:04:46:00 00:04:41:00 00:04:46:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: well
+
+053  QINGMING V     C        00:04:46:00 00:04:51:00 00:04:46:00 00:04:51:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: pail
+
+054  QINGMING V     C        00:04:51:00 00:05:00:00 00:04:51:00 00:05:00:00
+* FROM CLIP NAME: Qingming.mov
+* COMMENT: avenue
+

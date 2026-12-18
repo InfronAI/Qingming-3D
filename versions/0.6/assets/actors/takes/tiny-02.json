@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "serena",
+    "text": "卖小鼓喽……",
+    "instruct": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。有点害羞，越说越小声，末尾声音虚下去。",
+    "seed": 12100406,
+    "temperature": 0.69
+  },
+  "seconds": 1.68,
+  "rate": 24000,
+  "elapsed": 0.83,
+  "hash": "5f65db4749291830fc46b27e4245d54012ad4346664af9a12bfad4382b5e448d"
+}

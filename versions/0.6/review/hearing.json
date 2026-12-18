@@ -1,0 +1,888 @@
+{
+  "source": "3ad1ddaf94b2282bd7c17415c861ac93a93bd14ee7c48c298b53df637424ced3",
+  "recognizer": "SenseVoice · 普通话单声道复听",
+  "lines": [
+    {
+      "key": "mine",
+      "text": "哥，今儿这面鼓，我自己卖。",
+      "dry": "哥今儿这面鼓我自己卖",
+      "heard": "哥今儿这面鼓我自己卖",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "try",
+      "text": "成。先吆喝一声，听听。",
+      "dry": "成先吆喝一声听听",
+      "heard": "成先吆喝一声听听",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "tiny",
+      "text": "卖小鼓喽……",
+      "dry": "卖小鼓喽",
+      "heard": "卖小鼓了",
+      "score": 0.75,
+      "dry_match": 0.75,
+      "fresh": true
+    },
+    {
+      "key": "ants",
+      "text": "蚂蚁听见了。",
+      "dry": "蚂蚁听见了",
+      "heard": "蚂蚁听见了",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "tease",
+      "text": "你才是蚂蚁！",
+      "dry": "你才是蚂蚁",
+      "heard": "你才是蚂蚁",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "easy",
+      "text": "慢点儿，慢点儿！",
+      "dry": "慢点儿慢点儿",
+      "heard": "慢点儿慢点儿",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "road",
+      "text": "劳驾，去河边怎么走？",
+      "dry": "劳驾去河边怎么走",
+      "heard": "老驾去河边怎么走",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "willows",
+      "text": "顺着那排柳树走，就到了。",
+      "dry": "顺着那排柳树走就到了",
+      "heard": "顺着那排柳树走就到了",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "pace",
+      "text": "前头的，慢半步！",
+      "dry": "前头的慢半步",
+      "heard": "前头的慢半步",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "stride",
+      "text": "好嘞！这回呢？",
+      "dry": "好嘞这回呢",
+      "heard": "好嘞这回呢",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "even",
+      "text": "齐了！",
+      "dry": "齐了",
+      "heard": "齐了",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "crowd",
+      "text": "桥上人多。走散了，就在原地等我。",
+      "dry": "桥上人多走散了就在原地等我",
+      "heard": "桥上人多走散了就在原地等我",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "two",
+      "text": "那我敲两下。",
+      "dry": "那我敲两下",
+      "heard": "那我敲两下",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "three",
+      "text": "第三声，归我。",
+      "dry": "第三声归我",
+      "heard": "第三声归我",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "wind",
+      "text": "要是听不见呢？",
+      "dry": "要是听不见呢",
+      "heard": "要是听不见呢",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "againthen",
+      "text": "那就再来一回！",
+      "dry": "那就再来一回",
+      "heard": "那就再来一回",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "where",
+      "text": "大哥，这包搁哪儿？",
+      "dry": "大哥这包搁哪儿",
+      "heard": "大哥这包搁哪儿",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "stack",
+      "text": "就这儿，挨着我放。",
+      "dry": "就这挨着我放",
+      "heard": "就这挨着我放",
+      "score": 0.9231,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "soft",
+      "text": "轻点儿。",
+      "dry": "轻点儿",
+      "heard": "轻点儿",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "rest",
+      "text": "哎，不歇会儿？",
+      "dry": "嗯补歇会儿",
+      "heard": "嗯补歇会儿",
+      "score": 0.8,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "later",
+      "text": "船上还等着我呢！",
+      "dry": "船上还等着我呢",
+      "heard": "船上还等着我呢",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "cups",
+      "text": "两盏茶，哪桌的？",
+      "dry": "梁盏茶哪桌的",
+      "heard": "杨盏茶哪桌的",
+      "score": 0.8333,
+      "dry_match": 0.8333,
+      "fresh": false
+    },
+    {
+      "key": "window",
+      "text": "这儿，靠河这桌！",
+      "dry": "这儿考核着桌",
+      "heard": "这儿考核着桌",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "fish",
+      "text": "爹，鼓上有条鱼！",
+      "dry": "爹鼓上有条鱼",
+      "heard": "爹鼓上有条鱼",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "jump",
+      "text": "一敲，它就跳。",
+      "dry": "一敲他就跳",
+      "heard": "一敲他就跳",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "ask",
+      "text": "小娘子，怎么卖呀？",
+      "dry": "小娘子怎么卖呀",
+      "heard": "小娘子怎么卖呀",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "murmur",
+      "text": "一文钱。",
+      "dry": "一文钱",
+      "heard": "一文钱",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "pardon",
+      "text": "多少？没听清。",
+      "dry": "多少没听清",
+      "heard": "多少没听清",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "late",
+      "text": "哎，车来了！小七，快走！",
+      "dry": "哎车来了小七快走",
+      "heard": "哎车来了小七快走",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "unsold",
+      "text": "一文钱……",
+      "dry": "一文钱",
+      "heard": "一文钱",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "line",
+      "text": "岸上的，绳理好了！",
+      "dry": "岸上的整理好了",
+      "heard": "岸上的整理好了",
+      "score": 0.8571,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "heard",
+      "text": "听见啦！",
+      "dry": "听见了",
+      "heard": "听见了",
+      "score": 0.6667,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "heave",
+      "text": "来，一齐使劲！",
+      "dry": "来一起使劲",
+      "heard": "来一起使劲",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "ho",
+      "text": "嘿哟！",
+      "dry": "嘿呦",
+      "heard": "嘿呦",
+      "score": 0.5,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "danger",
+      "text": "哎呀，那船冲着桥来了！",
+      "dry": "哎呀那船冲着桥来了",
+      "heard": "哎呀那船冲着桥来了",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "coil",
+      "text": "阿梨，在红伞底下等我！",
+      "dry": "阿狸在红伞底下等我",
+      "heard": "阿狸在红山底下等我",
+      "score": 0.8889,
+      "dry_match": 0.8889,
+      "fresh": true
+    },
+    {
+      "key": "excuse",
+      "text": "借过！借过！",
+      "dry": "借过借过",
+      "heard": "借过借过",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "shout",
+      "text": "让一让！让拿绳的过去！",
+      "dry": "让一让让拿绳的过去",
+      "heard": "让一让让拿绳的过去",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "move",
+      "text": "都往我这边站！",
+      "dry": "都往我这边站",
+      "heard": "都往我这边站",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "mast",
+      "text": "船家！当心桅杆！",
+      "dry": "船家当心为甘",
+      "heard": "船家当心为甘",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "rope",
+      "text": "绳扔哪边？",
+      "dry": "绳扔哪边",
+      "heard": "省州哪边",
+      "score": 0.75,
+      "dry_match": 0.75,
+      "fresh": false
+    },
+    {
+      "key": "here",
+      "text": "这边！往船头扔！",
+      "dry": "这边往船头扔",
+      "heard": "这边往船头扔",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "catch",
+      "text": "接好了！",
+      "dry": "接好了",
+      "heard": "接好了",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "furl",
+      "text": "放桅！慢着放！",
+      "dry": "范围慢着放",
+      "heard": "范为慢着吧",
+      "score": 0.6,
+      "dry_match": 0.8,
+      "fresh": false
+    },
+    {
+      "key": "brace",
+      "text": "稳住，别松手！",
+      "dry": "稳住别松手",
+      "heard": "稳住别松手",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "hold",
+      "text": "抓牢了！",
+      "dry": "抓牢了",
+      "heard": "抓牢了",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "down",
+      "text": "低头！",
+      "dry": "低头",
+      "heard": "低头",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "thanks",
+      "text": "桥上的，多谢啦！",
+      "dry": "桥上的多谢啦",
+      "heard": "桥上的多谢啦",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "farewell",
+      "text": "一路顺风啊！",
+      "dry": "一路顺风啊",
+      "heard": "一路顺风啊",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "safe",
+      "text": "可算过去了。",
+      "dry": "可算过去了",
+      "heard": "可算过去了",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "through",
+      "text": "过了，船过去了！",
+      "dry": "过了船过去了",
+      "heard": "过了船过去了",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "brother",
+      "text": "哥？",
+      "dry": "哥",
+      "heard": "哥",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "onlycart",
+      "text": "是车轮啊……",
+      "dry": "是车轮啊",
+      "heard": "是车轮啊",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "wait",
+      "text": "说好了，在这儿等。",
+      "dry": "说好了在这儿等",
+      "heard": "说好了在这儿等",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "wheel",
+      "text": "当心车轮！",
+      "dry": "当新车轮",
+      "heard": "钢琴车轮",
+      "score": 0.5,
+      "dry_match": 0.5,
+      "fresh": false
+    },
+    {
+      "key": "close",
+      "text": "嚯，好险！",
+      "dry": "不好险",
+      "heard": "不好险",
+      "score": 0.6667,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "wrong",
+      "text": "怎么又一把红伞？",
+      "dry": "怎么又一把红伞",
+      "heard": "怎么又一把红伞",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "yellow",
+      "text": "黄衫的！你找阿梨？",
+      "dry": "黄山的你找阿狸",
+      "heard": "黄山的你找阿狸",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "there",
+      "text": "她在哪儿？",
+      "dry": "他在哪儿",
+      "heard": "他在哪儿",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "quiet",
+      "text": "各位，能不能……静一静？",
+      "dry": "各位能不能静一静",
+      "heard": "各位能不能静一静",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "just",
+      "text": "就一小会儿！",
+      "dry": "就一小会儿",
+      "heard": "就一小会儿",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "hear",
+      "text": "嘘，听。",
+      "dry": "嘘听",
+      "heard": "嘘听",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "found",
+      "text": "哥！",
+      "dry": "哥",
+      "heard": "哥",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "ran",
+      "text": "我沿街吹了一路。",
+      "dry": "我沿街吹了一路",
+      "heard": "我沿街吹了一路",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "iheard",
+      "text": "这一声，我听见了。",
+      "dry": "这一声我听见了",
+      "heard": "这一声我听见了",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "ants2",
+      "text": "刚才那一嗓子……",
+      "dry": "刚才那一嗓子",
+      "heard": "刚才那一嗓子",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "laugh",
+      "text": "蚂蚁也听见了！",
+      "dry": "蚂蚁也听见了",
+      "heard": "蚂蚁也听见了",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "rush",
+      "text": "这茶还没喝完？",
+      "dry": "这茶还没喝完",
+      "heard": "这茶还没喝完",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "hot",
+      "text": "你尝尝，烫着呢！",
+      "dry": "你尝尝烫着呢",
+      "heard": "你尝尝烫臣呢",
+      "score": 0.8333,
+      "dry_match": 0.8333,
+      "fresh": false
+    },
+    {
+      "key": "watch",
+      "text": "瞧什么呢？",
+      "dry": "瞧什么呢",
+      "heard": "瞧什么呢",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "ripple",
+      "text": "瞧，那圈水纹。",
+      "dry": "瞧那圈水纹",
+      "heard": "瞧内称水纹",
+      "score": 0.6,
+      "dry_match": 0.6,
+      "fresh": false
+    },
+    {
+      "key": "see",
+      "text": "哦，看见了！",
+      "dry": "哦看见了",
+      "heard": "哦看见了",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "camel",
+      "text": "劳驾，担子让一让！",
+      "dry": "老家担子让一让",
+      "heard": "老家担子让一让",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "pass",
+      "text": "哎，您先过！",
+      "dry": "哎您先过",
+      "heard": "哎您先过",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "order",
+      "text": "店家，来一盏！",
+      "dry": "店家来一张",
+      "heard": "店家来一张",
+      "score": 0.8,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "serve",
+      "text": "好嘞！",
+      "dry": "好嘞",
+      "heard": "好嘞",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "enough",
+      "text": "哎，够了够了！",
+      "dry": "哎够了够了",
+      "heard": "哎够了够了",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "enjoy",
+      "text": "您慢用。",
+      "dry": "您慢用",
+      "heard": "您慢用",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "hawker",
+      "text": "卖小鼓喽！一文钱一面！",
+      "dry": "卖小鼓喽一文钱一面",
+      "heard": "卖小鼓喽一文钱一面",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "same",
+      "text": "爹！是那条鱼！",
+      "dry": "爹是那条鱼",
+      "heard": "爹是那条鱼",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "streets",
+      "text": "这回，隔两条街都听见了！",
+      "dry": "这回隔两条街都听见了",
+      "heard": "这回隔两条街都听见了",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "coin",
+      "text": "姐姐，给你钱！",
+      "dry": "姐姐给你钱",
+      "heard": "姐姐给你钱",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "reluctant",
+      "text": "怎么，舍不得啦？",
+      "dry": "怎么舍不得啦",
+      "heard": "怎么舍不得啦",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "missing",
+      "text": "那以后，我敲什么呀？",
+      "dry": "那以后我敲什么呀",
+      "heard": "那以后我敲什么呀",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "voice",
+      "text": "傻丫头，喊我一声啊。",
+      "dry": "傻丫头喊我一声啊",
+      "heard": "傻丫头喊我一声啊",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "give",
+      "text": "小七，接好！",
+      "dry": "小七接好",
+      "heard": "小七你好",
+      "score": 0.75,
+      "dry_match": 0.75,
+      "fresh": true
+    },
+    {
+      "key": "thanksqi",
+      "text": "谢谢姐姐！",
+      "dry": "谢谢姐姐",
+      "heard": "谢谢姐姐",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "makeway",
+      "text": "后头有担子！",
+      "dry": "后头有担子",
+      "heard": "后头有担子",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "letting",
+      "text": "来，这边走！",
+      "dry": "来这边走",
+      "heard": "来这边走",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "help",
+      "text": "要我搭把手吗？",
+      "dry": "要我搭把手吗",
+      "heard": "要我打把手吗",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "lift",
+      "text": "不用，提上来啦！",
+      "dry": "不用提上来了",
+      "heard": "不用提升来啦",
+      "score": 0.8333,
+      "dry_match": 0.6667,
+      "fresh": false
+    },
+    {
+      "key": "place",
+      "text": "当心，别洒了！",
+      "dry": "当心别撒了",
+      "heard": "当心别撒了",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "done",
+      "text": "稳当着呢。",
+      "dry": "稳当着呢",
+      "heard": "稳当着呢",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": false
+    },
+    {
+      "key": "yourturn",
+      "text": "爹，该你了！",
+      "dry": "爹该你了",
+      "heard": "姐该你了",
+      "score": 0.75,
+      "dry_match": 0.75,
+      "fresh": true
+    },
+    {
+      "key": "air",
+      "text": "爹，你漏气了！",
+      "dry": "爹你漏气了",
+      "heard": "耶你漏气了",
+      "score": 0.8,
+      "dry_match": 0.8,
+      "fresh": true
+    },
+    {
+      "key": "retry",
+      "text": "再来一回。",
+      "dry": "再来一回",
+      "heard": "再来一回",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "call",
+      "text": "哥！",
+      "dry": "哥",
+      "heard": "哥",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    },
+    {
+      "key": "yes",
+      "text": "哎，在呢！",
+      "dry": "哎在呢",
+      "heard": "哎在呢",
+      "score": 1.0,
+      "dry_match": 1.0,
+      "fresh": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "ryan",
+    "text": "低头！",
+    "instruct": "突然大喝一声，喊得又高又急，提醒别人。",
+    "seed": 218090253,
+    "temperature": 0.89
+  },
+  "seconds": 0.64,
+  "rate": 24000,
+  "elapsed": 0.386,
+  "hash": "847384793eb401a789182e2f6efbf7d5d8daf168a568f9e9b1c94fd45482d1f9"
+}

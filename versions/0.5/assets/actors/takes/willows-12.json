@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "vivian",
+    "text": "顺着那排柳树走，就到了。",
+    "instruct": "温和的中年女子，亲切地指路，普通话自然清楚，语速稍快，前半句和后半句连贯。",
+    "seed": 211039383,
+    "temperature": 0.78
+  },
+  "seconds": 2.48,
+  "rate": 24000,
+  "elapsed": 17.972,
+  "hash": "6b90427dea24cb2f89fedc7ebcfd73f60121a682d6ab2fd4999adca1e99dd687"
+}

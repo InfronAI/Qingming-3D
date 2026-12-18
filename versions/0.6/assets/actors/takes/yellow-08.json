@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "vivian",
+    "text": "黄衫的！你找阿梨？",
+    "instruct": "女人大声叫住一个人，快速热心，标准普通话。",
+    "seed": 332262,
+    "temperature": 0.78
+  },
+  "seconds": 1.76,
+  "rate": 24000,
+  "elapsed": 1.112,
+  "hash": "5669da9038fc71d40499b321f8149fb0d92c7618cd183f14b91dfea148760c0c"
+}

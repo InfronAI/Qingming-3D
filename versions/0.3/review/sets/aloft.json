@@ -1,0 +1,14 @@
+{
+  "shot": "aloft",
+  "name": "纸燕过虹桥  ·  16  飞过瓦脊",
+  "order": 16,
+  "frames": 144,
+  "objects": 865,
+  "actors": 89,
+  "meshes": 641,
+  "vertices": 1341018,
+  "deformations": 189,
+  "limbs": {},
+  "external": [],
+  "sha256": "25fc604c3c528406ba88cfcdf337b660d1cb83ef46d1b3aba4df6e62116ca711"
+}

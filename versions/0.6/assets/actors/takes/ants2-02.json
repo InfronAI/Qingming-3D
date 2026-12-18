@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "刚才那一嗓子……",
+    "instruct": "年轻男子，明朗温和的哥哥，普通话自然亲切。故意卖个关子，语气里带着笑。",
+    "seed": 112500310,
+    "temperature": 0.69
+  },
+  "seconds": 1.68,
+  "rate": 24000,
+  "elapsed": 1.243,
+  "hash": "704b0da985d6f993c827a2f275efeadf9b574e20a5ab81db2422f423d4df308c"
+}

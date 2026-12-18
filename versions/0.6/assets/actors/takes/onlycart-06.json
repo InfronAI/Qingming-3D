@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "serena",
+    "text": "是车轮啊……",
+    "instruct": "普通话，年轻女孩轻轻叹气，轻声说话，语速中等，自然。",
+    "seed": 108223899,
+    "temperature": 0.69
+  },
+  "seconds": 1.76,
+  "rate": 24000,
+  "elapsed": 0.847,
+  "hash": "f5ff994b5c75b53b2f7726d83d2437731df9a879aff96772dab3d34a19f4cb8d"
+}

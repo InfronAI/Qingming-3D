@@ -1,0 +1,21 @@
+{
+  "shot": "call",
+  "name": "纸燕过虹桥  ·  32  唤船",
+  "order": 32,
+  "frames": 96,
+  "objects": 2385,
+  "actors": 260,
+  "meshes": 1732,
+  "vertices": 3288714,
+  "deformations": 603,
+  "limbs": {
+    "小满  ·  915": [
+      0.576,
+      1.2083,
+      0.7778,
+      0.6667
+    ]
+  },
+  "external": [],
+  "sha256": "fc259172815f8fa56a09b431e7b2b9cc84ab717934b2af19fd6480c123d188c3"
+}

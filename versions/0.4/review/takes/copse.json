@@ -1,0 +1,903 @@
+{
+  "uid": "fe72b3aae874754f0fdefb67b5f9a1278542d44ff38f63bcdadff34875b30e00",
+  "slug": "copse",
+  "source": {
+    "file": "05-copse.blend",
+    "scene_sha256": "c27cee94d0448fdb62b25cb1176c1616294360629a437039b247e5d45b6134e7",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1,
+  "last": 144,
+  "frames": 144,
+  "seconds": 208.839,
+  "bytes": 680000840,
+  "sha256": "0248a0446089eb3298e880c782f76954c72ddf680076da9858bd22b218395167",
+  "decoded_sha256": "a82512060658cb89a7204750357c6e0345b6f1164e78718104e9320e48288e41",
+  "exposures": [
+    {
+      "frame": 1,
+      "hash": "38cfa965234419891ca9a3e7fd5ffe322c884f8b49087a5d87d7c192ec35b772",
+      "time": 1.416,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 2,
+      "hash": "e49f2420e90c3796aaba6c55160e973f35aee9cf447847c3f878d20ec3983cbe",
+      "time": 1.015,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 3,
+      "hash": "b067d6deeeebd1c67774b61befddf833ba699ecb30b14f22d31556f52f09e7cb",
+      "time": 1.013,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 4,
+      "hash": "809061ce0512c38f0abfc74195b8660118ef3cc4752b2beb4291f4d0d5e0a335",
+      "time": 1.079,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 5,
+      "hash": "39f899cd94c6e7e45946cd948d73c5e46a0d4b8ac22b0675f8fd3f18d4fa2ecd",
+      "time": 1.026,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 6,
+      "hash": "8ded446c70ce934a9cdadec18e4749987d48eaf6740ca4796339f185513a2b68",
+      "time": 1.028,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 7,
+      "hash": "996ead085e94afaf7282268b79600082fb6052905966532cff90e7e03b397b47",
+      "time": 1.064,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 8,
+      "hash": "6683e588ea441dedb030485284bc8893d588e974b386c7e006e20ecbc50b4b1d",
+      "time": 1.024,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 9,
+      "hash": "533bfe268f23fc8d3d276ce9b5f3c8f9f38e985883633a660151651419a19e3e",
+      "time": 1.04,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 10,
+      "hash": "cea5843fcf285bcc6b5ce986ba1cf07ef9c4b5ce74e710ddbce02bd871362bdb",
+      "time": 1.025,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 11,
+      "hash": "67114bf12c8ab627137ade0e88a67a12e7818f3a5d4bdc662cab4ec9d010017d",
+      "time": 1.056,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 12,
+      "hash": "55585428420f95f247e94196b4d3383b66cd6e97ab969d9feda4591d0e2207c2",
+      "time": 1.056,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 13,
+      "hash": "289ebf5b597569a5276b233dd8621e2dee2e68d2a5c80f490c463f61298ecb65",
+      "time": 1.052,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 14,
+      "hash": "c4f55fd8f106cdbf6ef9449d9f63f0b46c642de29c25f3230c5561ac790f659c",
+      "time": 1.066,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 15,
+      "hash": "d796be0874f97bba62b57b76217cf7aaf93d36905cf874e8b635342695f82fee",
+      "time": 1.054,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 16,
+      "hash": "9166dcd464dfc0fabca854e31489535de6b59d4691c4905db3cb6e14ec0d8e1a",
+      "time": 1.088,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 17,
+      "hash": "fad20edd989d4ab655a66836ced65902c605ab0f8fc03e4f3d8745984e8d3b9c",
+      "time": 1.073,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 18,
+      "hash": "263a031786bd749b579de6614a4453b79e40bb5f497300b45d997be2c1644301",
+      "time": 1.052,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 19,
+      "hash": "3a4ce2d8a971994ff338611647fa307cd3daaff75b66d66243ac5442f02b3be3",
+      "time": 1.094,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 20,
+      "hash": "60cb5d97af836590d70aa6cea4c42daa304cc3e442d7f1cafb596dad99d34892",
+      "time": 1.07,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 21,
+      "hash": "57e2eb74c1086582493d8069cb0f91518b2e00f00020de657da4817f2d02527f",
+      "time": 1.096,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 22,
+      "hash": "3e66a32321c6bf0338a6f6984ba2c24797f966d585ff679f43818acf7a6da3ac",
+      "time": 1.087,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 23,
+      "hash": "e20e1559830c75962ff72669ed57fa64567b5945db7bceafb57b60d1b7ad9442",
+      "time": 1.104,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 24,
+      "hash": "71f039949308c0f9af0823179a5fd601d80a8bf5c46e77da025711b8f5b92b4c",
+      "time": 1.071,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 25,
+      "hash": "0feb22c8d065dc5d5e7925e7e285dbee725272973730c56a895fd702ae3566af",
+      "time": 1.09,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 26,
+      "hash": "9cc24ffe202c2efd5b778d1da0ae78c26bc4b632a78a76b7ea19218804372b28",
+      "time": 1.062,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 27,
+      "hash": "71ed2b04a64edd1bbd138eec5143dcda435f81a20c6c348304555e17d10432ad",
+      "time": 1.098,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 28,
+      "hash": "bf0fee3412783888486c3bde8eeda8e519409854ac307443601fba021b657501",
+      "time": 1.109,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 29,
+      "hash": "0dc128c95f217f1d91e405cf196332eae33b44bc6ef447fc22cab19df9cbebff",
+      "time": 1.091,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 30,
+      "hash": "53c99ab16058c7a136e60ed4c1a7629229b977a0d24ed2683cff1df7015a8851",
+      "time": 1.09,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 31,
+      "hash": "d4c2d0d6f5b7bc751e47f7176a50b174b5921d3b8f58f63d159785652c0f5d86",
+      "time": 1.1,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 32,
+      "hash": "4ee38ba98a4abcdf33df9e5b430868cdd296c8cd4d69b7e9aea5c479b566a177",
+      "time": 1.118,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 33,
+      "hash": "31bfa8b66230dff64d064603ee3b3bdd9a78df0809e0a86e334896487a97cb94",
+      "time": 1.103,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 34,
+      "hash": "bcb4c6b3a55ecab0b1e9cc6b352dca3452c23e2c823cbc36d8d987d70753a565",
+      "time": 1.153,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 35,
+      "hash": "4b4a9c06d3e657a9d5808aa09b7ae3d7f526af32919e0bef1d94c610a6e02df1",
+      "time": 1.112,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 36,
+      "hash": "68c9fad3de9ef2e38b3adeda5c54743e13366ee38df6020c70374ded7016f25b",
+      "time": 1.112,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 37,
+      "hash": "cdea9a27cbb8927af5d9ec1f9e797a2e9c01dadaefc961130e57e61a09a50213",
+      "time": 1.121,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 38,
+      "hash": "63a615cdc80633f493fc949faff864d237eefb8457fbeee0659ad75005a05548",
+      "time": 1.122,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 39,
+      "hash": "b99e096e3d91d28f958658afd1ca71c6be27510994a58af9285f4c296e0d5677",
+      "time": 1.123,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 40,
+      "hash": "f050c0507c1c42feeb6e9af8668db27bc2cdffdea6553a50f301caed4538b016",
+      "time": 1.134,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 41,
+      "hash": "b170dccd69bf3c9e17f663e1d64cae4cc96b50709d4a253765328311f08633cc",
+      "time": 1.121,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 42,
+      "hash": "67fc6c6af57a7a59f696ba4b6326edff9a6e828eb35c6d97b845e8f4b9eabff1",
+      "time": 1.128,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 43,
+      "hash": "f2d5f060a5a1da3a24bff14fe19feb87df93303cbea7d94fe2d3cdc2dede141a",
+      "time": 1.131,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 44,
+      "hash": "35fb83981de11c3eed7375c008e4eb126b65bd28c5ba89ab6a3a1da0ab5cace6",
+      "time": 1.126,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 45,
+      "hash": "551302af02a9c209d74c5af45c6630d504bfb75c5f5dc7197f355950c25a61ad",
+      "time": 1.114,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 46,
+      "hash": "3510b92465bdbdca15d3aa3dcee7b2f863ef2f0219ea90bf5ce10cdf1829aaf2",
+      "time": 1.135,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 47,
+      "hash": "b9c187ddf57948ecfdae364f291ee8f13b9a4c92078d4681925225b3cfe28e8f",
+      "time": 1.123,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 48,
+      "hash": "ecb834e256cf3f5d54fe39065f003383375cedb429f7bf82be3baa5dd57bbaa8",
+      "time": 1.156,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 49,
+      "hash": "08dd0007ddc6c33b962d24c9b12a1f9c0f3c51db1f7063a93f83b11c9f19621a",
+      "time": 1.121,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 50,
+      "hash": "eee0dd60902718d03e2d4cc81b7a4d529b0107a6ef39c91f5de624f41c343447",
+      "time": 1.123,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 51,
+      "hash": "6ef22f618ca59930ead1becdec7200d8e69eb4cb5417400383adeb157e108e89",
+      "time": 1.123,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 52,
+      "hash": "67eb021831ed0f0c6a37f0ad66ca5ed870302104b8107cee1e2995818e47a999",
+      "time": 1.129,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 53,
+      "hash": "232366826efc572c8c6bd48b39ca23427684c429cca140fdc10d883ab9b23598",
+      "time": 1.124,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 54,
+      "hash": "058fdaec2ae6e383c7737f828442bc3451e3909be75686d21d13dd531105406c",
+      "time": 1.153,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 55,
+      "hash": "baa8ba3cc0e2e387eb1300ee91a9e77ced40b2df873e51b1d8e3853ba6f061c7",
+      "time": 1.128,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 56,
+      "hash": "4a9411f008bb5ab3c335dda27b804a5828ef460846e75a909bdcfd43a491a9a7",
+      "time": 1.149,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 57,
+      "hash": "61c17cc094dca9629fe78536cef05e4c42aded85e77ccfd2f293871f8a580e37",
+      "time": 1.143,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 58,
+      "hash": "269e4ad9152c24ac675571c78f67b7ca6dedb44a09c9e2e5c7a9daeacbbb2af6",
+      "time": 1.151,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 59,
+      "hash": "9a1db713776e969747e60856408b62c4807c689302efca72497183418a416f8e",
+      "time": 1.146,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 60,
+      "hash": "4b13323c65dd9009ea7564b4dd78ec13b983d557a47506afbb1ba446ea0328b5",
+      "time": 1.127,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 61,
+      "hash": "6fab1db33ea5e52241eb3567d19ffc29e8d6e73183bee538bc7a218483bc07f0",
+      "time": 1.13,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 62,
+      "hash": "cb8b9ebc779f5e6716f053609dfeef71de44009d74a272a7ccd322f70804b6bf",
+      "time": 1.36,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 63,
+      "hash": "03b1d0c07ed16b0953c5c851dbdbeb2b519e6d31ffe28e680809baf19e625e47",
+      "time": 1.16,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 64,
+      "hash": "8128752071fa5a9042515d647c523b93a552e7959fb93d2ae4d57f9e3fc15b50",
+      "time": 1.207,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 65,
+      "hash": "5e656a8468cf2d2aa07e072e461fab859b2dfc05de93a028c612f5a7b7e3adfc",
+      "time": 1.219,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 66,
+      "hash": "7f83b7c047c785fd63b5fd7459b242e5c2221914d5d5997d1f3e16a445452e8e",
+      "time": 1.153,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 67,
+      "hash": "9c1dacb05d7c56f28943726e3c817ff5a2b88aa5a25a094d05de4d295ba41925",
+      "time": 1.146,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 68,
+      "hash": "1549bed2d03c5f6dd29cf0974a04e4a2745cbec058ae35dcc246a55d90a47326",
+      "time": 1.168,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 69,
+      "hash": "850ff662ac829b6d8f131050e92440429ee163fceb88d6117ad4fc25630c1b2b",
+      "time": 1.173,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 70,
+      "hash": "568548470185ea798cf5441e9d8c2f43d6183666d0b0a5c438bd4e84cb160006",
+      "time": 1.143,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 71,
+      "hash": "223b8bb909faf2253ef2e80c7455f100b7ffd97c0159ac36ed4cb283df4e158a",
+      "time": 1.171,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 72,
+      "hash": "0983520b9826d649bd800bbd9c3f132c547c8f965e5151d999bcc1530240f827",
+      "time": 1.15,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 73,
+      "hash": "900f4875e0a68943f454974727eca6dac283be482689f47e8e9d5c714b5a440c",
+      "time": 1.197,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 74,
+      "hash": "95b4263c30bcf92566b1de4fd1d22b5f66c9e3d13f5a41dce6af18ed2e7868bd",
+      "time": 1.225,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 75,
+      "hash": "b5c345b60130f3df78aaa19d59d4850e9829c3422a8b27f8ea1c3ea52b5ddd9e",
+      "time": 1.214,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 76,
+      "hash": "499ac6a616001aac469cf721bb55ac57bdc0221b510a881d8fcbcc285500240d",
+      "time": 1.166,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 77,
+      "hash": "e62e40c49611509593c60f290725cde176bb87dc9e2864eebd80333a0a1bd085",
+      "time": 1.195,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 78,
+      "hash": "36e960e9b067d5a800c3d624cec758fe6a8513651ce892ac32f13e40de49e265",
+      "time": 1.184,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 79,
+      "hash": "aedb179031b1da61dc180eb2b0edf1809988e5506e4e6e03013ae6341eb94767",
+      "time": 1.177,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 80,
+      "hash": "881b5b91852baf14149967ed1c5a3456e8a793e85be894ee2162af47e7e0267d",
+      "time": 1.188,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 81,
+      "hash": "2bdf0f454a3b1c2227390c848e3d5f1ad357a93b682e9f107f500932ca1ad722",
+      "time": 1.198,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 82,
+      "hash": "2998417226dcd51401a3c3a831ab89608e70a248a13201ce1269b3434a395637",
+      "time": 1.19,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 83,
+      "hash": "b8b2fcbaf297c0c0e2b83ba27bca73c7481d9aa713169df350e12f506d913973",
+      "time": 1.205,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 84,
+      "hash": "370b8991d77742952aac725a3facef8299a5834ea6415b1778858b49609b1bd9",
+      "time": 1.191,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 85,
+      "hash": "dd28137173fe21c90b9433c897c2ba95fa16d0ab18b89d63b44727103d58ab36",
+      "time": 1.202,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 86,
+      "hash": "e8894931d86d15b00d51aa58ec427f42935b07a78e5399a79f606c1fd37d9f36",
+      "time": 1.188,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 87,
+      "hash": "84b5e8835307cc5e964d5892bb09dadd9f9248ca17ffa575cf1426b8c01eec41",
+      "time": 1.181,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 88,
+      "hash": "9d186833595a68a07cc9d6b0aadca00e39133d3c693bc457152f9ff6a0674bdc",
+      "time": 1.208,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 89,
+      "hash": "c46b503f6c1b726acaccf4ac3b05f1678aedbb2bfd447b2e56c74cafee721b2c",
+      "time": 1.182,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 90,
+      "hash": "e4d7e3187e870cb32fdb2133dc65d8fdc96a65af9549991670ddf111c93e31a5",
+      "time": 1.195,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 91,
+      "hash": "0348b4a5e24823e699e99fbf268d046039f6704293c0eebe7b22002cc166e425",
+      "time": 1.244,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 92,
+      "hash": "03fea22f3b63f78039d78ac15abce247ba9a07591e00bcd1828a027e2a008911",
+      "time": 1.31,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 93,
+      "hash": "0c03dbdb251c93e0e833b3eca012920975885effc0f7106911c91fae10ce8cc7",
+      "time": 1.229,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 94,
+      "hash": "fb76d0778ed1550c12765f7c66bec02144e65780d9e6a61305636423f6516b0e",
+      "time": 1.178,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 95,
+      "hash": "60d3640a70df02fce5bc8bae2f5bdef3d60afe3e67d39ded722b49740f2672c8",
+      "time": 1.192,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 96,
+      "hash": "659b8e25d79e1eabca54db9e1936fc8ee3b8bda5089b5b6eaa96a5171fe385f2",
+      "time": 1.207,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 97,
+      "hash": "16cba5d6f6183959f2e23f342d8f666a0e888975a3a3c1261b0d3af0847bda7b",
+      "time": 1.2,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 98,
+      "hash": "a7fe7a9e2e7d927fe34d1b5b90af0fe712c9e3ebfda0724726d8044647aa5065",
+      "time": 1.194,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 99,
+      "hash": "c220bf3ede2aae312930e36d1cfdad9cf529e8f1e4d136ce27627ba30f8929f6",
+      "time": 1.198,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 100,
+      "hash": "1e13410b28486ccfdc508eec4f626a8b146d0e86aa296c8de7c4b3eadc33d1ff",
+      "time": 1.206,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 101,
+      "hash": "21ba1f01eff5f81e1bd365cd3b18df77fd0afd6a9fffb5c54da71b7bd546de0e",
+      "time": 1.167,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 102,
+      "hash": "1af57093be7289979da757220fe4b9aaca3fd102506dd9b4d62543ab947eda16",
+      "time": 1.266,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 103,
+      "hash": "63f57162ec10919be5bda4c69a50510eec61bc4ee615992334284d8e2864a317",
+      "time": 1.249,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 104,
+      "hash": "f1620a0eb2501a125fd42ecc84549e3250810beb813eae2dc64801a52ca6cc86",
+      "time": 1.263,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 105,
+      "hash": "d879c426134afec28b582866b3c7218bcbd531fd476631e53818ac9f0efbd0be",
+      "time": 1.261,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 106,
+      "hash": "7802f24c75e4a9b5dee4f3a07e47cbd3cc3fb028c7bc2a6fba97646ed15c9697",
+      "time": 1.175,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 107,
+      "hash": "a8a0e1cf64ceaa76075a191d3f16816244635894f714d87c1a9d995da390d62b",
+      "time": 1.202,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 108,
+      "hash": "4b7e33aeae4a283ac713dbacc6a6a6e9d4c61abd09347b619a65fcb7877794e9",
+      "time": 1.188,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 109,
+      "hash": "57c548f98ac8712eb22c2a28b351fb1a4eea0e818072e09dec51427f9993fa38",
+      "time": 1.193,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 110,
+      "hash": "aed54b3cbfe4978cac0cee3cc9de36c1ca3ad3ba5edb831de651085055d9dab2",
+      "time": 1.219,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 111,
+      "hash": "6aeccc1176d7d6abb060a44032df8a41ebd5bf7b5ab7748f61443a10cc11bd06",
+      "time": 1.206,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 112,
+      "hash": "c3c3208f0f05b70f704f6f65e1b86929d64dc417ec074139957c9da0f849cb64",
+      "time": 1.183,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 113,
+      "hash": "396cfffb799c9ce723b1ca0ac4397cf7d32172e9d6ed0c0cda76162c7f971ebc",
+      "time": 1.167,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 114,
+      "hash": "f830092799066dbb322a4af1c9123e4728fcce149044dd68daeb8baeef533bc4",
+      "time": 1.19,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 115,
+      "hash": "5fe7e7e80ea7de43a0887bffb6395b1eff09f6a578adf662bb3e5c394fdb20ee",
+      "time": 1.194,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 116,
+      "hash": "48c20f3b1808025c2274cf86c803accaf019a5f8b76d40389137ea96c5b2e44d",
+      "time": 1.2,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 117,
+      "hash": "c635acfa6951fa85ad28f75542ed1bc5e719537e083d4e0839ba56f63d747214",
+      "time": 1.208,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 118,
+      "hash": "743e52b59a9e68895d640ada24e5313d7bae8842cf79a3852d0b066fd4e133b2",
+      "time": 1.173,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 119,
+      "hash": "4b0922a81e103839ebf92c752993ad774fe9419eeffc55fc82fc8799448c8c77",
+      "time": 1.189,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 120,
+      "hash": "e1cd651d35439e21b15bbabee0f11f707099bead4a4339a50ac3746543c8904f",
+      "time": 1.181,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 121,
+      "hash": "dd1821afaa5ce07b702197799766cfaeb9d5aa45d3362101418ce58c6412d045",
+      "time": 1.193,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 122,
+      "hash": "c9d90ee122b721c4f5029f41b87441477b5c7f681a6737b7331f9f17828396fd",
+      "time": 1.194,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 123,
+      "hash": "48a8d448d4fd8f08d2f939eeaf092230b841f66a0c8b7f9f6eaa08edf9925006",
+      "time": 1.195,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 124,
+      "hash": "059b72613505620336891ab0b8bcd1307964f55936171abe4e271ada282f7036",
+      "time": 1.191,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 125,
+      "hash": "1464be643cbf2c956846ee8839da6ef6d4ed0fa4b858b87c120ae2d86d19bb06",
+      "time": 1.228,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 126,
+      "hash": "ebd1f71be496934fd98e02f229e2b7f71341b45c1c544befa25dfb16568dd068",
+      "time": 1.203,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 127,
+      "hash": "82ff4fe3093e623aed8a10214893320ab4354eee5fc471c40dba293718607ea8",
+      "time": 1.177,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 128,
+      "hash": "6b3ee72b3dc18744723349945e44f774268179536ebd682aa7297141bfc2ae5d",
+      "time": 1.17,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 129,
+      "hash": "2987c8f0f02c0b0de57cbf3215b450a21488c28f904e0f00a8c5f18a8143d8ec",
+      "time": 1.165,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 130,
+      "hash": "bb00e0e4dcc3f62a518ea64ed430dc4464ab9fc46beb634369846390f461cff4",
+      "time": 1.17,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 131,
+      "hash": "4d6780f577669b926ab94a07b001257210f3678cfa0ac80746c287f6ecd2584f",
+      "time": 1.171,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 132,
+      "hash": "e4f9045545b7cfffae5a46e5612a7bd5b2ca76a028c167c71243d1e7811bd6f7",
+      "time": 1.194,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 133,
+      "hash": "d454fa2b5660e03969e45815746cdccc3f844cbe8f82380dc8cf7edc203cbc60",
+      "time": 1.152,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 134,
+      "hash": "60189e2eb8846356fd45e7e72f6e0a12a6ce3289eb34b5c337f0f4ace3c1e7e5",
+      "time": 1.22,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 135,
+      "hash": "f111b09f31fe24c79999678638017b15174d8793c67a529db7d2923a7e9929c3",
+      "time": 1.165,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 136,
+      "hash": "c3f72bf671d3f57bb1cce8f5ae9863e60e0f33239729b403a3b508392bce79d7",
+      "time": 1.132,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 137,
+      "hash": "986284386219f38d4c449666c522c352180a69c33b0d841cbbd20ad42677c0ae",
+      "time": 1.169,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 138,
+      "hash": "df9c66fb604ffd471410656120ac37a3f549082968a9ec335e64df11e22e0332",
+      "time": 1.14,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 139,
+      "hash": "c2f1366cbea31279ec71757012ce0f2411dfa72d73bd69078cea62964f3c0abe",
+      "time": 1.138,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 140,
+      "hash": "7e7e4819b87261a68a2512770ee78665b277964fa0cc84782e1fd6130ae196bc",
+      "time": 1.175,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 141,
+      "hash": "48dabf3cda08d0c5fb01693fde09fb8a333a5ad64bdc743603d4151cad66bc12",
+      "time": 1.172,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 142,
+      "hash": "d57c24a7e8aef399386f2a574e01929f04f90e492d7a8fd382d9c2bd8364f835",
+      "time": 1.193,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 143,
+      "hash": "1e92fcb5cd4641ecb418e46b7be337ad61708abb1346d9e7afa350bbc23ff9d9",
+      "time": 1.159,
+      "camera": "摄影机  ·  copse"
+    },
+    {
+      "frame": 144,
+      "hash": "40bac2fb5806fe6a53a360a95463fcd5623b37142d5ec648c8c3b1f437e2c1cb",
+      "time": 1.147,
+      "camera": "摄影机  ·  copse"
+    }
+  ]
+}

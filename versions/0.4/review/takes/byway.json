@@ -1,0 +1,1047 @@
+{
+  "uid": "e7dbfeadef9fed1ea199fa0cec71aaf8b65d6ce20a1889201506b7364d61e83c",
+  "slug": "byway",
+  "source": {
+    "file": "08-byway.blend",
+    "scene_sha256": "379e823f416b41392daae874074c9e132b463d2984d6ba41b864598a1d0c5336",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1,
+  "last": 168,
+  "frames": 168,
+  "seconds": 299.338,
+  "bytes": 790790274,
+  "sha256": "4e2678680f42d3752cde1e1ca6098df07ed35db5bb0634c5f347c34577aa73d8",
+  "decoded_sha256": "2087d9970b16ff43889d7fd26b68e3b3a5558adfc931ea5958383088559c3b9d",
+  "exposures": [
+    {
+      "frame": 1,
+      "hash": "6c6adebdeed4b40bea31c5448635b7b15c726fb31f802a0a2625ae7d82e4937c",
+      "time": 2.302,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 2,
+      "hash": "590271d169d43c9fe10adb7a8fb7aa4efac2649f8b2355fc60f023a3dabb697a",
+      "time": 1.865,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 3,
+      "hash": "3b7a8d5b543eeaab120f7aecb88404fe2ebbf30416d048577f35833825c638e9",
+      "time": 1.305,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 4,
+      "hash": "edbaeee4f0251831bdb4a8bd152a6460b065590ac381a1c7bf930225c866cb8d",
+      "time": 1.464,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 5,
+      "hash": "1799dec3e23a2d2bb438be7864d109601c8171c1ed9d7a919ccc04a69656f812",
+      "time": 1.42,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 6,
+      "hash": "3e1d3cf266837d164a5d1fb89594da46983334e0aac8c005137e6f8d6bd6c578",
+      "time": 1.491,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 7,
+      "hash": "1001e6ae4b10f067c8be1675d115c3448de4870618fee6577d11e6b0ebcc5180",
+      "time": 1.45,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 8,
+      "hash": "44d5ed58c0c8ab45cf0ef9f8e0b83132b81578e0ebf96252d0e0fdf95c83a9c2",
+      "time": 1.297,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 9,
+      "hash": "79615a1402c5e420d885c3948a124e6d0022202588d59a1ff6a78e746968ae1b",
+      "time": 1.409,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 10,
+      "hash": "a830c63578a79da15d97f8c99a35da27aa7da6ceef51a9029a64b56bd441345c",
+      "time": 1.379,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 11,
+      "hash": "d56f3874eb9a7f8e8078b2cbd0686d894e81609a3bc1be2694a10012efc6f093",
+      "time": 1.573,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 12,
+      "hash": "f632c3059981fb321540460b34c901f8e78f67586ff36a68ac9556bc02c63e5f",
+      "time": 1.331,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 13,
+      "hash": "7692a5e7749d7b7e3a4be838e7745e4f37789435362a1942d2b03a2f8d50f984",
+      "time": 1.366,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 14,
+      "hash": "ab0a228cb30cf64ed8906ceb93467fbe7b3ef5cce5e0641829aad05f2ff6a84e",
+      "time": 1.453,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 15,
+      "hash": "d3cf99faaf9992e58ddf268f696d7a37d961dda48af6f5b3c8f98ea1514bdea7",
+      "time": 1.356,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 16,
+      "hash": "c6d11650e4a58d7053732afbbfb3cfc8d6186bd63aab18da2624731e0db28751",
+      "time": 1.44,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 17,
+      "hash": "fb5b562b96665142f60c69574a89c31f29b26833306142a67d406cbd6b9d0de3",
+      "time": 1.323,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 18,
+      "hash": "77fbd62a223d3e86cac2ad258caf17ca03915c7c351e97d4ac0f351fc45b3f11",
+      "time": 1.561,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 19,
+      "hash": "8fdee71fced1fc581020ff4fe56e6b281d37562f0e40198d30ce6af9a599a52b",
+      "time": 1.357,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 20,
+      "hash": "becfbf772e33be59ab11d4dcaa2c464caf1fd16851624cc819ba9920291bd1b1",
+      "time": 1.363,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 21,
+      "hash": "2247275b38352358e2834342aa125062892d7427fb80ffda347f034fb8c26070",
+      "time": 1.3,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 22,
+      "hash": "92a0b547b48bf1db574c2c861af57f858f587d2368c7d5e14107613cb21ba5af",
+      "time": 1.33,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 23,
+      "hash": "eb9be12680b229a77747d149c572bbc5c1f1e87a9501ec1b72814552385b969f",
+      "time": 1.376,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 24,
+      "hash": "bdfd7db2c6af0ef1e3518fcd5d3f42d8059749f159461b955165cd8972661ede",
+      "time": 1.305,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 25,
+      "hash": "78236ac2f711506728678bc87682bdbe82e64cad2f2cf4ef73512d13cd47c21d",
+      "time": 1.481,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 26,
+      "hash": "28850cca434e0b5e70912839eaa7f97200e5571745c7cc25d04330dde8359f6c",
+      "time": 1.825,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 27,
+      "hash": "39013a25d149747b40fe6320116bf03dc63195dc58140971d9cb78fb7b1cfce3",
+      "time": 1.468,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 28,
+      "hash": "2e71c230b8c6961cd7ad6b06da8c76a978660c2c84a00810e265d67a53aacc1e",
+      "time": 1.355,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 29,
+      "hash": "1cb7e25b5b22e5b4035ec48f659efedffdc91d78af58dcd86b99da519cd582ed",
+      "time": 1.439,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 30,
+      "hash": "4b2b7debd849a6a47b6eaaaa2164de43830d3c8c7d9f3a5333182df908e477db",
+      "time": 1.394,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 31,
+      "hash": "93829a0d6d588ce180cebab07a199167e451b358f1a3a38bae61550630f1a937",
+      "time": 1.742,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 32,
+      "hash": "3ba2c82c537f38b16a716753f2df666c8c3d7f966312453b7db89070fc132f45",
+      "time": 1.444,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 33,
+      "hash": "6e2aa90de21ceb12314c12c9c7ef361b80c1cab3ed8b32a3d2760be9bb2ddc05",
+      "time": 1.304,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 34,
+      "hash": "37593692158319d6d9f4cf016f4d9574f99106028f24f00e4aa08d992f2437df",
+      "time": 1.321,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 35,
+      "hash": "13d5f3bfce5422260e1d0f7ff990c7564a2d38fc6c5dd5ec6f9db73524f30273",
+      "time": 1.346,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 36,
+      "hash": "4f2bc7faf452c0ae3835e5c784838d0963a551913505fd2757af651fdcd63a59",
+      "time": 1.387,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 37,
+      "hash": "8682d4b6c2c72288ab99f0a2ba8dfdb464ae30e9b5453e40bedb001d58a63c41",
+      "time": 1.55,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 38,
+      "hash": "8ad3aac167766caf87be437192adbeb1b522edf35fa93d8896c0b4c09c91fd37",
+      "time": 1.33,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 39,
+      "hash": "c3055cc7deff43164b9fc107c980fbfeb0ee26b45ec29419d7e5b64a7affb76c",
+      "time": 1.344,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 40,
+      "hash": "0b8a4da51583cc3c6f8ee9aa5fa2a2da43d6d61c1fa4bade31599a4ad87f7f69",
+      "time": 1.301,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 41,
+      "hash": "f7e3f2e1ea8f582f8ce731f893d89160ad881a38b9b56d2a5f1a4d645e68be8d",
+      "time": 1.453,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 42,
+      "hash": "587e7ef226e804d86265050386b54a95ff1bcda5035d7684a7c3ceacd4183141",
+      "time": 1.396,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 43,
+      "hash": "34fde89778dbfa255135bf04348590f606d57a7ed48447775b7eea7fce99b343",
+      "time": 1.413,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 44,
+      "hash": "2d4e1d5b9383c9e8d2888be49664d7888ce1b4022e452482ea1317eb654cbee0",
+      "time": 1.432,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 45,
+      "hash": "db5f37b4422de0709a6804ecc9850df1b16794c839169846e9d78dbdf92db9a2",
+      "time": 1.362,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 46,
+      "hash": "732f69fe96aef2c7e5b7bbff3b32e8e9ed32451ee06e59308db43d744f2123c3",
+      "time": 1.356,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 47,
+      "hash": "0dada6cc6182b6668e3ca15818c7e8046f24aa73c48153c82a6e7e33709127c0",
+      "time": 1.667,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 48,
+      "hash": "b40e1eb23eda86019ee81ffb23ef1fe9cb144d883926737be7f8d0dde37dfefe",
+      "time": 1.409,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 49,
+      "hash": "3ff6d66a2ccce3b20fe6d7a10939d19ba4bf0be98eb3a26db6c4924793c4f921",
+      "time": 1.332,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 50,
+      "hash": "f9a97715709598743ee9733f6916d19fdf112b6d5b83dbb4f2e81b1876ac0ad7",
+      "time": 1.48,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 51,
+      "hash": "66d7ca766b7e770fa00968c00e493bf7f931390263f4d6d452ecefe44971d245",
+      "time": 1.292,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 52,
+      "hash": "1c2608cdf59709b14dca510a96944a176ba2d254f89a24d684694af69084f269",
+      "time": 1.361,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 53,
+      "hash": "12aea321c3dc9d162a6e88cc1cbd90c5be730e33764b9d419c0799c863a385ac",
+      "time": 1.354,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 54,
+      "hash": "511b5181cb424daeeafde45960a3ac8c399b5797682c9aa3f92f35c2513151bb",
+      "time": 1.304,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 55,
+      "hash": "d43bfb97dea1abd8f34215a1c129397789495009ae34496c455dd5445f385684",
+      "time": 1.275,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 56,
+      "hash": "c837e9b0d28de55bfd786272815051023f561b2f582350988fbaab6ad4d6e188",
+      "time": 1.356,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 57,
+      "hash": "11ad6b1e5c2e3ab32f138986a19a69dfc4c365f2f48aa7d021f8b0f64f23774c",
+      "time": 1.456,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 58,
+      "hash": "c3dcbc0f00449dce98a003cc109050876289cd26a4829e4b0d8cc57945bbb936",
+      "time": 1.773,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 59,
+      "hash": "b1ec8e437abab5b07dd6f5bc1d8008d3bd4e4d3c6e9077a79cf69073254795cb",
+      "time": 1.408,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 60,
+      "hash": "c3bbfec5cbd80b1cd7a530f4faf31f40f2c2358326ff2460058f44ebcb051398",
+      "time": 1.319,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 61,
+      "hash": "99acd6359003677588d055c5edb6204270323f812cbb2e1c5475de43ab08a234",
+      "time": 1.354,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 62,
+      "hash": "219975aedb9c9d160ac490334591851e11b630b63d610ea23c390927ddadff58",
+      "time": 1.424,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 63,
+      "hash": "d0432e4b9a311a13629d27c4ea349f4906b9cd3af42463a4d0140c9ad0acf76e",
+      "time": 1.694,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 64,
+      "hash": "19168aea35870f5244f9dc1a115c18cbc66a7597102db4542a217f7877c4db07",
+      "time": 1.451,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 65,
+      "hash": "da31129d4ed37e55225f94f6a73b8e9a896457229cfbbc27c391fdf3e8e71555",
+      "time": 1.31,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 66,
+      "hash": "522900f048240e1469d78c24aaf3ce05885dce409f993211f0ab8f707684b684",
+      "time": 1.333,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 67,
+      "hash": "7b7b8311d6351e0bd17e56cb389c037837906eceecfdab26c96ef070b066f372",
+      "time": 1.757,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 68,
+      "hash": "fba27dd001cbda09efb9145460745fe28f85522536676c1e47769d5d76a55248",
+      "time": 1.647,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 69,
+      "hash": "605bf09df056f483497fde30e26c62d55c4906189f29a763b59611f0b6933b4c",
+      "time": 1.762,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 70,
+      "hash": "0903a19b0545e0c949aa7893420801c881d1a9a993b2b7b0d29dcf87a005017c",
+      "time": 1.419,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 71,
+      "hash": "2cfac719794e61a9e86c3e2f4012fd6bedba638cddfb09a999a7eacc49ef5766",
+      "time": 1.369,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 72,
+      "hash": "47d979bc1e2fb9a04e0d74724611ada2bb5f29a1729e5d19cce3b12911a50ee5",
+      "time": 1.336,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 73,
+      "hash": "6d16e449769b4f6f16024782909bddd43979e7875bff8421c6718c8a29641673",
+      "time": 1.438,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 74,
+      "hash": "0bc15a545a65a808e72f39d534490e3bc2daa3fdebe15999b8f1851539d40d39",
+      "time": 1.341,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 75,
+      "hash": "51fa27e28a69a3e780e0e3b56b262d0260d8c5456aef3cb306c215af32853c2b",
+      "time": 1.302,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 76,
+      "hash": "d7fd1925ae3c6fd839b89a59e26c7245280c6bed73263a8fc4d972bfc4392147",
+      "time": 1.311,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 77,
+      "hash": "584aa151c4234742d5566135d7faee50feaa671d1f7bafd4c0b544b7049fa132",
+      "time": 1.361,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 78,
+      "hash": "5b0a2980fadcc1f2e1ece05b89e42b4304d6144bdfc407b24ce24cd31e2d3116",
+      "time": 1.342,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 79,
+      "hash": "66d6e6ee5edf1d86bd17ca3880b44cb86788242f6e4179372412c9bb1a9b1bd6",
+      "time": 1.311,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 80,
+      "hash": "0c40e624dbdb97aaed8a03e1210c0bcc3e1de819aad1930b5af9b34447a6fda3",
+      "time": 1.312,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 81,
+      "hash": "2d2284d887ca93379874bb9bcd2741836a63e70ce22dd2098aa12e09a84298aa",
+      "time": 1.255,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 82,
+      "hash": "988e2b11118994f7ff8d58eb8b0106e30b916a7eecf7daa76c7bbcc9b393fc4c",
+      "time": 1.286,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 83,
+      "hash": "378f2b24ed78aafaf3e60b97fb63e20d94f75fa9676e6dc27319715667341ac6",
+      "time": 1.31,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 84,
+      "hash": "1ed6e020957f343473e89db781224965b24ffbd928c6576fc3f971f5e1f086ef",
+      "time": 1.311,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 85,
+      "hash": "98e3b3019ffb99176efb4017894e839d7dceb66323952126abf715dc67e37ef1",
+      "time": 1.333,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 86,
+      "hash": "de98a423f181ba2be61082f63e16269dc727d5fde37a983d32b66e40da92942b",
+      "time": 1.272,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 87,
+      "hash": "b61a9e941122e74bef2936cdfab2c5e8312ed0f08b1ff36046a75e46c6087f71",
+      "time": 1.287,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 88,
+      "hash": "1fa41118375ebe19ecc490188ac416544e3fbb18d807091b00925c5531d47dbd",
+      "time": 1.317,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 89,
+      "hash": "b961e41ff5198ec51802db15cb26c7750d1c446f4ba30296d5e8485a12326322",
+      "time": 1.288,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 90,
+      "hash": "c02ccaeb01b2e1c801c831af5cf891e8fa90608ff7936b5e2a585199cbca83e2",
+      "time": 1.288,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 91,
+      "hash": "99f46f01b21ab6b11d5135b227c33f07d9ab209fb0348641b11807ce6f6be666",
+      "time": 1.353,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 92,
+      "hash": "f6471e78c3e574ad5474357f198808c79d5270d86d21827bc312634b145009b6",
+      "time": 1.274,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 93,
+      "hash": "e8948034b65d8db50c28cf9865d2872f5d936406f38403f7e69631d1f9b9c3f1",
+      "time": 1.285,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 94,
+      "hash": "d726882e5f538773f4bca479bb5a3fcf79894a9f38934e1f0219f3e30a8f3a87",
+      "time": 1.338,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 95,
+      "hash": "5b9c4a79741a6a5204e40a8fa9e9cd3b2a2f82373af08b3ddaac2790be0672fa",
+      "time": 1.305,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 96,
+      "hash": "67e6ea5dac4393d8aae03ba62366b0d5c3d427d8a5d05e8a4253890906c9d9d8",
+      "time": 1.226,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 97,
+      "hash": "483ae43f96da0b791c82a74f3dabb5aee149fd08e0d5097dbba6fa59c8e796a2",
+      "time": 1.28,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 98,
+      "hash": "b42c6a9a69da391ab88a817538af52c2b655e20a92d688e864fb088cf4d014da",
+      "time": 1.273,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 99,
+      "hash": "f88d12f6e849ff186626fecb708af71f8c71868c4ac7f167eeff5dbe620e595c",
+      "time": 1.306,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 100,
+      "hash": "f9addcacd99b6b93117a357691e033238bdc02fb3d9853430e3df96475859e54",
+      "time": 1.256,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 101,
+      "hash": "e25ddca0904c7187fdc8855f08d3c5da927dd9428156ff74b03659383bb7f2e7",
+      "time": 1.274,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 102,
+      "hash": "622a857b1657316ed1471d666de87c02caf5dc0d15fcb02d1608499fc146fd1c",
+      "time": 1.346,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 103,
+      "hash": "1711b4ae4fb24d743f90f55723c3aafbf04b9080a2a6421f8ca8de368004c8fb",
+      "time": 1.35,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 104,
+      "hash": "b1937a05760947c2b8e4808871763bbbcbbe4ceee69db7a296ec6e85cf3a2ae7",
+      "time": 1.284,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 105,
+      "hash": "d5a52f98618351734d449d312369e8e888653df9913bf6e9a3b507ac3b0222b1",
+      "time": 1.321,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 106,
+      "hash": "05741fe3e7d6f81bf3304bea1cc8d5a17a9f5c16758d276f8eed3722a426d9d9",
+      "time": 1.397,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 107,
+      "hash": "9b66af58f2a8daad2ddb193fe6d5e7f5f2cfdf4aa19b823ec3623fe481128ba3",
+      "time": 1.221,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 108,
+      "hash": "7197fe0b65a0bcbd3b938e80a549899c95a69575ebda72b92d57e2aa3e507699",
+      "time": 1.263,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 109,
+      "hash": "47d0cffe2748e8f0d918345cccc00dc7530d26ad5459601e813b98996d0787f8",
+      "time": 1.377,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 110,
+      "hash": "21597cf673a4478d50915ede32c946bcaab8f7223df83149c5f75ae14f23dacb",
+      "time": 1.302,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 111,
+      "hash": "ed9cdc828c03dbf98a2d708b25364e6e10a4e5a434c0919487eeef417065aaeb",
+      "time": 1.246,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 112,
+      "hash": "ac94d3ecf479a0d00be9db687fa14ee14f0821fc0b02471b1a22de367caec312",
+      "time": 1.272,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 113,
+      "hash": "202a41874b398cd8a4bf6ed8643d8b3a2110d5203b76755bbfa0d492c5c64c02",
+      "time": 1.235,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 114,
+      "hash": "a4d6487acd5927a93f493e88439ffef3bb6a20999573d0859eec7ca1a0b8b382",
+      "time": 1.25,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 115,
+      "hash": "b2ec3a4af3142d03c4bbc3a1b2a57dfb399a6fa1a14c35d17d5991d762784d10",
+      "time": 1.24,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 116,
+      "hash": "530d16814df8918c89535fe17d3183de0292bb12b8c08f9562e4c73d2a14d32b",
+      "time": 1.269,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 117,
+      "hash": "53a0f971d0cf75272b47858bc32290029c456a7590aa00960e1fab05cd8ea93a",
+      "time": 1.324,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 118,
+      "hash": "62d9a03dd42512c741875f9eeeeb6ecdd217f44f57e5c35cc98ecc33dbf1f516",
+      "time": 1.253,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 119,
+      "hash": "0b4c0e55b1081f5efb1fd861ee2ad44317642ed2ccf8b7cc989a0f03bbeb2c67",
+      "time": 1.212,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 120,
+      "hash": "2477cea06122672f27e7ec0fd5675ea7b7ab7102f0e14921e3369bcc189f3a6e",
+      "time": 1.204,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 121,
+      "hash": "b6a83527dad8effb4d070495f62f3108e2f4abe58fe157dba94f6702d5424ade",
+      "time": 1.338,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 122,
+      "hash": "4bc4d091c5eda8e5613793f21119800be371acac53a14ba8a21eccf5a9a48b41",
+      "time": 1.531,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 123,
+      "hash": "57099583f1ce1942944c1da3313d3bfd3ad60e0d5be68939e265c189e5f73c84",
+      "time": 1.251,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 124,
+      "hash": "aa38712d3172b5dfe55e3211bd6dd3dd2806ae551d8d58112b59e59f77b243fc",
+      "time": 1.334,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 125,
+      "hash": "91b6671cfd54550434d0a9ed44e62829de74c6b141c9ac93ae7cb3049ea1852c",
+      "time": 1.32,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 126,
+      "hash": "7077e14dc3929fb0a800f6c3acda20654d7d3529943fc7da01bc7cfcb0e2518f",
+      "time": 1.23,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 127,
+      "hash": "e2dd9e96a5b4bd53d057ad65b695e15e498e3746629fcd2689473c93f04259d2",
+      "time": 1.19,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 128,
+      "hash": "64352f105b6e5ee436a8ca62fee19766785dd244c7fe8149d60189006cd749f0",
+      "time": 1.499,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 129,
+      "hash": "c159a5822336b36beff6a5ad9391421f1044579c5071c1b70453557b29c7487b",
+      "time": 1.39,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 130,
+      "hash": "0ed8d95c0c69e95ce0b09a7ee39fc2204bd1a620002f660d62a88c121d1c7cb3",
+      "time": 1.531,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 131,
+      "hash": "e61e99660644495b92d02bcd91b29ff40f2a5a71567415d3f0cb14268cd5fb26",
+      "time": 1.329,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 132,
+      "hash": "f4d9561f1e8cfa2ffce98cb69e4e25a81932f95b19fc87009bfccadc99ddf8d3",
+      "time": 1.521,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 133,
+      "hash": "abd1ff2ab12ab32273da6ff3949c176a097a0a98507adb79d5817d9a15c067ce",
+      "time": 1.276,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 134,
+      "hash": "b1df68220d8fe8093a9d27e220b7cd36100e47cd79ecf724e776800f57a99c8a",
+      "time": 1.328,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 135,
+      "hash": "524adac95f092ded65d1a006fd0c321b909e2a4da768fc1a584d6c42f1ebd84c",
+      "time": 1.38,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 136,
+      "hash": "401ab23eff429d3f7462c652e436c059a506cedbe5f49f1fe41b8e3809f38008",
+      "time": 1.45,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 137,
+      "hash": "98c2b91f803527dcc0b3512f63fde44904e27b5987663730b5882e61a0e89654",
+      "time": 1.31,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 138,
+      "hash": "3e5c1da6880ec9c96218c40b5db807d2d02fe0ff7af2bdafd1c5fe87d48d9a17",
+      "time": 1.361,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 139,
+      "hash": "7ec9944e3d5cb55cf6c761a106a31405fc8cd24f1e7636b4c18e8bc0df3d00c4",
+      "time": 1.364,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 140,
+      "hash": "7930254ddf1da1dba6a6c85e7ea1558581f22d932affbd2e78ce45edfb006796",
+      "time": 1.216,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 141,
+      "hash": "e7c96f07610213b8a02834a933c0d932adcbe80ca105349d6f6f81a1bd4617b8",
+      "time": 1.244,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 142,
+      "hash": "77bab9b52a6b548d45386ad41666f646c2f3677c9c87c05cb29d00a91f17e5d3",
+      "time": 1.369,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 143,
+      "hash": "4d861ef201f477fc1761fc388812f4a50c417cff15ffec844466d2fbd066b775",
+      "time": 1.332,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 144,
+      "hash": "03cb5eed1c69d824980e9a9bbc568d64100db193a2febcde184e396793377a3a",
+      "time": 1.253,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 145,
+      "hash": "27d7cd7b68c3e1aa5b4b3b9e7ea1fe0d30a72adff17b95f5258a3f2c616aca68",
+      "time": 1.244,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 146,
+      "hash": "74e7419dbf724a15db3b5d4f7fe1fb7c8d1081ffcf51dd799da7377a2d9b3ab1",
+      "time": 1.228,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 147,
+      "hash": "556d06512db61acc717f68429a01a73b398ab1656e96d539649c904883c9d029",
+      "time": 1.29,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 148,
+      "hash": "f8dd24012312da99255088b99d535d4cf5aa0ed48bf1cf0ab4c1010238e2449c",
+      "time": 1.224,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 149,
+      "hash": "08e584671ff287082ba80a221793a2475e5c9fad04fb069363a19297a5d7573b",
+      "time": 1.238,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 150,
+      "hash": "3a6a7135f23c427140ea2ceb68138d35f1d2df24f031a321e395e22ba23d3776",
+      "time": 1.296,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 151,
+      "hash": "002e49f3da91563dd61d891372362f12b47d8a86dce620f8fa71556dc8739914",
+      "time": 1.259,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 152,
+      "hash": "1b550a4a78c50d16828e829888487c819f02d1ec7285e25aa8163d3d2225df51",
+      "time": 1.203,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 153,
+      "hash": "6196bc6fe28da4017b34c8d137abe0730a2f164e2485064a5a5d80f9fcbf2a17",
+      "time": 1.243,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 154,
+      "hash": "2adbf51c7654f55b583472f84554d01ed295ce936c64c1db19a13ed02da70ebd",
+      "time": 1.186,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 155,
+      "hash": "2a784799b9628cbe586667bc42426e308b663be5179e61244ec7dc7af121b74f",
+      "time": 1.697,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 156,
+      "hash": "59c0d8a0f46023bfa20ed9e2c1925135b7777a4f69ce8a48c2149702ba9f18a0",
+      "time": 1.656,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 157,
+      "hash": "bad2f3f33918ce1004115612cebd6617bcaa38138e5c8671719ada22158e7f0b",
+      "time": 1.225,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 158,
+      "hash": "c3516766a9ad4bd3e343ed04f54a547346f689a922c2530ba2f92f98d83f0f6f",
+      "time": 1.305,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 159,
+      "hash": "fc6b5a68b95440526680023047ad34fad3bd5bc7e2287c6fa404aa83029060ea",
+      "time": 1.233,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 160,
+      "hash": "cdccba5991048b20ff87d62805d80413ff98c30b1dfa637f9e34e16202e72852",
+      "time": 1.462,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 161,
+      "hash": "f88856e3526e6bb926e64f17255fe7af669bfba0341f5d370d2450e4ad9b9d91",
+      "time": 1.528,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 162,
+      "hash": "9edcfc1eed5b53489d653b3421f6af6fda30c3069801871e6f330a41ed57a161",
+      "time": 1.279,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 163,
+      "hash": "590019ab12aa09e095c3b58027bf891eceb1c9178257778e79ec8b87f582ec96",
+      "time": 1.224,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 164,
+      "hash": "ab875efee3b43e94d717599e4710eb455e25fb031eea3f6a4189c9e1446c2155",
+      "time": 1.392,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 165,
+      "hash": "f8feae83048d779878fe4008bf9e86443ab668422c8ec36a47311f31854b6610",
+      "time": 1.48,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 166,
+      "hash": "13a7c4601de4ec5a9d7d10eb85dfe9df5788d1917997bfe1b34c93539d7b628b",
+      "time": 1.402,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 167,
+      "hash": "7b162699732f4811237a5f14ec2dba78e606831bd58f84cc059cf1feb99d06d7",
+      "time": 1.344,
+      "camera": "摄影机  ·  byway"
+    },
+    {
+      "frame": 168,
+      "hash": "5c1d43e13d00a841fe5d61c0a8aa2365be0fd2262c16236b10923a6ff6925aa8",
+      "time": 1.412,
+      "camera": "摄影机  ·  byway"
+    }
+  ]
+}

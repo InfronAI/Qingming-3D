@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "serena",
+    "text": "一文钱。",
+    "instruct": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。声音很小，犹豫，害羞地低声回答。",
+    "seed": 165709437,
+    "temperature": 0.89
+  },
+  "seconds": 1.12,
+  "rate": 24000,
+  "elapsed": 0.625,
+  "hash": "b735d60a0cc0fc5d70f64f53397f6d8e02a34f6c058113b817c36def273d3fb4"
+}

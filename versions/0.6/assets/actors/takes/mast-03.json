@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "uncle_fu",
+    "text": "船家！当心桅杆！",
+    "instruct": "中年男子焦急地大声喊，语速快，普通话自然清楚。",
+    "seed": 40361601,
+    "temperature": 0.95
+  },
+  "seconds": 2.08,
+  "rate": 24000,
+  "elapsed": 0.96,
+  "hash": "d3989d147a059893cb401d816330dab7a032b959ebd0125e260ae5e99086c294"
+}

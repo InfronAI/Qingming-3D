@@ -1,0 +1,1732 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>读卷与影像 · 清明上河图 0.4</title>
+<meta name="description" content="自右向左读清明上河图。对照宋、明、清画本，查阅影像时码与建模笔记。">
+<style>* {
+  box-sizing: border-box;
+}
+:root {
+  --ivory: #f1ebdc;
+  --paper: #faf5e7;
+  --pale: #ded6c2;
+  --ink: #20352f;
+  --pine: #19362e;
+  --moss: #496058;
+  --rule: #cfc7b5;
+  --red: #9f3923;
+  --bronze: #836136;
+  --gold: #eac580;
+  --muted: #606b5e;
+  --pad: clamp(17px, 4.5vw, 90px);
+  --serif: "Songti SC", "Noto Serif CJK SC", STSong, "Source Han Serif SC", SimSun, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft Yahei", Arial, sans-serif;
+  --num: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  font: 16px/1.65 var(--sans);
+  background: var(--ivory);
+  color: var(--ink);
+  text-underline-offset: 0.25em;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body,
+dl,
+dd,
+ul,
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+button,
+menu {
+  margin: 0;
+}
+ul,
+menu {
+  padding: 0;
+  list-style: none;
+}
+h1,
+h2,
+h3,
+h4,
+strong,
+.song {
+  font-family: var(--serif);
+  font-weight: bold;
+  letter-spacing: 0.055em;
+  text-wrap: balance;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover {
+  color: var(--red);
+  text-decoration: underline;
+}
+button,
+input,
+select {
+  color: inherit;
+  font: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+button,
+a,
+input[type="range"],
+select {
+  touch-action: manipulation;
+  cursor: pointer;
+}
+:disabled {
+  cursor: default;
+  opacity: 0.38;
+}
+button:hover:not(:disabled) {
+  color: var(--red);
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+canvas:focus-visible,
+summary:focus-visible,
+select:focus-visible {
+  outline: 3px solid #b45e35;
+  outline-offset: 3px;
+}
+button {
+  white-space: nowrap;
+}
+button,
+select {
+  border-radius: 0;
+}
+img,
+canvas,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+input[type="range"] {
+  accent-color: var(--red);
+  min-width: 50px;
+}
+[hidden] {
+  display: none !important;
+}
+::selection {
+  color: white;
+  background: var(--red);
+}
+:target {
+  scroll-margin-top: 22px;
+}
+.mono,
+.kicker,
+.num,
+time {
+  font-family: var(--num);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.05em;
+}
+.kicker {
+  font-size: 12px;
+  letter-spacing: 0.145em;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: var(--red);
+}
+.wrap {
+  max-width: 1840px;
+  margin: auto;
+  padding: 0 var(--pad);
+}
+.mast {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 79px;
+  padding-block: 15px;
+}
+.mark {
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+}
+.mark:hover {
+  text-decoration: none;
+}
+.stamp {
+  display: inline-grid;
+  place-items: center;
+  background: var(--red);
+  color: var(--paper);
+  font: bold 16px/1.04 var(--serif);
+  padding: 0.22em 0.21em 0.21em 0.27em;
+  letter-spacing: 0.06em;
+  box-shadow:
+    inset 0 0 0 1px var(--red),
+    inset 0 0 0 2px var(--ivory);
+  border-radius: 2px;
+  transform: rotate(-2deg);
+  flex-shrink: 0;
+}
+.mark strong {
+  font-size: 21px;
+  letter-spacing: 0.12em;
+  line-height: 1.25;
+}
+.mast nav {
+  display: flex;
+  gap: clamp(15px, 2vw, 37px);
+  font-size: 14px;
+  align-items: center;
+  white-space: nowrap;
+}
+.mast nav a[aria-current] {
+  color: var(--red);
+  font-weight: 600;
+}
+.mast .sub {
+  font-family: var(--serif);
+  font-size: 15px;
+  margin-left: 3px;
+  padding-left: 15px;
+  border-left: 1px solid var(--rule);
+  letter-spacing: 0.12em;
+}
+.headline {
+  padding-block: clamp(45px, 5vw, 86px) 28px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+  gap: 24px;
+}
+.headline h2 {
+  font-size: clamp(31px, 3.7vw, 57px);
+  line-height: 1.22;
+  margin-top: 8px;
+}
+.headline > p {
+  justify-self: end;
+  max-width: 36em;
+  color: var(--moss);
+  font-size: 15px;
+  line-height: 1.9;
+}
+.dark {
+  color: var(--ivory);
+  background: #192b27;
+  --red: var(--gold);
+  --rule: #ffffff32;
+  --muted: #b6c5b0;
+  --moss: #bdcaba;
+}
+.note {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.8;
+  text-wrap: pretty;
+}
+.ref {
+  font: 12px/1.72 var(--num);
+  letter-spacing: 0.045em;
+  display: inline-block;
+  padding: 2px 7px;
+  border: 1px solid var(--rule);
+  color: var(--red);
+}
+.foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  border-top: 1px solid var(--rule);
+  margin-top: 58px;
+  min-height: 90px;
+  font-size: 13px;
+  color: var(--moss);
+}
+.foot nav {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.sr {
+  position: absolute;
+  clip-path: inset(50%);
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.skip {
+  position: fixed;
+  z-index: 90;
+  left: 0;
+  top: -99px;
+  padding: 11px;
+  background: var(--paper);
+  color: var(--ink);
+}
+.skip:focus {
+  top: 0;
+}
+@media (max-width: 780px) {
+  .headline {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding-bottom: 22px;
+  }
+  .headline > p {
+    justify-self: start;
+    font-size: 14px;
+  }
+  .mast {
+    min-height: 64px;
+    gap: 10px;
+    padding-block: 12px;
+  }
+  .mast nav {
+    gap: 16px;
+    font-size: 13px;
+  }
+  .mast .sub {
+    display: none;
+  }
+  .mark strong {
+    font-size: 19px;
+  }
+  .mark {
+    gap: 9px;
+  }
+  .stamp {
+    font-size: 14px;
+  }
+  .foot {
+    flex-wrap: wrap;
+    align-content: center;
+    padding-block: 24px;
+    margin-top: 42px;
+  }
+}
+@media (max-width: 480px) {
+  .mast nav {
+    gap: 12px;
+  }
+  .mast .wide {
+    display: none;
+  }
+  .mark strong {
+    font-size: 17px;
+  }
+  .mast nav {
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::after,
+  *::before {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.shelfbar {
+  display: flex;
+  align-items: center;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  overscroll-behavior-x: contain;
+}
+.shelfbar button {
+  position: relative;
+  display: block;
+  flex: 0 0 auto;
+  line-height: 1.5;
+  letter-spacing: 0.035em;
+}
+.shelfbar button[aria-pressed="true"] {
+  color: var(--red);
+  font-weight: 600;
+}
+.shelfbar button[aria-pressed="true"]::after {
+  content: "";
+  height: 2px;
+  background: currentColor;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+.volumes {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+#rolls {
+  gap: clamp(19px, 2.35vw, 40px);
+  color: #d6dccc;
+  font: 16px var(--serif);
+}
+#rolls button {
+  padding: 17px 0;
+}
+#toPhotos {
+  font: 13px var(--sans);
+  color: var(--muted);
+  flex-shrink: 0;
+}
+#stage {
+  position: relative;
+  height: clamp(342px, 52vh, 790px);
+  height: clamp(342px, 52svh, 790px);
+  overflow: hidden;
+  background-color: #151c19;
+  background-image: repeating-linear-gradient(
+    135deg,
+    #ffffff05 0px,
+    #ffffff05 1px,
+    transparent 1px,
+    transparent 6px
+  );
+}
+#stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  touch-action: none;
+}
+#stage canvas:active {
+  cursor: grabbing;
+}
+#stage canvas:focus-visible {
+  outline-offset: -4px;
+}
+#corner,
+#zoombar {
+  position: absolute;
+  bottom: 18px;
+  background: #132521e6;
+  color: var(--paper);
+  box-shadow:
+    0 0 0 1px #e6dcc32b,
+    0 6px 20px #2015072d;
+  display: flex;
+  align-items: center;
+  min-height: 38px;
+}
+#corner {
+  left: var(--pad);
+  padding: 0 15px;
+  pointer-events: none;
+  gap: 12px;
+}
+#corner span + span {
+  font: bold 17px var(--serif);
+  letter-spacing: 0.14em;
+  border-left: 1px solid #ffffff52;
+  padding-left: 12px;
+}
+#counter {
+  font-size: 12px;
+  color: var(--gold);
+}
+#zoombar {
+  right: var(--pad);
+}
+#zoombar button {
+  font-size: 13px;
+  min-width: 44px;
+  height: 40px;
+}
+#zoombar #less,
+#zoombar #more {
+  font: 21px/1 var(--sans);
+}
+#zoombar #wide {
+  padding-inline: 17px;
+  border-left: 1px solid #ffffff38;
+}
+#loading {
+  position: absolute;
+  top: 18px;
+  left: var(--pad);
+  padding: 3px 9px;
+  background: #132521e6;
+  color: var(--paper);
+  font-size: 13px;
+  pointer-events: none;
+}
+.overview {
+  padding-block: 17px 9px;
+}
+#navigator {
+  isolation: isolate;
+  position: relative;
+  height: clamp(37px, 4.25vw, 69px);
+  background: #0f1a16;
+  cursor: crosshair;
+  touch-action: none;
+  overflow: hidden;
+}
+#map {
+  height: 100%;
+  width: 100%;
+}
+#scope {
+  position: absolute;
+  box-shadow:
+    0 0 0 3300px #0e1c19a6,
+    inset 0 0 0 2px #ffedbf;
+  top: 0;
+  bottom: 0;
+  pointer-events: none;
+}
+#stopnav {
+  display: flex;
+  align-items: stretch;
+  gap: 16px;
+  font-size: 14px;
+}
+#stopnav > button {
+  font: 21px/44px var(--sans);
+  width: 36px;
+  flex-shrink: 0;
+}
+#stops {
+  flex-direction: row-reverse;
+  gap: clamp(11px, 1.6vw, 40px);
+  justify-content: safe center;
+  flex: 1;
+  color: #c1d0bf;
+  scrollbar-width: none;
+}
+#stops::-webkit-scrollbar {
+  display: none;
+}
+#stops button {
+  padding: 13px 0 12px;
+  font-size: 14px;
+}
+#stops button[aria-pressed="true"]::after {
+  bottom: 3px;
+}
+body.spread {
+  overflow: hidden;
+}
+body.spread #pictures {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  height: 100dvh;
+  width: 100%;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+}
+body.spread #stage {
+  flex: 1;
+  min-height: 160px;
+}
+body.spread .wrap {
+  width: 100%;
+}
+body.spread #toPhotos,
+body.spread #pictures > .wrap:first-child {
+  display: none;
+}
+.caption {
+  display: grid;
+  grid-template-columns: 1fr 1.8fr auto;
+  gap: clamp(24px, 3vw, 86px);
+  align-items: start;
+  padding-block: 33px 34px;
+  border-bottom: 1px solid var(--rule);
+}
+#work {
+  font-size: clamp(24px, 2.18vw, 40px);
+  line-height: 1.42;
+  margin-top: 7px;
+}
+#words {
+  max-width: 38em;
+  font: 18px/1.9 var(--serif);
+}
+#words .marginal {
+  display:grid;
+  grid-template-columns: 3.2em minmax(0,1fr);
+  align-items:baseline;
+}
+#words .marginal strong {
+  color:var(--red);
+  font-size:.8em;
+  letter-spacing:.12em;
+  font-weight:600;
+}
+#words .marginal + .marginal strong {
+  color:var(--bronze);
+}
+.source {
+  font-size: 14px;
+  color: var(--red);
+  line-height: 1.9;
+}
+.source p {
+  color: var(--muted);
+  font-size: 13px;
+  max-width: 256px;
+}
+#edits {
+  display: flex;
+  align-items: center;
+  gap: 4px 14px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  padding-top: 9px;
+  color: var(--bronze);
+}
+.compare {
+  padding: 28px 0 36px;
+  border-bottom: 1px solid var(--rule);
+}
+.compare h2,
+.compare p {
+  display: inline-block;
+}
+.compare p {
+  margin: 3px 0 0 14px;
+  color: var(--muted);
+  font-size: 14px;
+}
+#compare {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 2%;
+  margin-top: 18px;
+}
+#compare button,
+#grid button {
+  text-align: left;
+  white-space: normal;
+  display: block;
+  padding-bottom: 6px;
+}
+#compare button canvas,
+#grid img {
+  width: 100%;
+  aspect-ratio: 1.86;
+  object-fit: cover;
+  background: #e3d9c3;
+  margin-bottom: 9px;
+}
+#compare button canvas {
+  aspect-ratio: 1.54;
+  height: auto;
+}
+#compare button span {
+  font: 600 16px/1.5 var(--serif);
+}
+#compare button small {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+}
+#compare button:hover canvas,
+#grid button:hover img {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
+}
+.filters {
+  gap: 28px;
+  font-size: 15px;
+  border-block: 1px solid var(--rule);
+  margin-bottom: 26px;
+}
+.filters button {
+  padding: 11px 0;
+}
+#grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 27px 2.5%;
+}
+#grid button {
+  align-self: start;
+  font-family: var(--serif);
+  font-size: 16px;
+}
+#grid img {
+  object-fit: contain;
+  background: #252c23;
+}
+#grid img.ribbon {
+  height: auto;
+  object-fit: cover;
+}
+#grid button small {
+  font: 12px/1.2 var(--num);
+  color: var(--bronze);
+  margin-right: 8px;
+}
+#grid button[aria-pressed="true"] img {
+  outline: 3px solid var(--red);
+}
+.credits {
+  margin-top: 23px;
+}
+#movies {
+  border-bottom: 1px solid var(--rule);
+}
+.movie {
+  display: grid;
+  grid-template-columns: 4em 1.1fr 1.02fr;
+  gap: 2.5%;
+  padding: 28px 0;
+}
+.movie:first-child {
+  padding-top: 4px;
+}
+.movie + .movie {
+  border-top: 1px solid var(--rule);
+}
+.movie header h3,
+.book h3 {
+  font-size: 22px;
+  line-height: 1.55;
+  margin-bottom: 5px;
+}
+.movie .ref,
+.book .ref {
+  margin-right: 9px;
+}
+.movie .date {
+  font-size: 13px;
+  color: var(--muted);
+}
+.movie .info {
+  font-size: 15px;
+  line-height: 1.88;
+}
+.movie .info p + p {
+  font-size: 14px;
+  padding-top: 8px;
+  color: var(--bronze);
+}
+#movies .mono {
+  font-size: 12px;
+  letter-spacing: 0.02em;
+}
+.filmline {
+  position: relative;
+  height: 13px;
+  background: #e0d6bf;
+  margin: 14px 0 7px;
+}
+.filmline i {
+  display: block;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #945934;
+}
+.filmline i:nth-child(2n) {
+  background: #b6894a;
+}
+.where {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  line-height: 1.66;
+}
+.where span:first-of-type {
+  color: var(--red);
+}
+.where span + span {
+  color: var(--muted);
+}
+.movie aside {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px 17px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: var(--bronze);
+}
+.kind {
+  font-size: 12px;
+  color: var(--muted);
+  padding-top: 6px;
+}
+#books {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 5%;
+}
+.book {
+  overflow-wrap: anywhere;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--rule);
+}
+.book .meta {
+  margin-bottom: 7px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.book h3 {
+  font-size: 20px;
+  text-wrap: pretty;
+}
+.book .location {
+  font-size: 13px;
+  margin-bottom: 7px;
+  color: var(--bronze);
+}
+.book:target,
+.movie:target {
+  animation: point 2.9s ease-out;
+}
+@keyframes point {
+  from {
+    background: #ecdcb8;
+  }
+  to {
+    background: transparent;
+  }
+}
+#sources {
+  margin-top: 40px;
+}
+#sources nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 20px;
+  color: var(--red);
+  margin-top: 11px;
+}
+@media (max-width: 1010px) {
+  .caption {
+    grid-template-columns: 1fr 2fr;
+    gap: 18px 32px;
+  }
+  .source {
+    grid-column: 2;
+  }
+  .source p {
+    display: inline;
+    margin-right: 18px;
+  }
+  #grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  #stopnav {
+    gap: 9px;
+  }
+}
+@media (max-width: 780px) {
+  #rolls {
+    font-size: 15px;
+  }
+  #rolls button {
+    padding: 13px 0;
+  }
+  #stage {
+    height: clamp(232px, 45svh, 380px);
+  }
+  #stopnav > button {
+    width: 28px;
+  }
+  #words {
+    font-size: 16px;
+  }
+  .caption {
+    padding-block: 23px;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+  .caption .kicker {
+    font-size: 11px;
+    line-height: 1.65;
+  }
+  #work {
+    font-size: 24px;
+  }
+  #edits:empty {
+    display: none;
+  }
+  #compare {
+    display: flex;
+    overflow-x: auto;
+    gap: 17px;
+    padding: 3px;
+    scroll-snap-type: x proximity;
+  }
+  #compare button {
+    flex: 0 0 38%;
+    scroll-snap-align: start;
+  }
+  .compare p {
+    display: block;
+    margin: 6px 0 0;
+  }
+  #grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 19px 4%;
+  }
+  #grid button {
+    font-size: 14px;
+  }
+  #grid button small {
+    display: block;
+    margin-bottom: 4px;
+  }
+  .movie {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .kind {
+    display: inline;
+  }
+  #books {
+    grid-template-columns: 1fr;
+  }
+  #movies h3,
+  #books h3 {
+    font-size: 19px;
+  }
+  .filters {
+    gap: 22px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 590px) {
+  #toPhotos {
+    display: none;
+  }
+  #zoombar button {
+    min-width: 39px;
+  }
+  #zoombar #wide {
+    padding-inline: 11px;
+  }
+  #corner {
+    padding: 0 9px;
+    gap: 6px;
+    max-width: 36%;
+    white-space: nowrap;
+  }
+  #corner span + span {
+    font-size: 14px;
+    letter-spacing: 0.025em;
+    padding-left: 6px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  #corner,
+  #zoombar {
+    bottom: 11px;
+  }
+  #counter {
+    font-size: 11px;
+  }
+  #rolls {
+    font-size: 14px;
+    gap: 18px;
+  }
+  #stops button {
+    font-size: 13px;
+  }
+  .overview {
+    padding-top: 12px;
+  }
+  #compare button {
+    flex-basis: 46%;
+  }
+}
+@media (max-width: 365px) {
+  #corner span + span {
+    display: none;
+  }
+}
+@media (max-height: 510px) and (orientation: landscape) {
+  #stage {
+    height: 62svh;
+  }
+  .overview {
+    padding-top: 7px;
+  }
+  #navigator {
+    height: 24px;
+  }
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#note">跳到图说</a>
+<header class="wrap mast">
+ <a class="mark" href="../index.html"><span class="stamp" aria-hidden="true">汴<br>河</span><strong>清明上河图</strong><span class="sub">读卷与影像</span></a>
+ <nav aria-label="资料"><a href="../index.html">观片</a><a href="#pictures" aria-current="page">读卷</a><a href="#film">影像</a><a href="#shelf">文献</a></nav>
+</header>
+<main>
+<section class="dark" id="pictures" aria-label="原画浏览器">
+<div class="wrap">
+ <div class="volumes">
+   <div class="shelfbar" id="rolls" aria-label="选择画本">
+    <button data-roll="S01">宋本</button><button data-roll="M01">明人本</button><button data-roll="Q01">清院本</button>
+    <button data-roll="A05">大都会藏一</button><button data-roll="B10">大都会藏二</button>
+   </div>
+   <a class="num" id="toPhotos" href="#photos">全部图像 ↓</a>
+ </div>
+</div>
+<div id="stage">
+ <canvas id="scroll" tabindex="0" aria-label="画卷局部。拖动或按方向键平移，按加号和减号缩放。"></canvas>
+ <figure id="corner"><span id="counter" class="mono"></span><span id="place"></span></figure>
+ <div id="zoombar">
+  <button aria-label="缩小" title="缩小" id="less">−</button>
+  <button aria-label="适合高度" title="适合高度" id="reset">适高</button>
+  <button aria-label="放大" title="放大" id="more">＋</button>
+  <button id="wide" aria-label="切换大图" title="切换大图">展卷</button>
+ </div>
+ <p role="status" id="loading" hidden>载入中</p>
+</div>
+<div class="wrap overview">
+ <div id="navigator"><canvas id="map" aria-hidden="true"></canvas><div id="scope"></div></div>
+ <div id="stopnav">
+   <button id="onward" title="往左读" aria-label="下一处，往左读">←</button>
+   <div id="stops" class="shelfbar" aria-label="读图点"></div>
+   <button id="backward" title="往右读" aria-label="上一处，往右读">→</button>
+ </div>
+</div>
+</section>
+<noscript>读卷需要 JavaScript。也可打开 <a href="images/song.jpg">宋本原卷</a> 或 <a href="images.json">原图目录</a>。</noscript>
+<div class="wrap">
+<section class="caption" id="note" aria-live="polite">
+ <div><p id="code" class="kicker"></p><h1 id="work"></h1></div>
+ <div><p id="words"></p><div id="edits"></div></div>
+ <div class="source"><p id="byline"></p><a id="file" target="_blank" rel="noopener">查看原图 ↗</a>　<a id="source" target="_blank" rel="noreferrer">来源页 ↗</a></div>
+</section>
+<div class="compare">
+ <h2 class="song">同一座桥？</h2><p>从宋卷露在桥腹的梁头，看到后世摹本里平滑的拱弧。选一幅，回到上方细看。</p>
+ <div id="compare"></div>
+</div>
+<section id="photos">
+ <div class="headline">
+  <div><div class="kicker" id="imagecount"></div><h2>图像索引</h2></div>
+  <p>长卷按原图位置分段显示，可双指缩放或拖动总览框。在电脑上点一下画卷，用滚轮缩放，按方向键平移。馆藏分拍按来源排序，有重复的边缘，也有装裱、题字和卷后跋。清代摹本只作比较。</p>
+ </div>
+ <div class="shelfbar filters" id="types"></div>
+ <div id="grid"></div>
+ <p class="note credits" id="imagecredit"></p>
+</section>
+<section id="film">
+ <div class="headline"><div><div class="kicker" id="filmcount"></div><h2>影像笔记</h2></div><p>沿时间轴抽看公开节目。短线标出取样位置，右侧时码是建议复看区间。链接打开频道原页，片头广告可能使时码略有偏差。节目画面和声音均未收进影片。</p></div>
+ <div class="shelfbar filters" id="kinds"></div>
+ <div id="movies"></div>
+</section>
+<section id="shelf">
+ <div class="headline"><div><div class="kicker" id="textcount"></div><h2>馆藏与研究</h2></div><p>先看宋本，再看图版、模型与分歧。资料的图号、页码和取用范围标在各条之下。外部馆藏、论文和节目网页需要联网。</p></div>
+ <div class="shelfbar filters" id="topics"></div>
+ <div id="books"></div>
+</section>
+<aside id="sources" class="note">
+ <p>宋、明、清三卷及宋本局部取自 Wikimedia Commons，文件保留各自标记与原始色阶。不同数字图像的色差不代表古画的原色。两组大都会藏品分拍取自该馆开放馆藏，题签为本片的查图提示。全卷名称、署名及年代以馆藏记录为准。</p>
+ <nav><a href="images.json">原图清单与散列</a><a href="films.json">节目与采样秒数</a><a href="reading.json">书目网址</a><a href="guide.json">镜头参考表</a></nav>
+</aside>
+<footer class="foot"><span>清明上河图　<span class="mono">0.4</span>　读卷与影像</span><nav><a href="../index.html">回到影片</a><a href="#top">回到卷首 ↑</a></nav></footer>
+</div>
+</main>
+<script>const BOOK={"images":[{"id":"S01","title":"张择端本 · 长卷","file":"images/song.jpg","size":[38414,1800],"author":"北宋 · 张择端","publisher":"Wikimedia Commons","source":"https://commons.wikimedia.org/wiki/File:Alongtheriver_QingMing.jpg","original":"https://upload.wikimedia.org/wikipedia/commons/8/86/Alongtheriver_QingMing.jpg","sha256":"ad9ccd836874141c985c8db89589d7f6960719eda8281966646eb41a6ed02950","mark":"PD-Art","note":"自右向左读卷。先看河的起弯、船坞与岸线，再定位桥下漕船。"},{"id":"S02","title":"桥、船与看客","file":"images/crossing.jpg","size":[3600,1800],"author":"北宋 · 张择端","publisher":"Wikimedia Commons","source":"https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg","original":"https://upload.wikimedia.org/wikipedia/commons/4/43/Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg","sha256":"36a8c05f47a4bf21d81d9837e69dbcae427bb917af27f12268cae27ae6377618","mark":"PD-Art","note":"拱脚有岸，船身与桥斜交。栏杆外两条长绳和舱顶的支篙可辨。"},{"id":"S03","title":"桥前伞盖与店面","file":"images/market.jpg","size":[4206,1733],"author":"北宋 · 张择端","publisher":"Wikimedia Commons","source":"https://commons.wikimedia.org/wiki/File:%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9B%BE.jpg","original":"https://upload.wikimedia.org/wikipedia/commons/e/eb/%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9B%BE.jpg","sha256":"32d1b31ef144887c9e6730d9d17aea7f3156396364bdd2ddf4e272cff044abd8","mark":"PD-Art","note":"桥头前方的门楼、挑担、伞盖、屋脊与小船形成四层遮挡。"},{"id":"S04","title":"栏杆与摊棚","file":"images/bridge.jpg","size":[1876,1202],"author":"北宋 · 张择端","publisher":"Wikimedia Commons","source":"https://commons.wikimedia.org/wiki/File:Qingming_shanghe_tu_bridge.jpg","original":"https://upload.wikimedia.org/wikipedia/commons/e/ea/Qingming_shanghe_tu_bridge.jpg","sha256":"72e657a0a520f5eeb9ec9383cf77cc4bfd50f35a65d262f8857db02a70d872b1","mark":"PD-Art","note":"斜撑朝外，横条密排。伞下窄摊和行道间留出缝隙。"},{"id":"S05","title":"牵缆与泊船","file":"images/tow.jpg","size":[2292,1089],"author":"北宋 · 张择端","publisher":"Wikimedia Commons","source":"https://commons.wikimedia.org/wiki/File:Qingming_shanghe_tu_towboat.jpg","original":"https://upload.wikimedia.org/wikipedia/commons/6/6a/Qingming_shanghe_tu_towboat.jpg","sha256":"5c794a5f9e51d8784360b23097ed52e83ab7f52829112c47558255b52161fc6f","mark":"PD-Art","note":"观察曳索的弧垂、帆索扇形展开、船尾舵和舱檐的间断。"},{"id":"S06","title":"街面与檐下","file":"images/street.jpg","size":[1473,864],"author":"北宋 · 张择端","publisher":"Wikimedia Commons","source":"https://commons.wikimedia.org/wiki/File:Qingming_shanghe_tu_street.jpg","original":"https://upload.wikimedia.org/wikipedia/commons/7/7a/Qingming_shanghe_tu_street.jpg","sha256":"49184519454a66472d2440d243791f26deecdf6b2b22ef9249047acd4d1d049a","mark":"PD-old","note":"柜台、软帘、铺招和木构开间，借给桥头街面。"},{"id":"S07","title":"城门与人流","file":"images/gate.jpg","size":[1065,1308],"author":"北宋 · 张择端","publisher":"Wikimedia Commons","source":"https://commons.wikimedia.org/wiki/File:Qingming_shanghe_tu_gate_tower.jpg","original":"https://upload.wikimedia.org/wikipedia/commons/e/e9/Qingming_shanghe_tu_gate_tower.jpg","sha256":"9d78c828ef27b3f02fdb36d63315f4a9055cc80609ce367b4fcc8b6c73a4a9c6","mark":"PD-Art","note":"比较车辆和檐口比例。城门与桥分处长卷不同位置。"},{"id":"S08","title":"郊外柳株 · 黑白图","file":"images/bank.jpg","size":[3968,2232],"author":"北宋 · 张择端","publisher":"Wikimedia Commons","source":"https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_PRE_Restoration_Detail.jpg","original":"https://upload.wikimedia.org/wikipedia/commons/8/89/Along_the_River_During_the_Qingming_Festival_PRE_Restoration_Detail.jpg","sha256":"a08ccdfca43818f421960052660b027824faf290bb2f5a03963a6c8a0006c8af","mark":"PD-Art","note":"老树截顶后的分叉、短条与疏枝。图名沿用来源，不据此判断修复史。"},{"id":"M01","title":"明人本 · 对读","file":"images/ming.png","size":[21844,1109],"author":"明 · 佚名","publisher":"Wikimedia Commons","source":"https://commons.wikimedia.org/wiki/File:%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9B%BE%E5%8D%B7.png","original":"https://upload.wikimedia.org/wikipedia/commons/c/c6/%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9B%BE%E5%8D%B7.png","sha256":"47c7ab1f1c7fca1eaa55d30a397879086851f432b52e45640401ecd9da4f34ee","mark":"PD-Art","note":"另本。比较街角密度和桥式，避免移用其建筑为宋本实证。"},{"id":"Q01","title":"清院本 · 对读","file":"images/qing.jpg","size":[30000,926],"author":"清 · 陈枚、孙祜、金昆、戴洪、程志道","publisher":"Wikimedia Commons","source":"https://commons.wikimedia.org/wiki/File:QingMingShangHeTu_Big.jpg","original":"https://upload.wikimedia.org/wikipedia/commons/e/e9/QingMingShangHeTu_Big.jpg","sha256":"07a886d193a8dc56e0a1efe64da1e85694485d0186c3999a2a345b1c543ca433","mark":"PD-Art","note":"院画版本。明亮重彩与长街扩写仅作对读，影片以宋本决定空间。"},{"id":"A01","title":"佚名本 · 野渡","file":"images/met/DP120038.jpg","size":[4000,2353],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120038.jpg","sha256":"dbb27d7a6386241e7a397e801c1eef66cf1c265c9839f5b28a9690d440b0836a","mark":"Public Domain","note":"大都会艺术博物馆藏 47.18.1，分拍第 1 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"A02","title":"佚名本 · 村外舟行","file":"images/met/DP120039.jpg","size":[4000,2320],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120039.jpg","sha256":"c68806cf3489ca0ceb20bebd1836e4433f62da4cf14fcfc172384950a4ae5027","mark":"Public Domain","note":"大都会艺术博物馆藏 47.18.1，分拍第 2 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"A03","title":"佚名本 · 渡口舟楫","file":"images/met/DP120040.jpg","size":[4000,2317],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120040.jpg","sha256":"e3ea408c749d56452153d4fd88f56e798d56f0083b9d006ad0f4ea077725f9d9","mark":"Public Domain","note":"大都会艺术博物馆藏 47.18.1，分拍第 3 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"A04","title":"佚名本 · 两岸相望","file":"images/met/DP120041.jpg","size":[4000,2326],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120041.jpg","sha256":"0ea8a5ef5a7ab81528693ec895baa683c880528dca51466f09b6e22730df215b","mark":"Public Domain","note":"大都会艺术博物馆藏 47.18.1，分拍第 4 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"A05","title":"佚名本 · 桥侧泊船","file":"images/met/DP120042.jpg","size":[4000,2099],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120042.jpg","sha256":"c3cb0149b4d30f4f06523c3abfed38061837fb73026582b928bca0912f0b6798","mark":"Public Domain","note":"桥腹露出一圈浅色的弧面，桥外并泊数船。将它与宋本 S02 的梁头、桥侧箍木对看。"},{"id":"A06","title":"佚名本 · 上桥坡道","file":"images/met/DP120043.jpg","size":[4000,2326],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120043.jpg","sha256":"070c7296dc5761c2b2e6f3f0c121d002479176b0e9f67ee3ec68359a6e021da4","mark":"Public Domain","note":"坡道和街道连成斜线，铺棚沿坡道一边接一边。右侧与上一张有重叠。"},{"id":"A07","title":"佚名本 · 城垣与水门","file":"images/met/DP120044.jpg","size":[4000,2282],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120044.jpg","sha256":"41e82088ec2f1a9d8eb8925a38117b97fd4046196fb7626f7eff7f4fb6e381b7","mark":"Public Domain","note":"大都会艺术博物馆藏 47.18.1，分拍第 7 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"A08","title":"佚名本 · 入城长街","file":"images/met/DP120045.jpg","size":[4000,2299],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120045.jpg","sha256":"41219f55707d794320b55e70c82b9ed25dbace399e69e487810981c0b9bc8132","mark":"Public Domain","note":"大都会艺术博物馆藏 47.18.1，分拍第 8 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"A09","title":"佚名本 · 红楼门面","file":"images/met/DP120046.jpg","size":[1947,852],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120046.jpg","sha256":"2072f1ab48affdac892922e1ddb9449693f2da83a507098a73d515d1f91d5ac5","mark":"Public Domain","note":"大都会艺术博物馆藏 47.18.1，分拍第 9 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"A10","title":"佚名本 · 曲巷","file":"images/met/DP120047.jpg","size":[4000,2302],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120047.jpg","sha256":"725efe3077cdef0e8c38fb8569a085cc0460ba9d9ea0d9f80c7630ea216339c3","mark":"Public Domain","note":"大都会艺术博物馆藏 47.18.1，分拍第 10 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"A11","title":"佚名本 · 人群围聚","file":"images/met/DP120048.jpg","size":[4000,2299],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120048.jpg","sha256":"6ecd10901e3e810e7332438cdc000a49ba0d8b315d9b9f313123d1de9ed579ef","mark":"Public Domain","note":"大都会艺术博物馆藏 47.18.1，分拍第 11 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"A12","title":"佚名本 · 院墙与广场","file":"images/met/DP120049.jpg","size":[4000,2249],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120049.jpg","sha256":"8172f905a656344ff45a081c182e595dd1e4d3c056d39c28873d00a0c753d109","mark":"Public Domain","note":"大都会艺术博物馆藏 47.18.1，分拍第 12 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"A13","title":"佚名本 · 临场楼棚","file":"images/met/DP120050.jpg","size":[4000,2344],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120050.jpg","sha256":"1e39e3b68734b47ba99d493c379cecc6d6d9177f36528e98b24e52f04439b25f","mark":"Public Domain","note":"大都会艺术博物馆藏 47.18.1，分拍第 13 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"A14","title":"佚名本 · 空地仪仗","file":"images/met/DP120051.jpg","size":[4000,2353],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120051.jpg","sha256":"a813cb34d6d2f6249d376bb16f4af7aeb43e4bfe6d0f15cb9469763b07659537","mark":"Public Domain","note":"大都会艺术博物馆藏 47.18.1，分拍第 14 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"A15","title":"佚名本 · 台下观者","file":"images/met/DP120052.jpg","size":[4000,2174],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120052.jpg","sha256":"381fff991c49b0176430ac2dc9bc15a85a3e92a1dc1eafd9cc156f1705b98f6d","mark":"Public Domain","note":"大都会艺术博物馆藏 47.18.1，分拍第 15 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"A16","title":"佚名本 · 青山","file":"images/met/DP120053.jpg","size":[4000,2356],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120053.jpg","sha256":"268e658e3289f67a52a2702c5fae8609aaddebdb00476926b7f1013f2d93918c","mark":"Public Domain","note":"大都会艺术博物馆藏 47.18.1，分拍第 16 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"A17","title":"佚名本 · 山门","file":"images/met/DP120054.jpg","size":[4000,2353],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120054.jpg","sha256":"bd1084dbfab516eb81c43859c69738e56fd5593dae562321ae8630d0ff6d5171","mark":"Public Domain","note":"大都会艺术博物馆藏 47.18.1，分拍第 17 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"A18","title":"佚名本 · 归径","file":"images/met/DP120055.jpg","size":[4000,2329],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120055.jpg","sha256":"36334e8e47be2a5cf72bd049c210fa20a62d0880fad3a80bb51bbce7db069aa5","mark":"Public Domain","note":"大都会艺术博物馆藏 47.18.1，分拍第 18 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"A19","title":"佚名本 · 山路与行旅","file":"images/met/DP120056.jpg","size":[4000,2332],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120056.jpg","sha256":"169e4c74bde804e257344b6254218db534a2b8a8ca9ae1e535021068c5227895","mark":"Public Domain","note":"大都会艺术博物馆藏 47.18.1，分拍第 19 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"A20","title":"佚名本 · 卷后题字","file":"images/met/DP120057.jpg","size":[4000,2335],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/36048","accession":"47.18.1","credit":"From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947","original":"https://images.metmuseum.org/CRDImages/as/original/DP120057.jpg","sha256":"193d5657b918d0b543ecb202f1aa5569bb87dc37a1d3b741f8eea9f11d4ce466","mark":"Public Domain","note":"大都会艺术博物馆藏 47.18.1，分拍第 20 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B01","title":"仿仇英本 · 装帧与系带","file":"images/met/DP165338.jpg","size":[2902,4000],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165338.jpg","sha256":"8c7e7a78fb80948d7a2eadcff8a3cd5858879d6648fe3a4a854dcf6628fcdf4c","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 1 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B02","title":"仿仇英本 · 展卷","file":"images/met/DP165339.jpg","size":[4000,2577],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165339.jpg","sha256":"4ebf6b6215090f72c8d4520dc2f09f166df362e76335a71e78428c4d737c513c","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 2 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B03","title":"仿仇英本 · 画前装裱一","file":"images/met/DP165340.jpg","size":[4000,2577],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165340.jpg","sha256":"4d5f361dde01557109ffce8c908bca7307d986798bb543f259df1d06b78a6d49","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 3 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B04","title":"仿仇英本 · 画前装裱二","file":"images/met/DP165341.jpg","size":[4000,2577],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165341.jpg","sha256":"ca260a101f5e523716a62ac5a59dad968217112496abce7a449b4dfb96e098e9","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 4 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B05","title":"仿仇英本 · 题字与远山","file":"images/met/DP165342.jpg","size":[4000,2138],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165342.jpg","sha256":"cb1677fc248a8ca0f8e01f7f2887705bfda8a6451ef0797d63dd891f648581ba","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 5 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B06","title":"仿仇英本 · 山石柳岸","file":"images/met/DP165343.jpg","size":[4000,2103],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165343.jpg","sha256":"4f3553ad90b9deeb8385dc52e7bd68da12b9ab7b4c9b22c6daf5f9bd6f4f6180","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 6 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B07","title":"仿仇英本 · 村道与屋舍","file":"images/met/DP165344.jpg","size":[4000,2094],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165344.jpg","sha256":"ea7a12a332d9a289750b63055ebe85e8ba842995de42f01e0dc0a03bf717bc44","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 7 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B08","title":"仿仇英本 · 大船与人群","file":"images/met/DP165345.jpg","size":[4000,2121],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165345.jpg","sha256":"8ddac2cbf96805bc49ba3d97b606885433f744a4660107e21b24edba4ea1d123","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 8 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B09","title":"仿仇英本 · 河中船影","file":"images/met/DP165346.jpg","size":[4000,2131],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165346.jpg","sha256":"84a446d7b732cc0f2d438760f9d7e9225f02c90b6ddb98f5cf4ca6bf682f8db1","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 9 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B10","title":"仿仇英本 · 拱桥两端","file":"images/met/DP165348.jpg","size":[3891,2027],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165348.jpg","sha256":"0b58ff16200faa3581725b22f77bc242a22b4369967d7cf0eebeb541863acafc","mark":"Public Domain","note":"船只在拱下错行。靠桥的屋顶和岸边成排的树身分出两路行人。"},{"id":"B11","title":"仿仇英本 · 城墙","file":"images/met/DP165349.jpg","size":[4000,2125],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165349.jpg","sha256":"8b96218039d51ea6f57f85ce4bbd96ce53193ae8077b092cbbad4dbd197a655c","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 11 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B12","title":"仿仇英本 · 城内街景","file":"images/met/DP165350.jpg","size":[4000,2121],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165350.jpg","sha256":"d7df538e5ffa50280930e8c99808299075244a53df330fc3416f16c792ea4e12","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 12 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B13","title":"仿仇英本 · 临河街巷","file":"images/met/DP165351.jpg","size":[4000,2128],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165351.jpg","sha256":"9304176b81b36c6ce769a7a43a473f8b596c3cdf9d2cbf2ddb227a6b11b17dc3","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 13 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B14","title":"仿仇英本 · 铺面","file":"images/met/DP165352.jpg","size":[4000,2078],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165352.jpg","sha256":"549a3cd3bb9388eaf32a2443449806025e9049a771856e6bf6a83325dbee98a1","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 14 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B15","title":"仿仇英本 · 仪仗与水岸","file":"images/met/DP165353.jpg","size":[4000,2090],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165353.jpg","sha256":"9c5719d4d02b96e4e08aaac139f1d0847ebc1e0be618dbd39842f7bb164e1b53","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 15 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B16","title":"仿仇英本 · 亭桥游船","file":"images/met/DP165354.jpg","size":[4000,2097],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165354.jpg","sha256":"084052edab615617c3271073d4440e9d0ea081abbcfd28a9558489d5e08c7e57","mark":"Public Domain","note":"卷末另有一座亭桥，桥间只一亭，远离前段的闹市。"},{"id":"B17","title":"仿仇英本 · 卷尾与题字","file":"images/met/DP165355.jpg","size":[4000,2095],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165355.jpg","sha256":"1249188dcbfdb129b5ea136974d62b36ccaddcd1bdbe3eecb5f36b17cf40a3af","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 17 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B18","title":"仿仇英本 · 题跋一","file":"images/met/DP165356.jpg","size":[4000,2105],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165356.jpg","sha256":"410bfe663a48d1f2508a9a26e25d8f1f53d52b999a8a5a6cc946213b621ed2ac","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 18 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B19","title":"仿仇英本 · 题跋二","file":"images/met/DP165357.jpg","size":[4000,2113],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165357.jpg","sha256":"ba322bc7fed5ae3830f9993b33ec6a539d868d4e0890694a6e34dfd67ace16b7","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 19 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B20","title":"仿仇英本 · 题跋三","file":"images/met/DP165358.jpg","size":[3999,2076],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165358.jpg","sha256":"9b9c0742bc8f9134f3da1c522d0195e3e820bb11ac06126a4c0358c6026fef27","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 20 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B21","title":"仿仇英本 · 题跋四","file":"images/met/DP165359.jpg","size":[4000,2064],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165359.jpg","sha256":"a5deae1c24005bcb90baa6807ff2762324a0e9288419312a5a44836d3018e0cc","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 21 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"},{"id":"B22","title":"仿仇英本 · 卷末","file":"images/met/DP165360.jpg","size":[4000,2471],"author":"清 · 佚名","publisher":"The Metropolitan Museum of Art","source":"https://www.metmuseum.org/art/collection/search/51284","accession":"11.170","credit":"Rogers Fund, 1911","original":"https://images.metmuseum.org/CRDImages/as/original/DP165360.jpg","sha256":"27ed60b5ffc9759f6f19d6662c0e98be23f71165e4c2f76a72d3529afe2096a9","mark":"Public Domain","note":"大都会艺术博物馆藏 11.170，分拍第 22 张。按馆方图片顺序收录，保留装裱与拍摄边缘。"}],"reading":[{"id":"R01","by":"故宫博物院","title":"张择端清明上河图卷","at":"藏品条目","note":"宋本长卷的基本资料。将行旅、桥市、城廓分段，明确中段大船与木桥的关系。馆方用“上土桥”，本文沿用常见的“虹桥”。","url":"https://www.dpm.org.cn/collection/paint/228226.html"},{"id":"R02","by":"故宫博物院","title":"数字文物库 · 新00087177","at":"藏品号","note":"馆藏定位与画面次序。离线图库的图来自 Wikimedia Commons，色阶与馆方图像可能有别。","url":"https://digicol.dpm.org.cn/cultural/detail?id=4e1f69d35f7d419e9f1269e3a5fa2271"},{"id":"R03","by":"故宫博物院","title":"故宫名画记 · 清明上河图卷","at":"数字浏览","note":"对照卷中不同河段、船型和人物的相对位置。","url":"https://minghuaji.dpm.org.cn/paint/detail?id=592d80e225aac624977fee2e19452c1f&topicType=12"},{"id":"R04","by":"故宫博物院 · 余辉","title":"北宋张择端《清明上河图》揭秘","at":"图 13、20、21、29、30、43","note":"斜渡、牵缆、垂绳、栏上围观以及桥头摊位。讲者推测纤夫未能及时放松牵索。影片不替画中人物断定责任。","url":"https://www.dpm.org.cn/forum_detail/99722.html"},{"id":"R05","by":"哥伦比亚大学 · Asia for Educators","title":"Song Scroll Pin Information","at":"注记 2—9、13—14","note":"尾舵、拱梁、行人援手与桥旁标杆。此处把偏航联系到水流，与故宫讲座对读。","url":"https://afe.easia.columbia.edu/songdynasty-module/downloads/song_scroll_pin_information.pdf#page=1"},{"id":"R06","by":"故宫博物院 · 唐寰澄","title":"《清明上河图》上汴水贯木拱虹桥","at":"文章介绍","note":"桥跨采用贯木拱思路。馆方页是研究介绍，具体的尺寸估算来自下一项。","url":"https://www.dpm.org.cn/study_detail/100191.html"},{"id":"R07","by":"福州大学 · Y. Yang、B. Chen、J. Gao","title":"Timber arch bridges in China","at":"ARCH’07 · 页 171—172 图 1、2","note":"19.2 米和 8 至 9 米为论文估算的长度与宽度。两组分别 11 道四折、10 道三折，横向穿木 5 根。建模取可读的近似中心线。","url":"https://arch-bridges.fzu.edu.cn/__local/F/10/B5/70B4209DD254DA520D1E0F9D444_BCBC369B_1CC21D.pdf?e=.pdf#page=1"},{"id":"R08","by":"Liu Yan","title":"Structure, Construction and Craftsmanship of the Timber Woven-Arch Bridge in China","at":"页 1、5","note":"比较画中的贯木拱与现存木拱廊桥，区分拱架、上部建筑和纵向分段方法。","url":"https://www.intrans.iastate.edu/wp-content/uploads/sites/12/2019/03/LiuYan.StructureConstruction-and-Craftsmanship-Timber-Woven-Arch-Bridge-in-China.s.pdf#page=1"},{"id":"R09","by":"Yan Yang 等 · JSCE","title":"The Origin of Timber Arch Bridges in China","at":"桥型比较","note":"研究中有多种关于桥型演变的观点。闽浙的实物仅作尺度和搭接的参照。","url":"https://www.jstage.jst.go.jp/article/journalofjsce/2/1/2_54/_pdf/-char/ja#page=4"},{"id":"R10","by":"上海交大 · 董浩云航运博物馆","title":"梦回汴京认归帆","at":"展览照片","note":"木质船模的舷侧层板、窗格、卷起的舱顶遮蔽。客船和工作船分别处理。","url":"https://maritimemuseum.sjtu.edu.cn/info/1021/4271.htm"},{"id":"R11","by":"上海交通大学","title":"《清明上河图》里的汴河船模特展","at":"制作与陈列","note":"读船模骨架和展柜不同船只的上层形态，结合宋本的舷侧、舵与甲板。","url":"https://news.sjtu.edu.cn/zhxw/20211124/163383.html"},{"id":"R12","by":"故宫博物院","title":"宋本店招图像汇集","at":"图二三一 · PDF","note":"比较悬牌、横匾和布幌的高低层次。片中的铺面位置有重组。","url":"https://www.dpm.org.cn/Uploads/File/2020/05/13/u5ebbc4b48778f.pdf#page=11"},{"id":"R13","by":"香港教育局","title":"从《清明上河图》看北宋的城市","at":"交通与贸易图例","note":"桥、码头和陆路相连。把桥口留下的通道同时交给挑担者、车与牲畜。","url":"https://www.edb.gov.hk/attachment/sc/curriculum-development/kla/pshe/references-and-resources/chinese-history/ancient_artifacts/Chapter11_sc.pdf#page=2"},{"id":"R14","by":"台北故宫 · 数字典藏","title":"清院本清明上河图","at":"故画 1100","note":"清代五位院画家的合作版本。供对读，并非张择端宋卷。","url":"https://digitalarchive.npm.gov.tw/Collection/Detail?dep=P&id=3782"},{"id":"R15","by":"PBS · NOVA","title":"Secrets of Lost Empires II · China Bridge","at":"节目文字记录","note":"阅读复建如何反复试装三折、四折拱与横木。仅查阅文字。","url":"https://www.pbs.org/wgbh/nova/transcripts/27fbchina.html"},{"id":"R16","by":"UNESCO · ICH","title":"Traditional design and practices for building Chinese wooden arch bridges","at":"项目资料与影片入口","note":"当代木拱桥营造技艺的记录，提供进一步观看入口。","url":"https://ich.unesco.org/en/RL/traditional-design-and-practices-for-building-chinese-wooden-arch-bridges-02156"},{"id":"R17","by":"哥伦比亚大学 · Asia for Educators","title":"A Walkthrough of the Qingming Scroll","at":"教学影片索引","note":"原卷导读的另一条路径。这里只列节目页，具体注记使用 R05 的文字版。","url":"https://video.afe.easia.columbia.edu/playlist/song-dynasty-module-guide/module-and-scroll-1/"},{"id":"R18","by":"台北故宫","title":"清明上河图 · 故宫新媒体艺术展","at":"展览说明","note":"比较清院本的分段展示与数字演绎思路。","url":"https://www.npm.gov.tw/Exhibition-Content.aspx?l=1&sno=04010404"},{"id":"R19","by":"故宫博物院","title":"石渠宝笈特展 · 清明上河图卷","at":"展览图录","note":"用馆方图录交叉核对卷幅、时代和著录信息。","url":"https://www.dpm.org.cn/vr/stone-moat/wyd_17.html"},{"id":"R20","by":"上海市文化和旅游局 · 邵琦","title":"多媒体版《清明上河图》在线导赏","at":"虹桥与画中人","note":"同一件事分别落在船工、看客和主动相助的人身上。可对照影像 V01 看人群如何引导视线。","url":"https://whlyj.sh.gov.cn/yshd/20220415/74e46bc55a514dbcbbaddb38ec56a11e.html"},{"id":"R21","by":"台北故宫 · 文章","title":"细读清明上河图","at":"图六 · 虹桥","note":"从卷中辨识船具、船员分工与桥面活动。读图时先顺桅索向上看桥，再顺下垂的绳子回到船舷。","url":"https://www.npm.edu.tw/NewChineseArtDownload.ashx?bid=2539#page=2"},{"id":"R22","by":"澎湃新闻 · 来撩设计","title":"《清明上河图》中的木结构“汴水虹桥”是如何建造的？","at":"汴水虹桥透视图、两套拱架示意","note":"把侧面与桥腹透视对读，观察相邻梁端交错的位置。结构参数仍参见 R07。","url":"https://m.thepaper.cn/newsDetail_forward_2061698"},{"id":"R23","by":"美国国立亚洲艺术博物馆 · 弗利尔藏","title":"Spring festival on the river","at":"F1915.2","note":"另一幅十八世纪《清明上河图》摹本，作为后世流传的补充目录，未用于定尺。","url":"https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1915.2/"},{"id":"R24","by":"纽约大都会艺术博物馆","title":"清佚名《清明上河图》卷","at":"47.18.1 · 馆藏图 A01 至 A20","note":"同一桥段出现弧形桥洞、桥头棚屋、数条高翘的船。分拍有重叠，桥边看两张相邻照片 A05 和 A06。","url":"https://www.metmuseum.org/art/collection/search/36048"},{"id":"R25","by":"纽约大都会艺术博物馆","title":"清佚名仿仇英《清明上河图》卷","at":"11.170 · 馆藏图 B01 至 B22","note":"同题图卷的另一种面貌。沿馆方分拍次序浏览，可观察色彩、楼层和船型的变化。","url":"https://www.metmuseum.org/art/collection/search/51284"}],"films":[{"id":"V01","title":"解密《清明上河图》","program":"文明之旅 · 余辉","publisher":"央视网","kind":"核心","date":"2013/06/29","duration":2538.0,"url":"https://tv.cctv.com/2013/06/29/VIDE1372482121967652.shtml","at":"09:40—11:59　39:20—40:15","observed":"局部推近后换到平面示意。约 11:05，船轴斜向桥面，桥侧垂绳，行道中间还夹着两股人流。","design":"把桅的转动、船首横移、旁观者探身放在同一段时间，压缩船与桥的距离。","samples_s":[84,296,507,521,550,580,600,625,644,665,680,698,705,719,727,744,931,1142,1354,1566,1777,1989,2201,2320,2340,2360,2370,2380,2390,2400,2405,2411,2412,2415,2420,2430]},{"id":"V02","title":"北宋真迹《清明上河图》","program":"百家讲坛 · 国宝迷踪","publisher":"央视网","kind":"核心","date":"2019/01/26","duration":501.0,"url":"https://tv.cctv.com/2019/01/26/VIDEOvxtZBHQqQratlzEhlgr190126.shtml","at":"03:00—03:24","observed":"从泊船、河面过渡到虹桥和桥头铺面，舟楫先密后疏。","design":"允许开场机位看到主船后的泊船群。前后船型和索具数量要分开。","samples_s":[16,58,100,142,159,164,168,172,176,180,183,184,188,192,196,200,204,225,267,309,350,392,434,476]},{"id":"V03","title":"清明上河图","program":"央视网 · CCTV-10","publisher":"央视网","kind":"核心","date":"2010/04/27","duration":2269.0,"url":"https://tv.cctv.com/2010/04/27/VIDE1355592944448465.shtml","at":"07:27—07:48　26:28","observed":"放大镜将岸上的人和一小段河流分离出来。后段能看到柳干在低处截断又生枝。","design":"用景深和前景的遮挡组织局部。柳冠露出枝骨。","samples_s":[75,264,414,430,447,453,454,460,468,476,484,492,500,508,516,643,832,1021,1210,1399,1588,1777,1967,2156]},{"id":"V04","title":"跨溪成虹","program":"新闻调查","publisher":"央视网","kind":"核心","date":"2024/01/13","duration":2623.8,"url":"https://tv.cctv.com/2024/01/13/VIDEdv0LiSD1IIJP3yEmcEYk240113.shtml","at":"08:41—09:36","observed":"从图卷切到梁架和船头细节，在 09:16 后一度落到与河面很近的视点。","design":"船上看桥时，最先经过的是栏影和梁端，然后才是密集的拱腹。","samples_s":[87,306,521,524,526,531,536,541,546,551,556,561,566,571,576,743,962,1180,1399,1618,1836,2055,2273,2492]},{"id":"V05","title":"故宫新设互动展演，观众走进“清明上河图”","program":"中国新闻","publisher":"央视网","kind":"核心","date":"2018/05/18","duration":24.0,"url":"https://tv.cctv.com/2018/05/18/VIDEcOFDBBbLJpW4fU0c61H6180518.shtml","at":"00:08—00:21","observed":"展场里的原卷、局部和立体街面连续出现，观众身高帮助判断铺面尺度。","design":"镜头从长卷般的俯视过渡到行人视高。未采用展览影像。","samples_s":[0,2,4,6,8,10,13,15,17,19,21,23]},{"id":"V06","title":"画说古都 · 梦华之城开封","program":"国宝档案","publisher":"央视网","kind":"核心","date":"2018/09/21","duration":818.0,"url":"https://tv.cctv.com/2018/09/21/VIDEehiBP3Hgs77YbyFCGn9z180921.shtml","at":"00:27　01:35　09:33　11:50","observed":"开卷、街市与桥湾局部之后，节目也展示了今天的桥景。","design":"把现代仿建和宋画分开。桥体和街面的位置以宋卷为准。","samples_s":[27,95,163,232,300,368,437,505,573,642,710,778]},{"id":"V07","title":"中国泰顺木拱桥","program":"留住手艺","publisher":"央视网","kind":"工艺","date":"2012/09/12","duration":598.0,"url":"https://tv.cctv.com/2012/09/12/VIDE1355145710124963.shtml","at":"03:12—03:42","observed":"工匠用模型说明拱架。03:30 后的斜仰镜可见横木截面与交替受托的直梁。","design":"只比较直木交搭的视觉关系，不把闽浙廊屋套在汴河上。","samples_s":[19,69,119,169,174,180,186,192,198,204,210,216,219,222,228,234,240,269,319,369,419,469,519,569]},{"id":"V08","title":"中国古建史话（一）· 木拱廊桥 1","program":"地理·中国","publisher":"央视网","kind":"工艺","date":"2024/08/22","duration":1734.84,"url":"https://tv.cctv.com/2024/08/22/VIDEGLNQs8yhNPqsLL94oGSv240822.shtml","at":"08:11　22:24—22:46","observed":"22:38 和 22:40 在拱底沿纵向看梁间明暗，随后是跨溪全貌。","design":"把桥底的梁缝和端部磨损留给低机位。廊桥护墙未采用。","samples_s":[57,202,346,491,636,780,925,1069,1214,1344,1346,1348,1350,1352,1354,1356,1358,1360,1362,1364,1366,1503,1648]},{"id":"V09","title":"川江魂 · 遥远的呐喊（一）","program":"平凡匠心","publisher":"央视网","kind":"动作","date":"2021/07/17","duration":719.84,"url":"https://tv.cctv.com/2021/07/17/VIDEw9uQ6caZDRChhERTLAVZ210717.shtml","at":"04:19—04:29","observed":"旧影中的船工从直臂执杆、屈髋前压到起身回杆。前后排在同一次发力中略有错开。","design":"船工按各自的支点移重心，手随杆走。这里的水域、年代与宋画不同。","samples_s":[23,83,143,203,258,259,260,261,262,263,264,265,266,267,268,269,323,383,443,503,563,623,683]},{"id":"V10","title":"汉水安康（二）· 天生水运","program":"探索发现","publisher":"央视网","kind":"动作","date":"2016/10/14","duration":2351.0,"url":"https://tv.cctv.com/2016/10/14/VIDE3UHCbDvlazVWcctn5QSe161014.shtml","at":"37:05—37:30","observed":"小船在水边扶正，两人抬起构件，手从上方稳定转到近舷系结。","design":"用于索具与手势的接触研究。此处是小型模型演示，不能推算实船尺寸。","samples_s":[78,274,470,666,862,1058,1255,1451,1647,1843,2039,2210,2215,2220,2225,2230,2233,2235,2238,2240,2243,2246,2250]},{"id":"V11","title":"大运河（36）· 老船工眼中的运河变迁","program":"远方的家","publisher":"央视网","kind":"水面","date":"2020/12/14","duration":614.16,"url":"https://tv.cctv.com/2020/12/14/VIDE4vaOpSjl0MfSicz7OlTf201214.shtml","at":"00:20　02:02—02:54","observed":"远看开阔河面流速难辨，靠近闸边可见回流区亮痕。","design":"近船处叠弧状细浪，远水留白。闸体为现代设施。","samples_s":[20,71,122,174,225,276,327,378,429,481,532,583]}],"span":1536,"rolls":["S01","M01","Q01"],"stops":[{"image":"S01","title":"郊野","x":36500,"y":898,"zoom":1.06,"note":"卷子从右侧展开。先找到几个人赶着牲畜穿过枯树，下面另有一座小桥。画幅留给田野的空处很多。"},{"image":"S01","title":"截柳","x":32520,"y":910,"zoom":1.05,"note":"树干在低处结成瘤状，细条从顶端向四周散开。影片给岸边的树做了不同高度的截口。"},{"image":"S01","title":"土路","x":30080,"y":978,"zoom":1.24,"note":"树后小路、路边屋舍与前面的人畜时隐时现。片中的桥头街也保留了屋檐下的阴影。"},{"image":"S01","title":"靠岸","x":27190,"y":1040,"zoom":1.04,"note":"从船尾外伸的长木，一直看到船边的人，再往岸上找堆放货物的地方。"},{"image":"S01","title":"舱篷","x":25330,"y":850,"zoom":1.43,"note":"遮篷、舷板、半露的舱格贴着堤岸排开。漕船舱顶采用分片扎束的轮廓，码头的船则各留一段敞口。"},{"image":"S01","title":"纤索","x":23150,"y":545,"zoom":1.16,"note":"沿桅杆伸出的弧线向左找，细索经过几层舱篷上方，一路引向树下的纤夫。镜头里的牵缆队取自这处水岸。"},{"image":"S01","title":"疏水","x":21500,"y":980,"zoom":1.1,"note":"两棵柳树遮住近岸，水面大块留空。过桥之后，镜头给船舵后的水纹留了四秒。"},{"image":"S01","title":"斜船","x":20070,"y":465,"zoom":1.81,"note":"从船尾宽舵向前找，船身与桥斜交。把画中一刻展开成七十秒时，船头如何摆正是影片的动作设定。"},{"image":"S01","title":"虹桥","x":19340,"y":795,"zoom":1.09,"note":"先看栏外伸手的人，再看桥洞里的几道梁。顺着绳子往下，就能在同一眼里读到船上的人。"},{"image":"S01","title":"桥市","x":18320,"y":732,"zoom":1.42,"note":"桥面两侧挤着伞与小摊，中间还有迎面而来的行人。留出的路面决定了片中肩舆和驮畜的走向。"},{"image":"S01","title":"酒楼","x":17065,"y":1130,"zoom":1.51,"note":"在瓦脊之间找一座插满长杆的门楼。悬幌、门面、货案各占一层，招牌从人群头顶露出来。"},{"image":"S01","title":"河曲","x":15400,"y":567,"zoom":1.29,"note":"河岸向上折去，船只藏在树和屋顶后面。镜头中远处的河湾和城屋也分了几层。"},{"image":"S01","title":"街檐","x":12600,"y":890,"zoom":1.14,"note":"房檐转折后是巷口。顺着下方一排瓦顶向上走，见到院落和树梢。"},{"image":"S01","title":"车队","x":9920,"y":1040,"zoom":1.48,"note":"路旁的柳枝贴近车厢顶篷。车轮和行人并排出现，给车体与人身的相对大小提供参照。"},{"image":"S01","title":"城门","x":7050,"y":864,"zoom":1.08,"note":"由门洞看到城内行列。城门与木桥在卷中相隔甚远，片中缩短了沿街距离。"},{"image":"S01","title":"城中","x":3570,"y":840,"zoom":1.13,"note":"人群散开又聚起。沿街门面和幌子的高低各异，屋内阴影里也有人。"},{"image":"S01","title":"收卷","x":1870,"y":910,"zoom":1.03,"note":"画面的左端又回到几株树、街旁屋檐和来往行人。此处可见扫描图的装裱边。"},{"image":"M01","title":"山野","x":19740,"y":550,"zoom":1.01,"note":"明人本以青绿山石起笔。对读时留意空地与点景人物之间的尺度。"},{"image":"M01","title":"朱栏","x":17210,"y":676,"zoom":1.08,"note":"曲折的朱栏跨水而过。红色的线把两岸和近处水面连起来。"},{"image":"M01","title":"拱桥","x":11730,"y":573,"zoom":1.05,"note":"桥体呈连续的拱弧，桥口还有棚屋。对照宋本，留意桥头街、行人与泊舟之间的不同距离。"},{"image":"M01","title":"城垣","x":8800,"y":533,"zoom":1.08,"note":"沿城墙向上读，门楼和跨水的城墙把画面分成两块。"},{"image":"M01","title":"楼市","x":4470,"y":577,"zoom":1.03,"note":"楼面开敞，檐口与街道重叠。这里的大块红墙只用来辨认画本的差别。"},{"image":"Q01","title":"江天","x":27850,"y":483,"zoom":1,"note":"清院本从开阔的水域与田野开始。沿水边的弧线，向左转入村舍。"},{"image":"Q01","title":"舟楫","x":24400,"y":470,"zoom":1.04,"note":"小船停在浅岸附近，远水还有帆影。比照前、中、远三层景物的明暗。"},{"image":"Q01","title":"拱桥","x":19620,"y":500,"zoom":1.08,"note":"一条很高的拱线跨过河道。将两端岸路、单独的舟船和纤细立杆，与宋本画面逐一对照。"},{"image":"Q01","title":"水门","x":16020,"y":478,"zoom":1.01,"note":"水陆城门在同一段并列，城墙沿斜向延伸。"},{"image":"Q01","title":"长街","x":11020,"y":546,"zoom":1.08,"note":"一段长街穿过连续的屋瓦，空地与院落交替出现。"},{"image":"Q01","title":"园池","x":4200,"y":505,"zoom":1.03,"note":"亭阁、山石与池水构成另一段叙事。返回宋本可以再看画面主题如何变化。"}],"shots":[{"slug":"brook","name":"野水疏林","number":"01","refs":["S01","R01"],"stop":0,"x":36530,"y":945,"width":2460,"view":"卷首的树下横着小桥，桥后有一行驮畜。","added":"由桥面移到远处的土路。"},{"slug":"train","name":"五驴上路","number":"02","refs":["S01"],"stop":0,"x":36482,"y":801,"width":1030,"view":"沿树干两侧数过去，驴队排成一线，人跟在后头。","added":"按前后间距排出五头驴的步子。"},{"slug":"hoof","name":"驮筐","number":"03","refs":["S01"],"stop":0,"x":36356,"y":779,"width":590,"view":"驴背两边挂着编筐，货物高过筐口。","added":"贴着土路抬高视线，让驮筐随步子起伏。"},{"slug":"hamlet","name":"茅檐深处","number":"04","refs":["S01"],"stop":1,"x":34210,"y":722,"width":2320,"view":"路边的茅屋、树干和篱墙错落相接。","added":"隔着近处的树干，目送驴队进村。"},{"slug":"copse","name":"截柳","number":"05","refs":["S01"],"stop":1,"x":32264,"y":884,"width":1810,"view":"老柳顶端分出一丛丛细枝，穿过树隙能看见村路。","added":"从树的近处望向轿子来的方向。"},{"slug":"sedan","name":"轿前轿后","number":"06","refs":["S01"],"stop":2,"x":30910,"y":480,"width":974,"view":"小轿的顶上插了枝条，前后各有轿夫。","added":"让两肩一同起落，轿帘稍后才摆回来。"},{"slug":"retinue","name":"随行","number":"07","refs":["S01"],"stop":2,"x":30956,"y":340,"width":1240,"view":"轿后有人挑担，有人骑着驴。","added":"跟着前面的担子走，待后面的人赶上。"},{"slug":"byway","name":"村路出柳","number":"08","refs":["S01"],"stop":2,"x":30263,"y":1360,"width":1840,"view":"另一队人从村舍旁经过，近处有人牵着驮畜。","added":"两队人错身时，视线越过屋角去找水面。"},{"slug":"inlet","name":"水口","number":"09","refs":["S01"],"stop":3,"x":27850,"y":973,"width":2440,"view":"岸上的棚屋和水边篷船挨在一起。","added":"从柳梢后露出船舱和通往岸上的跳板。"},{"slug":"rope","name":"系舟","number":"10","refs":["S01"],"stop":3,"x":27792,"y":1031,"width":936,"view":"绳索从船上斜伸到岸边，旁边是一块窄板。","added":"水面起伏，系在木桩上的绳子随之松紧。"},{"slug":"plank","name":"跳板","number":"11","refs":["S01"],"stop":3,"x":28127,"y":1067,"width":1310,"view":"从两船之间伸出的跳板，一头搭在岸上。","added":"让背包的脚夫沿板走上岸。"},{"slug":"stack","name":"卸包","number":"12","refs":["S01"],"stop":3,"x":28112,"y":864,"width":730,"view":"有人弓背扛包，地上已经码好几排。","added":"把一包货从肩上卸到地面。"},{"slug":"tally","name":"点货","number":"13","refs":["S01"],"stop":3,"x":28005,"y":754,"width":1030,"view":"货包上坐着一个伸手比划的人。","added":"给他一个指点方向的动作。所指何事，画中未明。"},{"slug":"tables","name":"棚下歇脚","number":"14","refs":["S01"],"stop":3,"x":27560,"y":701,"width":1290,"view":"临河的敞棚下放着方桌和条凳。","added":"让端盘人从桌边走过，在桌角停下。"},{"slug":"moored","name":"首尾相接","number":"15","refs":["S01"],"stop":4,"x":25880,"y":690,"width":2350,"view":"沿岸的船首尾相望，篷顶有高有低。","added":"顺水面穿过一排停船。"},{"slug":"rigging","name":"理索","number":"16","refs":["S01"],"stop":5,"x":24022,"y":752,"width":1480,"view":"几艘船挨在一起，桅杆下方盘着粗索。","added":"跟随船工的手，看绳子理顺、盘起。"},{"slug":"cable","name":"长纤","number":"17","refs":["S01"],"stop":5,"x":23376,"y":413,"width":1830,"view":"一根长线越过船篷，从桅上一直牵向岸边。","added":"沿线越过旁船，找出岸上的人。"},{"slug":"pull","name":"柳下行纤","number":"18","refs":["S01"],"stop":6,"x":22200,"y":929,"width":1850,"view":"岸柳下几个人俯着身，肩头接着长纤。","added":"排出四个人先后落脚的节奏。"},{"slug":"reach","name":"汴水来舟","number":"19","refs":["S01","S05","R10","V02","R01"],"stop":4,"x":23850,"y":750,"width":2710,"view":"沿汴河岸线望去，篷船和瓦屋排成两列。","added":"从水面重新交代漕船的位置。"},{"slug":"tow","name":"牵缆","number":"20","refs":["S01","S05","S08","R04","V03","V09"],"stop":5,"x":22253,"y":951,"width":1280,"view":"长纤的另一头连到柳下的纤夫。","added":"将相隔一段水路的牵缆和过桥接成一趟行程。"},{"slug":"hull","name":"橹声","number":"21","refs":["S01","S02","S05","V09","R11"],"stop":7,"x":19986,"y":738,"width":1344,"view":"斜船舷边伸出几柄长木，船工分立两处。","added":"贴近船舷看两柄木橹交替入水。挥桨的节奏由动画补足。"},{"slug":"street","name":"赶集","number":"22","refs":["S01","S03","S06","R12","R13","V05","R01"],"stop":9,"x":18563,"y":719,"width":2020,"view":"挑担的人、货摊和驮畜挤在桥头。","added":"让人从伞边和担子之间错身而过。"},{"slug":"look","name":"望水","number":"23","refs":["S01","S04","S02","R04","R20","R01"],"stop":8,"x":19506,"y":252,"width":1050,"view":"栏杆边的行人向水面探身。","added":"让一人停步扬手，船上的人应声抬头。"},{"slug":"bow","name":"抵篙","number":"24","refs":["S01","S02","R04","R21","V01","R01"],"stop":7,"x":19868,"y":468,"width":978,"view":"一根长篙从舱顶伸向桥身。","added":"安排篙尖抵住梁端，船工随船位改变姿势。"},{"slug":"coil","name":"绳下","number":"25","refs":["S01","S02","S04","R04","R05","V01"],"stop":8,"x":19440,"y":388,"width":942,"view":"长索从栏边向船上垂下。","added":"补出绳圈越过栏杆的一刻。画中未交代交接过程。"},{"slug":"scroll","name":"虹桥一霎","number":"26","refs":["S01","S02","S03","R04","R05","V01","R01"],"stop":8,"x":19451,"y":503,"width":2592,"view":"桥上人群俯身，漕船斜向桥孔，桅杆正在放低。","added":"从高处取景，让两岸、斜船和桥栏同时入画。"},{"slug":"haul","name":"合力","number":"27","refs":["S01","S02","S05","R10","V10"],"stop":7,"x":19877,"y":535,"width":1186,"view":"桅杆附近站着数名船工，手边是牵引的绳索。","added":"补出几个人交替换手控索的过程。"},{"slug":"step","name":"桅落","number":"28","refs":["S01","S02","R04","R10","V10","R01"],"stop":7,"x":20128,"y":478,"width":1525,"view":"桅梢斜向船尾，与拱口的梁木相接近。","added":"让长桅缓缓落稳，末端略有回弹。"},{"slug":"align","name":"转舵","number":"29","refs":["S01","S02","R05","V01","V06"],"stop":8,"x":19674,"y":612,"width":1918,"view":"船身和桥栏斜交，舱顶紧贴着桥影。","added":"从上方看船身如何转向，逐渐摆正。"},{"slug":"belly","name":"过梁","number":"30","refs":["S01","S02","R07","R08","R22","V04","V07","V08"],"stop":8,"x":19317,"y":387,"width":1370,"view":"桥腹露出两组交替排列的木梁。","added":"从甲板向上望，推演船从梁底通过时的视野。"},{"slug":"out","name":"见光","number":"31","refs":["S01","S02","S05","R06","V04"],"stop":6,"x":19044,"y":558,"width":2140,"view":"画中留住了船将入拱的瞬间。","added":"接着这一刻，回身看船头从另一侧出桥。"},{"slug":"relief","name":"回头","number":"32","refs":["S01","S04","R20","V05"],"stop":9,"x":18848,"y":394,"width":1828,"view":"桥面人群中，有人回头，有人仍俯身看水。","added":"船过之后，让看客慢慢离开栏边。"},{"slug":"wake","name":"余波","number":"33","refs":["S01","S05","R05","V11"],"stop":6,"x":19781,"y":676,"width":1290,"view":"长木伸到水面，船边勾着一层层水纹。","added":"从船尾贴近舵面，看水纹如何散开。"},{"slug":"part","name":"远行","number":"34","refs":["S01","S07","S08","R01","V02","V03"],"stop":11,"x":18827,"y":536,"width":3350,"view":"岸边有屋瓦、柳枝和廊棚，远处仍有行船。","added":"由漕船退回两岸，把视线交还给桥头的人。"},{"slug":"landing","name":"桥堍","number":"35","refs":["S01"],"stop":9,"x":18282,"y":998,"width":1700,"view":"桥脚的伞盖下面摆开货摊，担子穿行其间。","added":"从桥脚降到街面，跟上推车的人。"},{"slug":"barrow","name":"独轮","number":"36","refs":["S01","R04"],"stop":9,"x":17824,"y":1394,"width":1110,"view":"桥头两辆独轮车，牲口在前拉，人在后推。","added":"选一辆跟拍。挽绳连到驴的胸带，货物上盖着苫布。"},{"slug":"inn","name":"脚店","number":"37","refs":["S01","R04"],"stop":10,"x":17081,"y":1344,"width":1792,"view":"路边高高搭起彩楼，旁边立着脚店招牌。","added":"另一辆车从门前经过，视线抬向彩楼。"},{"slug":"balcony","name":"楼上看河","number":"38","refs":["S01"],"stop":10,"x":16433,"y":1193,"width":1840,"view":"二层窗格外有一段临河的栏杆。","added":"借栏边人的视线，从楼上再望一次河面。"},{"slug":"bend","name":"河湾","number":"39","refs":["S01"],"stop":11,"x":15303,"y":461,"width":2636,"view":"河面转弯处，几艘大小不一的船散开停泊。","added":"从篷顶掠过，沿岸边的路转入街巷。"},{"slug":"canopy","name":"檐下","number":"40","refs":["S01"],"stop":11,"x":14310,"y":1023,"width":1400,"view":"一排低檐下放着几张桌案，客人隔桌而坐。","added":"让一位客人饮茶、落盏，循声看向街口。"},{"slug":"cartroad","name":"牛车上街","number":"41","refs":["S01"],"stop":12,"x":13024,"y":1260,"width":1580,"view":"牛车覆着篷，长辕伸向前方的牛。","added":"把牛步、车轮和车辕的起伏接起来。"},{"slug":"crossroad","name":"街口","number":"42","refs":["S01"],"stop":13,"x":10477,"y":987,"width":2224,"view":"交叉的路面上，几辆载货车各朝一个方向。","added":"由上方望下去，看两辆车怎样让路。"},{"slug":"screen","name":"车帘","number":"43","refs":["S01"],"stop":13,"x":9196,"y":1132,"width":1836,"view":"路边的大车挡了一部分视线，近处另有低桥。","added":"从车帘后露出一副担子，引出桥边的人。"},{"slug":"footbridge","name":"平桥","number":"44","refs":["S01"],"stop":13,"x":8760,"y":1452,"width":1560,"view":"平桥边几个人倚着桥栏，俯身看向水面。","added":"贴着桥栏经过，不交代他们在看什么。"},{"slug":"tower","name":"城门楼","number":"45","refs":["S01","R01"],"stop":14,"x":7070,"y":777,"width":2820,"view":"城墙折转，城门楼从瓦屋和树梢上方露出。","added":"从屋檐落到敞开的门洞，接住驼队。"},{"slug":"outside","name":"出城","number":"46","refs":["S01","R01"],"stop":14,"x":7518,"y":1138,"width":1310,"view":"驮着货物的骆驼从门洞向城外走。","added":"让出城的驼队与进城的行人擦肩。"},{"slug":"inside","name":"门里门外","number":"47","refs":["S01","R01"],"stop":14,"x":6276,"y":1224,"width":1434,"view":"城墙里外都有驮着货物的骆驼。","added":"镜头逆着驼队穿门而入，转向城内街面。"},{"slug":"wine","name":"正店","number":"48","refs":["S01","R01"],"stop":15,"x":4870,"y":704,"width":2190,"view":"穿过城门，街旁又有高架彩楼，招牌上写着“正店”。","added":"穿过往来行人，抬头看彩楼欢门。"},{"slug":"counter","name":"案上杯盘","number":"49","refs":["S01"],"stop":15,"x":4418,"y":850,"width":1080,"view":"店前伞盖下的小桌上摆着饮食器皿。","added":"给店家添上斟饮、收壶的一套手势。"},{"slug":"chairs","name":"过街","number":"50","refs":["S01","R01"],"stop":15,"x":4550,"y":1275,"width":1780,"view":"两乘轿子沿街经过，挑担的人从近处穿行。","added":"跟着轿杆一起移动，让迎面的人先行。"},{"slug":"stalls","name":"伞下人声","number":"51","refs":["S01"],"stop":15,"x":3220,"y":925,"width":1890,"view":"几柄伞盖遮着摊位，路口的人聚成圈。","added":"沿着人群的外缘走，等路中间露出空隙。"},{"slug":"well","name":"井台","number":"52","refs":["S01"],"stop":16,"x":2052,"y":813,"width":901,"view":"树下四个方井口连在一起，旁边摆着几只木桶。","added":"让两个汲水人先后提绳。"},{"slug":"pail","name":"汲水","number":"53","refs":["S01"],"stop":16,"x":1952,"y":821,"width":698,"view":"木桶、井索和井台都在这几步路之间。","added":"跟着一只桶越过井沿，落稳在石板上。"},{"slug":"avenue","name":"街巷未尽","number":"54","refs":["S01","R04"],"stop":16,"x":1891,"y":913,"width":2170,"view":"井台一边是“趙太丞家”，另一边还能看见伞下的人群。","added":"拉远到整条街，留住画卷收笔时仍在往来的人。"}],"counts":{"images":52,"bytes":216393901,"films":11,"samples":237,"reading":25,"stops":28}};
+"use strict";
+(() => {
+  const $ = (s) => document.querySelector(s),
+    byId = (id) => document.getElementById(id);
+  const { images, films, reading, counts, stops, rolls, shots, span } = BOOK;
+  const pad = (n) => String(n).padStart(2, "0");
+  const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+  const meta = Object.fromEntries(images.map((r) => [r.id, r]));
+  const ele = (tag, cls = "", txt = "") => {
+    const node = document.createElement(tag);
+    if (cls) node.className = cls;
+    node.textContent = txt;
+    return node;
+  };
+  const act = (label, fn, parent, check) => {
+    const b = ele("button", "", label);
+    b.onclick = fn;
+    parent.append(b);
+    if (check !== undefined) pressed(b, check);
+    return b;
+  };
+  function pressed(b, on) {
+    b.setAttribute("aria-pressed", String(on));
+  }
+  function link(name, url, away = false, style = "") {
+    const a = ele("a", style, name);
+    a.href = url;
+    if (away) {
+      a.rel = "noreferrer";
+      a.target = "_blank";
+    }
+    return a;
+  }
+  function shotLinks(rid, container, local = false) {
+    const ref = shots.filter((row) => (local ? row.stop === pos : row.refs.includes(rid)));
+    for (const row of ref) {
+      const a = link("镜 " + row.number + "　" + row.name + "  ↗", "../index.html#shot-" + row.slug);
+      container.append(a);
+    }
+  }
+  const cv = $("#scroll"),
+    map = $("#map"),
+    scope = $("#scope"),
+    stage = $("#stage");
+  const hctx = cv.getContext("2d"),
+    mctx = map.getContext("2d");
+  let width = 0,
+    height = 0,
+    dpr = 1,
+    K = 1,
+    x = 0,
+    y = 0,
+    zoom = 1,
+    pos = 8;
+  let rid = "",
+    base = null,
+    roll = false,
+    groups = [],
+    timeline = [];
+  let queued = false,
+    gesture = false,
+    loadTimer,
+    failed = false,
+    dirty = true,
+    follow = false;
+  const cache = new Map(),
+    maxTiles = 14;
+  function request() {
+    if (!queued) {
+      queued = true;
+      requestAnimationFrame(paint);
+    }
+  }
+  function tile(file) {
+    if (cache.has(file)) {
+      const saved = cache.get(file);
+      cache.delete(file);
+      cache.set(file, saved);
+      return saved.complete && saved.naturalWidth ? saved : null;
+    }
+    const img = new Image();
+    img.decoding = "sync";
+    img.onload = () => {
+      img
+        .decode()
+        .catch(() => {})
+        .finally(request);
+      request();
+    };
+    img.onerror = () => {
+      failed = true;
+      request();
+    };
+    cache.set(file, img);
+    img.src = file;
+    while (cache.size > maxTiles) cache.delete(cache.keys().next().value);
+    return null;
+  }
+  function meters() {
+    const [w, h] = base.size;
+    const min = roll ? height / h : Math.min(height / h, width / w);
+    K = zoom * min;
+    x = clamp(x, Math.min(w / 2, width / (K * 2)), Math.max(w / 2, w - width / (K * 2)));
+    y = clamp(y, Math.min(h / 2, height / (K * 2)), Math.max(h / 2, h - height / (K * 2)));
+  }
+  function resize() {
+    if (!base) return;
+    const b = stage.getBoundingClientRect();
+    width = Math.round(b.width);
+    height = Math.round(b.height);
+    dpr = Math.min(2, devicePixelRatio || 1, 4050 / Math.max(width, height));
+    const W = Math.round(width * dpr),
+      H = Math.round(height * dpr);
+    if (cv.width !== W || cv.height !== H) {
+      cv.width = W;
+      cv.height = H;
+    }
+    const box = map.getBoundingClientRect();
+    map.width = Math.round(box.width * dpr);
+    map.height = Math.round(box.height * dpr);
+    dirty = true;
+    request();
+  }
+  function mini(img) {
+    if (!dirty || !roll) return;
+    mctx.clearRect(0, 0, map.width, map.height);
+    if (img) {
+      mctx.drawImage(img, 0, 0, map.width, map.height);
+      dirty = false;
+    }
+  }
+  function running(active) {
+    const hint = $("#loading");
+    if (failed) {
+      hint.hidden = false;
+      hint.textContent = "局部图像载入失败，请查看下方原图";
+      return;
+    }
+    if (!active) {
+      clearTimeout(loadTimer);
+      loadTimer = null;
+      hint.hidden = true;
+      return;
+    }
+    if (!loadTimer)
+      loadTimer = setTimeout(() => {
+        hint.textContent = "载入中";
+        hint.hidden = false;
+      }, 375);
+  }
+  function paint() {
+    queued = false;
+    if (!width || !height || !base) return;
+    meters();
+    const ctx = hctx,
+      [w, h] = base.size;
+    const tx = width / 2 - x * K,
+      ty = height / 2 - y * K;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, width, height);
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = gesture ? "low" : "high";
+    const thumb = tile("plates/" + rid + (roll ? "-map" : "") + ".jpg");
+    mini(thumb);
+    const left = (start) => Math.round((tx + K * start) * dpr) / dpr;
+    function put(im, a, z) {
+      if (im) ctx.drawImage(im, left(a), ty, left(z) - left(a), h * K);
+    }
+    if (thumb) put(thumb, 0, w);
+    let missing = false;
+    if (roll) {
+      const lo = clamp(x - width / (K * 2), 0, w),
+        hi = clamp(x + width / (K * 2), 0, w);
+      const start = Math.floor(lo / span),
+        end = Math.min(Math.floor(hi / span), Math.ceil(w / span) - 1);
+      if (end - start < maxTiles - 3) {
+        for (let i = start; i <= end; i++) {
+          const img = tile("plates/" + rid + "-" + i + ".jpg");
+          if (!img) {
+            missing = true;
+            continue;
+          }
+          put(img, i * span, Math.min(w, (i + 1) * span + 2));
+        }
+      }
+      scope.style.left = (100 * lo) / w + "%";
+      scope.style.width = (100 * (hi - lo)) / w + "%";
+    } else {
+      const img = tile(base.file);
+      missing = !img;
+      if (img) put(img, 0, w);
+    }
+    running(missing || !thumb);
+    cv.dataset.ready = missing || !thumb ? "" : rid;
+    $("#less").disabled = zoom <= 1.001;
+    $("#more").disabled = zoom >= 7.999;
+    $("#reset").title = "复位 · " + Math.round(zoom * 100) + "%";
+    if (roll && follow) {
+      const hit = groups.reduce((a, b) => (Math.abs(b.x - x) < Math.abs(a.x - x) ? b : a));
+      const idx = stops.indexOf(hit);
+      if (idx !== pos) {
+        pos = idx;
+        describe();
+        setMarker();
+      }
+    }
+  }
+  function coordinate(event) {
+    const box = cv.getBoundingClientRect();
+    return [event.clientX - box.left - width / 2, event.clientY - box.top - height / 2];
+  }
+  function scale(next, ax = 0, ay = 0) {
+    meters();
+    const x0 = x + ax / K,
+      y0 = y + ay / K;
+    zoom = clamp(next, 1, 8);
+    meters();
+    x = x0 - ax / K;
+    y = y0 - ay / K;
+    meters();
+    request();
+  }
+  function pick(id, idx, hash = true) {
+    failed = false;
+    dirty = true;
+    follow = false;
+    cv.dataset.ready = "";
+    rid = id;
+    base = meta[rid];
+    roll = rolls.includes(id);
+    groups = stops.filter((r) => r.image === id);
+    const valid =
+      stops[idx]?.image === id
+        ? idx
+        : stops.findIndex((r) => r.image === id && r.title === (id === "S01" ? "虹桥" : "拱桥"));
+    pos = roll ? valid : -1;
+    const s = stops[pos];
+    x = roll ? s.x : base.size[0] / 2;
+    y = roll ? s.y : base.size[1] / 2;
+    zoom = roll ? s.zoom : 1;
+    $("#navigator").hidden = !roll;
+    if (roll) timeline = groups.map((s) => ({ label: s.title, idx: stops.indexOf(s), id }));
+    else
+      timeline = images
+        .filter((r) => r.id[0] === rid[0] && !rolls.includes(r.id))
+        .map((r) => ({
+          label: rid[0] === "S" ? r.title.split(" · ")[0] : r.id.slice(1),
+          id: r.id,
+          idx: -1,
+        }));
+    const nav = $("#stops");
+    nav.replaceChildren();
+    timeline.forEach((t) => act(t.label, () => pick(t.id, t.idx), nav, false));
+    for (const b of $("#rolls").children) pressed(b, b.dataset.roll[0] === rid[0]);
+    for (const b of $("#grid").children) pressed(b, b.dataset.key === id);
+    resize();
+    describe();
+    request();
+    if (hash) setMarker();
+  }
+  function setMarker() {
+    const v = roll ? rid + "-" + pos : rid;
+    try {
+      history.replaceState(null, "", "#" + v);
+    } catch (e) {}
+  }
+  function describe() {
+    const n = timeline.findIndex((t) => t.id === rid && t.idx === pos);
+    const s = stops[pos],
+      nav = $("#stops");
+    $("#counter").textContent = rid + (roll ? " · " + pad(n + 1) : "");
+    $("#place").textContent = roll ? s.title : base.title.split(" · ").at(-1);
+    $("#work").textContent = roll ? s.title : base.title;
+    $("#code").textContent =
+      rid +
+      "　" +
+      (roll
+        ? base.title + "　" + pad(n + 1) + " / " + timeline.length
+        : "图像　" + base.size.join(" × "));
+    $("#byline").textContent = base.author + "　" + (base.accession || base.mark);
+    $("#file").href = base.file;
+    $("#source").href = base.source;
+    $("#words").textContent = roll ? s.note : base.note;
+    const links = $("#edits");
+    links.replaceChildren();
+    shotLinks(rid, links, roll);
+    $("#onward").disabled = n === timeline.length - 1;
+    $("#backward").disabled = n === 0;
+    for (let i = 0; i < nav.children.length; ++i) pressed(nav.children[i], i === n);
+    const now = nav.children[n];
+    if (!now) return;
+    const b = now.getBoundingClientRect(),
+      bounds = nav.getBoundingClientRect();
+    if (b.left < bounds.left || b.right > bounds.right) {
+      nav.scrollLeft += b.left + b.width / 2 - bounds.left - bounds.width / 2;
+    }
+  }
+  function step(n) {
+    const i = timeline.findIndex((t) => t.id === rid && t.idx === pos),
+      to = timeline[i + n];
+    if (to) pick(to.id, to.idx);
+  }
+  $("#onward").onclick = () => step(1);
+  $("#backward").onclick = () => step(-1);
+  $("#less").onclick = () => scale(zoom / 1.46);
+  $("#more").onclick = () => scale(zoom * 1.46);
+  $("#reset").onclick = () => {
+    if (roll) pick(rid, pos);
+    else pick(rid);
+    scale(1);
+  };
+  function wide() {
+    const v = document.body.classList.toggle("spread");
+    $("#wide").textContent = v ? "收起" : "展卷";
+    $("#wide").setAttribute("aria-label", v ? "退出大图" : "切换大图");
+    resize();
+    cv.focus({ preventScroll: true });
+  }
+  $("#wide").onclick = wide;
+  for (const b of $("#rolls").children) b.onclick = () => pick(b.dataset.roll);
+  new ResizeObserver(resize).observe(stage);
+  window.addEventListener("resize", resize);
+  const pointers = new Map();
+  function fingers() {
+    const [a, b] = [...pointers.values()];
+    if (!a) return;
+    if (!b) return { a: a[0], b: a[1], d: 0 };
+    return {
+      a: (a[0] + b[0]) / 2,
+      b: (a[1] + b[1]) / 2,
+      d: Math.max(1, Math.hypot(a[0] - b[0], a[1] - b[1])),
+    };
+  }
+  let prior = null,
+    start = null,
+    lastTap = null;
+  cv.onpointerdown = (e) => {
+    if (e.button !== 0 && e.pointerType === "mouse") return;
+    gesture = true;
+    cv.setPointerCapture(e.pointerId);
+    pointers.set(e.pointerId, coordinate(e));
+    prior = fingers();
+    start = pointers.size === 1 ? [e.clientX, e.clientY, performance.now()] : null;
+  };
+  cv.onpointermove = (e) => {
+    if (!pointers.has(e.pointerId)) return;
+    follow = true;
+    pointers.set(e.pointerId, coordinate(e));
+    const f = fingers();
+    meters();
+    if (prior.d && f.d) scale((zoom * f.d) / prior.d, prior.a, prior.b);
+    x -= (f.a - prior.a) / K;
+    y -= (f.b - prior.b) / K;
+    prior = f;
+    meters();
+    request();
+  };
+  function end(e) {
+    if (!pointers.delete(e.pointerId)) return;
+    prior = fingers();
+    if (pointers.size === 0) {
+      gesture = false;
+      request();
+      setMarker();
+      if (
+        e.type === "pointerup" &&
+        start &&
+        performance.now() - start[2] < 305 &&
+        Math.hypot(start[0] - e.clientX, start[1] - e.clientY) < 9
+      ) {
+        const t = performance.now();
+        if (
+          lastTap &&
+          t - lastTap[2] < 340 &&
+          Math.hypot(e.clientX - lastTap[0], e.clientY - lastTap[1]) < 22
+        ) {
+          scale(zoom > 3 ? 1 : zoom * 2, ...coordinate(e));
+          lastTap = null;
+        } else lastTap = [e.clientX, e.clientY, t];
+      }
+    }
+  }
+  cv.onpointerup = cv.onpointercancel = cv.onlostpointercapture = end;
+  cv.addEventListener(
+    "wheel",
+    (e) => {
+      if (
+        e.ctrlKey ||
+        e.metaKey ||
+        document.body.classList.contains("spread") ||
+        document.activeElement === cv
+      ) {
+        e.preventDefault();
+        if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) {
+          follow = true;
+          x += e.deltaX / K;
+        } else scale(zoom * Math.exp(-e.deltaY * 0.004 * (e.deltaMode ? 12 : 1)), ...coordinate(e));
+        request();
+      } else if (Math.abs(e.deltaX) > Math.abs(e.deltaY) || e.shiftKey) {
+        e.preventDefault();
+        follow = true;
+        x += (e.deltaX || e.deltaY) / K;
+        request();
+      }
+    },
+    { passive: false },
+  );
+  cv.onkeydown = (e) => {
+    const amount = Math.max(18, Math.min(width, height) * 0.14) / K;
+    if (e.key.startsWith("Arrow")) follow = true;
+    if (e.key === "ArrowLeft") x -= amount;
+    else if (e.key === "ArrowRight") x += amount;
+    else if (e.key === "ArrowUp") y -= amount;
+    else if (e.key === "ArrowDown") y += amount;
+    else if (["=", "+"].includes(e.key)) scale(zoom * 1.36);
+    else if (e.key === "-") scale(zoom / 1.36);
+    else if (e.key === "0") scale(1);
+    else if (e.key === "PageDown") step(1);
+    else if (e.key === "PageUp") step(-1);
+    else return;
+    e.preventDefault();
+    request();
+  };
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && document.body.classList.contains("spread")) wide();
+  });
+  function around(e) {
+    follow = true;
+    const rect = map.getBoundingClientRect();
+    x = (base.size[0] * (e.clientX - rect.left)) / rect.width;
+    request();
+  }
+  map.onpointerdown = (e) => {
+    map.setPointerCapture(e.pointerId);
+    around(e);
+  };
+  map.onpointermove = (e) => {
+    if (map.hasPointerCapture(e.pointerId)) around(e);
+  };
+  map.onpointerup = (e) => {
+    if (map.hasPointerCapture(e.pointerId)) map.releasePointerCapture(e.pointerId);
+    requestAnimationFrame(setMarker);
+  };
+
+  function tape(s) {
+    const n = Math.floor(s);
+    return pad(Math.floor(n / 60)) + ":" + pad(n % 60);
+  }
+  function filters(target, data, fn) {
+    const nav = byId(target);
+    function select(i) {
+      [...nav.children].forEach((b, j) => pressed(b, j === i));
+      fn(data[i][1]);
+    }
+    data.forEach(([title, m], i) => act(title + "　" + m.length, () => select(i), nav, i === 0));
+    select(0);
+    return select;
+  }
+  const selectPic = filters(
+    "types",
+    [
+      ["宋本与局部", images.filter((r) => r.id[0] === "S")],
+      ["明清长卷", images.filter((r) => ["M", "Q"].includes(r.id[0]))],
+      ["大都会藏一", images.filter((r) => r.id[0] === "A")],
+      ["大都会藏二", images.filter((r) => r.id[0] === "B")],
+      ["全部", images],
+    ],
+    (arr) => {
+      const list = $("#grid");
+      list.replaceChildren();
+      for (const r of arr) {
+        const b = act(
+          "",
+          () => {
+            pick(r.id);
+            $("#pictures").scrollIntoView();
+          },
+          list,
+          rid === r.id,
+        );
+        b.dataset.key = r.id;
+        const img = new Image();
+        img.alt = "";
+        img.loading = "lazy";
+        img.src = "plates/" + r.id + ".jpg";
+        if (rolls.includes(r.id)) {
+          img.className = "ribbon";
+          img.src = "plates/" + r.id + "-map.jpg";
+          img.style.objectPosition = (r.id === "M01" ? 53 : r.id === "Q01" ? 66 : 50) + "% center";
+        }
+        b.append(img, ele("small", "", r.id), ele("span", "", r.title));
+      }
+      const name = arr[0].accession;
+      $("#imagecredit").textContent =
+        name && arr.every((r) => r.accession === name)
+          ? arr[0].publisher + "　" + name + "　·　" + arr[0].credit + "　·　Public Domain"
+          : "图像文件含三卷通览、宋本局部和两组清代馆藏分拍。点图即可进入大图浏览。";
+    },
+  );
+  $("#imagecount").textContent = "01　 /　" + counts.images + " 幅图像　·　" + counts.stops + " 处读图点";
+  $("#filmcount").textContent =
+    "02　 /　" + counts.films + " 部节目　·　" + counts.samples + " 个取样时点";
+  $("#textcount").textContent = "03　 /　" + counts.reading + " 项资料";
+  const selectFilm = filters(
+    "kinds",
+    [
+      ["全部", films],
+      ["本画与展览", films.filter((r) => r.kind === "核心")],
+      ["木构与船工", films.filter((r) => r.kind !== "核心")],
+    ],
+    (arr) => {
+      const list = $("#movies");
+      list.replaceChildren();
+      for (const r of arr) {
+        const node = ele("article", "movie"),
+          id = ele("div"),
+          head = ele("header"),
+          info = ele("div", "info");
+        node.id = r.id;
+        id.append(ele("span", "ref", r.id), ele("p", "kind", r.kind === "核心" ? "画卷" : "参照"));
+        const h = ele("h3");
+        h.append(link(r.title + " ↗", r.url, true));
+        head.append(h, ele("p", "date", r.publisher + " · " + r.program + "　" + r.date));
+        const time = ele("div", "filmline");
+        time.setAttribute("aria-hidden", true);
+        for (const s of r.samples_s) {
+          const tick = ele("i");
+          tick.style.left = (100 * s) / r.duration + "%";
+          tick.title = tape(s);
+          time.append(tick);
+        }
+        const when = ele("div", "where mono");
+        when.append(
+          ele("span", "", "复看 " + r.at),
+          ele("span", "", r.samples_s.length + " 处 · 全长 " + tape(r.duration)),
+        );
+        const ln = ele("aside");
+        shotLinks(r.id, ln);
+        head.append(time, when);
+        info.append(ele("p", "", r.observed), ele("p", "", r.design), ln);
+        node.append(id, head, info);
+        list.append(node);
+      }
+    },
+  );
+  const sel = (keys) => reading.filter((r) => keys.includes(Number(r.id.slice(1))));
+  const selectText = filters(
+    "topics",
+    [
+      ["全部", reading],
+      ["本卷与细读", sel([1, 2, 3, 4, 5, 12, 13, 17, 19, 20, 21])],
+      ["桥与船", sel([6, 7, 8, 9, 10, 11, 15, 16, 22])],
+      ["诸本与展览", sel([14, 18, 23, 24, 25])],
+    ],
+    (arr) => {
+      const list = $("#books");
+      list.replaceChildren();
+      for (const r of arr) {
+        const node = ele("article", "book"),
+          id = ele("p", "meta"),
+          h = ele("h3");
+        node.id = r.id;
+        id.append(ele("span", "ref", r.id), r.by);
+        h.append(link(r.title + " ↗", r.url, true));
+        node.append(id, h, ele("p", "location", r.at), ele("p", "note", r.note));
+        list.append(node);
+      }
+    },
+  );
+  function route(initial = false) {
+    const hash = location.hash.slice(1);
+    const [id, index] = hash.split("-");
+    if (id === "shot") {
+      const row = shots.find(r=> r.slug === index);
+      if(row) {
+        selectPic(0);
+        pick("S01",row.stop,false);
+        zoom=clamp(Math.min(width/height,2.1)*base.size[1]/row.width,1,6);
+        x=row.x; y=row.y;
+        meters();
+        $("#counter").textContent = "S01　·　镜 " + row.number;
+        $("#place").textContent = row.name;
+        $("#work").textContent = row.name;
+        const detail=(name,txt)=>{
+          const ln=ele("span","marginal");
+          ln.append(ele("strong","",name),ele("span","",txt));
+          return ln;
+        };
+        $("#words").replaceChildren(detail("原卷",row.view), detail("推演",row.added));
+        const links = $("#edits");
+        links.replaceChildren(link("回到镜 " + row.number + "　" + row.name + "  ↗","../index.html#shot-"+row.slug));
+        const ref = row.refs.includes("R04") ? "R04" : row.refs.includes("R01") ? "R01" : null;
+        if(ref) {
+          const book=reading.find(e=>e.id===ref);
+          const anchor=link((ref==="R04" ? "故宫图解" : "故宫藏品说明") + "  ↗",book.url,true);
+          anchor.title=book.title;
+          links.append(anchor);
+        }
+        request();
+        if(!initial) $("#pictures").scrollIntoView();
+        return;
+      }
+    }
+    if (Object.hasOwn(meta, id)) {
+      const group = { S: 0, M: 1, Q: 1, A: 2, B: 3 }[id[0]];
+      selectPic(group);
+      pick(id, index === undefined ? undefined : Number(index), false);
+      if (!initial) $("#pictures").scrollIntoView();
+      return;
+    }
+    if (initial) pick("S01", undefined, false);
+    if (/^[VR]\d\d$/.test(id)) {
+      if (!byId(id)) (id[0] === "V" ? selectFilm : selectText)(0);
+      requestAnimationFrame(() => byId(id)?.scrollIntoView());
+    }
+  }
+  addEventListener("hashchange", () => route(false));
+  route(true);
+
+  // Each comparison window samples the cited file at native resolution.
+  // A narrow centre crop of a full-scroll thumbnail would hide the structure.
+  const samples = [
+    ["S01", "宋本", "直木露在拱腹", 19385, 464, 1470],
+    ["M01", "明人本", "长坡与拱弧", 11740, 524, 1130],
+    ["Q01", "清院本", "桥面越过水湾", 19625, 407, 1000],
+    ["A05", "大都会藏一", "桥外并泊的船只", 579, 1203, 1158],
+    ["B10", "大都会藏二", "船从拱下穿过", 2890, 1020, 1760],
+  ];
+  function compare(box) {
+    const [id, , , x0, y0, w0] = samples[Number(box.dataset.sample)];
+    const [w, h] = meta[id].size,
+      ctx = box.getContext("2d");
+    const z = box.width / w0;
+    const off = box.width / 2 - x0 * z,
+      top = box.height / 2 - y0 * z;
+    const parts = rolls.includes(id);
+    const lo = parts ? Math.max(0, Math.floor((x0 - w0 / 2) / span)) : 0;
+    const hi = parts ? Math.min(Math.floor((x0 + w0 / 2) / span), Math.ceil(w / span) - 1) : 0;
+    for (let i = lo; i <= hi; i++) {
+      const img = new Image();
+      img.onload = () => ctx.drawImage(img, off + i * span * z, top, img.naturalWidth * z, h * z);
+      img.src = parts ? "plates/" + id + "-" + i + ".jpg" : meta[id].file;
+    }
+  }
+  const obs = new IntersectionObserver(
+    (rows) => {
+      rows
+        .filter((v) => v.isIntersecting)
+        .forEach(({ target }) => {
+          obs.unobserve(target);
+          compare(target);
+        });
+    },
+    { rootMargin: "220px" },
+  );
+  samples.forEach(([id, title, sub], i) => {
+    const b = act(
+      "",
+      () => {
+        pick(id);
+        $("#pictures").scrollIntoView();
+      },
+      $("#compare"),
+    );
+    const box = ele("canvas");
+    box.dataset.sample = i;
+    box.width = 585;
+    box.height = 380;
+    box.setAttribute("aria-hidden", "true");
+    b.append(box, ele("span", "", title), ele("small", "", sub));
+    obs.observe(box);
+  });
+})();
+</script>
+</body>
+</html>

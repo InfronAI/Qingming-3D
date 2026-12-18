@@ -1,0 +1,3076 @@
+{
+  "scene_sha256": {
+    "rush": "a44e14ca9c7134b6fe311ec0e08daaa9c6e67472bb39099b4eda07909692ad7e",
+    "carry": "aac42cb501217e4278a19209a53e90b2cbb28c9aba73b4170f1dbe98f38ec345",
+    "launch": "da67c252094faa09e33795c116d7f8f3dee407721cc4699e6050e2f03f5a9469",
+    "reel": "d3eaabfc17df1dc69feeb75a836b4565f9debbc320e7d70d9b6824b8f2708785",
+    "wind": "6fb3579ad12ac302146b9784f91704d3f83e8288175a5ffb4874429b80c2a63c",
+    "higher": "4839d8f06151e7f972658a3ee6d12bdccad4e9a97fc60eaa9d97c1fcaa1c4bb4",
+    "strain": "ba35cb6212b1542fcf625bfaefd7fdf076a2e7f8d6a233508cf12be4e1eab6a0",
+    "pursuit": "a83c8b44044bfaefb224c1d07781f43ff376e6a6c7ea335794cd39a725114809",
+    "spill": "0d4c474291e5db71159b9ac3bb0fd7c21300d2f2e802663dd31b357803662152",
+    "choice": "0b3f3dc7d11d5c12eb49d05fea1316b217091b7d1d893b496c157a6c2f6f6e95",
+    "find": "8584ea76778861660cae3c9e5246ecd436fb73cb4e44db71e5a6ddd33d600fcb",
+    "fall": "877c978a10a5bcf38d450963e8a1743e49033e59222cfd9ff4380fb37e24ca0a",
+    "rescue": "50fab02e4a61079c8a856121a0edfd220f05ceedf5259e42d9951b9d6ee28717",
+    "echo": "f723de55a69340f22186bbf35831e0b32d3c96479f16a99493caa78e41d26772",
+    "runhome": "98c0725afe6dc4eb74ea44aea97e3987a5db5caf2ba48bae5a5b2fc0326e6164",
+    "return": "bc6b229e0ca226d2c7e2ec6b82ba6711324e32ba0e5c3661526a0d5e7188f41f",
+    "embrace": "bd6db8b1f8e2f983050f917e954a29450a541f649ab0fa82a98e77f588e92221",
+    "together": "1be7e9d3de9b7a2489ba37d9e886dafa46b63dc6c0e23997a817d14d0302b145",
+    "home": "6db1b900258b15dc45a1a28c8058d6f79ba80ddeb9f9496d3b849830e20136dd"
+  },
+  "marks": [
+    {
+      "t": 28.70833,
+      "f": 690,
+      "shot": "rush",
+      "event": "step",
+      "pan": -0.0981,
+      "distance": 3.067,
+      "value": -0.0672
+    },
+    {
+      "t": 29.0,
+      "f": 697,
+      "shot": "rush",
+      "event": "step",
+      "pan": -0.0222,
+      "distance": 3.0128,
+      "value": 0.1611
+    },
+    {
+      "t": 29.29167,
+      "f": 704,
+      "shot": "rush",
+      "event": "step",
+      "pan": -0.0228,
+      "distance": 2.7737,
+      "value": -0.1635
+    },
+    {
+      "t": 29.58333,
+      "f": 711,
+      "shot": "rush",
+      "event": "step",
+      "pan": -0.0149,
+      "distance": 2.8323,
+      "value": 0.163
+    },
+    {
+      "t": 29.875,
+      "f": 718,
+      "shot": "rush",
+      "event": "step",
+      "pan": -0.0681,
+      "distance": 2.6554,
+      "value": -0.1622
+    },
+    {
+      "t": 30.16667,
+      "f": 725,
+      "shot": "rush",
+      "event": "step",
+      "pan": -0.0714,
+      "distance": 2.7758,
+      "value": 0.1612
+    },
+    {
+      "t": 30.45833,
+      "f": 732,
+      "shot": "rush",
+      "event": "step",
+      "pan": -0.0642,
+      "distance": 2.6559,
+      "value": -0.1601
+    },
+    {
+      "t": 30.75,
+      "f": 739,
+      "shot": "rush",
+      "event": "step",
+      "pan": -0.0623,
+      "distance": 2.8635,
+      "value": 0.159
+    },
+    {
+      "t": 31.04167,
+      "f": 746,
+      "shot": "rush",
+      "event": "step",
+      "pan": 0.0087,
+      "distance": 2.8726,
+      "value": -0.158
+    },
+    {
+      "t": 31.33333,
+      "f": 753,
+      "shot": "rush",
+      "event": "step",
+      "pan": 0.0945,
+      "distance": 3.2102,
+      "value": 0.159
+    },
+    {
+      "t": 31.625,
+      "f": 760,
+      "shot": "rush",
+      "event": "step",
+      "pan": 0.2916,
+      "distance": 3.3279,
+      "value": -0.1599
+    },
+    {
+      "t": 31.875,
+      "f": 766,
+      "shot": "rush",
+      "event": "step",
+      "pan": 0.4465,
+      "distance": 3.6939,
+      "value": 0.1608
+    },
+    {
+      "t": 60.20833,
+      "f": 1446,
+      "shot": "carry",
+      "event": "step",
+      "pan": -0.0816,
+      "distance": 3.1987,
+      "value": -0.0812
+    },
+    {
+      "t": 60.54167,
+      "f": 1454,
+      "shot": "carry",
+      "event": "step",
+      "pan": 0.0021,
+      "distance": 3.1176,
+      "value": 0.0821
+    },
+    {
+      "t": 60.91667,
+      "f": 1463,
+      "shot": "carry",
+      "event": "step",
+      "pan": -0.0936,
+      "distance": 2.9164,
+      "value": -0.0833
+    },
+    {
+      "t": 61.29167,
+      "f": 1472,
+      "shot": "carry",
+      "event": "step",
+      "pan": -0.0029,
+      "distance": 2.846,
+      "value": 0.0832
+    },
+    {
+      "t": 61.70833,
+      "f": 1482,
+      "shot": "carry",
+      "event": "step",
+      "pan": -0.0995,
+      "distance": 2.6699,
+      "value": -0.0819
+    },
+    {
+      "t": 62.16667,
+      "f": 1493,
+      "shot": "carry",
+      "event": "step",
+      "pan": -0.0136,
+      "distance": 2.6777,
+      "value": 0.0833
+    },
+    {
+      "t": 62.58333,
+      "f": 1503,
+      "shot": "carry",
+      "event": "step",
+      "pan": -0.1015,
+      "distance": 2.5875,
+      "value": -0.0828
+    },
+    {
+      "t": 63.0,
+      "f": 1513,
+      "shot": "carry",
+      "event": "step",
+      "pan": -0.0205,
+      "distance": 2.7473,
+      "value": 0.0831
+    },
+    {
+      "t": 63.41667,
+      "f": 1523,
+      "shot": "carry",
+      "event": "step",
+      "pan": -0.1008,
+      "distance": 2.7444,
+      "value": -0.0832
+    },
+    {
+      "t": 63.79167,
+      "f": 1532,
+      "shot": "carry",
+      "event": "step",
+      "pan": -0.0538,
+      "distance": 2.9135,
+      "value": 0.0831
+    },
+    {
+      "t": 64.125,
+      "f": 1540,
+      "shot": "carry",
+      "event": "step",
+      "pan": -0.0966,
+      "distance": 2.8226,
+      "value": -0.0826
+    },
+    {
+      "t": 64.45833,
+      "f": 1548,
+      "shot": "carry",
+      "event": "step",
+      "pan": -0.0577,
+      "distance": 3.0012,
+      "value": 0.0819
+    },
+    {
+      "t": 64.79167,
+      "f": 1556,
+      "shot": "carry",
+      "event": "step",
+      "pan": -0.0837,
+      "distance": 2.9469,
+      "value": -0.0818
+    },
+    {
+      "t": 66.25125,
+      "f": 1591,
+      "shot": "launch",
+      "event": "reel",
+      "pan": 0.3523,
+      "distance": 5.3508,
+      "value": 7.6591
+    },
+    {
+      "t": 66.54167,
+      "f": 1598,
+      "shot": "launch",
+      "event": "step",
+      "pan": 0.446,
+      "distance": 5.2974,
+      "value": 0.1181
+    },
+    {
+      "t": 66.63123,
+      "f": 1600,
+      "shot": "launch",
+      "event": "reel",
+      "pan": 0.4383,
+      "distance": 5.6341,
+      "value": 8.8218
+    },
+    {
+      "t": 66.91667,
+      "f": 1607,
+      "shot": "launch",
+      "event": "step",
+      "pan": 0.5047,
+      "distance": 5.4378,
+      "value": -0.162
+    },
+    {
+      "t": 66.9777,
+      "f": 1608,
+      "shot": "launch",
+      "event": "reel",
+      "pan": 0.4751,
+      "distance": 5.8953,
+      "value": 9.2799
+    },
+    {
+      "t": 67.25,
+      "f": 1615,
+      "shot": "launch",
+      "event": "step",
+      "pan": 0.5456,
+      "distance": 5.8439,
+      "value": 0.1612
+    },
+    {
+      "t": 67.31193,
+      "f": 1616,
+      "shot": "launch",
+      "event": "reel",
+      "pan": 0.5097,
+      "distance": 6.1723,
+      "value": 9.4941
+    },
+    {
+      "t": 67.625,
+      "f": 1624,
+      "shot": "launch",
+      "event": "step",
+      "pan": 0.5684,
+      "distance": 6.0301,
+      "value": -0.1635
+    },
+    {
+      "t": 67.6409,
+      "f": 1624,
+      "shot": "launch",
+      "event": "reel",
+      "pan": 0.5244,
+      "distance": 6.4467,
+      "value": 9.5943
+    },
+    {
+      "t": 67.95833,
+      "f": 1632,
+      "shot": "launch",
+      "event": "step",
+      "pan": 0.5506,
+      "distance": 6.4284,
+      "value": 0.1628
+    },
+    {
+      "t": 67.96749,
+      "f": 1632,
+      "shot": "launch",
+      "event": "reel",
+      "pan": 0.5082,
+      "distance": 6.707,
+      "value": 9.6411
+    },
+    {
+      "t": 68.29167,
+      "f": 1640,
+      "shot": "launch",
+      "event": "step",
+      "pan": 0.528,
+      "distance": 6.5892,
+      "value": -0.1601
+    },
+    {
+      "t": 68.29296,
+      "f": 1640,
+      "shot": "launch",
+      "event": "reel",
+      "pan": 0.4701,
+      "distance": 6.9529,
+      "value": 9.6631
+    },
+    {
+      "t": 68.61791,
+      "f": 1648,
+      "shot": "launch",
+      "event": "reel",
+      "pan": 0.4393,
+      "distance": 7.1628,
+      "value": 9.6724
+    },
+    {
+      "t": 68.66667,
+      "f": 1649,
+      "shot": "launch",
+      "event": "step",
+      "pan": 0.4696,
+      "distance": 6.9764,
+      "value": 0.1625
+    },
+    {
+      "t": 68.9426,
+      "f": 1656,
+      "shot": "launch",
+      "event": "reel",
+      "pan": 0.4277,
+      "distance": 7.4036,
+      "value": 9.6777
+    },
+    {
+      "t": 69.0,
+      "f": 1657,
+      "shot": "launch",
+      "event": "step",
+      "pan": 0.4745,
+      "distance": 7.1066,
+      "value": -0.1635
+    },
+    {
+      "t": 69.26718,
+      "f": 1663,
+      "shot": "launch",
+      "event": "reel",
+      "pan": 0.4213,
+      "distance": 7.6494,
+      "value": 9.6801
+    },
+    {
+      "t": 69.33333,
+      "f": 1665,
+      "shot": "launch",
+      "event": "step",
+      "pan": 0.4587,
+      "distance": 7.4799,
+      "value": 0.1623
+    },
+    {
+      "t": 69.5917,
+      "f": 1671,
+      "shot": "launch",
+      "event": "reel",
+      "pan": 0.4174,
+      "distance": 7.8698,
+      "value": 9.6812
+    },
+    {
+      "t": 69.66667,
+      "f": 1673,
+      "shot": "launch",
+      "event": "step",
+      "pan": 0.4623,
+      "distance": 7.6019,
+      "value": -0.1597
+    },
+    {
+      "t": 69.91619,
+      "f": 1679,
+      "shot": "launch",
+      "event": "reel",
+      "pan": 0.4153,
+      "distance": 8.035,
+      "value": 9.6818
+    },
+    {
+      "t": 70.04167,
+      "f": 1682,
+      "shot": "launch",
+      "event": "step",
+      "pan": 0.4394,
+      "distance": 7.9138,
+      "value": 0.1626
+    },
+    {
+      "t": 70.24067,
+      "f": 1687,
+      "shot": "launch",
+      "event": "reel",
+      "pan": 0.4136,
+      "distance": 8.2043,
+      "value": 9.682
+    },
+    {
+      "t": 70.375,
+      "f": 1690,
+      "shot": "launch",
+      "event": "step",
+      "pan": 0.4496,
+      "distance": 7.9672,
+      "value": -0.1635
+    },
+    {
+      "t": 70.56514,
+      "f": 1695,
+      "shot": "launch",
+      "event": "reel",
+      "pan": 0.4124,
+      "distance": 8.3641,
+      "value": 9.6822
+    },
+    {
+      "t": 70.70833,
+      "f": 1698,
+      "shot": "launch",
+      "event": "step",
+      "pan": 0.4432,
+      "distance": 8.262,
+      "value": 0.1623
+    },
+    {
+      "t": 70.88961,
+      "f": 1702,
+      "shot": "launch",
+      "event": "reel",
+      "pan": 0.4116,
+      "distance": 8.5294,
+      "value": 9.6823
+    },
+    {
+      "t": 71.20833,
+      "f": 1710,
+      "shot": "reel",
+      "event": "step",
+      "pan": 0.6165,
+      "distance": 1.7685,
+      "value": -0.1602
+    },
+    {
+      "t": 71.26714,
+      "f": 1711,
+      "shot": "reel",
+      "event": "reel",
+      "pan": -0.0297,
+      "distance": 1.079,
+      "value": 11.2231
+    },
+    {
+      "t": 71.5,
+      "f": 1717,
+      "shot": "reel",
+      "event": "step",
+      "pan": 0.3293,
+      "distance": 1.6988,
+      "value": 0.1606
+    },
+    {
+      "t": 71.57295,
+      "f": 1719,
+      "shot": "reel",
+      "event": "reel",
+      "pan": -0.0362,
+      "distance": 1.0168,
+      "value": 9.3297
+    },
+    {
+      "t": 71.83333,
+      "f": 1725,
+      "shot": "reel",
+      "event": "step",
+      "pan": 0.4617,
+      "distance": 1.6972,
+      "value": -0.1631
+    },
+    {
+      "t": 71.9435,
+      "f": 1728,
+      "shot": "reel",
+      "event": "reel",
+      "pan": -0.044,
+      "distance": 0.9289,
+      "value": 8.1429
+    },
+    {
+      "t": 72.20833,
+      "f": 1734,
+      "shot": "reel",
+      "event": "step",
+      "pan": 0.145,
+      "distance": 1.5882,
+      "value": 0.1635
+    },
+    {
+      "t": 72.30134,
+      "f": 1736,
+      "shot": "reel",
+      "event": "reel",
+      "pan": -0.0475,
+      "distance": 0.8477,
+      "value": 9.8309
+    },
+    {
+      "t": 72.54167,
+      "f": 1742,
+      "shot": "reel",
+      "event": "step",
+      "pan": 0.221,
+      "distance": 1.5883,
+      "value": -0.1613
+    },
+    {
+      "t": 72.5946,
+      "f": 1743,
+      "shot": "reel",
+      "event": "reel",
+      "pan": -0.0428,
+      "distance": 0.8009,
+      "value": 11.5999
+    },
+    {
+      "t": 72.83333,
+      "f": 1749,
+      "shot": "reel",
+      "event": "step",
+      "pan": -0.1334,
+      "distance": 1.4887,
+      "value": 0.1618
+    },
+    {
+      "t": 72.85852,
+      "f": 1750,
+      "shot": "reel",
+      "event": "reel",
+      "pan": -0.031,
+      "distance": 0.7795,
+      "value": 11.9979
+    },
+    {
+      "t": 73.125,
+      "f": 1756,
+      "shot": "reel",
+      "event": "step",
+      "pan": -0.0713,
+      "distance": 1.5603,
+      "value": -0.1622
+    },
+    {
+      "t": 73.1308,
+      "f": 1756,
+      "shot": "reel",
+      "event": "reel",
+      "pan": -0.0089,
+      "distance": 0.7803,
+      "value": 10.7659
+    },
+    {
+      "t": 73.45119,
+      "f": 1764,
+      "shot": "reel",
+      "event": "reel",
+      "pan": 0.0172,
+      "distance": 0.8088,
+      "value": 8.8814
+    },
+    {
+      "t": 73.45833,
+      "f": 1764,
+      "shot": "reel",
+      "event": "step",
+      "pan": -0.2763,
+      "distance": 1.4979,
+      "value": 0.1624
+    },
+    {
+      "t": 73.79167,
+      "f": 1772,
+      "shot": "reel",
+      "event": "step",
+      "pan": -0.3222,
+      "distance": 1.6338,
+      "value": -0.1635
+    },
+    {
+      "t": 73.82959,
+      "f": 1773,
+      "shot": "reel",
+      "event": "reel",
+      "pan": 0.0476,
+      "distance": 0.876,
+      "value": 8.2794
+    },
+    {
+      "t": 74.16667,
+      "f": 1781,
+      "shot": "reel",
+      "event": "step",
+      "pan": -0.4819,
+      "distance": 1.5743,
+      "value": 0.1633
+    },
+    {
+      "t": 74.17195,
+      "f": 1781,
+      "shot": "reel",
+      "event": "reel",
+      "pan": 0.0693,
+      "distance": 0.9614,
+      "value": 10.3495
+    },
+    {
+      "t": 74.45487,
+      "f": 1788,
+      "shot": "reel",
+      "event": "reel",
+      "pan": 0.0783,
+      "distance": 1.0197,
+      "value": 11.7367
+    },
+    {
+      "t": 74.5,
+      "f": 1789,
+      "shot": "reel",
+      "event": "step",
+      "pan": -0.4625,
+      "distance": 1.7274,
+      "value": -0.1597
+    },
+    {
+      "t": 74.71745,
+      "f": 1794,
+      "shot": "reel",
+      "event": "reel",
+      "pan": 0.0854,
+      "distance": 1.0797,
+      "value": 11.8315
+    },
+    {
+      "t": 74.79167,
+      "f": 1796,
+      "shot": "reel",
+      "event": "step",
+      "pan": -0.5528,
+      "distance": 1.6309,
+      "value": 0.1631
+    },
+    {
+      "t": 75.08333,
+      "f": 1803,
+      "shot": "wind",
+      "event": "step",
+      "pan": -0.3313,
+      "distance": 2.5315,
+      "value": -0.098
+    },
+    {
+      "t": 75.26714,
+      "f": 1807,
+      "shot": "wind",
+      "event": "reel",
+      "pan": 0.0335,
+      "distance": 2.3233,
+      "value": 11.2231
+    },
+    {
+      "t": 75.375,
+      "f": 1810,
+      "shot": "wind",
+      "event": "step",
+      "pan": -0.2599,
+      "distance": 2.5754,
+      "value": 0.1634
+    },
+    {
+      "t": 75.57295,
+      "f": 1815,
+      "shot": "wind",
+      "event": "reel",
+      "pan": 0.0071,
+      "distance": 2.3844,
+      "value": 9.3297
+    },
+    {
+      "t": 75.75,
+      "f": 1819,
+      "shot": "wind",
+      "event": "step",
+      "pan": -0.3094,
+      "distance": 2.8266,
+      "value": -0.1633
+    },
+    {
+      "t": 75.9435,
+      "f": 1824,
+      "shot": "wind",
+      "event": "reel",
+      "pan": 0.0045,
+      "distance": 2.6211,
+      "value": 8.1429
+    },
+    {
+      "t": 76.125,
+      "f": 1828,
+      "shot": "wind",
+      "event": "step",
+      "pan": -0.2126,
+      "distance": 2.9113,
+      "value": 0.1615
+    },
+    {
+      "t": 76.30134,
+      "f": 1832,
+      "shot": "wind",
+      "event": "reel",
+      "pan": -0.0301,
+      "distance": 2.7349,
+      "value": 9.8309
+    },
+    {
+      "t": 76.45833,
+      "f": 1836,
+      "shot": "wind",
+      "event": "step",
+      "pan": -0.2757,
+      "distance": 3.1416,
+      "value": -0.1615
+    },
+    {
+      "t": 76.5946,
+      "f": 1839,
+      "shot": "wind",
+      "event": "reel",
+      "pan": -0.0385,
+      "distance": 2.9622,
+      "value": 11.5999
+    },
+    {
+      "t": 76.75,
+      "f": 1843,
+      "shot": "wind",
+      "event": "step",
+      "pan": -0.2193,
+      "distance": 3.2175,
+      "value": 0.1635
+    },
+    {
+      "t": 76.85852,
+      "f": 1846,
+      "shot": "wind",
+      "event": "reel",
+      "pan": -0.0625,
+      "distance": 3.0654,
+      "value": 11.9979
+    },
+    {
+      "t": 77.04167,
+      "f": 1850,
+      "shot": "wind",
+      "event": "step",
+      "pan": -0.2835,
+      "distance": 3.4719,
+      "value": -0.1635
+    },
+    {
+      "t": 77.1308,
+      "f": 1852,
+      "shot": "wind",
+      "event": "reel",
+      "pan": -0.0907,
+      "distance": 3.2971,
+      "value": 10.7659
+    },
+    {
+      "t": 77.33333,
+      "f": 1857,
+      "shot": "wind",
+      "event": "step",
+      "pan": -0.2565,
+      "distance": 3.5995,
+      "value": 0.1635
+    },
+    {
+      "t": 77.45119,
+      "f": 1860,
+      "shot": "wind",
+      "event": "reel",
+      "pan": -0.1128,
+      "distance": 3.5184,
+      "value": 8.8814
+    },
+    {
+      "t": 77.70833,
+      "f": 1866,
+      "shot": "wind",
+      "event": "step",
+      "pan": -0.3151,
+      "distance": 4.0224,
+      "value": -0.1613
+    },
+    {
+      "t": 77.82959,
+      "f": 1869,
+      "shot": "wind",
+      "event": "reel",
+      "pan": -0.1539,
+      "distance": 3.8626,
+      "value": 8.2794
+    },
+    {
+      "t": 78.08333,
+      "f": 1875,
+      "shot": "wind",
+      "event": "step",
+      "pan": -0.2849,
+      "distance": 4.2926,
+      "value": 0.1605
+    },
+    {
+      "t": 78.17195,
+      "f": 1877,
+      "shot": "wind",
+      "event": "reel",
+      "pan": -0.1772,
+      "distance": 4.203,
+      "value": 10.3495
+    },
+    {
+      "t": 78.41667,
+      "f": 1883,
+      "shot": "wind",
+      "event": "step",
+      "pan": -0.326,
+      "distance": 4.6821,
+      "value": -0.1628
+    },
+    {
+      "t": 78.45487,
+      "f": 1884,
+      "shot": "wind",
+      "event": "reel",
+      "pan": -0.1993,
+      "distance": 4.4259,
+      "value": 11.7367
+    },
+    {
+      "t": 78.70833,
+      "f": 1890,
+      "shot": "wind",
+      "event": "step",
+      "pan": -0.2926,
+      "distance": 4.8467,
+      "value": 0.1626
+    },
+    {
+      "t": 78.71745,
+      "f": 1890,
+      "shot": "wind",
+      "event": "reel",
+      "pan": -0.1993,
+      "distance": 4.7278,
+      "value": 11.8315
+    },
+    {
+      "t": 78.99699,
+      "f": 1897,
+      "shot": "wind",
+      "event": "reel",
+      "pan": -0.222,
+      "distance": 4.8701,
+      "value": 10.5406
+    },
+    {
+      "t": 79.0,
+      "f": 1897,
+      "shot": "wind",
+      "event": "step",
+      "pan": -0.3237,
+      "distance": 5.1624,
+      "value": -0.1615
+    },
+    {
+      "t": 79.29167,
+      "f": 1904,
+      "shot": "wind",
+      "event": "step",
+      "pan": -0.3051,
+      "distance": 5.2801,
+      "value": 0.1617
+    },
+    {
+      "t": 79.33326,
+      "f": 1905,
+      "shot": "wind",
+      "event": "reel",
+      "pan": -0.2198,
+      "distance": 5.1945,
+      "value": 8.5176
+    },
+    {
+      "t": 79.66667,
+      "f": 1913,
+      "shot": "wind",
+      "event": "step",
+      "pan": -0.3339,
+      "distance": 5.6492,
+      "value": -0.1599
+    },
+    {
+      "t": 79.713,
+      "f": 1914,
+      "shot": "wind",
+      "event": "reel",
+      "pan": -0.2396,
+      "distance": 5.4744,
+      "value": 8.7339
+    },
+    {
+      "t": 91.29484,
+      "f": 2192,
+      "shot": "higher",
+      "event": "reel",
+      "pan": 0.0563,
+      "distance": 2.2965,
+      "value": 2.705
+    },
+    {
+      "t": 91.71853,
+      "f": 2202,
+      "shot": "higher",
+      "event": "reel",
+      "pan": 0.0314,
+      "distance": 2.1872,
+      "value": 12.2137
+    },
+    {
+      "t": 91.95729,
+      "f": 2208,
+      "shot": "higher",
+      "event": "reel",
+      "pan": 0.025,
+      "distance": 2.1459,
+      "value": 13.5388
+    },
+    {
+      "t": 92.22006,
+      "f": 2214,
+      "shot": "higher",
+      "event": "reel",
+      "pan": 0.0288,
+      "distance": 2.1073,
+      "value": 9.4449
+    },
+    {
+      "t": 93.36114,
+      "f": 2242,
+      "shot": "higher",
+      "event": "reel",
+      "pan": 0.0184,
+      "distance": 2.0509,
+      "value": 8.3392
+    },
+    {
+      "t": 93.63947,
+      "f": 2248,
+      "shot": "higher",
+      "event": "reel",
+      "pan": -0.0192,
+      "distance": 1.9972,
+      "value": 13.3207
+    },
+    {
+      "t": 93.87529,
+      "f": 2254,
+      "shot": "higher",
+      "event": "reel",
+      "pan": -0.0483,
+      "distance": 1.9447,
+      "value": 12.284
+    },
+    {
+      "t": 94.2162,
+      "f": 2262,
+      "shot": "higher",
+      "event": "reel",
+      "pan": -0.0624,
+      "distance": 1.8952,
+      "value": 4.8277
+    },
+    {
+      "t": 100.18378,
+      "f": 2405,
+      "shot": "strain",
+      "event": "reel",
+      "pan": 0.269,
+      "distance": 2.8585,
+      "value": 5.5274
+    },
+    {
+      "t": 100.61657,
+      "f": 2416,
+      "shot": "strain",
+      "event": "reel",
+      "pan": 0.2333,
+      "distance": 2.9745,
+      "value": 6.803
+    },
+    {
+      "t": 101.81755,
+      "f": 2445,
+      "shot": "strain",
+      "event": "reel",
+      "pan": -0.1619,
+      "distance": 3.4454,
+      "value": 7.8017
+    },
+    {
+      "t": 102.96083,
+      "f": 2472,
+      "shot": "strain",
+      "event": "reel",
+      "pan": -0.657,
+      "distance": 3.5772,
+      "value": 3.9857
+    },
+    {
+      "t": 103.42718,
+      "f": 2483,
+      "shot": "strain",
+      "event": "reel",
+      "pan": -0.89,
+      "distance": 3.606,
+      "value": 7.2813
+    },
+    {
+      "t": 112.16667,
+      "f": 2693,
+      "shot": "pursuit",
+      "event": "step",
+      "pan": -0.1157,
+      "distance": 4.462,
+      "value": -0.1602
+    },
+    {
+      "t": 112.41667,
+      "f": 2699,
+      "shot": "pursuit",
+      "event": "step",
+      "pan": -0.1151,
+      "distance": 4.4754,
+      "value": 0.1635
+    },
+    {
+      "t": 112.66667,
+      "f": 2705,
+      "shot": "pursuit",
+      "event": "step",
+      "pan": -0.1395,
+      "distance": 4.2908,
+      "value": -0.1635
+    },
+    {
+      "t": 112.95833,
+      "f": 2712,
+      "shot": "pursuit",
+      "event": "step",
+      "pan": -0.1007,
+      "distance": 4.3684,
+      "value": 0.1597
+    },
+    {
+      "t": 113.29167,
+      "f": 2720,
+      "shot": "pursuit",
+      "event": "step",
+      "pan": -0.1251,
+      "distance": 4.1581,
+      "value": -0.1625
+    },
+    {
+      "t": 113.625,
+      "f": 2728,
+      "shot": "pursuit",
+      "event": "step",
+      "pan": -0.1006,
+      "distance": 3.9455,
+      "value": 0.1615
+    },
+    {
+      "t": 113.91667,
+      "f": 2735,
+      "shot": "pursuit",
+      "event": "step",
+      "pan": -0.1448,
+      "distance": 3.5875,
+      "value": -0.1635
+    },
+    {
+      "t": 114.16667,
+      "f": 2741,
+      "shot": "pursuit",
+      "event": "step",
+      "pan": -0.1216,
+      "distance": 3.5016,
+      "value": 0.1572
+    },
+    {
+      "t": 114.41667,
+      "f": 2747,
+      "shot": "pursuit",
+      "event": "step",
+      "pan": -0.1839,
+      "distance": 3.2423,
+      "value": -0.1574
+    },
+    {
+      "t": 114.66667,
+      "f": 2753,
+      "shot": "pursuit",
+      "event": "step",
+      "pan": -0.1928,
+      "distance": 3.3136,
+      "value": 0.163
+    },
+    {
+      "t": 114.875,
+      "f": 2758,
+      "shot": "pursuit",
+      "event": "step",
+      "pan": -0.1776,
+      "distance": 3.2253,
+      "value": -0.1607
+    },
+    {
+      "t": 115.16667,
+      "f": 2765,
+      "shot": "pursuit",
+      "event": "step",
+      "pan": -0.1998,
+      "distance": 3.4304,
+      "value": 0.1602
+    },
+    {
+      "t": 115.45833,
+      "f": 2772,
+      "shot": "pursuit",
+      "event": "step",
+      "pan": -0.2031,
+      "distance": 3.2301,
+      "value": -0.1615
+    },
+    {
+      "t": 115.79167,
+      "f": 2780,
+      "shot": "pursuit",
+      "event": "step",
+      "pan": -0.183,
+      "distance": 3.2825,
+      "value": 0.1635
+    },
+    {
+      "t": 116.125,
+      "f": 2788,
+      "shot": "pursuit",
+      "event": "step",
+      "pan": -0.219,
+      "distance": 3.0796,
+      "value": -0.1635
+    },
+    {
+      "t": 116.41667,
+      "f": 2795,
+      "shot": "pursuit",
+      "event": "step",
+      "pan": -0.2223,
+      "distance": 3.1371,
+      "value": 0.1592
+    },
+    {
+      "t": 116.66667,
+      "f": 2801,
+      "shot": "pursuit",
+      "event": "step",
+      "pan": -0.2573,
+      "distance": 2.9283,
+      "value": -0.1617
+    },
+    {
+      "t": 116.91667,
+      "f": 2807,
+      "shot": "pursuit",
+      "event": "step",
+      "pan": -0.2713,
+      "distance": 2.9843,
+      "value": 0.1617
+    },
+    {
+      "t": 117.25,
+      "f": 2815,
+      "shot": "spill",
+      "event": "step",
+      "pan": -0.89,
+      "distance": 4.0787,
+      "value": -0.1596
+    },
+    {
+      "t": 117.54167,
+      "f": 2822,
+      "shot": "spill",
+      "event": "step",
+      "pan": -0.89,
+      "distance": 3.5681,
+      "value": 0.1635
+    },
+    {
+      "t": 117.875,
+      "f": 2830,
+      "shot": "spill",
+      "event": "step",
+      "pan": -0.89,
+      "distance": 2.9733,
+      "value": -0.1593
+    },
+    {
+      "t": 118.16667,
+      "f": 2837,
+      "shot": "spill",
+      "event": "step",
+      "pan": -0.89,
+      "distance": 2.5864,
+      "value": 0.1635
+    },
+    {
+      "t": 118.16723,
+      "f": 2837,
+      "shot": "spill",
+      "event": "bounce",
+      "pan": -0.1749,
+      "distance": 1.6255,
+      "value": 0
+    },
+    {
+      "t": 118.26939,
+      "f": 2839,
+      "shot": "spill",
+      "event": "bounce",
+      "pan": 0.2205,
+      "distance": 1.6003,
+      "value": 0
+    },
+    {
+      "t": 118.29027,
+      "f": 2840,
+      "shot": "spill",
+      "event": "bounce",
+      "pan": 0.7042,
+      "distance": 1.8044,
+      "value": 0
+    },
+    {
+      "t": 118.44042,
+      "f": 2844,
+      "shot": "spill",
+      "event": "bounce",
+      "pan": 0.4888,
+      "distance": 1.7931,
+      "value": 0
+    },
+    {
+      "t": 118.47808,
+      "f": 2844,
+      "shot": "spill",
+      "event": "bounce",
+      "pan": -0.3071,
+      "distance": 1.4833,
+      "value": 1
+    },
+    {
+      "t": 118.5,
+      "f": 2845,
+      "shot": "spill",
+      "event": "step",
+      "pan": -0.89,
+      "distance": 2.1257,
+      "value": -0.1589
+    },
+    {
+      "t": 118.55836,
+      "f": 2846,
+      "shot": "spill",
+      "event": "bounce",
+      "pan": 0.2455,
+      "distance": 1.4741,
+      "value": 1
+    },
+    {
+      "t": 118.56765,
+      "f": 2847,
+      "shot": "spill",
+      "event": "bounce",
+      "pan": 0.6107,
+      "distance": 1.9709,
+      "value": 0
+    },
+    {
+      "t": 118.59412,
+      "f": 2847,
+      "shot": "spill",
+      "event": "bounce",
+      "pan": 0.89,
+      "distance": 1.7493,
+      "value": 1
+    },
+    {
+      "t": 118.67736,
+      "f": 2849,
+      "shot": "spill",
+      "event": "bounce",
+      "pan": 0.0269,
+      "distance": 1.7847,
+      "value": 0
+    },
+    {
+      "t": 118.73345,
+      "f": 2851,
+      "shot": "spill",
+      "event": "bounce",
+      "pan": 0.6715,
+      "distance": 1.7829,
+      "value": 1
+    },
+    {
+      "t": 118.79167,
+      "f": 2852,
+      "shot": "spill",
+      "event": "step",
+      "pan": -0.89,
+      "distance": 1.9316,
+      "value": 0.1634
+    },
+    {
+      "t": 118.87215,
+      "f": 2854,
+      "shot": "spill",
+      "event": "bounce",
+      "pan": 0.8062,
+      "distance": 2.016,
+      "value": 1
+    },
+    {
+      "t": 118.97161,
+      "f": 2856,
+      "shot": "spill",
+      "event": "bounce",
+      "pan": 0.0002,
+      "distance": 1.7613,
+      "value": 1
+    },
+    {
+      "t": 119.125,
+      "f": 2860,
+      "shot": "spill",
+      "event": "step",
+      "pan": -0.89,
+      "distance": 1.5774,
+      "value": -0.1586
+    },
+    {
+      "t": 119.45833,
+      "f": 2868,
+      "shot": "spill",
+      "event": "step",
+      "pan": -0.7375,
+      "distance": 1.5364,
+      "value": 0.1527
+    },
+    {
+      "t": 119.875,
+      "f": 2878,
+      "shot": "spill",
+      "event": "step",
+      "pan": -0.5706,
+      "distance": 1.3153,
+      "value": -0.0531
+    },
+    {
+      "t": 228.0045,
+      "f": 5473,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.2009,
+      "distance": 2.8838,
+      "value": 0.4653
+    },
+    {
+      "t": 228.0156,
+      "f": 5473,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.1061,
+      "distance": 2.7084,
+      "value": 0.4647
+    },
+    {
+      "t": 228.02045,
+      "f": 5473,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.2677,
+      "distance": 2.9008,
+      "value": 0.5082
+    },
+    {
+      "t": 228.07294,
+      "f": 5475,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.1035,
+      "distance": 3.2572,
+      "value": 0.6511
+    },
+    {
+      "t": 228.0914,
+      "f": 5475,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.4019,
+      "distance": 3.0016,
+      "value": 0.5362
+    },
+    {
+      "t": 228.09338,
+      "f": 5475,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.1217,
+      "distance": 2.7932,
+      "value": 0.5088
+    },
+    {
+      "t": 228.0949,
+      "f": 5475,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.3141,
+      "distance": 3.019,
+      "value": 0.7722
+    },
+    {
+      "t": 228.10019,
+      "f": 5475,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.2428,
+      "distance": 3.153,
+      "value": 0.8169
+    },
+    {
+      "t": 228.10363,
+      "f": 5475,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.2796,
+      "distance": 3.079,
+      "value": 0.532
+    },
+    {
+      "t": 228.10677,
+      "f": 5476,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.3314,
+      "distance": 2.8239,
+      "value": 1.005
+    },
+    {
+      "t": 228.11655,
+      "f": 5476,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.0395,
+      "distance": 3.3319,
+      "value": 0.9015
+    },
+    {
+      "t": 228.12502,
+      "f": 5476,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.1181,
+      "distance": 3.3741,
+      "value": 1.0253
+    },
+    {
+      "t": 228.13198,
+      "f": 5476,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.2425,
+      "distance": 2.7791,
+      "value": 0.7167
+    },
+    {
+      "t": 228.13398,
+      "f": 5476,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.2787,
+      "distance": 3.1583,
+      "value": 0.8825
+    },
+    {
+      "t": 228.13575,
+      "f": 5476,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.1764,
+      "distance": 2.5224,
+      "value": 1.0092
+    },
+    {
+      "t": 228.13849,
+      "f": 5476,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.3778,
+      "distance": 3.2332,
+      "value": 0.8357
+    },
+    {
+      "t": 228.14185,
+      "f": 5476,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.3309,
+      "distance": 2.9664,
+      "value": 0.7613
+    },
+    {
+      "t": 228.14609,
+      "f": 5477,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.1952,
+      "distance": 2.6488,
+      "value": 0.7827
+    },
+    {
+      "t": 228.14623,
+      "f": 5477,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.091,
+      "distance": 3.1067,
+      "value": 0.7939
+    },
+    {
+      "t": 228.15128,
+      "f": 5477,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.1626,
+      "distance": 3.1999,
+      "value": 0.889
+    },
+    {
+      "t": 228.15454,
+      "f": 5477,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.09,
+      "distance": 2.4811,
+      "value": 0.8243
+    },
+    {
+      "t": 228.1552,
+      "f": 5477,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.367,
+      "distance": 2.7871,
+      "value": 1.1272
+    },
+    {
+      "t": 228.15961,
+      "f": 5477,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.2998,
+      "distance": 2.6512,
+      "value": 0.9192
+    },
+    {
+      "t": 228.17108,
+      "f": 5477,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.1584,
+      "distance": 3.3643,
+      "value": 1.2971
+    },
+    {
+      "t": 228.17162,
+      "f": 5477,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.3467,
+      "distance": 3.5562,
+      "value": 1.2996
+    },
+    {
+      "t": 228.17982,
+      "f": 5477,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.2492,
+      "distance": 3.0429,
+      "value": 1.3364
+    },
+    {
+      "t": 228.18218,
+      "f": 5477,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.1493,
+      "distance": 2.4442,
+      "value": 0.946
+    },
+    {
+      "t": 228.19334,
+      "f": 5478,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.3928,
+      "distance": 3.0835,
+      "value": 0.9578
+    },
+    {
+      "t": 228.19364,
+      "f": 5478,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.3038,
+      "distance": 2.9428,
+      "value": 1.1419
+    },
+    {
+      "t": 228.19659,
+      "f": 5478,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.0337,
+      "distance": 2.5288,
+      "value": 1.2645
+    },
+    {
+      "t": 228.207,
+      "f": 5478,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.481,
+      "distance": 2.6639,
+      "value": 0.9972
+    },
+    {
+      "t": 228.20784,
+      "f": 5478,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.3772,
+      "distance": 2.7708,
+      "value": 1.1191
+    },
+    {
+      "t": 228.20876,
+      "f": 5478,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.2381,
+      "distance": 2.4845,
+      "value": 1.1305
+    },
+    {
+      "t": 228.21112,
+      "f": 5478,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.211,
+      "distance": 3.3228,
+      "value": 1.4449
+    },
+    {
+      "t": 228.22974,
+      "f": 5479,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.2567,
+      "distance": 2.4957,
+      "value": 1.1616
+    },
+    {
+      "t": 228.23005,
+      "f": 5479,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.1786,
+      "distance": 2.8528,
+      "value": 1.3402
+    },
+    {
+      "t": 228.24484,
+      "f": 5479,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.1296,
+      "distance": 3.3026,
+      "value": 1.4799
+    },
+    {
+      "t": 228.24921,
+      "f": 5479,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.1483,
+      "distance": 2.4882,
+      "value": 1.4454
+    },
+    {
+      "t": 228.25073,
+      "f": 5479,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.0887,
+      "distance": 3.2556,
+      "value": 1.3168
+    },
+    {
+      "t": 228.25911,
+      "f": 5479,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.4602,
+      "distance": 2.6269,
+      "value": 1.7748
+    },
+    {
+      "t": 228.26528,
+      "f": 5479,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.3283,
+      "distance": 2.5838,
+      "value": 1.3044
+    },
+    {
+      "t": 228.27718,
+      "f": 5480,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.2408,
+      "distance": 3.4504,
+      "value": 1.7403
+    },
+    {
+      "t": 228.2774,
+      "f": 5480,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.3405,
+      "distance": 3.3259,
+      "value": 1.4961
+    },
+    {
+      "t": 228.27897,
+      "f": 5480,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.2568,
+      "distance": 2.5894,
+      "value": 1.526
+    },
+    {
+      "t": 228.28185,
+      "f": 5480,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.22,
+      "distance": 3.2147,
+      "value": 1.4862
+    },
+    {
+      "t": 228.28291,
+      "f": 5480,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.1174,
+      "distance": 2.409,
+      "value": 1.6224
+    },
+    {
+      "t": 228.29923,
+      "f": 5480,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.1627,
+      "distance": 2.3068,
+      "value": 1.6948
+    },
+    {
+      "t": 228.30224,
+      "f": 5480,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.6136,
+      "distance": 3.1065,
+      "value": 1.9484
+    },
+    {
+      "t": 228.31384,
+      "f": 5481,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.0156,
+      "distance": 3.2137,
+      "value": 1.9065
+    },
+    {
+      "t": 228.31717,
+      "f": 5481,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.6905,
+      "distance": 2.8201,
+      "value": 1.9394
+    },
+    {
+      "t": 228.31836,
+      "f": 5481,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.1204,
+      "distance": 3.2807,
+      "value": 1.5416
+    },
+    {
+      "t": 228.31949,
+      "f": 5481,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.4089,
+      "distance": 3.2919,
+      "value": 1.714
+    },
+    {
+      "t": 228.33108,
+      "f": 5481,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.5661,
+      "distance": 2.8853,
+      "value": 2.0052
+    },
+    {
+      "t": 228.33695,
+      "f": 5481,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.4372,
+      "distance": 2.5124,
+      "value": 1.7772
+    },
+    {
+      "t": 228.35136,
+      "f": 5481,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.158,
+      "distance": 3.3285,
+      "value": 2.0108
+    },
+    {
+      "t": 228.35373,
+      "f": 5481,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.1663,
+      "distance": 3.4942,
+      "value": 1.8018
+    },
+    {
+      "t": 228.3561,
+      "f": 5482,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.0902,
+      "distance": 3.3068,
+      "value": 1.7264
+    },
+    {
+      "t": 228.35983,
+      "f": 5482,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.4443,
+      "distance": 3.3879,
+      "value": 1.9331
+    },
+    {
+      "t": 228.36635,
+      "f": 5482,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.4495,
+      "distance": 2.8573,
+      "value": 1.9467
+    },
+    {
+      "t": 228.37433,
+      "f": 5482,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.1038,
+      "distance": 2.1261,
+      "value": 1.9582
+    },
+    {
+      "t": 228.37663,
+      "f": 5482,
+      "shot": "fall",
+      "event": "drop",
+      "pan": 0.1301,
+      "distance": 2.9975,
+      "value": 1.9702
+    },
+    {
+      "t": 228.38564,
+      "f": 5482,
+      "shot": "fall",
+      "event": "drop",
+      "pan": -0.0317,
+      "distance": 2.2711,
+      "value": 2.0286
+    },
+    {
+      "t": 235.41051,
+      "f": 5651,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.3591,
+      "distance": 1.9578,
+      "value": 2.259
+    },
+    {
+      "t": 235.41546,
+      "f": 5651,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.1822,
+      "distance": 2.3515,
+      "value": 2.035
+    },
+    {
+      "t": 235.42145,
+      "f": 5651,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.1324,
+      "distance": 2.4384,
+      "value": 2.0432
+    },
+    {
+      "t": 235.4295,
+      "f": 5651,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.0477,
+      "distance": 1.6716,
+      "value": 2.0649
+    },
+    {
+      "t": 235.42995,
+      "f": 5651,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.1681,
+      "distance": 1.806,
+      "value": 1.9392
+    },
+    {
+      "t": 235.51988,
+      "f": 5653,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.6105,
+      "distance": 2.1613,
+      "value": 2.4963
+    },
+    {
+      "t": 235.53134,
+      "f": 5654,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.1437,
+      "distance": 1.9433,
+      "value": 2.1488
+    },
+    {
+      "t": 235.54976,
+      "f": 5654,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.1367,
+      "distance": 2.5165,
+      "value": 2.3638
+    },
+    {
+      "t": 235.55959,
+      "f": 5654,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.1598,
+      "distance": 2.0574,
+      "value": 2.2107
+    },
+    {
+      "t": 235.58077,
+      "f": 5655,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.1109,
+      "distance": 1.7917,
+      "value": 2.3462
+    },
+    {
+      "t": 235.63447,
+      "f": 5656,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.5747,
+      "distance": 2.2078,
+      "value": 2.7569
+    },
+    {
+      "t": 235.80097,
+      "f": 5660,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.0397,
+      "distance": 2.828,
+      "value": 3.0578
+    },
+    {
+      "t": 235.80397,
+      "f": 5660,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.0014,
+      "distance": 2.0892,
+      "value": 2.7312
+    },
+    {
+      "t": 235.85315,
+      "f": 5661,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.0832,
+      "distance": 2.1486,
+      "value": 2.8239
+    },
+    {
+      "t": 235.89056,
+      "f": 5662,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.0759,
+      "distance": 2.2494,
+      "value": 2.9101
+    },
+    {
+      "t": 236.0989,
+      "f": 5667,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.0664,
+      "distance": 3.1295,
+      "value": 3.6387
+    },
+    {
+      "t": 236.11608,
+      "f": 5668,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.0129,
+      "distance": 2.364,
+      "value": 3.2394
+    },
+    {
+      "t": 236.13795,
+      "f": 5668,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.2895,
+      "distance": 2.7345,
+      "value": 3.71
+    },
+    {
+      "t": 236.15639,
+      "f": 5669,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.3197,
+      "distance": 2.856,
+      "value": 3.1612
+    },
+    {
+      "t": 236.16215,
+      "f": 5669,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.274,
+      "distance": 2.7911,
+      "value": 3.1642
+    },
+    {
+      "t": 236.18237,
+      "f": 5669,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.1193,
+      "distance": 3.2732,
+      "value": 3.7157
+    },
+    {
+      "t": 236.22525,
+      "f": 5670,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.1612,
+      "distance": 2.7833,
+      "value": 3.2224
+    },
+    {
+      "t": 236.24049,
+      "f": 5671,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.1696,
+      "distance": 2.8381,
+      "value": 3.2387
+    },
+    {
+      "t": 236.28453,
+      "f": 5672,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.1562,
+      "distance": 2.9097,
+      "value": 3.905
+    },
+    {
+      "t": 236.28911,
+      "f": 5672,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.0557,
+      "distance": 2.6714,
+      "value": 3.4186
+    },
+    {
+      "t": 236.29112,
+      "f": 5672,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.2963,
+      "distance": 2.9969,
+      "value": 3.286
+    },
+    {
+      "t": 236.30167,
+      "f": 5672,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.2498,
+      "distance": 3.5535,
+      "value": 3.9915
+    },
+    {
+      "t": 236.33302,
+      "f": 5673,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.2836,
+      "distance": 3.4305,
+      "value": 3.8985
+    },
+    {
+      "t": 236.35729,
+      "f": 5674,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.1149,
+      "distance": 2.8915,
+      "value": 3.4758
+    },
+    {
+      "t": 236.36293,
+      "f": 5674,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.2067,
+      "distance": 3.4861,
+      "value": 3.9338
+    },
+    {
+      "t": 236.38852,
+      "f": 5674,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.2952,
+      "distance": 3.0307,
+      "value": 4.1903
+    },
+    {
+      "t": 236.42518,
+      "f": 5675,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.0502,
+      "distance": 3.1486,
+      "value": 4.0665
+    },
+    {
+      "t": 236.45121,
+      "f": 5676,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.0419,
+      "distance": 3.1518,
+      "value": 4.1116
+    },
+    {
+      "t": 236.45685,
+      "f": 5676,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.247,
+      "distance": 3.2358,
+      "value": 3.4233
+    },
+    {
+      "t": 236.5017,
+      "f": 5677,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.1228,
+      "distance": 3.7198,
+      "value": 4.2999
+    },
+    {
+      "t": 236.51149,
+      "f": 5677,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.0902,
+      "distance": 3.1474,
+      "value": 4.1988
+    },
+    {
+      "t": 236.51633,
+      "f": 5677,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.0657,
+      "distance": 3.1191,
+      "value": 3.5894
+    },
+    {
+      "t": 236.55595,
+      "f": 5678,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.0107,
+      "distance": 3.4472,
+      "value": 4.2177
+    },
+    {
+      "t": 236.61476,
+      "f": 5680,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.177,
+      "distance": 3.3729,
+      "value": 4.596
+    },
+    {
+      "t": 236.68369,
+      "f": 5681,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.0222,
+      "distance": 3.4774,
+      "value": 4.4154
+    },
+    {
+      "t": 236.85819,
+      "f": 5686,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.0718,
+      "distance": 3.6601,
+      "value": 4.5755
+    },
+    {
+      "t": 236.89273,
+      "f": 5686,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.1541,
+      "distance": 3.9605,
+      "value": 3.9569
+    },
+    {
+      "t": 236.90036,
+      "f": 5687,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.0058,
+      "distance": 3.7913,
+      "value": 3.9054
+    },
+    {
+      "t": 236.93756,
+      "f": 5688,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.1165,
+      "distance": 3.6632,
+      "value": 4.8687
+    },
+    {
+      "t": 237.02021,
+      "f": 5689,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.0632,
+      "distance": 3.8722,
+      "value": 4.8069
+    },
+    {
+      "t": 237.08804,
+      "f": 5691,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.0006,
+      "distance": 3.8417,
+      "value": 4.8348
+    },
+    {
+      "t": 237.11719,
+      "f": 5692,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.2801,
+      "distance": 4.4667,
+      "value": 5.2275
+    },
+    {
+      "t": 237.23957,
+      "f": 5695,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.2465,
+      "distance": 4.6409,
+      "value": 5.3066
+    },
+    {
+      "t": 237.28212,
+      "f": 5696,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.089,
+      "distance": 3.9028,
+      "value": 5.137
+    },
+    {
+      "t": 237.32061,
+      "f": 5697,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.0677,
+      "distance": 4.0734,
+      "value": 5.3053
+    },
+    {
+      "t": 237.37009,
+      "f": 5698,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.205,
+      "distance": 4.3221,
+      "value": 4.3459
+    },
+    {
+      "t": 237.44889,
+      "f": 5700,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.0923,
+      "distance": 3.9912,
+      "value": 5.3899
+    },
+    {
+      "t": 237.45064,
+      "f": 5700,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.0619,
+      "distance": 4.2811,
+      "value": 5.3211
+    },
+    {
+      "t": 237.48092,
+      "f": 5701,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.331,
+      "distance": 4.6989,
+      "value": 5.3769
+    },
+    {
+      "t": 237.48585,
+      "f": 5701,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.007,
+      "distance": 4.1286,
+      "value": 4.5378
+    },
+    {
+      "t": 237.50205,
+      "f": 5701,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.1367,
+      "distance": 4.2686,
+      "value": 4.548
+    },
+    {
+      "t": 237.51486,
+      "f": 5701,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.3124,
+      "distance": 4.923,
+      "value": 5.4673
+    },
+    {
+      "t": 237.52048,
+      "f": 5701,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.0536,
+      "distance": 4.15,
+      "value": 5.3617
+    },
+    {
+      "t": 237.54928,
+      "f": 5702,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.2128,
+      "distance": 4.5733,
+      "value": 5.3386
+    },
+    {
+      "t": 237.59833,
+      "f": 5703,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.0387,
+      "distance": 4.2307,
+      "value": 5.5381
+    },
+    {
+      "t": 237.6358,
+      "f": 5704,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": -0.0992,
+      "distance": 4.2561,
+      "value": 5.4668
+    },
+    {
+      "t": 237.68665,
+      "f": 5705,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.2858,
+      "distance": 4.7762,
+      "value": 5.5003
+    },
+    {
+      "t": 237.73153,
+      "f": 5707,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.3094,
+      "distance": 4.7731,
+      "value": 5.4879
+    },
+    {
+      "t": 237.73684,
+      "f": 5707,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.0429,
+      "distance": 4.243,
+      "value": 4.7949
+    },
+    {
+      "t": 237.7482,
+      "f": 5707,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.1595,
+      "distance": 4.6652,
+      "value": 5.2126
+    },
+    {
+      "t": 237.77388,
+      "f": 5708,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.2203,
+      "distance": 4.8793,
+      "value": 5.4392
+    },
+    {
+      "t": 237.82622,
+      "f": 5709,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.2222,
+      "distance": 4.604,
+      "value": 5.2717
+    },
+    {
+      "t": 237.85914,
+      "f": 5710,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.2128,
+      "distance": 4.4123,
+      "value": 4.7064
+    },
+    {
+      "t": 237.9647,
+      "f": 5712,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.0105,
+      "distance": 4.5836,
+      "value": 5.4871
+    },
+    {
+      "t": 237.96724,
+      "f": 5712,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.2855,
+      "distance": 4.8769,
+      "value": 5.5406
+    },
+    {
+      "t": 237.98658,
+      "f": 5713,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.2569,
+      "distance": 4.809,
+      "value": 5.5743
+    },
+    {
+      "t": 237.99365,
+      "f": 5713,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.1148,
+      "distance": 4.392,
+      "value": 4.8109
+    },
+    {
+      "t": 238.05697,
+      "f": 5714,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.2532,
+      "distance": 4.8235,
+      "value": 5.6412
+    },
+    {
+      "t": 238.08769,
+      "f": 5715,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.2815,
+      "distance": 4.9296,
+      "value": 5.6591
+    },
+    {
+      "t": 238.09277,
+      "f": 5715,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.1758,
+      "distance": 4.8602,
+      "value": 5.6103
+    },
+    {
+      "t": 238.10485,
+      "f": 5716,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.0897,
+      "distance": 4.6086,
+      "value": 5.5035
+    },
+    {
+      "t": 238.10854,
+      "f": 5716,
+      "shot": "rescue",
+      "event": "drop",
+      "pan": 0.2919,
+      "distance": 5.0299,
+      "value": 5.6619
+    },
+    {
+      "t": 262.57914,
+      "f": 6303,
+      "shot": "echo",
+      "event": "reel",
+      "pan": 0.0,
+      "distance": 1.1303,
+      "value": 5.1405
+    },
+    {
+      "t": 266.58333,
+      "f": 6399,
+      "shot": "echo",
+      "event": "step",
+      "pan": -0.0681,
+      "distance": 2.3212,
+      "value": -0.0498
+    },
+    {
+      "t": 266.95833,
+      "f": 6408,
+      "shot": "echo",
+      "event": "step",
+      "pan": 0.0359,
+      "distance": 2.0984,
+      "value": 0.1384
+    },
+    {
+      "t": 267.25,
+      "f": 6415,
+      "shot": "runhome",
+      "event": "step",
+      "pan": -0.005,
+      "distance": 3.2326,
+      "value": -0.1609
+    },
+    {
+      "t": 267.5,
+      "f": 6421,
+      "shot": "runhome",
+      "event": "step",
+      "pan": 0.0167,
+      "distance": 3.0343,
+      "value": 0.1605
+    },
+    {
+      "t": 267.79167,
+      "f": 6428,
+      "shot": "runhome",
+      "event": "step",
+      "pan": -0.0094,
+      "distance": 3.1523,
+      "value": -0.1635
+    },
+    {
+      "t": 268.08333,
+      "f": 6435,
+      "shot": "runhome",
+      "event": "step",
+      "pan": 0.0299,
+      "distance": 3.0941,
+      "value": 0.1605
+    },
+    {
+      "t": 268.33333,
+      "f": 6441,
+      "shot": "runhome",
+      "event": "step",
+      "pan": -0.0162,
+      "distance": 3.2855,
+      "value": -0.1608
+    },
+    {
+      "t": 268.625,
+      "f": 6448,
+      "shot": "runhome",
+      "event": "step",
+      "pan": 0.0016,
+      "distance": 3.2631,
+      "value": 0.1635
+    },
+    {
+      "t": 268.91667,
+      "f": 6455,
+      "shot": "runhome",
+      "event": "step",
+      "pan": 0.0203,
+      "distance": 3.5243,
+      "value": -0.16
+    },
+    {
+      "t": 269.16667,
+      "f": 6461,
+      "shot": "runhome",
+      "event": "step",
+      "pan": -0.0,
+      "distance": 3.5233,
+      "value": 0.1611
+    },
+    {
+      "t": 269.45833,
+      "f": 6468,
+      "shot": "runhome",
+      "event": "step",
+      "pan": 0.0413,
+      "distance": 3.7967,
+      "value": -0.1635
+    },
+    {
+      "t": 269.75,
+      "f": 6475,
+      "shot": "runhome",
+      "event": "step",
+      "pan": 0.062,
+      "distance": 3.8095,
+      "value": 0.1595
+    },
+    {
+      "t": 270.0,
+      "f": 6481,
+      "shot": "runhome",
+      "event": "step",
+      "pan": 0.0736,
+      "distance": 4.0768,
+      "value": -0.1614
+    },
+    {
+      "t": 270.29167,
+      "f": 6488,
+      "shot": "runhome",
+      "event": "step",
+      "pan": 0.089,
+      "distance": 4.1017,
+      "value": 0.1636
+    },
+    {
+      "t": 270.58333,
+      "f": 6495,
+      "shot": "runhome",
+      "event": "step",
+      "pan": 0.1426,
+      "distance": 4.366,
+      "value": -0.159
+    },
+    {
+      "t": 270.83333,
+      "f": 6501,
+      "shot": "runhome",
+      "event": "step",
+      "pan": 0.1118,
+      "distance": 4.3897,
+      "value": 0.1617
+    },
+    {
+      "t": 271.125,
+      "f": 6508,
+      "shot": "runhome",
+      "event": "step",
+      "pan": 0.1566,
+      "distance": 4.636,
+      "value": -0.1635
+    },
+    {
+      "t": 271.41667,
+      "f": 6515,
+      "shot": "runhome",
+      "event": "step",
+      "pan": 0.1421,
+      "distance": 4.6572,
+      "value": 0.1585
+    },
+    {
+      "t": 271.66667,
+      "f": 6521,
+      "shot": "runhome",
+      "event": "step",
+      "pan": 0.1471,
+      "distance": 4.9329,
+      "value": -0.162
+    },
+    {
+      "t": 271.95833,
+      "f": 6528,
+      "shot": "runhome",
+      "event": "step",
+      "pan": 0.1196,
+      "distance": 4.9933,
+      "value": 0.1635
+    },
+    {
+      "t": 272.20833,
+      "f": 6534,
+      "shot": "return",
+      "event": "step",
+      "pan": -0.89,
+      "distance": 3.1637,
+      "value": -0.162
+    },
+    {
+      "t": 272.58333,
+      "f": 6543,
+      "shot": "return",
+      "event": "step",
+      "pan": -0.89,
+      "distance": 2.9412,
+      "value": 0.1154
+    },
+    {
+      "t": 277.0,
+      "f": 6649,
+      "shot": "return",
+      "event": "step",
+      "pan": -0.4555,
+      "distance": 3.6327,
+      "value": 0.1482
+    },
+    {
+      "t": 277.41667,
+      "f": 6659,
+      "shot": "return",
+      "event": "step",
+      "pan": -0.2216,
+      "distance": 3.6683,
+      "value": -0.1625
+    },
+    {
+      "t": 277.83333,
+      "f": 6669,
+      "shot": "return",
+      "event": "step",
+      "pan": -0.1297,
+      "distance": 3.9415,
+      "value": 0.1634
+    },
+    {
+      "t": 278.29167,
+      "f": 6680,
+      "shot": "embrace",
+      "event": "step",
+      "pan": -0.3045,
+      "distance": 2.8533,
+      "value": -0.1635
+    },
+    {
+      "t": 279.0,
+      "f": 6697,
+      "shot": "embrace",
+      "event": "step",
+      "pan": -0.0335,
+      "distance": 2.6913,
+      "value": 0.15
+    },
+    {
+      "t": 288.93721,
+      "f": 6935,
+      "shot": "together",
+      "event": "reel",
+      "pan": -0.0,
+      "distance": 0.9713,
+      "value": 4.6717
+    },
+    {
+      "t": 289.45174,
+      "f": 6948,
+      "shot": "together",
+      "event": "reel",
+      "pan": 0.0132,
+      "distance": 1.0957,
+      "value": 7.1804
+    },
+    {
+      "t": 289.88853,
+      "f": 6958,
+      "shot": "together",
+      "event": "reel",
+      "pan": 0.0469,
+      "distance": 1.2584,
+      "value": 6.7996
+    },
+    {
+      "t": 290.38117,
+      "f": 6970,
+      "shot": "together",
+      "event": "reel",
+      "pan": 0.0766,
+      "distance": 1.4168,
+      "value": 6.2839
+    },
+    {
+      "t": 290.86097,
+      "f": 6982,
+      "shot": "together",
+      "event": "reel",
+      "pan": 0.1372,
+      "distance": 1.5075,
+      "value": 6.6315
+    },
+    {
+      "t": 291.44843,
+      "f": 6996,
+      "shot": "together",
+      "event": "reel",
+      "pan": 0.1973,
+      "distance": 1.6678,
+      "value": 3.5663
+    },
+    {
+      "t": 292.57759,
+      "f": 7023,
+      "shot": "together",
+      "event": "reel",
+      "pan": 0.1985,
+      "distance": 2.0491,
+      "value": 3.2653
+    },
+    {
+      "t": 293.8149,
+      "f": 7053,
+      "shot": "together",
+      "event": "reel",
+      "pan": 0.2053,
+      "distance": 2.5632,
+      "value": 3.3647
+    },
+    {
+      "t": 295.0349,
+      "f": 7082,
+      "shot": "home",
+      "event": "reel",
+      "pan": 0.2863,
+      "distance": 12.7167,
+      "value": 2.7576
+    },
+    {
+      "t": 296.16737,
+      "f": 7109,
+      "shot": "home",
+      "event": "reel",
+      "pan": 0.4415,
+      "distance": 13.565,
+      "value": 1.991
+    },
+    {
+      "t": 297.26294,
+      "f": 7135,
+      "shot": "home",
+      "event": "reel",
+      "pan": 0.7541,
+      "distance": 14.2078,
+      "value": 2.4548
+    },
+    {
+      "t": 298.46168,
+      "f": 7164,
+      "shot": "home",
+      "event": "reel",
+      "pan": 0.89,
+      "distance": 14.2397,
+      "value": 3.21
+    },
+    {
+      "t": 299.69918,
+      "f": 7194,
+      "shot": "home",
+      "event": "reel",
+      "pan": 0.89,
+      "distance": 13.5305,
+      "value": 3.35
+    }
+  ]
+}

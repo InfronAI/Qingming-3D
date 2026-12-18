@@ -1,0 +1,14 @@
+{
+  "shot": "rope",
+  "name": "清明上河图  ·  10  系舟",
+  "order": 10,
+  "frames": 120,
+  "objects": 362,
+  "actors": 35,
+  "meshes": 282,
+  "vertices": 823873,
+  "deformations": 79,
+  "limbs": {},
+  "external": [],
+  "sha256": "e1ba1068d83f354ae7089d0c128eb2f380a72f1be803db17877cdc0a8432c955"
+}

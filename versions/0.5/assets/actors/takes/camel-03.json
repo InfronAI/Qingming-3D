@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "劳驾，担子让一让！",
+    "instruct": "声音低沉的汉子牵着骆驼，在街道上提高嗓门，语速稍快，招呼对方让路，客气。",
+    "seed": 128683968,
+    "temperature": 0.95
+  },
+  "seconds": 1.6,
+  "rate": 24000,
+  "elapsed": 1.436,
+  "hash": "6f70f1a15a44d48cb20b1e5a3a6945342871eee06c5a1e9a88906ab7f66474dc"
+}

@@ -1,0 +1,759 @@
+{
+  "uid": "0e66d98ffa7c1e15becf587e9327ef97d47d119abec7efaed1230cbc51115d84",
+  "slug": "stack",
+  "source": {
+    "file": "12-stack.blend",
+    "scene_sha256": "237ee917f99b1814b92b087e43ec94b63397e29566063a5e75c1b038a9f97931",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1,
+  "last": 120,
+  "frames": 120,
+  "seconds": 294.368,
+  "bytes": 423094547,
+  "sha256": "e70d56e952b2dded531b9f00c5408452a42336ed0f33104dbeeadd5ec3bfcd23",
+  "decoded_sha256": "65ff9d11f009f182e06fd56a197c6dc4cd1b24858b2f3682ef8046d25f9dc179",
+  "exposures": [
+    {
+      "frame": 1,
+      "hash": "b27eace01b5e6ee539c929de06222919f66c313fc8eff5aa2c096a9666f6ac77",
+      "time": 2.516,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 2,
+      "hash": "1816eee3f02d58fc16691a7100ddf2458046f6c84bef7e5ab59eaf1b164c2d04",
+      "time": 2.162,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 3,
+      "hash": "3228bc9b3d6a8025a35d3ddb87f21a78d68f48774908f5f42948b4139819fdcd",
+      "time": 1.653,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 4,
+      "hash": "6a7f263e28290627ef4dbde7a461e3ae5b4410aa3873372a1cebb08f6f433b74",
+      "time": 1.423,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 5,
+      "hash": "af1dbe947f72123bfb2e2ecbcd02939d2ca11e7f9cee61644261fadb79af2cae",
+      "time": 1.424,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 6,
+      "hash": "6a5abd2f2b53cc51a20ea8ab43874ac433f751990118f926d412160b2ccbc654",
+      "time": 1.685,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 7,
+      "hash": "3de6aee480f56dfcba51c73f4a7fee717cd94c9859c2f914dd7d9d5ddf054233",
+      "time": 1.663,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 8,
+      "hash": "10e08fa0e1477785b4b0a3be6fe1bc06b073e8fe12eea9595c17e2874f9b502c",
+      "time": 1.567,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 9,
+      "hash": "5c4ea3003bd37a309622be929993ccc2223fc14e45948dea5c92094bb3e5fb2d",
+      "time": 1.665,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 10,
+      "hash": "00544c2d7cff0fa04e07deba095887e98d8a4c6c7d81584e48f8c058f68f036e",
+      "time": 1.641,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 11,
+      "hash": "6764fae94ae0f9a5c970db9259cf88a8fa35bfac846c70c6b6094146e8ce0f2c",
+      "time": 1.622,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 12,
+      "hash": "7aee7cb3c704eb121d037f70a17c7f1772cab5e552dc15d4c1fc4a1aaa5bc09f",
+      "time": 1.407,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 13,
+      "hash": "ef11f26b174efa158a6c660a1c550bbce57cd4f44c0892d207b6563a4c8e18f6",
+      "time": 1.398,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 14,
+      "hash": "4d80300057e57c0c30a20b40b34b878e6fc7c93f368290641a1eb962307b5bdc",
+      "time": 1.565,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 15,
+      "hash": "50a4e349e40d7cc7be8a3c66313f8ef02fb75e02cf33563bb12c9a7d6c4e99db",
+      "time": 1.397,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 16,
+      "hash": "3366f2babab322bba409bbafb4dd5c3c91cb55e56f905aa7abd6b6c67af06488",
+      "time": 1.257,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 17,
+      "hash": "adbc09b4e036171305658cad19b88a9c07ed9fbcad4eddd8f8251c88ec2c61d9",
+      "time": 1.33,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 18,
+      "hash": "e25c47d43486b328a5b13dde67268f1d57be8b02a85e4ad807927b974fcf274c",
+      "time": 1.633,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 19,
+      "hash": "33e37a22d8bde31543537cc256c90e906f7b68afc317817261fce0255af4b595",
+      "time": 1.483,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 20,
+      "hash": "32d592a7fe9e1a839933863117a1f84ee94af2d00ae3d6fb06767c01eabf9986",
+      "time": 1.555,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 21,
+      "hash": "1689384cf552823a033c27662216d04b3eeb576b34154cb2ad848943e7e861dc",
+      "time": 1.434,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 22,
+      "hash": "d5ce4409402f0046e4c971506220b4612e3dd7070858cd42bb03b257fdd59f60",
+      "time": 1.21,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 23,
+      "hash": "01374ab350f3b1511b1a101c96dd588c44d88c6d3383539d199dea89d39a46d5",
+      "time": 1.178,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 24,
+      "hash": "360a05a63c482d2ef16a75d1365820b553fe1cfcc3ba30e36bce37fb0a6cf671",
+      "time": 1.384,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 25,
+      "hash": "e8fe93f4e3a13372665b2aba19a13631fccd6bb1cd15439dc62ed0be04bccbbd",
+      "time": 1.407,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 26,
+      "hash": "f2e3d22b79ae3493a545b9404057106f2e81f935abc70f83f09397ef47ed9909",
+      "time": 1.752,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 27,
+      "hash": "fe507864c8f49cc0ff39e910a4b6fb120a808191a424531349d28f59792c5d4b",
+      "time": 1.835,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 28,
+      "hash": "a1418f4150be4cf8911860e0e8bc318e61f1fe06d4a36203b82c56bc89bd7127",
+      "time": 1.532,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 29,
+      "hash": "ebb2fd8ddd095b670ebf0075ff8fc1645da6f9fc90ad334df50964801c118f2a",
+      "time": 1.691,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 30,
+      "hash": "39c778308900c92f3586eb916ac2fa02d86492dbcba5875ee3bb22aba698f63f",
+      "time": 1.463,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 31,
+      "hash": "22c6667ad84e220609fbf7c47847527183e4c961d076c9f969e90997713a7b8b",
+      "time": 1.697,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 32,
+      "hash": "331911ed5b533ffcad88b99405dfe63127118885b33560956086d982e31f8009",
+      "time": 1.995,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 33,
+      "hash": "3726b1818717129cc99f7b2a3c05c50c0e38540a88cb13e96619ca38a314dbf7",
+      "time": 1.798,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 34,
+      "hash": "a17ec45e8b546824ce92a61c8fbc97163fd1cbf92770fddb9f0374e5de5f35fa",
+      "time": 1.257,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 35,
+      "hash": "0ca8b13d8956f87ad28919e9ced535e8d82d69dbfcc4518d98c717dd7daf5683",
+      "time": 1.439,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 36,
+      "hash": "84be20a86dede71df6e86045acc8aabe9f865153e657f88b7c0ea0bef9398449",
+      "time": 1.655,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 37,
+      "hash": "20dba67bc9ed683e9c4b08d07f8ac4f21ea11342089cf5d43fa108f3ce518cf5",
+      "time": 1.378,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 38,
+      "hash": "fd2bc01bc2eda92855469a4e5b6bb5e325d151b27cb3c2904c15c0264cf68470",
+      "time": 1.33,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 39,
+      "hash": "f1bbe6b043e7f4b310ff1b63a6ad546df3b5ca6e9dec0174a3c8f44444130806",
+      "time": 1.277,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 40,
+      "hash": "25cebb277f63cd6ddfc8312d3da5355d9a813b1bde845ab72cf23cfe71cf72e0",
+      "time": 1.321,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 41,
+      "hash": "a04ff02b2eec5047e5ccc4c0d3d4f50d5fe413a60ed1380a4863caa3cd51a9aa",
+      "time": 1.288,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 42,
+      "hash": "7ef29561a233afd487fc64636d91e3422016c9a22eb3ebf87add528d751be99d",
+      "time": 1.5,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 43,
+      "hash": "5a60ed0d1bf3b3d5eff68fa2629a58a2b1c27ef5285481ddd1c323c909f2d1aa",
+      "time": 1.337,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 44,
+      "hash": "9c53f0cdb6409d12b8753ef9288d54da416ead5c7c15321cc069f4974ab64e8e",
+      "time": 1.564,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 45,
+      "hash": "6c25a0fa679a553d020195f456ef255b8a1d07a9ed9d8a9e0eee970995f37eea",
+      "time": 2.421,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 46,
+      "hash": "e1825adc4bfce955b57b0ff459714a03e220af4539dcbc2cb305daaced357d16",
+      "time": 2.468,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 47,
+      "hash": "dc5d3dd9e650e56aee077a61cd161c6eccfc39eb4132e613d82103c605b76ad1",
+      "time": 1.946,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 48,
+      "hash": "8e73a72a44033c48c23b932bd2b05b3952e044e6a331d7277c96e2ca33773709",
+      "time": 2.455,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 49,
+      "hash": "17845504e6e6f123f955fa51f13bea9582b8a383388d13e24ffc648465213970",
+      "time": 1.915,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 50,
+      "hash": "01c639feb9954705a7ff26f14c248766a0c9d0cd59241159dfc9f07d8ebcb0a3",
+      "time": 1.818,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 51,
+      "hash": "753abc72d7a0eb6f5950824d969283032ac6911589a75a5d30f264b4bc66f782",
+      "time": 3.004,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 52,
+      "hash": "ff77a1fef3da4b3b40a14dfca34a5c4cbbd3d0425e1dcfd7659117c69dfb3196",
+      "time": 2.673,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 53,
+      "hash": "add16475a4a45be2e28f85c6dfddae87fbfeb1bd4ede468a89124f2955674f4f",
+      "time": 3.054,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 54,
+      "hash": "cdcf5310c6f17ed7cccffc34cf698365c734b36697555ca48734613b6a4d1165",
+      "time": 2.145,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 55,
+      "hash": "825fd50f33b3341c49ebbbdde01b109f395cb667b3ca6b1f00ecdedf913cdd8b",
+      "time": 1.444,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 56,
+      "hash": "dd1855369ce77a01cb0b72e8d1f8336f90181dd4f038135df994e5f64702c28a",
+      "time": 1.788,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 57,
+      "hash": "87ffc79eea4512b8e2b63da5041f683a0edc8cf9a7f4217f68e8b6d91e1cbd7c",
+      "time": 2.864,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 58,
+      "hash": "e129147795651f6de81244c9ef493118500f13844321444fbbfdad30340f626c",
+      "time": 2.702,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 59,
+      "hash": "ffc15fddef2bf331fa21175f64839dd0f46c2558001e783175b96017178545ee",
+      "time": 2.064,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 60,
+      "hash": "9fa63e144d5a760245b90aa6a28d5a8f3a8be9b9008fff98a515377dccead733",
+      "time": 2.213,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 61,
+      "hash": "864ef83455b5a0bc057d6884a6a69e43d8ddbbbf5fec4597cbcb2d01533cdc3a",
+      "time": 2.236,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 62,
+      "hash": "2c908e62569b0ca5ce803da11e689b6f95f581f8e2a725e14974432734c6d351",
+      "time": 1.949,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 63,
+      "hash": "990b2f59202d45442f73842af0393e3369aca9e836e7fcffac1e9517c7a74541",
+      "time": 2.012,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 64,
+      "hash": "b28e7b8ed70189abd4f814635056f94dcb372fe4babea2367192874efc3f7622",
+      "time": 2.404,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 65,
+      "hash": "c8be316c1a1a486318767aa4d81890f6ba84c38dd445bfca23e3603e4c48eade",
+      "time": 2.133,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 66,
+      "hash": "7f7b9f57f67b5fe9fc110363da75000a6feac7c2dd03f4752bb2397e45a8c432",
+      "time": 2.622,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 67,
+      "hash": "a11f40f746e2c06d2926cc98204bf86298629b050c7a02bc7b6da0546a8edc59",
+      "time": 1.975,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 68,
+      "hash": "2e9373dcde8967dddd1c661e5bfea0d557ae2b3d6266e2fbcd0218f2bae3d334",
+      "time": 1.776,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 69,
+      "hash": "d7bd6829daf21630ae45b1b1f3e2c3e6217f0924b3b96633fbe9f32cc402463d",
+      "time": 2.042,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 70,
+      "hash": "596e0e016cb92861ed289479386a880f6b105f431110c590a543d61b5d952354",
+      "time": 1.647,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 71,
+      "hash": "36f133099da4a967bf613ec85e426f047174bdbae556fa0ede6e4ffc76d091bc",
+      "time": 1.71,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 72,
+      "hash": "f1c8c8c5c22beaa9c401668f6f5ee56429274fc2e40cf43e801cc4b6912cbd8e",
+      "time": 2.39,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 73,
+      "hash": "65fa1751712537c2f7785f7c2cad0e94bc2aa93da8d30e87eabb78c7aec3f147",
+      "time": 2.191,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 74,
+      "hash": "fb0cfd7ab3f8ffbd516117c7df185e801d76eeed48c2c13bddeaa12d4aa486f0",
+      "time": 2.722,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 75,
+      "hash": "291bf0081328cb9310df8124981c1aff263dc673cd775b5f51a946b6864e43a2",
+      "time": 2.263,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 76,
+      "hash": "a502c3266d766157d7c61d67ac9b36f52e7dcfd1f3cebde03e10ec0aa065eaa0",
+      "time": 2.324,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 77,
+      "hash": "1ce7bbb4a0c32648c46ca19c9acb4423929e0b8937dee0497fd99af090838140",
+      "time": 1.454,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 78,
+      "hash": "ba4fb93098ccd5b6732e72115bf6bba29b7501cc38bb1a75a77bf2b75634fb1a",
+      "time": 1.484,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 79,
+      "hash": "f0cf72a42416b3cfce2e99e1a98c484cbe2564bbf5244cc35e804d14bf9ac0c1",
+      "time": 1.512,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 80,
+      "hash": "4b2355bc5c2c3b764c8b759f4fed085baeb354001a1078cc68fe2f0683daed66",
+      "time": 1.587,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 81,
+      "hash": "8342e0d4390c5d0f46cf26be780f36783d0e765b0ba4f6b3f97857b7785aa85b",
+      "time": 1.839,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 82,
+      "hash": "1089ca16b888f18b0af1b1ca51a6a8b6400007fd05bcff791abb147025dc5228",
+      "time": 1.876,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 83,
+      "hash": "6dc5eb06e637c9b2ff0a9af720a7ad195e1a38093a247102f15158d15e232ca3",
+      "time": 1.836,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 84,
+      "hash": "a428f581ad0b18849169230407349d06a1cc6881bce2ff515f3a90d74bd8c956",
+      "time": 1.797,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 85,
+      "hash": "3a1c42daa38e210711933782ee865e196fd49bfc6c8ad523066b2321cbc09a9d",
+      "time": 2.341,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 86,
+      "hash": "8ccdfe60a3a92a7b2d5b059230aa314b6bf362aa08463a13291cd3ca5e9e5556",
+      "time": 1.946,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 87,
+      "hash": "971feeb2211c5fec93254a91e23af9cafb7c05c8cf17426a4e89fb305c575f03",
+      "time": 1.429,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 88,
+      "hash": "084b1d15ccd51e37d1927ed142b4c8f42eb35d0aefaf118a61c7c80d3ac2c039",
+      "time": 1.517,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 89,
+      "hash": "54799101963a6a392c336f7c1e63bf59b8f446fa3ffeb452b9fe00011b4193f1",
+      "time": 1.585,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 90,
+      "hash": "f11e19bbe64e543413befb2586bdfa77f2cca33f2100256808724d45eb1b25ac",
+      "time": 1.818,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 91,
+      "hash": "81bb05055a355bf6cef9efec7201e24e7e98c824fa85c2c1b9b3dead2a414f5d",
+      "time": 1.707,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 92,
+      "hash": "d659b66d015a0f65b505ede21f30a2de90be8b3196795a854516f80863adfd0d",
+      "time": 2.452,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 93,
+      "hash": "18ff51e2ffdce7aac60fd5da8a2216191ea7a6a21acd1e9f9d423dd339e1b418",
+      "time": 1.49,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 94,
+      "hash": "4ee2e4d36529e946373430cbce45a4fe8f3cc7da9f00b9edf6ceda512d990309",
+      "time": 1.926,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 95,
+      "hash": "266895f37ecf60029911f140ec41af509fe47f6b27592662f04219d4557355ae",
+      "time": 1.884,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 96,
+      "hash": "9c9c2cea1e164012f7ba39f244713dd9e8c7b97f5be7df542d7a70650db6cd98",
+      "time": 1.695,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 97,
+      "hash": "b18ba0cc3e034d7a0629d9e79b8a7d6e47a1f44d9dc13c7c9fd21574f8fef9b1",
+      "time": 1.703,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 98,
+      "hash": "0edba35f39ac09f83e92e58ed54906c73a323ed5635ca1817503297be93ee178",
+      "time": 1.452,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 99,
+      "hash": "1b65493f25f45f22c70e826a5b8738fc5a0534ff4c4ad19da1cc6198c9a4de9a",
+      "time": 1.347,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 100,
+      "hash": "a894eb9e120eb3237c3dbcb03bfbe3dcea3c326a028cba04a160077986400f08",
+      "time": 1.781,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 101,
+      "hash": "6f90ac302d58bd432cc35dd2061d5b3b3cdc93c96a8361f4d49a97a6ce4a3310",
+      "time": 1.749,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 102,
+      "hash": "8186186ec7087abffb452408d27ece6112e6215f059af336e9d9b7ffbd6a5e3e",
+      "time": 1.738,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 103,
+      "hash": "f8b382edee4f4ba1020402deaf7deda64c515272307a1f1fc3baf2dd8de9f7f7",
+      "time": 1.701,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 104,
+      "hash": "329372add5d277070ee1d663055a5cf5280d0b497961fb461a68ea7d4577df70",
+      "time": 1.39,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 105,
+      "hash": "d188f8916e3264636ade2d225caf81879e16e689fdf0157980aee64c0ca27ce7",
+      "time": 1.33,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 106,
+      "hash": "4b02149fe5b221ee05879e927d66f4695fb30de36f370d9bb84dfd85cf34943a",
+      "time": 1.376,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 107,
+      "hash": "bf15925b780b2db10bc24a8662f3128cdf7e0be4c94d00eef107b4bcc944a3e7",
+      "time": 1.245,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 108,
+      "hash": "cf98102470ada7a8448d393e4d8e750102943338dd4c29fea7da952f61c4d386",
+      "time": 1.188,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 109,
+      "hash": "17ad49481c537b75ff8222eafaea08950c3b983c20d84d61b49d6928495e17c4",
+      "time": 1.18,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 110,
+      "hash": "452a1b97a312b486934b4dab3e1773d2b39014f8b8a68f326d9f56de10fffe28",
+      "time": 1.414,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 111,
+      "hash": "a9cd6edaf2b3d9a5f975527dab83d8c8d6bcc66b664ba9e7ed467c8faabc8a78",
+      "time": 2.542,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 112,
+      "hash": "9c79987fc2f72dc3a45b088032c98043ae4b1dba00ed1953167a15fd336f9d69",
+      "time": 2.061,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 113,
+      "hash": "09e37040a29b4f31262f680b9e89ca33af6fec607cd3064f112f29878ab78756",
+      "time": 1.828,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 114,
+      "hash": "bfeb5cd48071cff702495dd66bb299d5ceef43eee3ab666ec9213e83e4228674",
+      "time": 1.337,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 115,
+      "hash": "4363f713974d1657f3c32c8ea9bbbb6d26233af32122f1460a9b83fac71e677c",
+      "time": 2.067,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 116,
+      "hash": "6374d2b131ecf5493d551ae984aa84483ea0c169db52d9a0bc9106cb2ec73133",
+      "time": 1.994,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 117,
+      "hash": "1403fa686990a47873f31bc66677ecd41376ef487d1b602577a74b57d69f7dcb",
+      "time": 1.808,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 118,
+      "hash": "eaa658378c3da56aeb4db4ca0c1971065e2c8b210061926ce2d753a704ebff32",
+      "time": 1.559,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 119,
+      "hash": "31385521f0ef9d9a0f15a9a7ea89beac28e408c427178165104ebce0d5faa371",
+      "time": 1.469,
+      "camera": "摄影机  ·  stack"
+    },
+    {
+      "frame": 120,
+      "hash": "8a80c06f63622767bf0eebb88d1de1dffc20dd6b1b59e0d31b2416d093f130b2",
+      "time": 1.336,
+      "camera": "摄影机  ·  stack"
+    }
+  ]
+}

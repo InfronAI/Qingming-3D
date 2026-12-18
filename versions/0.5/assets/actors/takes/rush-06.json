@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "ryan",
+    "text": "这茶还没喝完？",
+    "instruct": "年轻男子，和身旁的熟人搭话，笑着催促，活泼明朗，说得连贯，语速快。",
+    "seed": 87292824,
+    "temperature": 0.69
+  },
+  "seconds": 1.28,
+  "rate": 24000,
+  "elapsed": 0.659,
+  "hash": "a68364a8cf2772393df662ab3c087de405eee070a352edb4ed205ee6a04c5bcd"
+}

@@ -1,0 +1,21 @@
+{
+  "shot": "higher",
+  "name": "纸燕过虹桥  ·  18  再高一点",
+  "order": 18,
+  "frames": 96,
+  "objects": 142,
+  "actors": 12,
+  "meshes": 107,
+  "vertices": 364604,
+  "deformations": 26,
+  "limbs": {
+    "小满  ·  915": [
+      0.5475,
+      2.4167,
+      0.7863,
+      2.5
+    ]
+  },
+  "external": [],
+  "sha256": "4839d8f06151e7f972658a3ee6d12bdccad4e9a97fc60eaa9d97c1fcaa1c4bb4"
+}

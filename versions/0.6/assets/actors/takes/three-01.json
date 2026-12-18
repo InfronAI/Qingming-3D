@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "第三声，归我。",
+    "instruct": "年轻男子，明朗温和的哥哥，普通话自然亲切。刚刚吹完口哨，压低一点声音，得意地笑。",
+    "seed": 113631251,
+    "temperature": 0.89
+  },
+  "seconds": 2.0,
+  "rate": 24000,
+  "elapsed": 1.251,
+  "hash": "669bf96352fb81943ccdb02878c9c2593152a2448db449056c9db0af8f508865"
+}

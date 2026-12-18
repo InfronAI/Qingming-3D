@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "uncle_fu",
+    "text": "多少？没听清。",
+    "instruct": "中年男子，快速追问，语速快，自然连贯。普通话。",
+    "seed": 137751513,
+    "temperature": 0.89
+  },
+  "seconds": 2.0,
+  "rate": 24000,
+  "elapsed": 1.134,
+  "hash": "25ec3fb624cdaa3abbcd0fa8c462ce2df12043bf4f57009e221ba92fad380a8c"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "汴河片场 · 三维表演"
+  short_description: "用 Blender 重建九场三维戏，检查递物、口型、鼓槌落点与运镜"
+  default_prompt: "请用 $qingming-stage 重建柳树下的约定，检查两次落槌，再导出一张第一声鼓的画面。"

@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "uncle_fu",
+    "text": "这回，隔两条街都听见了！",
+    "instruct": "疼爱孩子的中年男子，声音略低，口语化的普通话。爽朗地笑着说，像遇上了熟人，调侃。",
+    "seed": 66487979,
+    "temperature": 0.69
+  },
+  "seconds": 2.96,
+  "rate": 24000,
+  "elapsed": 1.45,
+  "hash": "d6639326a2bfdfc9225a2c5039bdf9b29a829ad183835711b7a2708776c157ed"
+}

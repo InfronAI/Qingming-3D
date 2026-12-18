@@ -1,0 +1,21 @@
+{
+  "shot": "listen",
+  "name": "纸燕过虹桥  ·  42  屏息",
+  "order": 42,
+  "frames": 96,
+  "objects": 2384,
+  "actors": 260,
+  "meshes": 1731,
+  "vertices": 3288570,
+  "deformations": 603,
+  "limbs": {
+    "小满  ·  915": [
+      0.3878,
+      2.375,
+      0.7669,
+      1.0417
+    ]
+  },
+  "external": [],
+  "sha256": "24b67011b90c3ccd108485bd5332f8f8a762d9ac2f1d1ecc0b88d9455bc69d89"
+}

@@ -1,0 +1,25 @@
+{
+  "spill": {
+    "moving": 6,
+    "frames": 96,
+    "orange_separation_m": 0.022112927644289612,
+    "rim_clearance_m": 0.003781510554830239,
+    "ground_clearance_m": 4.1723251242853365e-10
+  },
+  "choice": {
+    "frames": 120,
+    "transition_max": 1.1920928955078125e-07,
+    "penetration_m": 0.0024954555326104633,
+    "largest_gap_while_carried_m": -0.0006934632565622628,
+    "shared_frames": [
+      61,
+      62,
+      63,
+      64
+    ]
+  },
+  "sew": {
+    "frames": 120,
+    "max_rotation_degrees": 24.146130727858196
+  }
+}

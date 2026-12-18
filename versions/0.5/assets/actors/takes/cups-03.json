@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "两盏茶，哪桌的？",
+    "instruct": "年轻伙计明亮的男声，忙着端茶，热情问客人，稍微提高音量。",
+    "seed": 215909366,
+    "temperature": 0.95
+  },
+  "seconds": 1.84,
+  "rate": 24000,
+  "elapsed": 1.232,
+  "hash": "c0fb8b58df23a0db96133a10509f9f25e61cc79793d8453b863c26d8379cc292"
+}

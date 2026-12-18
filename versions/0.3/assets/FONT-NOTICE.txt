@@ -1,0 +1,15 @@
+Signs.otf
+Noto Serif CJK TC Bold, Version 2.003. Copyright 2017–2024 Adobe.
+Noto is a trademark of Google Inc.
+
+The glyph subset used by the shop signs was prepared with FontTools 4.69.1
+from the same local typeface used for the 0.1 production. The subset is
+distributed under the SIL Open Font License 1.1. See OFL.txt. The original
+project is at https://github.com/notofonts/noto-cjk.
+The text inventory for this subset is in letters.txt.
+
+Titles.otf
+The title and the Chinese story captions in Paper Swallow use a second
+subset of Noto Serif CJK TC Bold, Version 2.003, with the same copyright
+and SIL Open Font License as the sign lettering. The set of characters
+appears in headings.txt. The font was subset with FontTools.

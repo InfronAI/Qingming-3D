@@ -1,0 +1,18 @@
+{
+  "project": "19ee5249f308e70528a5c35890a91f8f7ecb597ea1da080eed6f98e2e01e6589",
+  "audio": "690895f0c1f8959290902dba92cb42a7daff49735359fa3b052d688b00e0380c",
+  "video": "ac706d14c2831799c17cae854475a2694a94607315312c9f179c8ad354372080",
+  "frames": 5760,
+  "channels": 2,
+  "hz": 48000,
+  "source_samples": 11520000,
+  "clips": 65,
+  "pcm_error": 0,
+  "internal_mixdown_padding": 256,
+  "padding_max": 8.344650268554688e-07,
+  "caption_tests": {
+    "5": "f3ce1853a18979d3fe90f727631e09b7466f257e9be93f0b94d5c761a598e978",
+    "6": "665495ea97048cc3d9230af96d6c3ecc5a9f74f8ce3b60b20d30e963a4958774",
+    "7": "2517a17a93ce047304b0050bc38ce863e03dad3615c6ff5efa786804a4351d20"
+  }
+}

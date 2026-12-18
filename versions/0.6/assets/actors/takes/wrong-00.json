@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "怎么又一把红伞？",
+    "instruct": "年轻男子，明朗温和的哥哥，普通话自然亲切。气喘吁吁，懊恼困惑的问句。",
+    "seed": 130392041,
+    "temperature": 0.78
+  },
+  "seconds": 1.92,
+  "rate": 24000,
+  "elapsed": 2.469,
+  "hash": "c99162581777d226e7cf48ffb951272d56da50bbff1ac7589289a339f1fe2e77"
+}

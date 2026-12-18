@@ -1,0 +1,21 @@
+{
+  "shot": "barrow",
+  "name": "清明上河图  ·  36  独轮",
+  "order": 36,
+  "frames": 120,
+  "objects": 741,
+  "actors": 94,
+  "meshes": 631,
+  "vertices": 1125049,
+  "deformations": 206,
+  "limbs": {
+    "推车  ·  6178": [
+      0.4691,
+      2.5833,
+      0.7402,
+      3.3333
+    ]
+  },
+  "external": [],
+  "sha256": "d05a5c35eae464834a2ee1558ce414ef5d811e779c61201dc363de12cf3a792e"
+}

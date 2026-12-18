@@ -1,0 +1,21 @@
+{
+  "shot": "ribs",
+  "name": "纸燕过虹桥  ·  08  缠骨",
+  "order": 8,
+  "frames": 120,
+  "objects": 15,
+  "actors": 1,
+  "meshes": 10,
+  "vertices": 68717,
+  "deformations": 3,
+  "limbs": {
+    "阿公  ·  946": [
+      0.5243,
+      3.8333,
+      0.7502,
+      3.25
+    ]
+  },
+  "external": [],
+  "sha256": "bad51dd3d0f2c6af3aff7e699488a5647d0fa4de2ff706054bc748c01addc034"
+}

@@ -1,0 +1,57 @@
+{
+  "frames": 7200,
+  "seconds": 300,
+  "rate": 24,
+  "shots": 61,
+  "new": 45,
+  "chapters": [
+    [
+      "三声为约",
+      "Three knocks",
+      0
+    ],
+    [
+      "一双红尾",
+      "Two red streamers",
+      50
+    ],
+    [
+      "追风",
+      "A broken line",
+      95
+    ],
+    [
+      "虹桥一霎",
+      "Under Rainbow Bridge",
+      137
+    ],
+    [
+      "拾燕",
+      "A borrowed wing",
+      219
+    ],
+    [
+      "两人一线",
+      "Together",
+      262
+    ]
+  ],
+  "titles": {
+    "Paper-Swallow.zh-Hans.srt": "1f283fd53932b412bdfb052292a20bdf3580b6e3049a1512bc41bf4df72cbbf9",
+    "Paper-Swallow.zh-Hans.vtt": "c15ea3b8e61f94ace1445586fc3fb3f619d14831a527799fdc63f1e633566595",
+    "Paper-Swallow.en.srt": "13a84b7fa25ee2ab7d4b75113c7d2ab7c1d89ace80a8c63a731726bb77ebdee4",
+    "Paper-Swallow.en.vtt": "94a425b32f27e9591a4168e994dbd376c7068c4b3ab31b86118b25e2b6f84041",
+    "Paper-Swallow.zh-Hans.cc.srt": "fa14823d4ea7112fd810555e70a24a8c84b2a7b46d20c5707d717065262a3eab",
+    "Paper-Swallow.zh-Hans.cc.vtt": "d0e50d2957ee81454870a438f6bfa5b1962826483014aea4f6ad1cbd52ef73dd"
+  },
+  "source": "cd6e3199af943b2271504a8b37ab95e6d9c9620525dca13a6bae6e153a8b774f",
+  "score": "bd2c0e1189e38baf8a812a17829260907459ecf6895b7908755059502bb33837",
+  "movies": {
+    "Paper-Swallow.mp4": "d67fd6644c3fa57f30dc0ec7a58c072c37ecf4b33bd6a78cba7ae2df0b3b6380",
+    "Paper-Swallow-Clean.mp4": "0a74d985a9f3f21dcae7ea02d71ab512bd3d5befabb58d5b077a756b98d50e8b",
+    "Paper-Swallow.mov": "04d4170915283a0616ee9dccca1ff7970a6b733bf7c65f81a45784108ed951f3"
+  },
+  "captioned": "Paper-Swallow.mp4",
+  "screening": "Paper-Swallow-Clean.mp4",
+  "master": "Paper-Swallow.mov"
+}

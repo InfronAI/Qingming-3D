@@ -1,0 +1,14 @@
+{
+  "shot": "inlet",
+  "name": "清明上河图  ·  09  水口",
+  "order": 9,
+  "frames": 168,
+  "objects": 315,
+  "actors": 37,
+  "meshes": 272,
+  "vertices": 725561,
+  "deformations": 85,
+  "limbs": {},
+  "external": [],
+  "sha256": "f56f94c37e93ecb0aaa858b30f39eb133cf3de2585c9b496ae8f7d8628a32648"
+}

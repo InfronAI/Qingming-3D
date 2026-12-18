@@ -1,0 +1,1664 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#192b27">
+<title>纸燕过虹桥 · 汴河 0.3</title>
+<meta name="description" content="小满给爹放了一只红尾纸燕。不料风筝线断了，一直飘到虹桥。五分钟三维动画短片，取意于《清明上河图》。">
+<style>* {
+  box-sizing: border-box;
+}
+:root {
+  --ivory: #f1ebdc;
+  --paper: #faf5e7;
+  --pale: #ded6c2;
+  --ink: #20352f;
+  --pine: #19362e;
+  --moss: #496058;
+  --rule: #cfc7b5;
+  --red: #9f3923;
+  --bronze: #836136;
+  --gold: #eac580;
+  --muted: #606b5e;
+  --pad: clamp(17px, 4.5vw, 90px);
+  --serif: "Songti SC", "Noto Serif CJK SC", STSong, "Source Han Serif SC", SimSun, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft Yahei", Arial, sans-serif;
+  --num: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  font: 16px/1.65 var(--sans);
+  background: var(--ivory);
+  color: var(--ink);
+  text-underline-offset: 0.25em;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body,
+dl,
+dd,
+ul,
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+button,
+menu {
+  margin: 0;
+}
+ul,
+menu {
+  padding: 0;
+  list-style: none;
+}
+h1,
+h2,
+h3,
+h4,
+strong,
+.song {
+  font-family: var(--serif);
+  font-weight: bold;
+  letter-spacing: 0.055em;
+  text-wrap: balance;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover {
+  color: var(--red);
+  text-decoration: underline;
+}
+button,
+input,
+select {
+  color: inherit;
+  font: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+button,
+a,
+input[type="range"],
+select {
+  touch-action: manipulation;
+  cursor: pointer;
+}
+:disabled {
+  cursor: default;
+  opacity: 0.38;
+}
+button:hover:not(:disabled) {
+  color: var(--red);
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+canvas:focus-visible,
+summary:focus-visible,
+select:focus-visible {
+  outline: 3px solid #b45e35;
+  outline-offset: 3px;
+}
+button {
+  white-space: nowrap;
+}
+button,
+select {
+  border-radius: 0;
+}
+img,
+canvas,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+input[type="range"] {
+  accent-color: var(--red);
+  min-width: 50px;
+}
+[hidden] {
+  display: none !important;
+}
+::selection {
+  color: white;
+  background: var(--red);
+}
+:target {
+  scroll-margin-top: 22px;
+}
+.mono,
+.kicker,
+.num,
+time {
+  font-family: var(--num);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.05em;
+}
+.kicker {
+  font-size: 12px;
+  letter-spacing: 0.145em;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: var(--red);
+}
+.wrap {
+  max-width: 1840px;
+  margin: auto;
+  padding: 0 var(--pad);
+}
+.mast {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 79px;
+  padding-block: 15px;
+}
+.mark {
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+}
+.mark:hover {
+  text-decoration: none;
+}
+.stamp {
+  display: inline-grid;
+  place-items: center;
+  background: var(--red);
+  color: var(--paper);
+  font: bold 16px/1.04 var(--serif);
+  padding: 0.22em 0.21em 0.21em 0.27em;
+  letter-spacing: 0.06em;
+  box-shadow:
+    inset 0 0 0 1px var(--red),
+    inset 0 0 0 2px var(--ivory);
+  border-radius: 2px;
+  transform: rotate(-2deg);
+  flex-shrink: 0;
+}
+.mark strong {
+  font-size: 21px;
+  letter-spacing: 0.12em;
+  line-height: 1.25;
+}
+.mast nav {
+  display: flex;
+  gap: clamp(15px, 2vw, 37px);
+  font-size: 14px;
+  align-items: center;
+  white-space: nowrap;
+}
+.mast nav a[aria-current] {
+  color: var(--red);
+  font-weight: 600;
+}
+.mast .sub {
+  font-family: var(--serif);
+  font-size: 15px;
+  margin-left: 3px;
+  padding-left: 15px;
+  border-left: 1px solid var(--rule);
+  letter-spacing: 0.12em;
+}
+.headline {
+  padding-block: clamp(45px, 5vw, 86px) 28px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+  gap: 24px;
+}
+.headline h2 {
+  font-size: clamp(31px, 3.7vw, 57px);
+  line-height: 1.22;
+  margin-top: 8px;
+}
+.headline > p {
+  justify-self: end;
+  max-width: 36em;
+  color: var(--moss);
+  font-size: 15px;
+  line-height: 1.9;
+}
+.dark {
+  color: var(--ivory);
+  background: #192b27;
+  --red: var(--gold);
+  --rule: #ffffff32;
+  --muted: #b6c5b0;
+  --moss: #bdcaba;
+}
+.note {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.8;
+  text-wrap: pretty;
+}
+.ref {
+  font: 12px/1.72 var(--num);
+  letter-spacing: 0.045em;
+  display: inline-block;
+  padding: 2px 7px;
+  border: 1px solid var(--rule);
+  color: var(--red);
+}
+.foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  border-top: 1px solid var(--rule);
+  margin-top: 58px;
+  min-height: 90px;
+  font-size: 13px;
+  color: var(--moss);
+}
+.foot nav {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.sr {
+  position: absolute;
+  clip-path: inset(50%);
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.skip {
+  position: fixed;
+  z-index: 90;
+  left: 0;
+  top: -99px;
+  padding: 11px;
+  background: var(--paper);
+  color: var(--ink);
+}
+.skip:focus {
+  top: 0;
+}
+@media (max-width: 780px) {
+  .headline {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding-bottom: 22px;
+  }
+  .headline > p {
+    justify-self: start;
+    font-size: 14px;
+  }
+  .mast {
+    min-height: 64px;
+    gap: 10px;
+    padding-block: 12px;
+  }
+  .mast nav {
+    gap: 16px;
+    font-size: 13px;
+  }
+  .mast .sub {
+    display: none;
+  }
+  .mark strong {
+    font-size: 19px;
+  }
+  .mark {
+    gap: 9px;
+  }
+  .stamp {
+    font-size: 14px;
+  }
+  .foot {
+    flex-wrap: wrap;
+    align-content: center;
+    padding-block: 24px;
+    margin-top: 42px;
+  }
+}
+@media (max-width: 480px) {
+  .mast nav {
+    gap: 12px;
+  }
+  .mast .wide {
+    display: none;
+  }
+  .mark strong {
+    font-size: 17px;
+  }
+  .mast nav {
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::after,
+  *::before {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.stage {
+  display: grid;
+  grid-template-columns: minmax(0, 2.9fr) minmax(260px, 1fr);
+  gap: clamp(26px, 3.4vw, 76px);
+  align-items: center;
+  padding-block: clamp(27px, 3.4vw, 64px);
+}
+.screen {
+  min-width: 0;
+}
+#film {
+  width: 100%;
+  aspect-ratio: 2;
+  background: #0e1b18;
+  object-fit: contain;
+}
+#film::cue {
+  font-family: var(--sans);
+  background: rgba(15, 27, 25, 0.79);
+  color: #fffce9;
+}
+#deck,
+.steps,
+.notes nav,
+#sources,
+#refs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+#deck {
+  gap: 8px 18px;
+  background: #10231f;
+  color: #e6e2d3;
+  min-height: 53px;
+  padding: 7px 18px;
+  font-size: 13px;
+}
+#deck output {
+  margin-right: auto;
+  color: var(--gold);
+  font-size: 14px;
+}
+#deck button,
+#lang,
+#rate {
+  min-height: 32px;
+}
+#rate {
+  width: 4.2em;
+}
+#lang {
+  width: 7.3em;
+  color: inherit;
+}
+#lang option,
+#rate option {
+  color: var(--ink);
+  background: var(--ivory);
+}
+.steps {
+  gap: 14px;
+}
+#loop[aria-pressed="true"] {
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+#fallback {
+  color: var(--gold);
+  margin-top: 10px;
+}
+.notes h1 {
+  font-size: clamp(34px, 3.6vw, 64px);
+  margin: 8px 0 6px;
+  line-height: 1.35;
+  letter-spacing: 0.08em;
+}
+.notes .scope {
+  font-size: 14px;
+  line-height: 1.85;
+  color: var(--moss);
+  text-wrap: pretty;
+}
+#shot-note {
+  border-top: 1px solid var(--rule);
+  margin-top: clamp(18px, 2vw, 39px);
+  padding-top: clamp(17px, 1.8vw, 31px);
+}
+#shot-note h2 {
+  font-size: clamp(23px, 2vw, 32px);
+  margin: 7px 0 10px;
+  line-height: 1.5;
+}
+#description {
+  font: 16px/1.95 var(--serif);
+  color: #e3dfd0;
+  min-height: 5.85em;
+  text-wrap: pretty;
+}
+.notes nav {
+  gap: 8px 16px;
+  color: var(--gold);
+  font-size: 13px;
+  margin-top: 16px;
+}
+#contact {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px clamp(15px, 1.7vw, 32px);
+}
+.shot {
+  display: block;
+}
+.shot:hover {
+  text-decoration: none;
+}
+.shot img {
+  width: 100%;
+  aspect-ratio: 2;
+  object-fit: cover;
+}
+.shot[aria-current="true"] img {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+}
+.shot[aria-current="true"] {
+  color: var(--red);
+}
+.shot .legend {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding-top: 12px;
+  line-height: 1.35;
+}
+.legend strong {
+  font-size: 18px;
+  letter-spacing: 0.09em;
+}
+.legend .num,
+.legend time {
+  font-size: 12px;
+  color: var(--bronze);
+}
+.legend time {
+  margin-left: auto;
+}
+#sources {
+  margin-top: 26px;
+  border-block: 1px solid var(--rule);
+  padding: 20px 0;
+  gap: 12px 30px;
+  font-size: 14px;
+  color: var(--moss);
+}
+#refs {
+  gap: 9px;
+}
+#refs a:hover {
+  border-color: currentColor;
+  text-decoration: none;
+}
+#files .headline a, #oars .headline a {
+  color: var(--red);
+  white-space: nowrap;
+}
+.archive {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.5fr;
+  gap: 34px;
+}
+.archive > div {
+  border-top: 1px solid var(--rule);
+  padding-top: 20px;
+}
+.archive h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+.archive a,
+summary {
+  font-size: 14px;
+  padding: 0.38em 0;
+  display: block;
+  width: fit-content;
+  color: var(--moss);
+}
+.archive a:hover,
+summary:hover {
+  color: var(--red);
+}
+summary {
+  cursor: pointer;
+  display: list-item;
+}
+.archive audio {
+  width: 100%;
+  max-width: 420px;
+  height: 41px;
+  margin: 8px 0 10px;
+}
+details div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+details .mono {
+  color: var(--red);
+  font-size: 12px;
+}
+@media (max-width: 1150px) {
+  .stage {
+    grid-template-columns: minmax(0, 2.5fr) minmax(235px, 1fr);
+    gap: 25px;
+  }
+  #description {
+    font-size: 15px;
+    line-height: 1.8;
+    min-height: 5.4em;
+  }
+  .notes nav {
+    gap: 9px 13px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 950px) {
+  .stage {
+    display: block;
+  }
+  .notes {
+    display: grid;
+    grid-template-columns: 1fr 1.9fr;
+    gap: 0 28px;
+    margin-top: 26px;
+    align-items: start;
+    grid-template-rows: auto auto 1fr;
+  }
+  #shot-note {
+    grid-column: 2;
+    grid-row: 1/4;
+    margin: 0;
+    padding: 0 0 0 25px;
+    border-left: 1px solid var(--rule);
+    border-top: 0;
+  }
+  #description {
+    min-height: auto;
+  }
+  #contact {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .stage {
+    padding: 0 0 25px;
+  }
+  .notes {
+    display: block;
+    padding: 0 var(--pad);
+    margin-top: 20px;
+  }
+  .notes h1 {
+    font-size: 32px;
+    display: inline-block;
+    margin: 3px 0;
+  }
+  #shot-note {
+    padding: 15px 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--rule);
+    margin-top: 18px;
+  }
+  #shot-note h2 {
+    margin: 4px 0;
+  }
+  .notes nav {
+    font-size: 13px;
+    gap: 11px 22px;
+    margin-top: 11px;
+  }
+  #deck {
+    padding: 6px var(--pad);
+    gap: 5px 14px;
+    min-height: 46px;
+  }
+  #contact,
+  .archive {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .archive {
+    gap: 24px 15px;
+  }
+  .sound {
+    grid-column: 1/-1;
+  }
+  .legend strong {
+    font-size: 16px;
+    letter-spacing: 0.03em;
+  }
+  .shot .legend {
+    gap: 6px;
+    padding-top: 9px;
+  }
+  .legend .num,
+  .legend time {
+    font-size: 11px;
+  }
+  #contact {
+    row-gap: 21px;
+  }
+}
+@media (max-width: 470px) {
+  #deck,
+  #deck output {
+    font-size: 12px;
+  }
+  #deck {
+    gap: 4px 10px;
+    padding-inline: 12px;
+  }
+  .steps {
+    gap: 10px;
+  }
+}
+@media (max-width: 380px) {
+  #deck {
+    gap: 4px 7px;
+    padding-inline: 8px;
+  }
+  #deck output {
+    letter-spacing: 0;
+  }
+  .steps {
+    gap: 5px;
+  }
+  .legend strong {
+    font-size: 15px;
+  }
+}
+#chapters {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  border-block: 1px solid var(--rule);
+  margin: 5px 0 clamp(23px, 2.6vw, 38px);
+}
+.chapter {
+  display: grid;
+  align-items: baseline;
+  justify-content: center;
+  grid-template-columns: auto auto;
+  column-gap: 0.6em;
+  row-gap: 3px;
+  padding-block: 17px;
+  color: var(--moss);
+  position: relative;
+}
+.chapter:hover {
+  text-decoration: none;
+}
+.chapter .num,
+.chapter time {
+  font-size: 12px;
+  color: var(--bronze);
+}
+.chapter strong {
+  font-size: clamp(17px, 1.55vw, 24px);
+  letter-spacing: 0.08em;
+}
+.chapter time {
+  grid-column: 2;
+  font-size: 13px;
+}
+.chapter[aria-current] {
+  color: var(--red);
+  background: linear-gradient(to top, #9f39230c, transparent);
+}
+.chapter[aria-current]::after,
+.chapter:hover::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 12%;
+  width: 76%;
+  border-bottom: 3px solid var(--red);
+}
+.chapter:not(:first-child)::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 32%;
+  height: 36%;
+  border-left: 1px solid var(--rule);
+}
+.proofs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px clamp(22px, 3vw, 58px);
+}
+.proofs video {
+  background: #0e1b18;
+  aspect-ratio: 2;
+  width: 100%;
+  object-fit: contain;
+}
+.proofs figcaption {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  margin-top: 15px;
+}
+.proofs h3 {
+  font-size: clamp(20px, 2vw, 29px);
+}
+.proofs nav,
+.proofs .mono {
+  color: var(--moss);
+  font-size: 14px;
+}
+.proofs nav {
+  margin-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px clamp(12px, 1.5vw, 24px);
+}
+.proofs nav a:first-child,
+#in-short {
+  color: var(--red);
+}
+.proofs button:hover {
+  text-decoration: underline;
+}
+#shot-note .kicker {
+  font-size: clamp(11px, 0.92vw, 14px);
+  letter-spacing: 0.06em;
+}
+#name {
+  text-wrap: balance;
+}
+.foot {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+@media (min-width: 1450px) {
+  .notes .scope,
+  #description {
+    font-size: 17px;
+  }
+}
+@media (max-width: 900px) {
+  #chapters {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .chapter {
+    padding-block: 10px;
+  }
+  .chapter:nth-child(4)::before {
+    display: none;
+  }
+  .chapter:nth-child(-n + 3) {
+    border-bottom: 1px solid var(--rule);
+  }
+  .chapter time {
+    font-size: 12px;
+  }
+  .proofs nav {
+    font-size: 13px;
+  }
+}
+@media (max-width: 700px) {
+  .proofs {
+    grid-template-columns: 1fr;
+    gap: 33px;
+  }
+  .proofs figcaption {
+    margin-top: 10px;
+  }
+  #clock {
+    letter-spacing: 0;
+  }
+  #shot-note .kicker {
+    font-size: 12px;
+  }
+}
+@media (max-width: 600px) {
+  #film:not(:fullscreen)::cue {
+    font-size: clamp(12px, 3.5vw, 17px);
+  }
+}
+@media (max-width: 530px) {
+  #deck {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 2px 13px;
+    padding-block: 7px;
+  }
+  #deck #clock {
+    margin-right: 0;
+  }
+  #loop {
+    grid-column: 3;
+    justify-self: end;
+  }
+  #deck label:last-of-type {
+    grid-column: 3;
+    justify-self: end;
+  }
+  #deck .steps {
+    justify-content: center;
+    gap: 15px;
+  }
+  #deck::after {
+    content: "24 fps";
+    grid-column: 1;
+    grid-row: 2;
+    color: var(--moss);
+    font: 11px var(--num);
+    letter-spacing: 0.05em;
+  }
+  #deck label:first-of-type {
+    grid-column: 2;
+    justify-self: center;
+  }
+  .chapter {
+    column-gap: 6px;
+  }
+  .chapter strong {
+    font-size: 16px;
+    letter-spacing: 0.025em;
+  }
+  .chapter .num {
+    font-size: 11px;
+  }
+  .chapter time {
+    font-size: 11px;
+  }
+  #contact {
+    column-gap: 12px;
+  }
+}
+@media (max-width: 374px) {
+  .mast nav {
+    gap: 8px;
+  }
+  .chapter strong {
+    font-size: 15px;
+  }
+  .chapter .num {
+    display: none;
+  }
+  .chapter {
+    grid-template-columns: auto;
+    justify-items: center;
+  }
+  .chapter time {
+    grid-column: 1;
+  }
+  .legend strong {
+    font-size: 14px;
+  }
+  .legend .num,
+  .legend time {
+    font-size: 10px;
+  }
+  .shot .legend {
+    gap: 3px;
+  }
+}
+
+/* High-speed oar study */
+#loupe:not([open]) {
+  display: none;
+}
+body:has(#loupe[open]) {
+  overflow: hidden;
+}
+#loupe {
+  background: #182c27;
+  color: var(--paper);
+  max-width: none;
+  max-height: 97vh;
+  max-height: 97dvh;
+  width: min(94vw, 1290px, max(67vw, calc(180vh - 400px)));
+  margin: auto;
+  border: 1px solid #657367;
+  padding: 0;
+  box-shadow: 0 16px 80px #0c171564;
+}
+#loupe::backdrop {
+  background: #081814c9;
+}
+#fine {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2;
+  object-fit: contain;
+  background: #0e1b18;
+}
+.loupe-bar {
+  padding-inline: clamp(14px, 2.2vw, 31px);
+  display: flex;
+  gap: 14px clamp(12px, 2.6vw, 36px);
+  align-items: center;
+  flex-wrap: wrap;
+}
+.loupe-bar a,
+.loupe-bar button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.loupe-bar button:not(:disabled):hover,
+.loupe-bar a:hover {
+  color: var(--gold);
+  text-decoration: underline;
+}
+.loupe-head {
+  padding-block: 8px;
+}
+.loupe-head h3 {
+  font-size: 23px;
+}
+.loupe-head > span,
+.loupe-links {
+  color: #d0dacd;
+  font-size: 14px;
+}
+#loupe-close {
+  margin-left: auto;
+  gap: 0.5em;
+  font-size: 14px;
+}
+#loupe-close span {
+  font: 24px/1 var(--sans);
+}
+.loupe-step {
+  padding-block: 6px;
+  gap: 0 clamp(15px, 2.6vw, 36px);
+}
+#fine-clock {
+  font-variant-numeric: tabular-nums;
+  color: var(--gold);
+  font-size: 15px;
+  margin-right: auto;
+}
+#fine-cue {
+  color: var(--gold);
+}
+.loupe-links {
+  border-top: 1px solid #ffffff29;
+  justify-content: space-between;
+}
+.loupe-links a {
+  min-height: 50px;
+}
+@media (max-width: 830px) {
+  #loupe {
+    width: 96vw;
+  }
+}
+@media (max-width: 500px) {
+  .loupe-head h3 {
+    font-size: 19px;
+  }
+  .loupe-head > span,
+  .loupe-links {
+    font-size: 12px;
+  }
+  .loupe-head {
+    gap: 6px;
+    padding-block: 2px;
+  }
+  .loupe-step {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    padding: 0;
+    font-size: 14px;
+  }
+  #fine-clock {
+    grid-row: 1;
+    grid-column: 1;
+    font-size: 14px;
+    padding-left: 14px;
+  }
+  #fine-cue {
+    grid-row: 1;
+    grid-column: 2;
+    justify-self: end;
+    padding-right: 14px;
+  }
+  #fine-prev, #fine-next {
+    grid-row: 2;
+    justify-content: center;
+    border-top: 1px solid #ffffff29;
+  }
+  #fine-prev {
+    grid-column: 1;
+    border-right: 1px solid #ffffff29;
+  }
+  #fine-next {
+    grid-column: 2;
+  }
+}
+@media (max-width: 350px) {
+  .loupe-head > span {
+    font-size: 11px;
+  }
+  #loupe-close {
+    font-size: 0;
+  }
+}
+@media (max-height: 530px) {
+  #loupe {
+    width: min(97vw, max(460px, calc(200dvh - 213px)));
+  }
+  .loupe-head, .loupe-step {
+    padding-block: 0;
+  }
+  .loupe-links a, .loupe-bar button {
+    min-height: 33px;
+  }
+  .loupe-head h3 {
+    font-size: 18px;
+  }
+}
+
+#holds:not([hidden]) {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: auto repeat(6, minmax(0, 1fr));
+  align-items: center;
+  color: var(--moss);
+  font-size: 14px;
+  border-block: 1px solid var(--rule);
+}
+#holds span {
+  margin-right: clamp(6px, 1vw, 18px);
+}
+#holds button {
+  min-height: 44px;
+  justify-content: center;
+  text-decoration: none;
+  font-variant-numeric: tabular-nums;
+}
+#holds button:hover {
+  color: var(--red);
+}
+#holds button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+@media (max-width: 520px) {
+  #holds:not([hidden]) {
+    font-size: 13px;
+  }
+}
+
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#shots">跳到镜头索引</a>
+<header class="wrap mast">
+  <a href="../../index.html" id="foyer" class="mark"><span class="stamp" aria-hidden="true">汴<br>河</span><strong>上河图</strong><span class="sub">三维影像　／　0.3</span></a>
+  <nav aria-label="页面"><a href="#theatre" aria-current="page">观片</a><a href="#oars">看桨</a><a href="research/index.html">读卷</a><a href="studio/index.html">模型</a><a href="#files">下载</a></nav>
+</header>
+<main>
+<section class="dark" id="theatre" aria-label="影片放映">
+ <div class="wrap stage">
+  <div class="screen">
+   <video id="film" aria-label="纸燕过虹桥 · 正片" preload="metadata" playsinline controls src="output/Paper-Swallow-Clean.mp4" poster="review/cover.jpg">请直接打开<a href="output/Paper-Swallow.mp4">中文字幕版</a>。</video>
+   <div id="deck" hidden>
+    <output class="mono" id="clock" aria-label="分、秒、帧" aria-live="off">00:00:00</output>
+    <div class="steps"><button id="prev" aria-label="上一帧" title="上一帧（←）">−1 帧</button><button id="next" aria-label="下一帧" title="下一帧（→）">＋1 帧</button></div>
+    <button aria-pressed="false" id="loop" title="循环当前镜头（L）">循环本镜</button>
+    <label><span class="sr">播放速度</span><select id="rate" aria-label="播放速度">
+     <option value="0.25">¼×</option><option value="0.5">½×</option><option value="1" selected>1×</option>
+     <option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option>
+    </select></label>
+    <label><span class="sr">字幕语言</span><select id="lang" aria-label="字幕语言"><option value="off">字幕关</option><option value="zh" selected>中文字幕</option><option value="en">English</option><option value="cc">中文含音效</option></select></label>
+   </div>
+   <p id="fallback" hidden>浏览器未能加载影片。<a href="output/Paper-Swallow.mp4" download>下载中文字幕版 ↗</a></p>
+  </div>
+  <aside class="notes">
+   <p class="kicker">三维动画短片　／　05:00</p>
+   <h1>纸燕过虹桥</h1>
+   <p class="scope">爹说，燕子回来的时候，他也就回来了。小满扎了一只红尾纸燕，在柳树下等他的船。</p>
+   <div id="shot-note" hidden>
+    <p class="kicker" id="where"></p>
+    <h2 id="name"></h2>
+    <p id="description"></p>
+    <nav aria-label="本镜资料"><a id="origin"></a><a id="model">看此刻的船位 ↗</a><a id="scene" download>本镜片场 ↓</a></nav>
+   </div>
+   <noscript><a href="output/Paper-Swallow.mp4">直接播放中文字幕版 ↗</a></noscript>
+  </aside>
+ </div>
+</section>
+<div class="wrap">
+<section id="shots" hidden>
+ <div class="headline">
+  <div><p class="kicker">全六章　／　61 镜</p><h2>从哪一幕看起</h2></div>
+  <p>选一章，再点画面跳到这一镜。用左右键逐帧看，按 L 循环本镜，按 C 换字幕。过桥的十六镜还可以对照宋本和船模。</p>
+ </div>
+ <nav id="chapters" aria-label="六章选看"></nav>
+ <div id="contact"></div>
+ <div id="sources" hidden><span id="source-title"></span><nav id="refs" aria-label="本镜参考的图像、影像及文献"></nav></div>
+</section>
+<section id="oars">
+ <div class="headline">
+  <div><p class="kicker">镜 30　／　02:27 – 02:31</p><h2>看桨叶翻过水面</h2></div>
+  <p>收桨时，旧片里有两支桨突然翻面。点选短片帧号，两段视频会停在同一刻。顺着船工的手往下看，能看清桨叶出水的弧线。<a id="detail" href="review/oar-detail.mp4">逐格看挥桨 · 96 帧/秒 ↗</a></p>
+ </div>
+ <div class="proofs">
+  <figure>
+   <video id="comparison" aria-label="船桨动作对照，左边为旧片，右边为修复后" controls playsinline preload="none" poster="review/oar-proof.jpg" src="review/oars-in-motion.mp4"></video>
+   <figcaption><h3>左右对照</h3><span class="mono">00:22</span></figcaption>
+   <div id="holds" hidden role="group" aria-label="按短片帧号同时定格两段视频"><span>短片帧号</span></div>
+   <nav aria-label="对照与单帧"><a id="in-feature" href="#shot-hull">去正片看这一镜 ↗</a><a href="#frame-3586" id="frame-link">定格第 3586 帧 ↗</a><a href="review/oars-in-motion.mp4" download>对照短片 ↓</a></nav>
+  </figure>
+  <figure>
+   <video id="short" aria-label="虹桥一霎 · 过桥短片修复版" controls playsinline preload="none" poster="review/short-poster.jpg" src="output/Rainbow-Bridge.mp4"></video>
+   <figcaption><h3>虹桥一霎 · 修复版</h3><span class="mono">01:10</span></figcaption>
+   <nav aria-label="短片选看"><button hidden id="in-short">从 00:10 慢放挥桨</button><a href="studio/index.html#pass-12.375">转动船模 ↗</a><a href="output/Rainbow-Bridge.mp4" download>短片 ↓</a></nav>
+  </figure>
+ </div>
+</section>
+<dialog id="loupe" aria-labelledby="loupe-title">
+ <div class="loupe-bar loupe-head">
+  <h3 id="loupe-title">挥桨慢镜</h3>
+  <span>每格 1/96 秒　·　四倍慢放</span>
+  <button id="loupe-close" autofocus>关闭 <span aria-hidden="true">×</span></button>
+ </div>
+ <video id="fine" src="review/oar-detail.mp4" aria-label="船桨出水与回转，四倍慢放，无声" preload="none" poster="review/hull.jpg" muted playsinline controls></video>
+ <div class="loupe-bar loupe-step">
+  <output class="mono" id="fine-clock" aria-label="短片帧号" aria-live="off">短片 241 帧</output>
+  <button id="fine-prev" title="上一格（←）">‹　上一格</button>
+  <button id="fine-next" title="下一格（→）">下一格　›</button>
+  <button id="fine-cue">定位第 298 帧</button>
+ </div>
+ <div class="loupe-bar loupe-links">
+  <a href="#shot-hull" id="fine-back">回到正片 ↗</a>
+  <a href="review/oar-detail.mp4" download>慢镜 MP4 ↓</a>
+ </div>
+</dialog>
+<section id="files">
+ <div class="headline"><div><p class="kicker">放映资料　／　0.3</p><h2>影片与原声</h2></div>
+ <p>过桥取意于《清明上河图》。小满、纸燕与三声暗号是为短片创作的故事。片中文字是小满的心里话。静音看时，选“中文含音效”就能读到父女间的敲击暗号。<a href="research/index.html#S01">沿河读卷 ↗</a></p></div>
+ <div class="archive">
+  <div><h3>正片与剪辑</h3>
+    <a href="output/Paper-Swallow.mp4" download>中文字幕版 MP4 ↓</a>
+    <a href="output/Paper-Swallow-Share.mp4" download>分享版 · 95 MB ↓</a>
+    <a href="output/Paper-Swallow-Clean.mp4" download>无字幕版 MP4 ↓</a>
+    <a href="output/Paper-Swallow.mov" download>无字幕母版 ProRes 422 HQ ↓</a>
+    <a href="output/shots.csv" download>分镜表 CSV ↓</a>
+    <a href="output/Paper-Swallow.edl" download>剪辑表 EDL ↓</a>
+    <a href="review/cover.png" download>封面 · 3456 × 1728 PNG ↓</a>
+    <a href="review/story.jpg">六章选帧 JPG ↗</a>
+    <a href="review/oar-six.jpg">挥桨六帧对照 JPG ↗</a><a href="review/repairs.jpg">四处修复对照 JPG ↗</a><a href="review/handwork.jpg">裁布与补翅对照 JPG ↗</a><a href="review/reunion-study.jpg">大手和小手对照 JPG ↗</a>
+  </div>
+  <div><h3>字幕与章节</h3>
+    <a href="output/captions/Paper-Swallow.zh-Hans.srt" download>中文 SRT ↓</a>
+    <a href="output/captions/Paper-Swallow.en.srt" download>English SRT ↓</a>
+    <a href="output/captions/Paper-Swallow.zh-Hans.cc.srt" download>中文含音效 SRT ↓</a>
+    <a href="output/captions/Paper-Swallow.zh-Hans.vtt" download>中文 WebVTT ↓</a>
+    <a href="output/captions/Paper-Swallow.en.vtt" download>English WebVTT ↓</a>
+    <a href="output/captions/Paper-Swallow.zh-Hans.cc.vtt" download>中文含音效 WebVTT ↓</a>
+    <a href="output/captions/Paper-Swallow.chapters.vtt" download>章节 WebVTT ↓</a>
+    <a href="output/Rainbow-Bridge.mov" download>过桥短片母版 ProRes ↓</a>
+  </div>
+  <div class="sound"><h3>《三声为约》</h3><audio preload="none" controls aria-label="完整原声" src="output/Paper-Swallow.wav"></audio>
+    <a href="output/Paper-Swallow.wav" download>立体声混音 · 48 kHz / 24 bit ↓</a>
+    <details><summary>十一条独立分轨 WAV</summary><div><a href="output/stems/01-strings.wav" download><span class="mono">01</span>　拨弦 ↓</a><a href="output/stems/02-winds.wav" download><span class="mono">02</span>　箫笛与弓弦 ↓</a><a href="output/stems/03-pulse.wav" download><span class="mono">03</span>　鼓板与铜铃 ↓</a><a href="output/stems/04-signal.wav" download><span class="mono">04</span>　木轮与船舷 ↓</a><a href="output/stems/05-paper.wav" download><span class="mono">05</span>　纸竹与针线 ↓</a><a href="output/stems/06-steps.wav" download><span class="mono">06</span>　步履与果摊 ↓</a><a href="output/stems/07-vessel.wav" download><span class="mono">07</span>　帆桅与绳索 ↓</a><a href="output/stems/08-water.wav" download><span class="mono">08</span>　汴水与飞沫 ↓</a><a href="output/stems/09-market.wav" download><span class="mono">09</span>　街市与人声 ↓</a><a href="output/stems/10-breeze.wav" download><span class="mono">10</span>　风与飞鸟 ↓</a><a href="output/stems/11-stone.wav" download><span class="mono">11</span>　桥洞反射 ↓</a></div></details>
+  </div>
+ </div>
+</section>
+<footer class="foot"><span>纸燕过虹桥　<span class="mono">0.3</span></span>
+<nav><a href="research/index.html">读卷与影像</a><a href="studio/index.html">桥船工坊</a><a href="#top">回到放映 ↑</a></nav></footer>
+</div>
+</main>
+<script>const REEL={"shots":[{"slug":"skim","number":"01","chapter":1,"name":"春水初开","line":"燕子掠过水面，向瓦檐上的晨光飞去。","note":"燕子掠过水面，向瓦檐上的晨光飞去。","title":"春水初开","start":0,"end":6,"first":1,"last":144,"frame":38,"src":"scenes/01-skim.blend","sourceStart":null,"picture":"review/stills/01-skim.jpg"},{"slug":"willow","number":"02","chapter":1,"name":"柳下等船","line":"小满捧着旧线轮，守在柳树下的埠头。","note":"小满捧着旧线轮，守在柳树下的埠头。","title":"柳下等船","start":6,"end":12,"first":145,"last":288,"frame":233,"src":"scenes/02-willow.blend","sourceStart":null,"picture":"review/stills/02-willow.jpg"},{"slug":"knock","number":"03","chapter":1,"name":"一声，两声","line":"她用指节在木轮上敲一下，停一停，又敲两下。","note":"她用指节在木轮上敲一下，停一停，又敲两下。","title":"一声，两声","start":12,"end":16,"first":289,"last":384,"frame":345,"src":"scenes/03-knock.blend","sourceStart":null,"picture":"review/stills/03-knock.jpg"},{"slug":"promise","number":"04","chapter":1,"name":"临行那天","line":"记忆里，穿青衫的爹在船舷上敲回同样的三声。","note":"记忆里，穿青衫的爹在船舷上敲回同样的三声。","title":"临行那天","start":16,"end":22,"first":385,"last":528,"frame":463,"src":"scenes/04-promise.blend","sourceStart":null,"picture":"review/stills/04-promise.jpg"},{"slug":"sign","number":"05","chapter":1,"name":"红绸为记","line":"船要出发了。爹把一对红绸交给小满，指向天上。","note":"船要出发了。爹把一对红绸交给小满，指向天上。","title":"红绸为记","start":22,"end":27,"first":529,"last":648,"frame":569,"src":"scenes/05-sign.blend","sourceStart":null,"picture":"review/stills/05-sign.jpg"},{"slug":"rush","number":"06","chapter":1,"name":"穿街","line":"一对真燕子飞过屋脊。小满转身跑向街口的铺子。","note":"一对真燕子飞过屋脊。小满转身跑向街口的铺子。","title":"穿街","start":27,"end":32,"first":649,"last":768,"frame":709,"src":"scenes/06-rush.blend","sourceStart":null,"picture":"review/stills/06-rush.jpg"},{"slug":"shop","number":"07","chapter":1,"name":"纸扎铺","line":"阿公撑开竹弓。小满把线轮放上案头。","note":"阿公撑开竹弓。小满把线轮放上案头。","title":"纸扎铺","start":32,"end":38,"first":769,"last":912,"frame":846,"src":"scenes/07-shop.blend","sourceStart":null,"picture":"review/stills/07-shop.jpg"},{"slug":"ribs","number":"08","chapter":1,"name":"缠骨","line":"细线一匝匝绕住交叉的竹篾，压住一道弧。","note":"细线一匝匝绕住交叉的竹篾，压住一道弧。","title":"缠骨","start":38,"end":43,"first":913,"last":1032,"frame":964,"src":"scenes/08-ribs.blend","sourceStart":null,"picture":"review/stills/08-ribs.jpg"},{"slug":"brush","number":"09","chapter":1,"name":"点睛","line":"笔锋蘸墨，落在纸燕的金色眼圈里。","note":"笔锋蘸墨，落在纸燕的金色眼圈里。","title":"点睛","start":43,"end":50,"first":1033,"last":1200,"frame":1153,"src":"scenes/09-brush.blend","sourceStart":null,"picture":"review/stills/09-brush.jpg"},{"slug":"tails","number":"10","chapter":2,"name":"双环结","line":"两条红绸在纸燕尾下打了一个双环结。","note":"两条红绸在纸燕尾下打了一个双环结。","title":"双环结","start":50,"end":55,"first":1201,"last":1320,"frame":1284,"src":"scenes/10-tails.blend","sourceStart":null,"picture":"review/stills/10-tails.jpg"},{"slug":"reveal","number":"11","chapter":2,"name":"开翅","line":"阿公举起纸燕，小满从翅膀后探出头来。","note":"阿公举起纸燕，小满从翅膀后探出头来。","title":"开翅","start":55,"end":60,"first":1321,"last":1440,"frame":1410,"src":"scenes/11-reveal.blend","sourceStart":null,"picture":"review/stills/11-reveal.jpg"},{"slug":"carry","number":"12","chapter":2,"name":"借过","line":"小满护着纸翅，从伞棚和货摊间穿过。","note":"小满护着纸翅，从伞棚和货摊间穿过。","title":"借过","start":60,"end":65,"first":1441,"last":1560,"frame":1468,"src":"scenes/12-carry.blend","sourceStart":null,"picture":"review/stills/12-carry.jpg"},{"slug":"launch","number":"13","chapter":2,"name":"松手","line":"阿公托起纸燕。小满牵着线往前跑，他松开了手。","note":"阿公托起纸燕。小满牵着线往前跑，他松开了手。","title":"松手","start":65,"end":71,"first":1561,"last":1704,"frame":1623,"src":"scenes/13-launch.blend","sourceStart":null,"picture":"review/stills/13-launch.jpg"},{"slug":"reel","number":"14","chapter":2,"name":"线轮飞转","line":"木轴在掌中飞转，铜钉在日光里忽明忽暗。","note":"木轴在掌中飞转，铜钉在日光里忽明忽暗。","title":"线轮飞转","start":71,"end":75,"first":1705,"last":1800,"frame":1752,"src":"scenes/14-reel.blend","sourceStart":null,"picture":"review/stills/14-reel.jpg"},{"slug":"wind","number":"15","chapter":2,"name":"迎风跑","line":"沿着河岸，小满跑了好远，线一点点升高。","note":"沿着河岸，小满跑了好远，线一点点升高。","title":"迎风跑","start":75,"end":80,"first":1801,"last":1920,"frame":1861,"src":"scenes/15-wind.blend","sourceStart":null,"picture":"review/stills/15-wind.jpg"},{"slug":"aloft","number":"16","chapter":2,"name":"飞过瓦脊","line":"红绸飘过瓦脊，引来一只真燕子。","note":"红绸飘过瓦脊，引来一只真燕子。","title":"飞过瓦脊","start":80,"end":86,"first":1921,"last":2064,"frame":2016,"src":"scenes/16-aloft.blend","sourceStart":null,"picture":"review/stills/16-aloft.jpg"},{"slug":"scan","number":"17","chapter":2,"name":"船上望城","line":"青衫船工抬手遮住日光，远望桥头的屋顶。","note":"青衫船工抬手遮住日光，远望桥头的屋顶。","title":"船上望城","start":86,"end":91,"first":2065,"last":2184,"frame":2137,"src":"scenes/17-scan.blend","sourceStart":null,"picture":"review/stills/17-scan.jpg"},{"slug":"higher","number":"18","chapter":2,"name":"再高一点","line":"小满踮起脚，又放出一圈线。","note":"小满踮起脚，又放出一圈线。","title":"再高一点","start":91,"end":95,"first":2185,"last":2280,"frame":2237,"src":"scenes/18-higher.blend","sourceStart":null,"picture":"review/stills/18-higher.jpg"},{"slug":"gust","number":"19","chapter":3,"name":"风转","line":"风把酒旗和柳枝一齐吹向河心。","note":"风把酒旗和柳枝一齐吹向河心。","title":"风转","start":95,"end":99,"first":2281,"last":2376,"frame":2334,"src":"scenes/19-gust.blend","sourceStart":null,"picture":"review/stills/19-gust.jpg"},{"slug":"strain","number":"20","chapter":3,"name":"绷紧","line":"风筝线骤紧。小满退了一步，攥紧线轮。","note":"风筝线骤紧。小满退了一步，攥紧线轮。","title":"绷紧","start":99,"end":104,"first":2377,"last":2496,"frame":2452,"src":"scenes/20-strain.blend","sourceStart":null,"picture":"review/stills/20-strain.jpg"},{"slug":"snap","number":"21","chapter":3,"name":"断线","line":"丝线擦过木桩的毛刺，忽然断成两截。","note":"丝线擦过木桩的毛刺，忽然断成两截。","title":"断线","start":104,"end":107,"first":2497,"last":2568,"frame":2541,"src":"scenes/21-snap.blend","sourceStart":null,"picture":"review/stills/21-snap.jpg"},{"slug":"escape","number":"22","chapter":3,"name":"脱手","line":"纸燕翻了个身，越过街头的招幌。","note":"纸燕翻了个身，越过街头的招幌。","title":"脱手","start":107,"end":112,"first":2569,"last":2688,"frame":2624,"src":"scenes/22-escape.blend","sourceStart":null,"picture":"review/stills/22-escape.jpg"},{"slug":"pursuit","number":"23","chapter":3,"name":"追燕","line":"小满追着红尾巴，绕过挤在街口的担子。","note":"小满追着红尾巴，绕过挤在街口的担子。","title":"追燕","start":112,"end":117,"first":2689,"last":2808,"frame":2743,"src":"scenes/23-pursuit.blend","sourceStart":null,"picture":"review/stills/23-pursuit.jpg"},{"slug":"spill","number":"24","chapter":3,"name":"一地橘子","line":"竹篮一歪，几只橘子滚到小满脚边。","note":"竹篮一歪，几只橘子滚到小满脚边。","title":"一地橘子","start":117,"end":121,"first":2809,"last":2904,"frame":2862,"src":"scenes/24-spill.blend","sourceStart":null,"picture":"review/stills/24-spill.jpg"},{"slug":"choice","number":"25","chapter":3,"name":"停步","line":"她停下脚步，把一只橘子递回去。摊主指向桥边。","note":"她停下脚步，把一只橘子递回去。摊主指向桥边。","title":"停步","start":121,"end":126,"first":2905,"last":3024,"frame":2958,"src":"scenes/25-choice.blend","sourceStart":null,"picture":"review/stills/25-choice.jpg"},{"slug":"caught","number":"26","chapter":3,"name":"檐钩","line":"断线勾住桥边的灯架，纸燕的一只翅膀被风扯紧。","note":"断线勾住桥边的灯架，纸燕的一只翅膀被风扯紧。","title":"檐钩","start":126,"end":131,"first":3025,"last":3144,"frame":3080,"src":"scenes/26-caught.blend","sourceStart":0,"picture":"review/stills/26-caught.jpg"},{"slug":"find","number":"27","chapter":3,"name":"白头巾","line":"小满赶到河边，在一船人中认出那方白头巾。","note":"小满赶到河边，在一船人中认出那方白头巾。","title":"白头巾","start":131,"end":137,"first":3145,"last":3288,"frame":3227,"src":"scenes/27-find.blend","sourceStart":0,"picture":"review/stills/27-find.jpg"},{"slug":"reach","number":"28","chapter":4,"name":"汴水来舟","line":"汴水入画，篷船沿岸驶来。","note":"看那一列泊船。水面往后退，最远的一排瓦屋几乎融进了天空。开场借了宋本的长岸，把横卷里的散点铺陈换成一次横移。","title":"一城从水上来","start":137,"end":143,"first":3289,"last":3432,"frame":3382,"src":"scenes/Crossing.blend","sourceStart":0.0,"picture":"review/stills/28-reach.jpg","stop":4,"place":"舱篷","refs":["S05","S01","R10","V02"]},{"slug":"tow","number":"29","chapter":4,"name":"牵缆","line":"一队纤夫在柳下躬身使力。","note":"四个人迈步时，脚掌先后落地，身体重心压到前脚。牵缆段与虹桥在画中隔着一段水路，影片把它们接成一条船的行程。","title":"人向前，索在后","start":143,"end":147,"first":3433,"last":3528,"frame":3498,"src":"scenes/Crossing.blend","sourceStart":6.0,"picture":"review/stills/29-tow.jpg","stop":5,"place":"纤索","refs":["S05","S08","R04","V03","V09"]},{"slug":"hull","number":"30","chapter":4,"name":"橹声","line":"船首分水，木橹一前一后探进河面。","note":"视线落到舷外。前后两柄木橹划出不同的弧线，手腕与桨叶共享同一根转轴。船工姿势参考近代劳作影像，手势与节奏为影片设计。","title":"一根橹的两端","start":147,"end":151,"first":3529,"last":3624,"frame":3589,"src":"scenes/Crossing.blend","sourceStart":10.0,"picture":"review/stills/30-hull.jpg","stop":7,"place":"斜船","refs":["S02","S05","V09","R11"]},{"slug":"street","number":"31","chapter":4,"name":"赶集","line":"桥头，挑担、货摊和驮畜挤在一处。","note":"街面从桥的两侧往中间收。伞盖压低，扁担穿过空当，挑货的人、驮畜与肩舆各自避让。铺幌和屋脊借用了卷内不同街区的形象。","title":"给肩舆让一条路","start":151,"end":156,"first":3625,"last":3744,"frame":3714,"src":"scenes/Continuity.blend","sourceStart":14.0,"picture":"review/stills/31-street.jpg","stop":9,"place":"桥市","refs":["S03","S06","R12","R13","V05"]},{"slug":"call","number":"32","chapter":4,"name":"唤船","line":"小满挥着手，忽然看见船桅还高过桥梁。","note":"小满挥着手，忽然看见船桅还高过桥梁。","title":"唤船","start":156,"end":160,"first":3745,"last":3840,"frame":3781,"src":"scenes/32-call.blend","sourceStart":17,"picture":"review/stills/32-call.jpg"},{"slug":"look","number":"33","chapter":4,"name":"望水","line":"有人停在桥边，抬臂示意船工。","note":"同一排人里，有人以手拢口，有人探身，还有人已把绳圈放在栏边。相隔几拍才响起的招呼声，把注意力引向画面下方。","title":"栏上先动的是谁","start":160,"end":164,"first":3841,"last":3936,"frame":3908,"src":"scenes/Continuity.blend","sourceStart":19.0,"picture":"review/stills/33-look.jpg","stop":8,"place":"虹桥","refs":["S04","S02","R04","R20"]},{"slug":"bow","number":"34","chapter":4,"name":"抵篙","line":"漕船斜向桥孔，舱顶的人举起长篙。","note":"一根细篙把船与拱架连起来。近桥时，篙尖短暂抵住同一处梁端，船工的双臂和腰背随船位一起变。抵住的位置和受力时长来自排练。","title":"从篙尖往回看","start":164,"end":168,"first":3937,"last":4032,"frame":4027,"src":"scenes/Continuity.blend","sourceStart":23.0,"picture":"review/stills/34-bow.jpg","stop":7,"place":"斜船","refs":["S02","R04","R21","V01"]},{"slug":"coil","number":"35","chapter":4,"name":"绳下","line":"桥上的绳圈向水面垂落。","note":"绳圈越过栏杆，正好把桥面与桥下的两层空间连在一起。桥上人为何相助、如何把绳子交到船上，仍有画外的空白。","title":"顺着垂绳往下","start":168,"end":171,"first":4033,"last":4104,"frame":4052,"src":"scenes/Crossing.blend","sourceStart":27.0,"picture":"review/stills/35-coil.jpg","stop":8,"place":"虹桥","refs":["S02","S04","R04","R05","V01"]},{"slug":"scroll","number":"36","chapter":4,"name":"虹桥一霎","line":"行人俯身，橹手低头，桅杆斜指河岸。","note":"从屋顶上方，终于能同时看清人群、两道绳和斜船。船与桥的夹角取自画面关系。偏航缘由有不同解释，影片保留了这个悬念。","title":"把一眼摊开成五秒","start":171,"end":176,"first":4105,"last":4224,"frame":4128,"src":"scenes/Continuity.blend","sourceStart":30.0,"picture":"review/stills/36-scroll.jpg","stop":8,"place":"虹桥","refs":["S02","S03","R04","R05","V01"]},{"slug":"purchase","number":"37","chapter":4,"name":"绳紧","line":"两只手交替压住麻绳。绞盘吃紧，青衫船工低下肩。","note":"两只手交替压住麻绳。绞盘吃紧，青衫船工低下肩。","title":"绳紧","start":176,"end":180,"first":4225,"last":4320,"frame":4276,"src":"scenes/37-purchase.blend","sourceStart":31,"picture":"review/stills/37-purchase.jpg"},{"slug":"haul","number":"38","chapter":4,"name":"合力","line":"船工收放帆索，长桅继续落下。","note":"船工交替换手，长桅从系索之间向后倒去。锚定在桅脚的转轴、索具和船工关节一起运动。模型演示只给了动作启发。","title":"松一手，压一手","start":180,"end":184,"first":4321,"last":4416,"frame":4381,"src":"scenes/Continuity.blend","sourceStart":35.0,"picture":"review/stills/38-haul.jpg","stop":7,"place":"斜船","refs":["S02","S05","R10","V10"]},{"slug":"step","number":"39","chapter":4,"name":"桅落","line":"桅梢掠过船尾，轻轻颤了一下。","note":"桅梢接近水平，速度慢下来。落承时有一次短促的回弹，跟着传来两声渐轻的木响。这一小段余振让桅的分量落到了甲板上。","title":"木头接住木头","start":184,"end":188,"first":4417,"last":4512,"frame":4447,"src":"scenes/Continuity.blend","sourceStart":39.0,"picture":"review/stills/39-step.jpg","stop":7,"place":"斜船","refs":["S02","R04","R10","V10"]},{"slug":"align","number":"40","chapter":4,"name":"转舵","line":"船身渐渐顺直，进入拱影。","note":"从正上方看，舱顶和桥栏的夹角慢慢改变。影片将倾斜角与转向时间具体化，使落桅与摆正可以在同一段水路上完成。","title":"看船身转了多少","start":188,"end":192,"first":4513,"last":4608,"frame":4563,"src":"scenes/Crossing.blend","sourceStart":43.0,"picture":"review/stills/40-align.jpg","stop":8,"place":"虹桥","refs":["S02","R05","V01","V06"]},{"slug":"belly","number":"41","chapter":4,"name":"过梁","line":"船上仰望，长短交替的梁木从头顶掠过。","note":"从船上仰望，两组折线木拱交替压过头顶。桥腹组成参考结构论文，机位参考木拱桥影像。片中没有移用后世廊屋。","title":"站到梁下去","start":192,"end":197,"first":4609,"last":4728,"frame":4673,"src":"scenes/Continuity.blend","sourceStart":47.0,"picture":"review/stills/41-belly.jpg","stop":8,"place":"虹桥","refs":["S02","R07","R08","R22","V04","V07","V08"]},{"slug":"listen","number":"42","chapter":4,"name":"屏息","line":"船消失在桥洞里。小满在木轮上敲了三下。","note":"船消失在桥洞里。小满在木轮上敲了三下。","title":"屏息","start":197,"end":201,"first":4729,"last":4824,"frame":4781,"src":"scenes/42-listen.blend","sourceStart":47,"picture":"review/stills/42-listen.jpg"},{"slug":"out","number":"43","chapter":4,"name":"见光","line":"船头从桥下出来，日光重新照到舱篷上。","note":"船篷穿出拱影，船上人、泊舟和树干逐层亮起来。镜头从宋画里看不到的另一侧回望，检验整座桥在水面上的尺度。","title":"光重新照到舷边","start":201,"end":206,"first":4825,"last":4944,"frame":4873,"src":"scenes/Continuity.blend","sourceStart":52.0,"picture":"review/stills/43-out.jpg","stop":6,"place":"疏水","refs":["S02","S05","R06","V04"]},{"slug":"relief","number":"44","chapter":4,"name":"回头","line":"有人从栏边起身，桥上的买卖又热闹起来。","note":"回到栏杆另一边，几个人仍在往下看。绳影渐远，脚步和市声重新占据声场。这是为画中人物续写的小结局。","title":"桥上的后半句","start":206,"end":210,"first":4945,"last":5040,"frame":4977,"src":"scenes/Crossing.blend","sourceStart":57.0,"picture":"review/stills/44-relief.jpg","stop":9,"place":"桥市","refs":["S04","R20","V05"]},{"slug":"wake","number":"45","chapter":4,"name":"余波","line":"船尾的桨舵划开水面，弧纹慢慢散开。","note":"舵后的泡沫先聚再散，几缕波纹沿船身向外分开。近水纹理参考运河实拍，水流方向和速度按船的行进设计。","title":"画外的水声","start":210,"end":214,"first":5041,"last":5136,"frame":5104,"src":"scenes/Crossing.blend","sourceStart":61.0,"picture":"review/stills/45-wake.jpg","stop":6,"place":"疏水","refs":["S05","R05","V11"]},{"slug":"part","number":"46","chapter":4,"name":"远行","line":"越过瓦屋和柳梢，望见漕船继续向城中驶去。","note":"从船尾上方退开，两岸、拱桥和一段城廓重新进入视野。卷内不同的河段被接在了一起，保留了繁密与开阔交替的节奏。","title":"一叶舟又回到长卷里","start":214,"end":219,"first":5137,"last":5256,"frame":5196,"src":"scenes/Continuity.blend","sourceStart":65.0,"picture":"review/stills/46-part.jpg","stop":11,"place":"河曲","refs":["S01","S07","S08","R01","V02","V03"]},{"slug":"loose","number":"47","chapter":5,"name":"裂帛","line":"又一阵风掠过，檐钩上留下半片纸翅。","note":"又一阵风掠过，檐钩上留下半片纸翅。","title":"裂帛","start":219,"end":224,"first":5257,"last":5376,"frame":5318,"src":"scenes/47-loose.blend","sourceStart":65,"picture":"review/stills/47-loose.jpg"},{"slug":"fall","number":"48","chapter":5,"name":"落水","line":"纸燕顺风打旋，红绸掠过河面，落在船边。","note":"纸燕顺风打旋，红绸掠过河面，落在船边。","title":"落水","start":224,"end":229,"first":5377,"last":5496,"frame":5447,"src":"scenes/48-fall.blend","sourceStart":null,"picture":"review/stills/48-fall.jpg"},{"slug":"spot","number":"49","chapter":5,"name":"回身","line":"一抹红色漂过船舷，青衫船工转过身。","note":"一抹红色漂过船舷，青衫船工转过身。","title":"回身","start":229,"end":233,"first":5497,"last":5592,"frame":5541,"src":"scenes/49-spot.blend","sourceStart":null,"picture":"review/stills/49-spot.jpg"},{"slug":"rescue","number":"50","chapter":5,"name":"捞燕","line":"竹钩从水中挑起风筝线，水珠从纸翅上落下。","note":"竹钩从水中挑起风筝线，水珠从纸翅上落下。","title":"捞燕","start":233,"end":239,"first":5593,"last":5736,"frame":5688,"src":"scenes/50-rescue.blend","sourceStart":null,"picture":"review/stills/50-rescue.jpg"},{"slug":"recognize","number":"51","chapter":5,"name":"认结","line":"爹摸到那个双环结，低头看了看残破的翅膀。","note":"爹摸到那个双环结，低头看了看残破的翅膀。","title":"认结","start":239,"end":244,"first":5737,"last":5856,"frame":5773,"src":"scenes/51-recognize.blend","sourceStart":null,"picture":"review/stills/51-recognize.jpg"},{"slug":"patch","number":"52","chapter":5,"name":"裁青布","line":"他从包袱里取出一块旧青布，照着另一只翅膀裁下一角。","note":"他从包袱里取出一块旧青布，照着另一只翅膀裁下一角。","title":"裁青布","start":244,"end":250,"first":5857,"last":6000,"frame":5945,"src":"scenes/52-patch.blend","sourceStart":null,"picture":"review/stills/52-patch.jpg"},{"slug":"sew","number":"53","chapter":5,"name":"补翅","line":"针从青布底下穿出来，白线把新的翅尖缝上竹骨。","note":"针从青布底下穿出来，白线把新的翅尖缝上竹骨。","title":"补翅","start":250,"end":255,"first":6001,"last":6120,"frame":6062,"src":"scenes/53-sew.blend","sourceStart":null,"picture":"review/stills/53-sew.jpg"},{"slug":"answer","number":"54","chapter":5,"name":"回音","line":"船慢慢拢岸。爹朝岸上望去，在舷板上敲一下，又敲两下。","note":"船慢慢拢岸。爹朝岸上望去，在舷板上敲一下，又敲两下。","title":"回音","start":255,"end":262,"first":6121,"last":6288,"frame":6209,"src":"scenes/54-answer.blend","sourceStart":null,"picture":"review/stills/54-answer.jpg"},{"slug":"echo","number":"55","chapter":6,"name":"听见了","line":"夕阳下，小满正低头收着断线。她听见了。","note":"夕阳下，小满正低头收着断线。她听见了。","title":"听见了","start":262,"end":267,"first":6289,"last":6408,"frame":6375,"src":"scenes/55-echo.blend","sourceStart":null,"picture":"review/stills/55-echo.jpg"},{"slug":"runhome","number":"56","chapter":6,"name":"奔向埠头","line":"她沿着水边跑，木板在脚下咚咚作响。","note":"她沿着水边跑，木板在脚下咚咚作响。","title":"奔向埠头","start":267,"end":272,"first":6409,"last":6528,"frame":6482,"src":"scenes/56-runhome.blend","sourceStart":null,"picture":"review/stills/56-runhome.jpg"},{"slug":"return","number":"57","chapter":6,"name":"归来","line":"爹举着补好的纸燕，蹲下身来等她。","note":"爹举着补好的纸燕，蹲下身来等她。","title":"归来","start":272,"end":278,"first":6529,"last":6672,"frame":6613,"src":"scenes/57-return.blend","sourceStart":null,"picture":"review/stills/57-return.jpg"},{"slug":"embrace","number":"58","chapter":6,"name":"相拥","line":"小满扑进他怀里，长长的红绸搭上了他的肩。","note":"小满扑进他怀里，长长的红绸搭上了他的肩。","title":"相拥","start":278,"end":284,"first":6673,"last":6816,"frame":6768,"src":"scenes/58-embrace.blend","sourceStart":null,"picture":"review/stills/58-embrace.jpg"},{"slug":"blue","number":"59","chapter":6,"name":"新翅尖","line":"她摸到青布上的白线，抬眼看看爹的衣衫。","note":"她摸到青布上的白线，抬眼看看爹的衣衫。","title":"新翅尖","start":284,"end":288,"first":6817,"last":6912,"frame":6874,"src":"scenes/59-blue.blend","sourceStart":null,"picture":"review/stills/59-blue.jpg"},{"slug":"together","number":"60","chapter":6,"name":"再放一次","line":"大手覆上小手，两个人一起放出线去。","note":"大手覆上小手，两个人一起放出线去。","title":"再放一次","start":288,"end":294,"first":6913,"last":7056,"frame":6993,"src":"scenes/60-together.blend","sourceStart":null,"picture":"review/stills/60-together.jpg"},{"slug":"home","number":"61","chapter":6,"name":"双飞","line":"晚霞里，两只燕子和一只青翅纸燕，飞过虹桥。","note":"晚霞里，两只燕子和一只青翅纸燕，飞过虹桥。","title":"双飞","start":294,"end":300,"first":7057,"last":7200,"frame":7121,"src":"scenes/61-home.blend","sourceStart":null,"picture":"review/stills/61-home.jpg"}],"fps":24,"length":300,"chapters":[{"n":1,"name":"三声为约","en":"Three knocks","start":0,"end":50},{"n":2,"name":"一双红尾","en":"Two red streamers","start":50,"end":95},{"n":3,"name":"追风","en":"A broken line","start":95,"end":137},{"n":4,"name":"虹桥一霎","en":"Under Rainbow Bridge","start":137,"end":219},{"n":5,"name":"拾燕","en":"A borrowed wing","start":219,"end":262},{"n":6,"name":"两人一线","en":"Together","start":262,"end":300}],"oars":[[244,1],[250,2],[292,1],[298,2],[310,1],[316,2]],"cues":[[6.666666666666667,11.458333333333334,"爹说，燕子回来的时候，他也就回来了。","Pa said he'd be home when the swallows came back."],[12.25,15.791666666666666,"一下，等一等，再两下。","One knock. Wait a bit. Then two more."],[16.583333333333332,21.333333333333332,"临走那天，爹教了我这个暗号。","Pa taught me our secret knock the day he left."],[22.333333333333332,26.833333333333332,"“小满，放只红尾巴的燕子给爹瞧。”","“Xiaoman, fly me a swallow with a red tail.”"],[28.166666666666668,31.666666666666668,"可燕子哪有红尾巴？","But who ever saw a swallow with a red tail?"],[33.375,37.5,"阿公说，咱们扎一只。","Grandpa said we could make one."],[44.875,49.5,"眼睛得画亮些，好叫它看得远。","Nice bright eyes, so it can see a long way."],[50.583333333333336,54.583333333333336,"双环结。这个也是爹教的。","A double loop. Pa taught me that, too."],[67.54166666666667,70.54166666666667,"阿公，松手！","Let go, Grandpa!"],[86.70833333333333,90.58333333333333,"爹，看得见吗？","Can you see it, Pa?"],[92.04166666666667,94.75,"再高一点……","Just a little higher…"],[108.20833333333333,111.625,"慢点儿，等等我！","Slow down! Wait for me!"],[123.20833333333333,125.875,"“丫头，往桥上瞧！”","“Look up on the bridge!”"],[132.45833333333334,136.79166666666666,"白头巾，青布衫。是爹！","White headcloth, blue shirt. It's Pa!"],[156.33333333333334,159.70833333333334,"爹！当心船桅！","Pa! Mind the mast!"],[202.5,205.66666666666666,"过去了！","They made it!"],[214.54166666666666,218.45833333333334,"可爹没听见我的暗号。","But Pa hadn't heard my knocks."],[239.33333333333334,243.875,"后来爹说，一摸到那个结，他就知道了。","Pa told me later he knew as soon as he felt that knot."],[250.79166666666666,254.58333333333334,"爹的针脚可真大。","What big stitches Pa makes."],[262.5,266.4583333333333,"一下，等一等，再两下。","One knock. Wait a bit. Then two more."],[284.3333333333333,287.875,"翅尖跟爹的衣裳一个颜色。","The wingtip is the very same blue as Pa's shirt."],[289.25,293.5416666666667,"这一回，爹和我一块儿放。","This time we flew it together."],[295.625,299.2083333333333,"一只，两只……三只。","One, two… three."]],"sounds":[[0.375,2.9583333333333335,"〔弦声轻起，燕子啾鸣〕"],[6.666666666666667,11.458333333333334,"爹说，燕子回来的时候，他也就回来了。"],[12.25,15.791666666666666,"〔指节轻敲木轮〕\n一下，等一等，再两下。"],[16.583333333333332,21.333333333333332,"〔船舷上响起同样的三声〕\n临走那天，爹教了我这个暗号。"],[22.333333333333332,26.833333333333332,"“小满，放只红尾巴的燕子给爹瞧。”"],[28.166666666666668,31.666666666666668,"可燕子哪有红尾巴？"],[33.375,37.5,"阿公说，咱们扎一只。"],[38.291666666666664,41.875,"〔细线绕着竹篾沙沙作响〕"],[44.875,49.5,"眼睛得画亮些，好叫它看得远。"],[50.583333333333336,54.583333333333336,"双环结。这个也是爹教的。"],[55.875,58.541666666666664,"〔纸翅簌簌抖开〕"],[62.958333333333336,65.20833333333333,"〔碗碟轻碰，街上传来吆喝声〕"],[67.54166666666667,70.54166666666667,"阿公，松手！"],[71.25,74.58333333333333,"〔线轮嗒嗒转起来〕"],[80.20833333333333,82.79166666666667,"〔扑翅声，几声燕鸣〕"],[86.70833333333333,90.58333333333333,"爹，看得见吗？"],[92.04166666666667,94.75,"再高一点……"],[96.25,98.79166666666667,"〔风声骤紧〕"],[101.375,104.16666666666667,"〔绷紧的线嗡嗡颤动〕"],[106.20833333333333,107.95833333333333,"〔啪，线断了〕"],[108.20833333333333,111.625,"慢点儿，等等我！"],[112.375,115.04166666666667,"〔急促的脚步声〕"],[117.45833333333333,119.91666666666667,"〔一声惊呼，橘子接连落地〕"],[123.20833333333333,125.875,"“丫头，往桥上瞧！”"],[128.08333333333334,130.70833333333334,"〔灯架咯噔一响，纸翅拍打木杆〕"],[132.45833333333334,136.79166666666666,"白头巾，青布衫。是爹！"],[138.75,141.875,"〔桨叶一齐入水〕"],[143.0,145.95833333333334,"〔纤绳绷紧，岸上有人应声〕"],[148.79166666666666,150.95833333333334,"〔桨叶带起水声，又拍进水里〕"],[152.45833333333334,155.16666666666666,"〔驴蹄踏过桥面，鞍铃叮当〕"],[156.33333333333334,159.70833333333334,"〔小满大声呼喊〕\n爹！当心船桅！"],[168.5,170.875,"〔竹篙抵上木头，砰的一声〕"],[176.375,179.79166666666666,"〔船工一声声喊着号子〕"],[187.04166666666666,189.33333333333334,"〔咚，桅杆落在木架上〕"],[191.125,194.54166666666666,"〔水声在桥洞里回荡〕"],[198.16666666666666,200.70833333333334,"〔木轮轻响，嗒……嗒、嗒〕"],[202.5,205.66666666666666,"过去了！"],[206.375,209.04166666666666,"〔远处传来一声吆喝〕"],[214.54166666666666,218.45833333333334,"可爹没听见我的暗号。"],[221.5,223.875,"〔嘶啦，纸翅撕开了〕"],[227.95833333333334,230.16666666666666,"〔扑通，水花溅起〕"],[234.58333333333334,237.625,"〔竹钩划水，水珠滴落〕"],[239.33333333333334,243.875,"后来爹说，一摸到那个结，他就知道了。"],[246.20833333333334,249.04166666666666,"〔剪刀咔嚓作响〕"],[250.79166666666666,254.58333333333334,"爹的针脚可真大。"],[257.125,259.4583333333333,"〔船舷上，咚……咚、咚〕"],[260.125,262.25,"〔又是三声，咚……咚、咚〕"],[262.5,266.4583333333333,"〔叩船声传到岸边〕\n一下，等一等，再两下。"],[267.5,270.5416666666667,"〔一串脚步踏得木板咚咚响〕"],[275.9583333333333,278.0416666666667,"〔笑声从埠头传来〕"],[279.375,281.875,"〔衣袖窸窣，父女俩笑了〕"],[284.3333333333333,287.875,"翅尖跟爹的衣裳一个颜色。"],[289.25,293.5416666666667,"这一回，爹和我一块儿放。"],[295.625,299.2083333333333,"〔燕鸣，乐声渐歇〕\n一只，两只……三只。"]]};
+"use strict";
+(() => {
+  const $ = (selector) => document.querySelector(selector);
+  const { shots, fps, length, cues, chapters } = REEL;
+  const film = $("#film"),
+    sound = $("audio"),
+    comparison = $("#comparison"),
+    short = $("#short");
+  const loop = $("#loop"),
+    rate = $("#rate"),
+    lang = $("#lang");
+  const loupe = $("#loupe"),
+    fine = $("#fine");
+  const media = [film, sound, comparison, short, fine];
+  const pad = (n) => String(n).padStart(2, "0");
+  const clock = (t) => pad(Math.floor(t / 60)) + ":" + pad(Math.floor(t % 60));
+  const last = length * fps - 1;
+  const clamp = (n) => Math.max(0, Math.min(last, n));
+  const frame = () => clamp(Math.floor(film.currentTime * fps + 0.0001));
+  const link = (text, url, cls = "") => {
+    const a = document.createElement("a");
+    a.className = cls;
+    a.textContent = text;
+    a.href = url;
+    return a;
+  };
+  if (/\/current\/(index\.html)?$/.test(location.pathname)) $("#foyer").href = "../index.html";
+  const unmodified = (e) => !(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey);
+  function visit(node, action) {
+    node.addEventListener("click", (e) => {
+      if (!unmodified(e)) return;
+      e.preventDefault();
+      try {
+        history.replaceState(null, "", node.hash);
+      } catch {
+        location.hash = node.hash;
+      }
+      action();
+    });
+  }
+  const acts = chapters.map((ch) => {
+    const at = shots.findIndex((s) => s.chapter === ch.n);
+    const card = link("", "#chapter-" + ch.n, "chapter");
+    const num = document.createElement("span"),
+      name = document.createElement("strong"),
+      tag = document.createElement("time");
+    num.className = "num";
+    num.textContent = pad(ch.n);
+    name.textContent = ch.name;
+    tag.textContent = clock(ch.start);
+    tag.dateTime = "PT" + ch.start + "S";
+    card.append(num, name, tag);
+    visit(card, () => go(at, false));
+    $("#chapters").append(card);
+    return card;
+  });
+  const cards = shots.map((row, i) => {
+    const card = link("", "#shot-" + row.slug, "shot");
+    const pic = document.createElement("img");
+    pic.src = row.picture;
+    pic.alt = "";
+    pic.loading = "lazy";
+    pic.decoding = "async";
+    const name = document.createElement("strong"),
+      num = document.createElement("span");
+    const at = document.createElement("time"),
+      legend = document.createElement("span");
+    name.textContent = row.name;
+    num.className = "num";
+    num.textContent = row.number;
+    at.textContent = clock(row.start);
+    at.dateTime = "PT" + row.start + "S";
+    legend.className = "legend";
+    legend.append(num, name, at);
+    card.append(pic, legend);
+    card.title = row.line;
+    visit(card, () => go(i, true));
+    $("#contact").append(card);
+    return card;
+  });
+  let current = -1,
+    repeat = -1,
+    ticker = 0,
+    activeChapter = 0,
+    afterLoad;
+  function display(i) {
+    if (i === current) return;
+    if (current >= 0) cards[current].removeAttribute("aria-current");
+    current = i;
+    const row = shots[i];
+    if (activeChapter !== row.chapter) {
+      activeChapter = row.chapter;
+      for (const [index, item] of acts.entries()) {
+        if (index + 1 === activeChapter) item.setAttribute("aria-current", "true");
+        else item.removeAttribute("aria-current");
+      }
+      cards.forEach((card, index) => {
+        card.hidden = shots[index].chapter !== activeChapter;
+      });
+    }
+    cards[i].setAttribute("aria-current", "true");
+    $("#where").textContent =
+      chapters[row.chapter - 1].name +
+      "　/　镜 " +
+      row.number +
+      "　" +
+      clock(row.start) +
+      " – " +
+      clock(row.end);
+    $("#name").textContent = row.title;
+    $("#description").textContent = row.note;
+    $("#scene").href = row.src;
+    $("#origin").hidden = $("#sources").hidden = !row.refs;
+    $("#model").hidden = row.sourceStart == null;
+    if (row.refs) {
+      $("#origin").textContent = "宋本 · " + row.place + " ↗";
+      $("#origin").href = "research/index.html#S01-" + row.stop;
+      $("#source-title").textContent = "镜 " + row.number + "　" + row.name + " · 参考资料";
+      const category = { V: "影像", R: "文献" };
+      $("#refs").replaceChildren(
+        ...row.refs.map((r) => link((category[r[0]] || "图") + " " + r, "research/index.html#" + r, "ref")),
+      );
+    } else {
+      $("#origin").removeAttribute("href");
+      $("#refs").replaceChildren();
+    }
+  }
+  function sync() {
+    const n = frame(),
+      i = shots.findIndex((r) => n < r.last);
+    display(i);
+    const r = shots[i];
+    if (r.sourceStart != null) {
+      $("#model").href = "studio/index.html#pass-" + (r.sourceStart + n / fps - r.start).toFixed(5);
+    } else $("#model").removeAttribute("href");
+    const stamp = clock(n / fps) + ":" + pad(n % fps);
+    if ($("#clock").textContent !== stamp) $("#clock").textContent = stamp;
+  }
+  function setLoop(i) {
+    repeat = i;
+    loop.setAttribute("aria-pressed", String(i >= 0));
+  }
+  function seek(n) {
+    const target = clamp(n);
+    if (repeat >= 0 && (target < shots[repeat].first - 1 || target >= shots[repeat].last)) setLoop(-1);
+    // Stay inside the requested frame at exact cuts, including WebKit.
+    film.currentTime = (target + 0.2) / fps;
+    sync();
+  }
+  function go(i, scroll, n = null) {
+    if (i < 0) return;
+    for (const m of media) m.pause();
+    if (repeat >= 0) setLoop(i);
+    const jump = () => seek(n == null ? shots[i].first - 1 : n);
+    if (afterLoad) film.removeEventListener("loadedmetadata", afterLoad);
+    if (film.readyState) jump();
+    else {
+      afterLoad = jump;
+      film.addEventListener("loadedmetadata", jump, { once: true });
+      if (film.networkState === 0) film.load();
+    }
+    if (scroll) {
+      $("#theatre").scrollIntoView({ block: "start" });
+      film.focus({ preventScroll: true });
+    }
+  }
+  function route(scroll) {
+    const hash = location.hash;
+    const n = /^#frame-(\d+)$/.exec(hash);
+    if (n && +n[1] >= 1 && +n[1] <= last + 1) {
+      const target = Number(n[1]) - 1;
+      return go(
+        shots.findIndex((s) => target < s.last),
+        scroll,
+        target,
+      );
+    }
+    const i = shots.findIndex((r) => hash === "#shot-" + r.slug || hash === "#chapter-" + r.chapter);
+    go(i, scroll);
+  }
+  function step(delta) {
+    film.pause();
+    seek(frame() + delta);
+  }
+  function tick() {
+    if (repeat >= 0 && !film.seeking && film.currentTime >= shots[repeat].end) seek(shots[repeat].first - 1);
+    sync();
+    if (!film.paused) ticker = requestAnimationFrame(tick);
+  }
+  for (const m of media)
+    m.addEventListener("play", () => {
+      for (const other of media) if (other !== m) other.pause();
+    });
+  film.addEventListener("play", () => {
+    cancelAnimationFrame(ticker);
+    tick();
+  });
+  film.addEventListener("pause", () => {
+    cancelAnimationFrame(ticker);
+    sync();
+  });
+  film.addEventListener("seeked", () => {
+    sync();
+    if (repeat >= 0 && current !== repeat) setLoop(-1);
+  });
+  film.addEventListener("ended", () => {
+    if (repeat === shots.length - 1) {
+      seek(shots[repeat].first - 1);
+      film.play().catch(() => setLoop(-1));
+    }
+  });
+  film.addEventListener("error", () => ($("#fallback").hidden = false));
+  if (film.error) $("#fallback").hidden = false;
+  $("#prev").onclick = () => step(-1);
+  $("#next").onclick = () => step(1);
+  loop.onclick = () => setLoop(repeat < 0 ? current : -1);
+  rate.onchange = () => {
+    film.playbackRate = Number(rate.value);
+  };
+  film.addEventListener("ratechange", () => {
+    if (Array.from(rate.options).some((o) => Number(o.value) === film.playbackRate))
+      rate.value = String(film.playbackRate);
+  });
+  visit($("#in-feature"), () => route(true));
+  visit($("#frame-link"), () => route(true));
+  const showOars = $("#in-short");
+  showOars.hidden = false;
+  let slow = false;
+  function watchShort() {
+    notePose(0);
+    slow = true;
+    short.currentTime = 10;
+    short.playbackRate = 0.25;
+    short.play().catch(() => {
+      slow = false;
+      short.playbackRate = 1;
+    });
+  }
+  showOars.onclick = () => {
+    if (short.readyState) watchShort();
+    else {
+      short.addEventListener("loadedmetadata", watchShort, { once: true });
+      short.load();
+    }
+  };
+  short.addEventListener("timeupdate", () => {
+    if (slow && (short.currentTime < 9.98 || short.currentTime >= 14)) {
+      slow = false;
+      short.playbackRate = 1;
+      if (short.currentTime >= 14 && short.currentTime < 14.5) short.pause();
+    }
+  });
+  // One frame of the high-speed reel represents 1/96 s on the river.
+  // Show the exact offset within the 24 fps study, and return to the
+  // corresponding exposure of the feature, even after a native scrub.
+  const hull = shots.find((s) => s.slug === "hull");
+  const firstPlate = hull.sourceStart * fps + 1;
+  // A printed frame number is one-based. Both local players and the
+  // link into the feature must resolve to precisely this same exposure.
+  const holds = $("#holds"),
+    frameLink = $("#frame-link");
+  let held = 0;
+  const poseButtons = REEL.oars.map(([number, rod]) => {
+    const button = document.createElement("button");
+    button.textContent = number;
+    button.className = "mono";
+    button.title = "第 " + number + " 帧 · " + (rod === 1 ? "青衣船工" : "白衣船工");
+    button.setAttribute("aria-label", button.title);
+    button.onclick = () => freezePair(number);
+    holds.append(button);
+    return button;
+  });
+  if (poseButtons.length) holds.hidden = false;
+  function notePose(n) {
+    held = n;
+    poseButtons.forEach((b, i) => b.setAttribute("aria-pressed", String(REEL.oars[i][0] === held)));
+    const at = hull.first + (n || 298) - firstPlate;
+    frameLink.href = "#frame-" + at;
+    frameLink.textContent = "正片第 " + at + " 帧 ↗";
+  }
+  notePose(0);
+  function onMetadata(v, action) {
+    if (v.readyState >= 1) action();
+    else {
+      v.addEventListener("loadedmetadata", action, { once: true });
+      if (!v.dataset.requested) {
+        v.dataset.requested = "yes";
+        v.preload = "auto";
+        v.load();
+      }
+    }
+  }
+  function freezePair(n) {
+    for (const m of media) m.pause();
+    slow = false;
+    short.playbackRate = 1;
+    notePose(n);
+    for (const [v, origin] of [
+      [comparison, firstPlate],
+      [short, 1],
+    ]) {
+      onMetadata(v, () => {
+        if (held === n) v.currentTime = (n - origin + 0.3) / fps;
+      });
+    }
+  }
+  for (const [v, origin] of [
+    [comparison, firstPlate],
+    [short, 1],
+  ]) {
+    v.addEventListener("play", () => notePose(0));
+    v.addEventListener("seeked", () => {
+      if (held && Math.floor(v.currentTime * fps + 0.0001) !== held - origin) notePose(0);
+    });
+  }
+
+  const lastSample = (hull.last - hull.first + 1) * 4 - 1;
+  const boundSample = (n) => Math.min(lastSample, Math.max(0, n));
+  const sample = () => boundSample(Math.floor(fine.currentTime * fps + 0.0001));
+  const fineBack = $("#fine-back"),
+    meter = $("#fine-clock");
+  let stripTimer = 0;
+  function showSample() {
+    const q = sample(),
+      base = Math.floor(q / 4);
+    const sub = ["", "¼", "½", "¾"][q % 4];
+    const label = "短片 " + (firstPlate + base) + sub + " 帧";
+    if (meter.textContent !== label) {
+      meter.textContent = label;
+      fineBack.href = "#frame-" + (hull.first + base);
+      fineBack.textContent = "回到正片第 " + (hull.first + base) + " 帧 ↗";
+    }
+    $("#fine-prev").disabled = !q;
+    $("#fine-next").disabled = q === lastSample;
+  }
+  function watchSample() {
+    showSample();
+    if (!fine.paused && loupe.open) stripTimer = requestAnimationFrame(watchSample);
+  }
+  function chooseSample(target) {
+    fine.pause();
+    fine.currentTime = (boundSample(target) + 0.2) / fps;
+    showSample();
+  }
+  if (typeof loupe.showModal === "function") {
+    $("#detail").setAttribute("aria-haspopup", "dialog");
+    $("#detail").addEventListener("click", (e) => {
+      if (!unmodified(e)) return;
+      e.preventDefault();
+      for (const m of media) m.pause();
+      loupe.showModal();
+      meter.textContent = "";
+      if (held) {
+        const n = held;
+        onMetadata(fine, () => {
+          if (loupe.open && n === held) chooseSample((n - firstPlate) * 4);
+        });
+      } else {
+        fine.currentTime = 0;
+        showSample();
+        fine.play().catch(showSample);
+      }
+    });
+    fine.addEventListener("play", () => {
+      cancelAnimationFrame(stripTimer);
+      watchSample();
+    });
+    fine.addEventListener("pause", () => {
+      cancelAnimationFrame(stripTimer);
+      showSample();
+    });
+    for (const name of ["seeked", "timeupdate", "loadedmetadata"]) fine.addEventListener(name, showSample);
+    $("#fine-prev").onclick = () => chooseSample(sample() - 1);
+    $("#fine-next").onclick = () => chooseSample(sample() + 1);
+    $("#fine-cue").onclick = () => chooseSample((298 - firstPlate) * 4);
+    $("#loupe-close").onclick = () => loupe.close();
+    loupe.addEventListener("close", () => fine.pause());
+    visit(fineBack, () => {
+      loupe.close();
+      route(true);
+    });
+  }
+  // Store cues with the cut list. External WebVTT lacks local-file access
+  // in several desktop browsers, even on an entirely offline page.
+  const tracks = {};
+  if (window.VTTCue && film.addTextTrack) {
+    for (const [value, label, code, col, rows, kind] of [
+      ["zh", "中文", "zh-Hans", 2, cues, "subtitles"],
+      ["en", "English", "en", 3, cues, "subtitles"],
+      ["cc", "中文含音效", "zh-Hans", 2, REEL.sounds, "captions"],
+    ]) {
+      const track = film.addTextTrack(kind, label, code);
+      track.mode = "hidden";
+      for (const row of rows) track.addCue(new VTTCue(row[0], row[1], row[col]));
+      track.mode = "disabled";
+      tracks[value] = track;
+    }
+    lang.onchange = () => {
+      for (const [key, t] of Object.entries(tracks)) t.mode = lang.value === key ? "showing" : "disabled";
+    };
+    film.textTracks.addEventListener("change", () => {
+      lang.value = Object.keys(tracks).find((k) => tracks[k].mode === "showing") || "off";
+    });
+    lang.value = "zh";
+    lang.onchange();
+  } else lang.hidden = true;
+  document.addEventListener(
+    "keydown",
+    (e) => {
+      if (loupe.open) {
+        if (unmodified(e) && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
+          e.preventDefault();
+          chooseSample(sample() + (e.key === "ArrowLeft" ? -1 : 1));
+        }
+        return;
+      }
+      if (
+        !unmodified(e) ||
+        e.target.closest("select,input,audio,summary,a,#short,#comparison,#in-short,#holds") ||
+        media.slice(1).some((m) => !m.paused)
+      )
+        return;
+      if (e.key === "ArrowLeft" || e.key === "ArrowRight") step(e.key === "ArrowLeft" ? -1 : 1);
+      else if (e.key.toLowerCase() === "l") loop.click();
+      else if (e.key.toLowerCase() === "c" && !lang.hidden) {
+        lang.selectedIndex = (lang.selectedIndex + 1) % lang.length;
+        lang.onchange();
+      } else return;
+      e.preventDefault();
+    },
+    true,
+  );
+  for (const node of [$("#deck"), $("#shots"), $("#shot-note")]) node.hidden = false;
+  sync();
+  route(false);
+  window.addEventListener("hashchange", () => route(true));
+})();
+</script>
+</body>
+</html>

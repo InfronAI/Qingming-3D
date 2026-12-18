@@ -1,0 +1,14 @@
+{
+  "shot": "moored",
+  "name": "清明上河图  ·  15  首尾相接",
+  "order": 15,
+  "frames": 144,
+  "objects": 485,
+  "actors": 55,
+  "meshes": 411,
+  "vertices": 1024283,
+  "deformations": 144,
+  "limbs": {},
+  "external": [],
+  "sha256": "dfe852d1739a1d069045d8b33f0b06bc6ce018440eb39d400e413318966814b9"
+}

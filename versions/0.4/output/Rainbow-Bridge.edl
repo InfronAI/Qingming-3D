@@ -1,0 +1,67 @@
+TITLE: RAINBOW-BRIDGE 0.3
+FCM: NON-DROP FRAME
+
+001  BRIDGE   V     C        00:00:00:00 00:00:06:00 00:00:00:00 00:00:06:00
+* FROM CLIP NAME: Rainbow-Bridge.mov
+* COMMENT: reach
+
+002  BRIDGE   V     C        00:00:06:00 00:00:10:00 00:00:06:00 00:00:10:00
+* FROM CLIP NAME: Rainbow-Bridge.mov
+* COMMENT: tow
+
+003  BRIDGE   V     C        00:00:10:00 00:00:14:00 00:00:10:00 00:00:14:00
+* FROM CLIP NAME: Rainbow-Bridge.mov
+* COMMENT: hull
+
+004  BRIDGE   V     C        00:00:14:00 00:00:19:00 00:00:14:00 00:00:19:00
+* FROM CLIP NAME: Rainbow-Bridge.mov
+* COMMENT: street
+
+005  BRIDGE   V     C        00:00:19:00 00:00:23:00 00:00:19:00 00:00:23:00
+* FROM CLIP NAME: Rainbow-Bridge.mov
+* COMMENT: look
+
+006  BRIDGE   V     C        00:00:23:00 00:00:27:00 00:00:23:00 00:00:27:00
+* FROM CLIP NAME: Rainbow-Bridge.mov
+* COMMENT: bow
+
+007  BRIDGE   V     C        00:00:27:00 00:00:30:00 00:00:27:00 00:00:30:00
+* FROM CLIP NAME: Rainbow-Bridge.mov
+* COMMENT: coil
+
+008  BRIDGE   V     C        00:00:30:00 00:00:35:00 00:00:30:00 00:00:35:00
+* FROM CLIP NAME: Rainbow-Bridge.mov
+* COMMENT: scroll
+
+009  BRIDGE   V     C        00:00:35:00 00:00:39:00 00:00:35:00 00:00:39:00
+* FROM CLIP NAME: Rainbow-Bridge.mov
+* COMMENT: haul
+
+010  BRIDGE   V     C        00:00:39:00 00:00:43:00 00:00:39:00 00:00:43:00
+* FROM CLIP NAME: Rainbow-Bridge.mov
+* COMMENT: step
+
+011  BRIDGE   V     C        00:00:43:00 00:00:47:00 00:00:43:00 00:00:47:00
+* FROM CLIP NAME: Rainbow-Bridge.mov
+* COMMENT: align
+
+012  BRIDGE   V     C        00:00:47:00 00:00:52:00 00:00:47:00 00:00:52:00
+* FROM CLIP NAME: Rainbow-Bridge.mov
+* COMMENT: belly
+
+013  BRIDGE   V     C        00:00:52:00 00:00:57:00 00:00:52:00 00:00:57:00
+* FROM CLIP NAME: Rainbow-Bridge.mov
+* COMMENT: out
+
+014  BRIDGE   V     C        00:00:57:00 00:01:01:00 00:00:57:00 00:01:01:00
+* FROM CLIP NAME: Rainbow-Bridge.mov
+* COMMENT: relief
+
+015  BRIDGE   V     C        00:01:01:00 00:01:05:00 00:01:01:00 00:01:05:00
+* FROM CLIP NAME: Rainbow-Bridge.mov
+* COMMENT: wake
+
+016  BRIDGE   V     C        00:01:05:00 00:01:10:00 00:01:05:00 00:01:10:00
+* FROM CLIP NAME: Rainbow-Bridge.mov
+* COMMENT: part
+

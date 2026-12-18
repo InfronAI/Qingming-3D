@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "稳住，别松手！",
+    "instruct": "沉稳有力的中年男人，紧张急促地命令同伴。",
+    "seed": 251381567,
+    "temperature": 0.95
+  },
+  "seconds": 1.92,
+  "rate": 24000,
+  "elapsed": 0.882,
+  "hash": "ccdf46bcc17ecf600291898a62cbae5e6cbca8114286c020a3407d161be66162"
+}

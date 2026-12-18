@@ -1,0 +1,448 @@
+{
+  "frames": 7200,
+  "rate": 24,
+  "key": "3dbf128203c5e65d617d3d102b4d5f8f90ee586ea1cd1d51f01b3e4ab873352a",
+  "web": "output/Qingming.mp4",
+  "master": "output/Qingming.mov",
+  "web_sha256": "5bf4ef5bbfc02238284a5aa36c23a208947df5581f883542180b17d98d8e7a53",
+  "master_sha256": "57d57b762a829073f398e15cc5071b2c608da8b439d375d77b83f5e980aebc0a",
+  "seconds": 300,
+  "soundtrack": "output/Qingming.wav",
+  "audio_sha256": "f95c1046ec3c8ff333b8b0cfacc5e96fe28cff8d1e88fec3b65e6c9b1b3a99fb",
+  "previous_frame_weight": 0,
+  "grade": "single-frame, display RGB",
+  "cuts": [
+    {
+      "slug": "brook",
+      "head": 1,
+      "tail": 216,
+      "source": "review/takes/brook.json",
+      "grade_sha256": "eb26193547727529f9551294289cab8a89501811c00511d742e2e68991c25311",
+      "seconds": 62.673
+    },
+    {
+      "slug": "train",
+      "head": 217,
+      "tail": 360,
+      "source": "review/takes/train.json",
+      "grade_sha256": "6104554cdb333cca03ecb7a8faa5915c813c0e7e84d45513517384a3aa02abb1",
+      "seconds": 56.789
+    },
+    {
+      "slug": "hoof",
+      "head": 361,
+      "tail": 480,
+      "source": "review/takes/hoof.json",
+      "grade_sha256": "a8b13ad1062f28f66dcb1035d602c9aaf8e6dd784e91321ab5804225de70d85e",
+      "seconds": 40.406
+    },
+    {
+      "slug": "hamlet",
+      "head": 481,
+      "tail": 624,
+      "source": "review/takes/hamlet.json",
+      "grade_sha256": "a41e6c9afda6ba46caba401228f566a3a262be403d60248e3c20195ef594e645",
+      "seconds": 45.732
+    },
+    {
+      "slug": "copse",
+      "head": 625,
+      "tail": 768,
+      "source": "review/takes/copse.json",
+      "grade_sha256": "7664b50615e0667baac275ccf91e1181ce7f724e96bb14c72ae1f4d82744948b",
+      "seconds": 53.975
+    },
+    {
+      "slug": "sedan",
+      "head": 769,
+      "tail": 936,
+      "source": "review/takes/sedan.json",
+      "grade_sha256": "613c506240b0199975cedfe7c3c8192204b755da6e2a48d28b4a8fd3c90f3b57",
+      "seconds": 61.46
+    },
+    {
+      "slug": "retinue",
+      "head": 937,
+      "tail": 1080,
+      "source": "review/takes/retinue.json",
+      "grade_sha256": "35060829ab746a687b5c00680178a931dd4b0d185c263180f5d71f715e1683f4",
+      "seconds": 54.135
+    },
+    {
+      "slug": "byway",
+      "head": 1081,
+      "tail": 1248,
+      "source": "review/takes/byway.json",
+      "grade_sha256": "6e60908869953d6a661702749bffeaaf282d27e65ba203943c0a5c14871b3f12",
+      "seconds": 60.748
+    },
+    {
+      "slug": "inlet",
+      "head": 1249,
+      "tail": 1416,
+      "source": "review/takes/inlet.json",
+      "grade_sha256": "e9b4408e5b2c8fd28ad7fd15bd11c010196b245475b330d4efe113e1dc2d510c",
+      "seconds": 66.808
+    },
+    {
+      "slug": "rope",
+      "head": 1417,
+      "tail": 1536,
+      "source": "review/takes/rope.json",
+      "grade_sha256": "68462e9a045021be1d173a43488c03685bd056dc03232d08c903102e9d44fc71",
+      "seconds": 50.836
+    },
+    {
+      "slug": "plank",
+      "head": 1537,
+      "tail": 1680,
+      "source": "review/takes/plank.json",
+      "grade_sha256": "dc1b16a9fe986d924f420cbedff9a632da4daa535880c2c87c92b0984b298d3d",
+      "seconds": 44.32
+    },
+    {
+      "slug": "stack",
+      "head": 1681,
+      "tail": 1800,
+      "source": "review/takes/stack.json",
+      "grade_sha256": "6b9f7e40a81e97f2f3b5d53b9e387822553e87df07aaf0f2d75306cdc688e1fa",
+      "seconds": 42.88
+    },
+    {
+      "slug": "tally",
+      "head": 1801,
+      "tail": 1944,
+      "source": "review/takes/tally.json",
+      "grade_sha256": "e60f8708c4562471b32223f7be7a04fd118b023e34d980793d26b846c42ac05e",
+      "seconds": 41.625
+    },
+    {
+      "slug": "tables",
+      "head": 1945,
+      "tail": 2064,
+      "source": "review/takes/tables.json",
+      "grade_sha256": "9097cff3c04006077dafbe2288daac79310b6a1cf37dc331efcdea0dbfecfd9b",
+      "seconds": 37.287
+    },
+    {
+      "slug": "moored",
+      "head": 2065,
+      "tail": 2208,
+      "source": "review/takes/moored.json",
+      "grade_sha256": "be2903fb81c0733b6c7705ff448a877bd22ed1ea6b7065f5f42730512f313402",
+      "seconds": 47.355
+    },
+    {
+      "slug": "rigging",
+      "head": 2209,
+      "tail": 2352,
+      "source": "review/takes/rigging.json",
+      "grade_sha256": "97561f579ba7d45460592073adad899bce49612c0554405f740d87fc936c71a1",
+      "seconds": 48.214
+    },
+    {
+      "slug": "cable",
+      "head": 2353,
+      "tail": 2472,
+      "source": "review/takes/cable.json",
+      "grade_sha256": "65a929fa489af34b4847f578cb589bba716149cecfdb2677763a4e7e315ec17a",
+      "seconds": 33.725
+    },
+    {
+      "slug": "pull",
+      "head": 2473,
+      "tail": 2640,
+      "source": "review/takes/pull.json",
+      "grade_sha256": "da12730bac683a75743476ca1aceffb6974394dfa63b405614760279a797fecd",
+      "seconds": 53.114
+    },
+    {
+      "slug": "reach",
+      "head": 2641,
+      "tail": 2784,
+      "source": "review/takes/reach.json",
+      "grade_sha256": "26bee8ddaa0026163311f8dd5fee9e90fd29bddd3e40fd0712a22396e87029ce",
+      "seconds": 38.436
+    },
+    {
+      "slug": "tow",
+      "head": 2785,
+      "tail": 2880,
+      "source": "review/takes/tow.json",
+      "grade_sha256": "be00fb3d3bdd9782ee95794ceac8bb7be8ec10b4a23ae3fe4873100c8e541833",
+      "seconds": 26.399
+    },
+    {
+      "slug": "hull",
+      "head": 2881,
+      "tail": 2976,
+      "source": "review/takes/hull.json",
+      "grade_sha256": "69b7508a307a0d850a13dce5562fca200d71b2dc4af53246e2b8a64f52f76dea",
+      "seconds": 24.102
+    },
+    {
+      "slug": "street",
+      "head": 2977,
+      "tail": 3096,
+      "source": "review/takes/street.json",
+      "grade_sha256": "ee7ac4b0cdd0b143095b2b5e5a709d07280fdeaef115f7a995ce166145d107f1",
+      "seconds": 31.62
+    },
+    {
+      "slug": "look",
+      "head": 3097,
+      "tail": 3192,
+      "source": "review/takes/look.json",
+      "grade_sha256": "8c0e4f48d435b68cc21eec2d8ab19837c0993be0c4e1511ddef4215f8bdcd2a8",
+      "seconds": 20.053
+    },
+    {
+      "slug": "bow",
+      "head": 3193,
+      "tail": 3288,
+      "source": "review/takes/bow.json",
+      "grade_sha256": "c334106cd321251308d967cd5783989723b75737e01d396c66434a366f5b8f5e",
+      "seconds": 26.612
+    },
+    {
+      "slug": "coil",
+      "head": 3289,
+      "tail": 3360,
+      "source": "review/takes/coil.json",
+      "grade_sha256": "53422dfcf810e533daa4f3e654a3d488b9a43264d4c50090d936d54d88148451",
+      "seconds": 20.605
+    },
+    {
+      "slug": "scroll",
+      "head": 3361,
+      "tail": 3480,
+      "source": "review/takes/scroll.json",
+      "grade_sha256": "365099e9d3532d41702c2e1905e63a5d28e2bd98d402cf69820f78c1639002ab",
+      "seconds": 36.222
+    },
+    {
+      "slug": "haul",
+      "head": 3481,
+      "tail": 3576,
+      "source": "review/takes/haul.json",
+      "grade_sha256": "ece07b71771422a4380b778332c664db26bfd0db0e5574abb0dd15a083db5f87",
+      "seconds": 28.441
+    },
+    {
+      "slug": "step",
+      "head": 3577,
+      "tail": 3672,
+      "source": "review/takes/step.json",
+      "grade_sha256": "d599ff9423dc15e2e993713a2e20d33d0826a8b9329599559d11ae2f0b84fd35",
+      "seconds": 22.494
+    },
+    {
+      "slug": "align",
+      "head": 3673,
+      "tail": 3768,
+      "source": "review/takes/align.json",
+      "grade_sha256": "c835b207c25aad6b2eaa7bd55b0f1866b0cf5ad0d0fb6a895587d522a2b8b325",
+      "seconds": 27.972
+    },
+    {
+      "slug": "belly",
+      "head": 3769,
+      "tail": 3888,
+      "source": "review/takes/belly.json",
+      "grade_sha256": "6e89ff125b2b211e4d06df4233a83db832765d342bca303339b697675a6ec63a",
+      "seconds": 27.896
+    },
+    {
+      "slug": "out",
+      "head": 3889,
+      "tail": 4008,
+      "source": "review/takes/out.json",
+      "grade_sha256": "4d854bf32bfd731009ec8e16cf399d331a35e8dc0a7c3e57464e682f12ab7d6b",
+      "seconds": 29.764
+    },
+    {
+      "slug": "relief",
+      "head": 4009,
+      "tail": 4104,
+      "source": "review/takes/relief.json",
+      "grade_sha256": "19e769cf8e419752a7fdc3b5b548beab524a7e3d873c0a2abf4552ef4ad39ec1",
+      "seconds": 26.264
+    },
+    {
+      "slug": "wake",
+      "head": 4105,
+      "tail": 4200,
+      "source": "review/takes/wake.json",
+      "grade_sha256": "c6d84305b2595b6f1d4e841c6707c4ace7edc5b49697a697f14480fd3b810f4c",
+      "seconds": 19.836
+    },
+    {
+      "slug": "part",
+      "head": 4201,
+      "tail": 4320,
+      "source": "review/takes/part.json",
+      "grade_sha256": "4cb60223f3ca1aafc896e0b8966236c94dbc3ac76e1c7c3c8adc761349d68517",
+      "seconds": 37.873
+    },
+    {
+      "slug": "landing",
+      "head": 4321,
+      "tail": 4464,
+      "source": "review/takes/landing.json",
+      "grade_sha256": "a72611e68fe0d64b24a3e2115e4aed60030dd02fa89d7c38a21770f48a130ace",
+      "seconds": 45.773
+    },
+    {
+      "slug": "barrow",
+      "head": 4465,
+      "tail": 4584,
+      "source": "review/takes/barrow.json",
+      "grade_sha256": "4007ac84e84523bb0fd514606e1a6fd9334fe920c667de07ecbd5b52403ab731",
+      "seconds": 29.695
+    },
+    {
+      "slug": "inn",
+      "head": 4585,
+      "tail": 4728,
+      "source": "review/takes/inn.json",
+      "grade_sha256": "48bc664814a9acf1659e11a5dba8aa5c181921ab35b58778f72f6e5d305c3518",
+      "seconds": 34.435
+    },
+    {
+      "slug": "balcony",
+      "head": 4729,
+      "tail": 4848,
+      "source": "review/takes/balcony.json",
+      "grade_sha256": "fc0807944829cf7b379af4fa2f9717fe3945e2a77fff05e4804d621b35de3a5b",
+      "seconds": 21.126
+    },
+    {
+      "slug": "bend",
+      "head": 4849,
+      "tail": 4992,
+      "source": "review/takes/bend.json",
+      "grade_sha256": "1f60bae2b00a1cae6157a9d33df43a8c763de975f1b10e545c621b419d209794",
+      "seconds": 29.666
+    },
+    {
+      "slug": "canopy",
+      "head": 4993,
+      "tail": 5112,
+      "source": "review/takes/canopy.json",
+      "grade_sha256": "d2d047b72b3bba0d5be944aa830a827d5a4ab699988a29f79fb501fc139a4262",
+      "seconds": 19.002
+    },
+    {
+      "slug": "cartroad",
+      "head": 5113,
+      "tail": 5280,
+      "source": "review/takes/cartroad.json",
+      "grade_sha256": "f4229ad18af77701e30e545dbef9f187fff731a5bfc0964429463e65faf62660",
+      "seconds": 24.479
+    },
+    {
+      "slug": "crossroad",
+      "head": 5281,
+      "tail": 5424,
+      "source": "review/takes/crossroad.json",
+      "grade_sha256": "8e587775fa4381bd9eec306ede5f021223f9cbeebc45b02bd435e03d322f1cf9",
+      "seconds": 24.84
+    },
+    {
+      "slug": "screen",
+      "head": 5425,
+      "tail": 5568,
+      "source": "review/takes/screen.json",
+      "grade_sha256": "e6e4fe44eab193a1ce444774fa26da0f25c642c37d434be3ab73154323560d2e",
+      "seconds": 26.757
+    },
+    {
+      "slug": "footbridge",
+      "head": 5569,
+      "tail": 5688,
+      "source": "review/takes/footbridge.json",
+      "grade_sha256": "7d0b3bce8d72bba0841a7f619084d566fd3e0d4b4788f9dff4e58237347af66e",
+      "seconds": 26.84
+    },
+    {
+      "slug": "tower",
+      "head": 5689,
+      "tail": 5880,
+      "source": "review/takes/tower.json",
+      "grade_sha256": "9050581589e82536ed886acdca642457cf4f0270a457e389b2a440e09c92657f",
+      "seconds": 48.799
+    },
+    {
+      "slug": "outside",
+      "head": 5881,
+      "tail": 6024,
+      "source": "review/takes/outside.json",
+      "grade_sha256": "2ab925fcda66d9c7d02c16af043a208ecadb55203d7494c50e6bd08015476151",
+      "seconds": 24.535
+    },
+    {
+      "slug": "inside",
+      "head": 6025,
+      "tail": 6192,
+      "source": "review/takes/inside.json",
+      "grade_sha256": "294936937c4a7043ceb4b82bf1cb0607f6135e33aa637eed35694904685e0108",
+      "seconds": 27.644
+    },
+    {
+      "slug": "wine",
+      "head": 6193,
+      "tail": 6336,
+      "source": "review/takes/wine.json",
+      "grade_sha256": "46cc8f087c0a91ae1515ad2f564454b7b1d7c21b2a83d925c4ee00aa2a0e4c03",
+      "seconds": 26.425
+    },
+    {
+      "slug": "counter",
+      "head": 6337,
+      "tail": 6480,
+      "source": "review/takes/counter.json",
+      "grade_sha256": "743b5b553414014fd6973bcacf28b5d1cd2f944b4c1c2eecdb1f02e1d6c0ad43",
+      "seconds": 24.482
+    },
+    {
+      "slug": "chairs",
+      "head": 6481,
+      "tail": 6600,
+      "source": "review/takes/chairs.json",
+      "grade_sha256": "511aa4e063412f1c9d60cca65afd1cd139bc50f31a5312ae78e5bbafa49bbcd5",
+      "seconds": 17.466
+    },
+    {
+      "slug": "stalls",
+      "head": 6601,
+      "tail": 6744,
+      "source": "review/takes/stalls.json",
+      "grade_sha256": "e68ec092bb5f517f6bc00fd14b25f5cd2238f05d22e00871e3f1ced6d6a9a4b6",
+      "seconds": 19.262
+    },
+    {
+      "slug": "well",
+      "head": 6745,
+      "tail": 6864,
+      "source": "review/takes/well.json",
+      "grade_sha256": "8e61b15701bccb1df1ce669d8309d60e00b3e18b8fdbdcfe0c4dff445b84bea9",
+      "seconds": 17.609
+    },
+    {
+      "slug": "pail",
+      "head": 6865,
+      "tail": 6984,
+      "source": "review/takes/pail.json",
+      "grade_sha256": "88200996b535b30977d9b722ce9ecb0b5c17a7b7c3397dd5a496894114f53b21",
+      "seconds": 19.39
+    },
+    {
+      "slug": "avenue",
+      "head": 6985,
+      "tail": 7200,
+      "source": "review/takes/avenue.json",
+      "grade_sha256": "07533db529152a5707c38c6e3fb652c2d07a0a0a1ac3cdf0531766fd48154243",
+      "seconds": 34.202
+    }
+  ]
+}

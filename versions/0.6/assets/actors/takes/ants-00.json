@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "蚂蚁听见了。",
+    "instruct": "年轻男子，明朗温和的哥哥，普通话自然亲切。假装一本正经，跟妹妹开个小玩笑，憋着笑。",
+    "seed": 46675955,
+    "temperature": 0.78
+  },
+  "seconds": 1.44,
+  "rate": 24000,
+  "elapsed": 1.564,
+  "hash": "1c0149985f40fb5c3a232079934c7ecb2f2252912bbe847528244eba431d0cb5"
+}

@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "serena",
+    "text": "要是听不见呢？",
+    "instruct": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。歪着脑袋认真地问，尾音轻轻扬起。",
+    "seed": 17520589,
+    "temperature": 0.78
+  },
+  "seconds": 1.84,
+  "rate": 24000,
+  "elapsed": 2.028,
+  "hash": "d633b19e7d44cb52feb8424e75d7a9c8a960bf7ba250702fc4217c28cdefaacc"
+}

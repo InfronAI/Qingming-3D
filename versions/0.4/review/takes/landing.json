@@ -1,0 +1,908 @@
+{
+  "uid": "74a7fddde8d36c6dba44e5b20aa2b25ce40b1eb234cb6420fc4231a640143dcd",
+  "slug": "landing",
+  "source": {
+    "file": "35-landing.blend",
+    "scene_sha256": "726bce1aa09b7347f6e7c95c01de971067de942b50c1bead8599530a7c123a83",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1,
+  "last": 144,
+  "frames": 144,
+  "seconds": 425.232,
+  "bytes": 663056651,
+  "sha256": "cd71f049fd0ed4a236b3e600ca52fa178da767f4e298dcf1ba15fbeba17e63ab",
+  "decoded_sha256": "70e9466a30110dc7ea0d1ba74553730beef496be0dea25a6e5d53cd13cd0e786",
+  "exposures": [
+    {
+      "frame": 1,
+      "hash": "0366e1b81b0613444b5a403d3f48b3a007204a4ade969b928643fcdc6ac843fb",
+      "time": 2.238,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 2,
+      "hash": "23a64ce45b81963e43accd0a35384177973e610e5492ceda7494101d4378efc3",
+      "time": 1.796,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 3,
+      "hash": "bb9acf27b061f72fe2e9245c62181a8e27d1fdc53a79b6a28e7740149b7ea1b2",
+      "time": 2.057,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 4,
+      "hash": "f33242406fae4af868d3bb0939ae172a0d8a0647d2b861b00bfd8245e666d4e2",
+      "time": 1.787,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 5,
+      "hash": "799bc178a4696d0c9f7f0aeedd8d1179757cb8b30932110b69a0bad098b86ded",
+      "time": 1.9,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 6,
+      "hash": "3ec7aba4c77876b00188a67887a216ed22830e910f79097a761ea090f96ffe22",
+      "time": 1.546,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 7,
+      "hash": "dda3893e26fbb2910e8eb5364636705581afef6bfe671de26d0f634b945f6cf7",
+      "time": 1.738,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 8,
+      "hash": "46d34f8cc4cc509d2de6ef040dfdfc3acbd82e5f2691c11280c01cc3ca874bca",
+      "time": 2.101,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 9,
+      "hash": "5a6d97ef50fb24a359a3f6a9bb6ebbc409dd7a62236b6305d0bfebeb9afafcd7",
+      "time": 2.555,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 10,
+      "hash": "e2678eb96dea1548ab9f5a5ead113d781fdbcfabaffd3674747a7f9d8f360c89",
+      "time": 2.02,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 11,
+      "hash": "c94caa7daa970e1dadfedf0180a39541aaba67d4e79432e552ed39afbc272387",
+      "time": 2.022,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 12,
+      "hash": "ab4791c58ec879a5d7ee910be479c8f5aaecf69ba0aed1843de92d5f033eed40",
+      "time": 1.791,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 13,
+      "hash": "2c83758c3078f3f63e5231a89e71203a10a3981c01209f3b881add3f891c7668",
+      "time": 1.94,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 14,
+      "hash": "3c721e1f01181c8e8537e037645a22cc847b744d63324f576fc0bc3c09c51b35",
+      "time": 2.106,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 15,
+      "hash": "980450bb6abab562dda6c6c87ab7d292245a9c19ef420a2662cb421318e07606",
+      "time": 2.295,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 16,
+      "hash": "3f40f26b7e5555824a94e70f8f7d52548c5fc8c99e87217eee4591ad5dcde65b",
+      "time": 2.598,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 17,
+      "hash": "e56dbb1724f76925879cdf0ad7fa3d5e0cf3f609928643cb5e44962b0404550a",
+      "time": 2.061,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 18,
+      "hash": "c8f6a62c49726579f7257459f44ad4facc299eb4d25a5a9c7f68e160ba4edbc2",
+      "time": 2.471,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 19,
+      "hash": "a8cc1a8dc063eee1afccca152f0d60ca47d19d0b55fd46288175f2afec9e7001",
+      "time": 2.499,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 20,
+      "hash": "fe732b78a6eb8c30c35d1c8f83b8a4a869e3d3a8ff01e92b820b2e6e1522d06a",
+      "time": 2.881,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 21,
+      "hash": "5b57146ffd2bb257f7457511365c61595ecde3c8038fffd1a51b15db7a7af66f",
+      "time": 2.608,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 22,
+      "hash": "dd43fd38ad1ba7a0f9ae4cdbfd318f0400553475c8779094277b077393497d37",
+      "time": 2.07,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 23,
+      "hash": "dd2835ee4e5f3342ff17307f23176f05ee0b472bdb35ef715e7087f36780a142",
+      "time": 1.846,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 24,
+      "hash": "fb7e825bdce2ac1ffe0baa4a5303637430f05e5fdef49478baa6b7b3e3c37ced",
+      "time": 1.777,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 25,
+      "hash": "b22919ddbda0d2c9040eb0d2ed70509c8d62053c12c9504d6b6ff73f5ae66c8d",
+      "time": 1.764,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 26,
+      "hash": "83dd8f15c61fa1c33331cf68e6226229c0057372c2e61d718b12dbeb704c4ca0",
+      "time": 1.712,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 27,
+      "hash": "40b47b166a462b7d2f21010035f1809d2f5b2c64c24228b3453f6e86d65183cd",
+      "time": 1.751,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 28,
+      "hash": "46092951d88179be911f3801e1463da6c125749b917bb73f5afd2088c4cc2b02",
+      "time": 2.131,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 29,
+      "hash": "355134f296e103fcd1bcee5ae652302e1daf45849ca3a250f321ceb96d578ccb",
+      "time": 2.308,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 30,
+      "hash": "a67255fe83d75ab71006e7e34f64c95546933166ffd8420e32923b8dd7a87985",
+      "time": 2.46,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 31,
+      "hash": "3c82f2b3a33546002c212d38c8d06d856102ebbd7329ef2b6452fe3dd8483804",
+      "time": 2.47,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 32,
+      "hash": "b5d48f29a2d63ccf0df71aed904fd01f2d333c79d6796e4ab1c8db75ce3661d6",
+      "time": 2.327,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 33,
+      "hash": "097a204bc2939f18473ff37bd6c490f416c492e3c065a0144367ceb8b7ea290c",
+      "time": 1.798,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 34,
+      "hash": "a200c0e71cde84e4bc630a97a99ed33f99e1d2a6a8157aef764e07d55f74c258",
+      "time": 1.949,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 35,
+      "hash": "6ff5e0f4004381909f68cdb4ba67576c197898fbad72e1e276e5a3537540cf07",
+      "time": 2.068,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 36,
+      "hash": "cb8450d754b251303d46caf45c71a2db9adb5b5c6a42b4c03833de686f37288f",
+      "time": 1.888,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 37,
+      "hash": "bbbd5244e2dd7fa9a8047f2d0a7c1086f7269b24ab07b7b7c78290b4b6b9ab19",
+      "time": 1.879,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 38,
+      "hash": "f3f2999295b3520c0971b1993a23045ecf3127bfc75a91e392c8798460cc84f4",
+      "time": 1.996,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 39,
+      "hash": "46df9df3087cc520c09d6e3eabf8a4e4839b2ac2f93234ace789841189c70db9",
+      "time": 1.997,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 40,
+      "hash": "c1ab94ca71e599ed9408d3e795bbac2115db65717371b55206fa0f066f1ff01b",
+      "time": 2.722,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 41,
+      "hash": "e5ae00ca5f7d458a806dce9226c3452b2cfa61655a357337504af342dbe51471",
+      "time": 2.175,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 42,
+      "hash": "563028180d3945f0fc826d13657876bda14533642ccdf123caa833fc616f0385",
+      "time": 1.691,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 43,
+      "hash": "14b78d50d3950ea103453c8ac2a7a4155e012702b13892a6374797112e3acb8f",
+      "time": 1.754,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 44,
+      "hash": "0a2583543421e7003b29fa79c0fb16ff611e8a5b8a1b647329eeaa0c61729ed8",
+      "time": 2.189,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 45,
+      "hash": "b1a945dd2f2f4032da22c07fcd965103be5e31d417c03a979ada475456d41957",
+      "time": 2.358,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 46,
+      "hash": "67a10601ca2886e68f67b5d55553e89497c8c7295d839e656eca7c9fb08f1806",
+      "time": 2.076,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 47,
+      "hash": "bf4bece3d8a47e451629743bc73d9fd7992493209017d2be427f4bf729e51749",
+      "time": 2.365,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 48,
+      "hash": "cf369a16c7278198a7d7f6469569e1c972c7e9fede0301d0c9d342239d1d0d03",
+      "time": 1.974,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 49,
+      "hash": "8739e4a22d030d8184e65505e2560145db4c2d875505e99c149f37ec281ea832",
+      "time": 2.941,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 50,
+      "hash": "bab24561647997aee467929ab0fb326138d62990bb689d352f6f4ae5d7d89ab5",
+      "time": 2.49,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 51,
+      "hash": "c6447406e5b644e6019a574d755836160a17bfd4853cb2bd25a9be42a18fdd79",
+      "time": 2.734,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 52,
+      "hash": "0d8972f695c2d5e5e86385db60e7e96a8eeb861b3a14af6d711cdf139463797d",
+      "time": 1.687,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 53,
+      "hash": "14f1cbed0d3a16f80238d712b4c787299c2f99b5ab26920a1ccb32f95d06c989",
+      "time": 1.882,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 54,
+      "hash": "0e70ffaf922a9df71a6843a974ba3895e8dd997698b9c197a6e7412ad02365f7",
+      "time": 2.254,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 55,
+      "hash": "c3dc3e2aca1699a1188d348339bf664cb9b6c81b016c9af71556de506f7f6ce2",
+      "time": 1.784,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 56,
+      "hash": "994d24b9b8d41ac4e88b1c0980291c9b5738dbd891af655a16e8370f0999b175",
+      "time": 2.003,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 57,
+      "hash": "48553a5fee0ce757e5293e2e8b339ef7a6de80ef3e7969f5d54dbae6a215a135",
+      "time": 2.031,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 58,
+      "hash": "e5056fc9770846bbd70f075f0169f4a30aca112ac2c9e1033ae4d980b6fea37e",
+      "time": 2.033,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 59,
+      "hash": "4320b280006c59a9e75e0f5c80ade94ce7483e8c0084e43dcddf39372a118b59",
+      "time": 1.865,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 60,
+      "hash": "de6265e22a28a8b11d77f1fbd01bd2a9d851fc03128a68867c612ee7b52244a1",
+      "time": 1.909,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 61,
+      "hash": "b1404228d769c73e2e844193d9ae7344d4bfdad596726a4be810985c92c970c6",
+      "time": 1.888,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 62,
+      "hash": "20df9bf46e22802f6df2eb1333fc682920d978293888bdca0fda0cd5e84ee2fb",
+      "time": 1.876,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 63,
+      "hash": "b35b7f847e7790f0bd65efd5ce46ecdde5ea6bd639aa1b7d147420f59734ff36",
+      "time": 1.936,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 64,
+      "hash": "a602e06c3dd6f15f25385f7b3d38f3979e76af7b9330484eaa0a15ac7fde512d",
+      "time": 2.231,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 65,
+      "hash": "e548dd4c8dac79d21e68c37cf9b67663c9d42a1d5c787e8753c641fabc38796d",
+      "time": 1.978,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 66,
+      "hash": "64fee9cff14575b9d9bc5edb0035ede0e932ceeb74af53a2edfe4ee3fa6dda78",
+      "time": 1.97,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 67,
+      "hash": "7d7be86fe4927bb02eb118a78720a27c46f00b9255eede379da47db286bd2f71",
+      "time": 2.34,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 68,
+      "hash": "8726bf4d8eb00bdf3bb0cfcde04e5d7295ef7bfd08072ed0ef970f36c9a16c27",
+      "time": 2.626,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 69,
+      "hash": "e8c67a4fcfbb60db4e9e5b076d378d186a9b6a58ce038b1114240e3b0458ee38",
+      "time": 2.097,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 70,
+      "hash": "19fa1d7e4a18009d69c67376dfdbdf1fa661e768265730531e7bb2ab9c5ea7d7",
+      "time": 1.621,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 71,
+      "hash": "87034beecafe27f45729e7e494a12838c241621a1e9b97d579c2db58849454bb",
+      "time": 2.357,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 72,
+      "hash": "393e107d37b2414c2da342692bf8f61daa70abb4a1e99b721f6b2f33d8bcc32d",
+      "time": 2.124,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 73,
+      "hash": "80ef001adea9715bdd4690d68035f4111b237b9b003ee9f48cb92222ee683a8d",
+      "time": 2.049,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 74,
+      "hash": "0949a951f2ef5489afc281c9f26f8038937ea31a5feeaa04e0e2bdd83b9bfbdb",
+      "time": 1.782,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 75,
+      "hash": "fa67d7272dd7370003eabd3f3f946c9efc96404cbaa5532518a0e69c511a587b",
+      "time": 1.807,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 76,
+      "hash": "4e3d03bdce4f9e648fa6050be0fa12242cbea6bf048a24eb652bbacdd565a907",
+      "time": 2.01,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 77,
+      "hash": "b8213304e88d33c584693d2828fe1805f5c95bc234e55d714d36bb9bf9390cfe",
+      "time": 2.093,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 78,
+      "hash": "f6bf6f6c4b93b8639b46c39651b7f26fe1057255c15dcc92bdd95388cdc34997",
+      "time": 2.902,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 79,
+      "hash": "b42f7ece12007ffbaf2f3dd92a32114c9adc1b465e0b48ee0122652f22310786",
+      "time": 2.482,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 80,
+      "hash": "4a38a80d60d03ee3a3842febf4b4601c0364e4a76e76b8ee519e7500cf00d1ae",
+      "time": 2.541,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 81,
+      "hash": "5864fabe6efdf7a96ea31dabcc74960ed36cdf367447211cb1d0d139c772493d",
+      "time": 2.2,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 82,
+      "hash": "dcc7ce56b623647fd108a428ed68553a76ddef18cae610dadd039b98dd47095e",
+      "time": 2.188,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 83,
+      "hash": "76dd37c0f36ae00b549a6a65b97124c827378bd83698a0b79d5d23b300c3fa0f",
+      "time": 2.458,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 84,
+      "hash": "bf6b75457b2f14251a0fdbe50454cd60f3dec0f95bacdbffda393787354c1679",
+      "time": 1.872,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 85,
+      "hash": "bd4d2052e9d1847a00385e8b5c0b8037d55c78ca8c2899d159e499877fb0b222",
+      "time": 2.146,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 86,
+      "hash": "667e3b71be848d9849c78d378f231e98b10c34934e57ce7679b8edbf87ac657c",
+      "time": 1.989,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 87,
+      "hash": "bf213fc2a79dbaae8f11084de0e8fef07c78d738c156dd7985e14fe6821dcaeb",
+      "time": 2.14,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 88,
+      "hash": "922a9f23ee936d27886e2afed61a76fa1b612ba4fffc4adb3e260ef82928cf56",
+      "time": 1.913,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 89,
+      "hash": "48574a31c3774e4bf63f13e684a157cc28c95c98c63f2b96c4d0405f6b0dcc1d",
+      "time": 1.626,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 90,
+      "hash": "6e7244913853546e9f23e47fcb76d63057a53644ffa59556289ab3d639fdf444",
+      "time": 2.524,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 91,
+      "hash": "4aac4d50a92bb717fa479d94b5101e3871149bc121def197eec42344601c14e1",
+      "time": 2.067,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 92,
+      "hash": "0d31ab80659b69c9b32f6464629f66edba4545e1559dd5cbc66a26a4f5ab1e6f",
+      "time": 1.846,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 93,
+      "hash": "d14803fd579577a5d3ba9acb684d4caf2bd8adf949984e04c7305db9fc6c443d",
+      "time": 1.815,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 94,
+      "hash": "0c97c0d3e9d3fcb0c497f911536b6c75a984e5df4e38043f23eabda59b317285",
+      "time": 1.868,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 95,
+      "hash": "bdbf57d150f5ea72ac4d25cff7694219a61ea55a0acf12404f494b337f6beff3",
+      "time": 2.155,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 96,
+      "hash": "8f92806d2597f09a8bf3b79692ee568c8fa4774c1357bad87433e7e5e1682c62",
+      "time": 2.529,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 97,
+      "hash": "f5c785558348131c65e3dbb973ac5c6d14a82512c0b6b093b06024a6568077e3",
+      "time": 2.132,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 98,
+      "hash": "ae22a6ee5a6bc0832a4889cfa88f3c4611622655a5085decfc9bfa309a23ee81",
+      "time": 2.234,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 99,
+      "hash": "897f5c3d62c4f85de53a09e8f6ec07277d1240a1d4df886c9c413b67b3d160fa",
+      "time": 2.014,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 100,
+      "hash": "86709bbab9262b7b369fe7a51da5a1dc280c7a6b0165078ef63456f1c815abb9",
+      "time": 2.035,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 101,
+      "hash": "f7d4bb31510c3066b1c390877efec45771014814935c474c0983334308a4e3d1",
+      "time": 2.362,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 102,
+      "hash": "f4808a7f8e016bd74441154548a00729cae2eab6f8b3ca1c1b1b8ca1f63ee092",
+      "time": 2.529,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 103,
+      "hash": "ebc4bb5eb1fbdde9101bec3ecf5cb49174bf55b76fd7b41fc92df449d0558cf6",
+      "time": 2.233,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 104,
+      "hash": "0aefbc0f07473a4dd2ed1952764814c8df0d81913824bf81676154fb5384265f",
+      "time": 2.067,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 105,
+      "hash": "f4b25fc23611eca21a83b88c8433c9eb73f3d4ffa90660560e7b1ae2220d02d6",
+      "time": 2.093,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 106,
+      "hash": "22e2da0854f3eb5a08057b9cbfbcdfaf0f664812663073ed3fb31313de43bb8f",
+      "time": 2.866,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 107,
+      "hash": "687a13e34b40ee132cb7cbda07a13419cdf0ef58bfe58cf1e54388d9024ffee0",
+      "time": 2.542,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 108,
+      "hash": "aed91485d284f6f32ab49bcc9cb8070bb8fcbdc079f697a9a2daef500cf76d0c",
+      "time": 2.618,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 109,
+      "hash": "e88b195d66531a296d6f59bd266c4c26b9ece035d4d01c093507e019a7885b1d",
+      "time": 2.259,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 110,
+      "hash": "12edc58f635b958167937c6b698bd2009d2162cfbf6493051b7dafbd94470108",
+      "time": 2.101,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 111,
+      "hash": "ac45a17234ae730c02de93a94bd3a922141f90742e5d27623700b7eba079207b",
+      "time": 2.487,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 112,
+      "hash": "ff86d774ddbbe5106aa8ef0585349080ae0c4142e592a0dbfd3744e73ae424f5",
+      "time": 2.433,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 113,
+      "hash": "3f5268882565b161383e08af338649d1b3f805f061e14bee7527a9153948c571",
+      "time": 2.043,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 114,
+      "hash": "2f14181bf53c5c37e4bc29ac435da76af954df41918c2cb435bc23192f4d259b",
+      "time": 2.264,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 115,
+      "hash": "3fbdcda8e56dcd7049a31a213cd3919aa18ae58c705f936310044db8ad6e08bb",
+      "time": 2.022,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 116,
+      "hash": "4746915fd57e2e0a0e106b8e9d13a8fa937ded586b8664fdccf8a578ae202b46",
+      "time": 1.926,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 117,
+      "hash": "53926871fc1839588d807d3533d06e866743190c4290fb4e5867502d3b6595b1",
+      "time": 2.188,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 118,
+      "hash": "b483df08da0248639364b57759726d3ba68679b14543b34dc4c3941e669653b1",
+      "time": 2.208,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 119,
+      "hash": "e4eaf145d5f03c1faf7f822dd35e79801c7185049f30b73febf3be41fef878e5",
+      "time": 2.239,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 120,
+      "hash": "4f8aaf10efde5a677555d4e189e2283eef27c8b6843e8b2214cefd3d00de0807",
+      "time": 1.718,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 121,
+      "hash": "2a8908eecb7c594a478b38b7e8de375d60ec919603e58e476af5b9df72b9b451",
+      "time": 1.769,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 122,
+      "hash": "4ab127ed85e9f82eaac03a09641a22d473c6b532be9218704f9fa540ca052fd2",
+      "time": 1.816,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 123,
+      "hash": "fb0af554bfaa7b152fe1c2630bde941166d72f991bdba1a004ff74ef7af0e47c",
+      "time": 1.753,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 124,
+      "hash": "27ca5749273b5e112bfd9e584774021f4dee9983dbc07ac197dce5335b839fc1",
+      "time": 1.691,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 125,
+      "hash": "cd4c6a3ec477621e5f780f5c215a6a068ebc620269a85048848c9092a7822aab",
+      "time": 1.674,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 126,
+      "hash": "f97e5c6f43b43dd349fe3885bf9b458a83ad736a2e3585d553365488a684e0d7",
+      "time": 1.793,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 127,
+      "hash": "640596bb666a6ddc092c0d6546983ab3f9cc505321b70c5079610de4aed367c2",
+      "time": 1.829,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 128,
+      "hash": "50046bdb4e2880ac3a287d009036feada909a0200ba7ddacc68baf5d9af1e39c",
+      "time": 2.125,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 129,
+      "hash": "2ea50bd3f9549b684149e81839dcccc39e1155157aa33073f7a66c9d53b6c3d2",
+      "time": 2.187,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 130,
+      "hash": "e0c7cfe7c40bb32b0fe4cfa924d6ca79f28d6fc4df6be735904b28f15a04b7c1",
+      "time": 2.597,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 131,
+      "hash": "bdff6fb28bceb075e0764f89f5c2a176f032fb34eefaaa832b1a67e026234ec9",
+      "time": 2.085,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 132,
+      "hash": "c7d3451319ed0585a7f157c294c88efbfa7d52fc5380ae94b4bc3669d3dd42aa",
+      "time": 2.386,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 133,
+      "hash": "c2855d964353fd399b8adf1e65caab779f0ca9c29ff0b64a0f3badade096ef0e",
+      "time": 2.303,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 134,
+      "hash": "c8ff1e0c7d8c2a83240f1a258b2df62522cf4bb030ea4a74f3f8fd0602cee10e",
+      "time": 2.153,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 135,
+      "hash": "05106f4caba39e7c30a847ddd0cd779966cb389a3476a0da4416da2b590351a6",
+      "time": 2.004,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 136,
+      "hash": "1f8b6e124365d0c6da5f4a718661710e98a8055db829847e119cb40b284afc24",
+      "time": 1.935,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 137,
+      "hash": "d0a7b5fc0cfb7b6079383f5be0457d99c72bdc8cdf5109c5e95287a21ecfdef1",
+      "time": 2.037,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 138,
+      "hash": "9511987e625806985d08f0c5df69978c6c5c33fa6abae7a92e3e238317f80e32",
+      "time": 2.478,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 139,
+      "hash": "71ef93432c0740559564b83f49d82b10a27d7df7e106a3e0985782ccd6baf1bf",
+      "time": 2.13,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 140,
+      "hash": "c88999c238c9fddfa726757ca3bcaebd08596ae0546a60a4e481c81d445a2594",
+      "time": 1.926,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 141,
+      "hash": "14e134ef0698526d7831ed7982975ddfb24a77d05af237281a3d00c4c20acd0b",
+      "time": 2.184,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 142,
+      "hash": "d042769aa147a84baaed5415623698813c4bcb2ee4ebeb8102b2c57fa75ee643",
+      "time": 2.172,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 143,
+      "hash": "0e60d3de9503bbf07116ad62bf983aa21b4257b6317b82b5f7b3e78a8b9c6569",
+      "time": 1.881,
+      "camera": "摄影机  ·  landing"
+    },
+    {
+      "frame": 144,
+      "hash": "6885645acc1894e4e3e0ad50d3063efc76df971a1d0417732b59cd1492e6be91",
+      "time": 1.654,
+      "camera": "摄影机  ·  landing"
+    }
+  ],
+  "streamed": {
+    "script": "stream_roll.py",
+    "sha256": "dfeb567d8e1c604e5dfc0183fddbe22e2acff7cd4b570f8f8156249341a23982",
+    "retained": 0
+  }
+}

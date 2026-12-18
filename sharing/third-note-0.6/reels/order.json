@@ -1,0 +1,693 @@
+{
+  "scenes": [
+    {
+      "id": "brook",
+      "name": "野水疏林",
+      "frames": 216,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "ant",
+      "name": "蚂蚁听见了",
+      "frames": 360,
+      "cuts": [
+        0,
+        50,
+        126,
+        188,
+        252,
+        286,
+        311
+      ]
+    },
+    {
+      "id": "train",
+      "name": "五驴上路",
+      "frames": 144,
+      "cuts": [
+        0,
+        69
+      ]
+    },
+    {
+      "id": "hoof",
+      "name": "驮筐",
+      "frames": 120,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "hamlet",
+      "name": "茅檐深处",
+      "frames": 144,
+      "cuts": [
+        0,
+        53
+      ]
+    },
+    {
+      "id": "copse",
+      "name": "截柳",
+      "frames": 144,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "sedan",
+      "name": "轿前轿后",
+      "frames": 168,
+      "cuts": [
+        0,
+        71,
+        139
+      ]
+    },
+    {
+      "id": "retinue",
+      "name": "随行",
+      "frames": 144,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "pact",
+      "name": "两声鼓，一声哨",
+      "frames": 408,
+      "cuts": [
+        0,
+        110,
+        172,
+        213,
+        265,
+        339
+      ]
+    },
+    {
+      "id": "byway",
+      "name": "村路出柳",
+      "frames": 168,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "inlet",
+      "name": "水口",
+      "frames": 168,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "rope",
+      "name": "系舟",
+      "frames": 120,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "plank",
+      "name": "跳板",
+      "frames": 144,
+      "cuts": [
+        0,
+        75
+      ]
+    },
+    {
+      "id": "stack",
+      "name": "卸包",
+      "frames": 120,
+      "cuts": [
+        0,
+        48
+      ]
+    },
+    {
+      "id": "tally",
+      "name": "点货",
+      "frames": 144,
+      "cuts": [
+        0,
+        39,
+        111
+      ]
+    },
+    {
+      "id": "tables",
+      "name": "棚下歇脚",
+      "frames": 120,
+      "cuts": [
+        0,
+        63
+      ]
+    },
+    {
+      "id": "buyer",
+      "name": "茶棚里的小客人",
+      "frames": 408,
+      "cuts": [
+        0,
+        67,
+        122,
+        178,
+        222,
+        297,
+        357
+      ]
+    },
+    {
+      "id": "moored",
+      "name": "首尾相接",
+      "frames": 144,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "rigging",
+      "name": "理索",
+      "frames": 144,
+      "cuts": [
+        0,
+        66
+      ]
+    },
+    {
+      "id": "cable",
+      "name": "长纤",
+      "frames": 120,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "pull",
+      "name": "柳下行纤",
+      "frames": 168,
+      "cuts": [
+        0,
+        121
+      ]
+    },
+    {
+      "id": "reach",
+      "name": "汴水来舟",
+      "frames": 144,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "tow",
+      "name": "牵缆",
+      "frames": 96,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "hull",
+      "name": "橹声",
+      "frames": 96,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "street",
+      "name": "赶集",
+      "frames": 120,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "lane",
+      "name": "把路让开",
+      "frames": 336,
+      "cuts": [
+        0,
+        66,
+        131,
+        168,
+        191,
+        256,
+        284
+      ]
+    },
+    {
+      "id": "look",
+      "name": "望水",
+      "frames": 96,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "bow",
+      "name": "抵篙",
+      "frames": 96,
+      "cuts": [
+        0,
+        60
+      ]
+    },
+    {
+      "id": "coil",
+      "name": "绳下",
+      "frames": 72,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "scroll",
+      "name": "虹桥一霎",
+      "frames": 120,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "haul",
+      "name": "合力",
+      "frames": 96,
+      "cuts": [
+        0,
+        51
+      ]
+    },
+    {
+      "id": "step",
+      "name": "桅落",
+      "frames": 96,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "align",
+      "name": "转舵",
+      "frames": 96,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "belly",
+      "name": "过梁",
+      "frames": 120,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "out",
+      "name": "见光",
+      "frames": 120,
+      "cuts": [
+        0,
+        27
+      ]
+    },
+    {
+      "id": "relief",
+      "name": "回头",
+      "frames": 96,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "wake",
+      "name": "余波",
+      "frames": 96,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "part",
+      "name": "远行",
+      "frames": 120,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "listen",
+      "name": "等不到的第三声",
+      "frames": 336,
+      "cuts": [
+        0,
+        79,
+        127,
+        161,
+        205,
+        275
+      ]
+    },
+    {
+      "id": "landing",
+      "name": "桥堍",
+      "frames": 144,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "barrow",
+      "name": "独轮",
+      "frames": 120,
+      "cuts": [
+        0,
+        20,
+        66,
+        82
+      ]
+    },
+    {
+      "id": "other",
+      "name": "隔着一条街",
+      "frames": 240,
+      "cuts": [
+        0,
+        67,
+        133,
+        198
+      ]
+    },
+    {
+      "id": "inn",
+      "name": "脚店",
+      "frames": 144,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "answer",
+      "name": "借一会儿清静",
+      "frames": 576,
+      "cuts": [
+        0,
+        87,
+        118,
+        149,
+        200,
+        242,
+        284,
+        310,
+        346,
+        421,
+        488,
+        536
+      ]
+    },
+    {
+      "id": "balcony",
+      "name": "楼上看河",
+      "frames": 120,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "bend",
+      "name": "河湾",
+      "frames": 144,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "canopy",
+      "name": "檐下",
+      "frames": 120,
+      "cuts": [
+        0,
+        49,
+        82
+      ]
+    },
+    {
+      "id": "cartroad",
+      "name": "牛车上街",
+      "frames": 168,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "crossroad",
+      "name": "街口",
+      "frames": 144,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "screen",
+      "name": "车帘",
+      "frames": 144,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "footbridge",
+      "name": "平桥",
+      "frames": 120,
+      "cuts": [
+        0,
+        37,
+        80
+      ]
+    },
+    {
+      "id": "tower",
+      "name": "城门楼",
+      "frames": 192,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "outside",
+      "name": "出城",
+      "frames": 144,
+      "cuts": [
+        0,
+        60,
+        112
+      ]
+    },
+    {
+      "id": "inside",
+      "name": "门里门外",
+      "frames": 168,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "wine",
+      "name": "正店",
+      "frames": 144,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "counter",
+      "name": "案上杯盘",
+      "frames": 144,
+      "cuts": [
+        0,
+        35,
+        68
+      ]
+    },
+    {
+      "id": "sale",
+      "name": "一文钱的买卖",
+      "frames": 576,
+      "cuts": [
+        0,
+        91,
+        157,
+        223,
+        242,
+        266,
+        286,
+        342,
+        416,
+        478,
+        503,
+        535
+      ]
+    },
+    {
+      "id": "chairs",
+      "name": "过街",
+      "frames": 120,
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "id": "stalls",
+      "name": "伞下人声",
+      "frames": 144,
+      "cuts": [
+        0,
+        45,
+        96
+      ]
+    },
+    {
+      "id": "well",
+      "name": "井台",
+      "frames": 120,
+      "cuts": [
+        0,
+        56,
+        98
+      ]
+    },
+    {
+      "id": "pail",
+      "name": "汲水",
+      "frames": 120,
+      "cuts": [
+        0,
+        52,
+        92
+      ]
+    },
+    {
+      "id": "again",
+      "name": "爹，再来一回",
+      "frames": 360,
+      "cuts": [
+        0,
+        33,
+        59,
+        95,
+        140,
+        189,
+        238,
+        291,
+        322
+      ]
+    },
+    {
+      "id": "avenue",
+      "name": "街巷未尽",
+      "frames": 216,
+      "cuts": [
+        0
+      ]
+    }
+  ],
+  "story": [
+    "brook",
+    "ant",
+    "train",
+    "pact",
+    "tables",
+    "buyer",
+    "reach",
+    "street",
+    "lane",
+    "look",
+    "bow",
+    "coil",
+    "scroll",
+    "haul",
+    "step",
+    "align",
+    "belly",
+    "out",
+    "relief",
+    "listen",
+    "other",
+    "answer",
+    "tower",
+    "sale",
+    "again",
+    "avenue"
+  ],
+  "scroll": [
+    "brook",
+    "ant",
+    "train",
+    "hoof",
+    "hamlet",
+    "copse",
+    "sedan",
+    "retinue",
+    "pact",
+    "byway",
+    "inlet",
+    "rope",
+    "plank",
+    "stack",
+    "tally",
+    "tables",
+    "buyer",
+    "moored",
+    "rigging",
+    "cable",
+    "pull",
+    "reach",
+    "tow",
+    "hull",
+    "street",
+    "lane",
+    "look",
+    "bow",
+    "coil",
+    "scroll",
+    "haul",
+    "step",
+    "align",
+    "belly",
+    "out",
+    "relief",
+    "wake",
+    "part",
+    "listen",
+    "landing",
+    "barrow",
+    "other",
+    "inn",
+    "answer",
+    "balcony",
+    "bend",
+    "canopy",
+    "cartroad",
+    "crossroad",
+    "screen",
+    "footbridge",
+    "tower",
+    "outside",
+    "inside",
+    "wine",
+    "counter",
+    "sale",
+    "chairs",
+    "stalls",
+    "well",
+    "pail",
+    "again",
+    "avenue"
+  ]
+}

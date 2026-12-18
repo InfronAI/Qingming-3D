@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "uncle_fu",
+    "text": "哎，不歇会儿？",
+    "instruct": "和气的中年男人，突然叫住同伴，带着笑意，末尾疑问。",
+    "seed": 219423903,
+    "temperature": 0.78
+  },
+  "seconds": 1.36,
+  "rate": 24000,
+  "elapsed": 0.704,
+  "hash": "8cbd1eb58c70adccbb66654053a5df6fac12b0d472ff05b00dfac82625f67098"
+}

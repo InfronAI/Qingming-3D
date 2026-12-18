@@ -1,0 +1,27 @@
+{
+  "shot": "tables",
+  "name": "清明上河图  ·  14  棚下歇脚",
+  "order": 14,
+  "frames": 120,
+  "objects": 276,
+  "actors": 32,
+  "meshes": 238,
+  "vertices": 624000,
+  "deformations": 73,
+  "limbs": {
+    "棚下端盘  ·  4602": [
+      0.4888,
+      4.9583,
+      0.7395,
+      2.3333
+    ],
+    "街坊  ·  4513": [
+      0.445,
+      1.125,
+      0.75,
+      0.75
+    ]
+  },
+  "external": [],
+  "sha256": "d73ecdc7e4a23676b29448ec3ff76a0807d4b2b0cf65db7a45c7ffb682a8c8d6"
+}

@@ -1,0 +1,27 @@
+{
+  "shot": "shop",
+  "name": "纸燕过虹桥  ·  07  纸扎铺",
+  "order": 7,
+  "frames": 144,
+  "objects": 52,
+  "actors": 2,
+  "meshes": 25,
+  "vertices": 211823,
+  "deformations": 7,
+  "limbs": {
+    "阿公  ·  946": [
+      0.5156,
+      5.9167,
+      0.7502,
+      3.25
+    ],
+    "小满  ·  915": [
+      0.4037,
+      2.1667,
+      0.7611,
+      3.25
+    ]
+  },
+  "external": [],
+  "sha256": "0638ac2ca91bb1b53ba5e1f2af70becd2109aff517259926faca7e29c9807ae0"
+}

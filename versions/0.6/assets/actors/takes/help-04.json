@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "dylan",
+    "text": "要我搭把手吗？",
+    "instruct": "年轻人问正在忙活的朋友，热情关心，轻松自然的口气。",
+    "seed": 143093943,
+    "temperature": 0.78
+  },
+  "seconds": 1.36,
+  "rate": 24000,
+  "elapsed": 1.261,
+  "hash": "05965f18c81a68e6a321faa2c38268dd37d9c6e362d6fb1dc2af57d69f2ab4e9"
+}

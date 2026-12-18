@@ -1,0 +1,35 @@
+;FFMETADATA1
+title=清明上河图
+album=汴河 · 0.4
+comment=北宋张择端《清明上河图》卷 · 郊野、汴河与汴京街市 · 三维动画
+genre=Animation
+[CHAPTER]
+TIMEBASE=1/24
+START=0
+END=1248
+title=01  郊野行旅
+[CHAPTER]
+TIMEBASE=1/24
+START=1248
+END=2640
+title=02  汴河舟楫
+[CHAPTER]
+TIMEBASE=1/24
+START=2640
+END=4320
+title=03  虹桥一霎
+[CHAPTER]
+TIMEBASE=1/24
+START=4320
+END=5280
+title=04  桥市沿街
+[CHAPTER]
+TIMEBASE=1/24
+START=5280
+END=6192
+title=05  城门内外
+[CHAPTER]
+TIMEBASE=1/24
+START=6192
+END=7200
+title=06  汴京市井

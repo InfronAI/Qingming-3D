@@ -1,0 +1,3409 @@
+{
+  "bridge": {
+    "key": [
+      "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "bridge",
+    "frames": 1680,
+    "animated": 819,
+    "rotation_tracks": 641,
+    "worst": {
+      "rotation": {
+        "name": "燕 3 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          22.79363,
+          1658
+        ],
+        "shift": [
+          0.42781,
+          1647
+        ],
+        "change": [
+          0.35758,
+          1540
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "燕 4 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          22.57298,
+          1663
+        ],
+        "shift": [
+          0.43787,
+          1676
+        ],
+        "change": [
+          0.30852,
+          1540
+        ],
+        "format": "rotation_euler"
+      },
+      "change": {
+        "name": "燕 1 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          13.38415,
+          33
+        ],
+        "shift": [
+          0.41709,
+          105
+        ],
+        "change": [
+          0.36878,
+          164
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": [
+      {
+        "name": "燕 1 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          13.38415,
+          33
+        ],
+        "shift": [
+          0.41709,
+          105
+        ],
+        "change": [
+          0.36878,
+          164
+        ],
+        "format": "rotation_euler"
+      },
+      {
+        "name": "燕 2 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          17.36653,
+          39
+        ],
+        "shift": [
+          0.42296,
+          56
+        ],
+        "change": [
+          0.36298,
+          164
+        ],
+        "format": "rotation_euler"
+      },
+      {
+        "name": "燕 3 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          22.79363,
+          1658
+        ],
+        "shift": [
+          0.42781,
+          1647
+        ],
+        "change": [
+          0.35758,
+          1540
+        ],
+        "format": "rotation_euler"
+      }
+    ]
+  },
+  "coverage": {
+    "key": [
+      "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "coverage",
+    "frames": 1680,
+    "animated": 824,
+    "rotation_tracks": 645,
+    "worst": {
+      "rotation": {
+        "name": "燕 3 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          22.79363,
+          1658
+        ],
+        "shift": [
+          0.42781,
+          1647
+        ],
+        "change": [
+          0.35758,
+          1540
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "燕 4 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          22.57298,
+          1663
+        ],
+        "shift": [
+          0.43787,
+          1676
+        ],
+        "change": [
+          0.30852,
+          1540
+        ],
+        "format": "rotation_euler"
+      },
+      "change": {
+        "name": "燕 1 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          13.38415,
+          33
+        ],
+        "shift": [
+          0.41709,
+          105
+        ],
+        "change": [
+          0.36878,
+          164
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": [
+      {
+        "name": "燕 1 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          13.38415,
+          33
+        ],
+        "shift": [
+          0.41709,
+          105
+        ],
+        "change": [
+          0.36878,
+          164
+        ],
+        "format": "rotation_euler"
+      },
+      {
+        "name": "燕 2 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          17.36653,
+          39
+        ],
+        "shift": [
+          0.42296,
+          56
+        ],
+        "change": [
+          0.36298,
+          164
+        ],
+        "format": "rotation_euler"
+      },
+      {
+        "name": "燕 3 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          22.79363,
+          1658
+        ],
+        "shift": [
+          0.42781,
+          1647
+        ],
+        "change": [
+          0.35758,
+          1540
+        ],
+        "format": "rotation_euler"
+      }
+    ]
+  },
+  "skim": {
+    "key": [
+      "ea995e3d7ef5b4327e2f45a9a8c674d8210dc031157d35f2725301e92a837c93",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "skim",
+    "frames": 144,
+    "animated": 268,
+    "rotation_tracks": 207,
+    "worst": {
+      "rotation": {
+        "name": "燕  ·  silk and feather.001",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          15.09173,
+          115
+        ],
+        "shift": [
+          0.25009,
+          67
+        ],
+        "change": [
+          0.00863,
+          116
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "燕  ·  silk and feather.001",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          15.09173,
+          115
+        ],
+        "shift": [
+          0.25009,
+          67
+        ],
+        "change": [
+          0.00863,
+          116
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "担头 · hanging load.005",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  2468",
+        "rotation": [
+          1.2402,
+          20
+        ],
+        "shift": [
+          0.02247,
+          8
+        ],
+        "change": [
+          0.02298,
+          13
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "willow": {
+    "key": [
+      "233ec49abff801cd3ff519315576070e762d139d2f3e8608543389640e433ff1",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "willow",
+    "frames": 144,
+    "animated": 84,
+    "rotation_tracks": 73,
+    "worst": {
+      "rotation": {
+        "name": "梨花  ·  blossom.019",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.36165,
+          3
+        ],
+        "shift": [
+          0.02364,
+          7
+        ],
+        "change": [
+          0.01326,
+          25
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "往来  ·  passerby  ·  2472",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          0.0,
+          0
+        ],
+        "shift": [
+          0.04453,
+          124
+        ],
+        "change": [
+          0.0,
+          123
+        ],
+        "format": null
+      },
+      "change": {
+        "name": "梨花  ·  blossom.022",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          9.97228,
+          28
+        ],
+        "shift": [
+          0.03646,
+          84
+        ],
+        "change": [
+          0.03646,
+          85
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "knock": {
+    "key": [
+      "681fe89ad077e18499d5a862dadbf0e15a4fc9f0e6a3b8ac47f091c8fa8fcf13",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "knock",
+    "frames": 96,
+    "animated": 6,
+    "rotation_tracks": 5,
+    "worst": {
+      "rotation": {
+        "name": "轮与线  ·  wheel",
+        "type": "MESH",
+        "space": "小满的线轮  ·  reel",
+        "rotation": [
+          2.03086,
+          64
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "小满的线轮  ·  reel",
+        "type": "EMPTY",
+        "space": "小满  ·  915",
+        "rotation": [
+          0.26421,
+          71
+        ],
+        "shift": [
+          0.00579,
+          19
+        ],
+        "change": [
+          0.00576,
+          85
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "小满的线轮  ·  reel",
+        "type": "EMPTY",
+        "space": "小满  ·  915",
+        "rotation": [
+          0.26421,
+          71
+        ],
+        "shift": [
+          0.00579,
+          19
+        ],
+        "change": [
+          0.00576,
+          85
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "promise": {
+    "key": [
+      "f42f608f27b31050c22d50771b545fffa849cc621c4f72f77cdf31621be29851",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "promise",
+    "frames": 144,
+    "animated": 56,
+    "rotation_tracks": 49,
+    "worst": {
+      "rotation": {
+        "name": "梨花  ·  blossom",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.23282,
+          11
+        ],
+        "shift": [
+          0.03884,
+          104
+        ],
+        "change": [
+          0.0184,
+          129
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "摄影机  ·  promise",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.29198,
+          64
+        ],
+        "shift": [
+          0.04716,
+          84
+        ],
+        "change": [
+          0.0024,
+          59
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "梨花  ·  blossom.010",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          9.96815,
+          27
+        ],
+        "shift": [
+          0.0365,
+          56
+        ],
+        "change": [
+          0.03271,
+          109
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "sign": {
+    "key": [
+      "19e29c53ab3748e4fbb0e7cc566a4b207c3ae0c476d3e113081a6e8d59ad4f34",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "sign",
+    "frames": 120,
+    "animated": 57,
+    "rotation_tracks": 49,
+    "worst": {
+      "rotation": {
+        "name": "梨花  ·  blossom",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.23282,
+          11
+        ],
+        "shift": [
+          0.03884,
+          104
+        ],
+        "change": [
+          0.00969,
+          85
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "往来  ·  passerby  ·  2343",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          0.0,
+          0
+        ],
+        "shift": [
+          0.04,
+          16
+        ],
+        "change": [
+          0.0,
+          15
+        ],
+        "format": null
+      },
+      "change": {
+        "name": "梨花  ·  blossom.010",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          9.96815,
+          27
+        ],
+        "shift": [
+          0.0365,
+          56
+        ],
+        "change": [
+          0.03271,
+          109
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "rush": {
+    "key": [
+      "a44e14ca9c7134b6fe311ec0e08daaa9c6e67472bb39099b4eda07909692ad7e",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "rush",
+    "frames": 120,
+    "animated": 166,
+    "rotation_tracks": 150,
+    "worst": {
+      "rotation": {
+        "name": "燕  ·  silk and feather",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          25.31169,
+          22
+        ],
+        "shift": [
+          0.23838,
+          13
+        ],
+        "change": [
+          0.01714,
+          3
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "燕  ·  silk and feather.001",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          19.87041,
+          25
+        ],
+        "shift": [
+          0.23926,
+          16
+        ],
+        "change": [
+          0.01658,
+          7
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "小满的线轮  ·  reel",
+        "type": "EMPTY",
+        "space": "小满  ·  915",
+        "rotation": [
+          2.66687,
+          113
+        ],
+        "shift": [
+          0.04946,
+          46
+        ],
+        "change": [
+          0.03852,
+          61
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "shop": {
+    "key": [
+      "0638ac2ca91bb1b53ba5e1f2af70becd2109aff517259926faca7e29c9807ae0",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "shop",
+    "frames": 144,
+    "animated": 34,
+    "rotation_tracks": 32,
+    "worst": {
+      "rotation": {
+        "name": "梨花  ·  blossom.019",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.36165,
+          3
+        ],
+        "shift": [
+          0.02657,
+          4
+        ],
+        "change": [
+          0.02637,
+          25
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "梨花  ·  blossom",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.23282,
+          11
+        ],
+        "shift": [
+          0.0497,
+          103
+        ],
+        "change": [
+          0.01861,
+          121
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "梨花  ·  blossom.002",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.02846,
+          24
+        ],
+        "shift": [
+          0.04704,
+          27
+        ],
+        "change": [
+          0.04704,
+          29
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "ribs": {
+    "key": [
+      "bad51dd3d0f2c6af3aff7e699488a5647d0fa4de2ff706054bc748c01addc034",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "ribs",
+    "frames": 120,
+    "animated": 5,
+    "rotation_tracks": 4,
+    "worst": {
+      "rotation": {
+        "name": "十字接头   ·   cross joint",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          1.03996,
+          32
+        ],
+        "shift": [
+          0.00899,
+          63
+        ],
+        "change": [
+          0.00105,
+          52
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "摄影机  ·  ribs",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.67599,
+          80
+        ],
+        "shift": [
+          0.01128,
+          86
+        ],
+        "change": [
+          0.00104,
+          52
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "眨眼 · lids",
+        "type": "MESH",
+        "space": "面 · hair",
+        "rotation": [
+          0.0,
+          0
+        ],
+        "shift": [
+          0.00132,
+          68
+        ],
+        "change": [
+          0.00132,
+          67
+        ],
+        "format": null
+      }
+    },
+    "flags": []
+  },
+  "brush": {
+    "key": [
+      "ad3eef21390b02f2af7615840a0535c35838a1927bd5cd3aacae183f87c15d14",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "brush",
+    "frames": 168,
+    "animated": 30,
+    "rotation_tracks": 29,
+    "worst": {
+      "rotation": {
+        "name": "梨花  ·  blossom.019",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.36165,
+          3
+        ],
+        "shift": [
+          0.02657,
+          4
+        ],
+        "change": [
+          0.02637,
+          25
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "梨花  ·  blossom",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.23282,
+          11
+        ],
+        "shift": [
+          0.0497,
+          103
+        ],
+        "change": [
+          0.01861,
+          121
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "梨花  ·  blossom.012",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.09482,
+          20
+        ],
+        "shift": [
+          0.04898,
+          164
+        ],
+        "change": [
+          0.04802,
+          165
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "tails": {
+    "key": [
+      "e9b5d5e362c218020f360e7616a383c67b7f7755a9b2df8a5066b8ad43c2efef",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "tails",
+    "frames": 120,
+    "animated": 4,
+    "rotation_tracks": 3,
+    "worst": {
+      "rotation": {
+        "name": "摄影机  ·  tails",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.94975,
+          63
+        ],
+        "shift": [
+          0.01034,
+          100
+        ],
+        "change": [
+          0.00034,
+          59
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "摄影机  ·  tails",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.94975,
+          63
+        ],
+        "shift": [
+          0.01034,
+          100
+        ],
+        "change": [
+          0.00034,
+          59
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "眨眼 · lids",
+        "type": "MESH",
+        "space": "面 · double",
+        "rotation": [
+          0.0,
+          0
+        ],
+        "shift": [
+          0.00132,
+          61
+        ],
+        "change": [
+          0.00132,
+          60
+        ],
+        "format": null
+      }
+    },
+    "flags": []
+  },
+  "reveal": {
+    "key": [
+      "7e6a2691c2b77884f75a74f1e3010097448683688fbcb7ecbc92ad7ec5331915",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "reveal",
+    "frames": 120,
+    "animated": 34,
+    "rotation_tracks": 31,
+    "worst": {
+      "rotation": {
+        "name": "梨花  ·  blossom.019",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.36165,
+          3
+        ],
+        "shift": [
+          0.02657,
+          4
+        ],
+        "change": [
+          0.02637,
+          25
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "梨花  ·  blossom",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.23282,
+          11
+        ],
+        "shift": [
+          0.0497,
+          103
+        ],
+        "change": [
+          0.00969,
+          85
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "梨花  ·  blossom.002",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.02846,
+          24
+        ],
+        "shift": [
+          0.04704,
+          27
+        ],
+        "change": [
+          0.04704,
+          29
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "carry": {
+    "key": [
+      "aac42cb501217e4278a19209a53e90b2cbb28c9aba73b4170f1dbe98f38ec345",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "carry",
+    "frames": 120,
+    "animated": 163,
+    "rotation_tracks": 147,
+    "worst": {
+      "rotation": {
+        "name": "梨花  ·  blossom.056",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.36592,
+          4
+        ],
+        "shift": [
+          0.04184,
+          94
+        ],
+        "change": [
+          0.00955,
+          77
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "纸燕  ·  swallow kite",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          2.18581,
+          2
+        ],
+        "shift": [
+          0.05811,
+          106
+        ],
+        "change": [
+          0.01279,
+          103
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "梨花  ·  blossom.037",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.30666,
+          4
+        ],
+        "shift": [
+          0.04104,
+          34
+        ],
+        "change": [
+          0.03804,
+          41
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "launch": {
+    "key": [
+      "da67c252094faa09e33795c116d7f8f3dee407721cc4699e6050e2f03f5a9469",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "launch",
+    "frames": 144,
+    "animated": 284,
+    "rotation_tracks": 231,
+    "worst": {
+      "rotation": {
+        "name": "轮与线  ·  wheel",
+        "type": "MESH",
+        "space": "小满的线轮  ·  reel",
+        "rotation": [
+          23.11467,
+          139
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "纸燕  ·  swallow kite",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          1.65696,
+          53
+        ],
+        "shift": [
+          0.08384,
+          84
+        ],
+        "change": [
+          0.02745,
+          52
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "梨花  ·  blossom.048",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          9.96122,
+          27
+        ],
+        "shift": [
+          0.04474,
+          111
+        ],
+        "change": [
+          0.03896,
+          113
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "reel": {
+    "key": [
+      "d3eaabfc17df1dc69feeb75a836b4565f9debbc320e7d70d9b6824b8f2708785",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "reel",
+    "frames": 96,
+    "animated": 41,
+    "rotation_tracks": 34,
+    "worst": {
+      "rotation": {
+        "name": "轮与线  ·  wheel",
+        "type": "MESH",
+        "space": "小满的线轮  ·  reel",
+        "rotation": [
+          28.72876,
+          88
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  reel",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          1.53364,
+          48
+        ],
+        "shift": [
+          0.12634,
+          48
+        ],
+        "change": [
+          0.02178,
+          50
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "小满的线轮  ·  reel",
+        "type": "EMPTY",
+        "space": "小满  ·  915",
+        "rotation": [
+          9.04191,
+          48
+        ],
+        "shift": [
+          0.05079,
+          96
+        ],
+        "change": [
+          0.03494,
+          50
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": [
+      {
+        "name": "轮与线  ·  wheel",
+        "type": "MESH",
+        "space": "小满的线轮  ·  reel",
+        "rotation": [
+          28.72876,
+          88
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      }
+    ]
+  },
+  "wind": {
+    "key": [
+      "6fb3579ad12ac302146b9784f91704d3f83e8288175a5ffb4874429b80c2a63c",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "wind",
+    "frames": 120,
+    "animated": 170,
+    "rotation_tracks": 147,
+    "worst": {
+      "rotation": {
+        "name": "轮与线  ·  wheel",
+        "type": "MESH",
+        "space": "小满的线轮  ·  reel",
+        "rotation": [
+          28.72876,
+          88
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  wind",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.275,
+          113
+        ],
+        "shift": [
+          0.11029,
+          91
+        ],
+        "change": [
+          0.00157,
+          34
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "梨花  ·  blossom.048",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          9.96122,
+          27
+        ],
+        "shift": [
+          0.04474,
+          111
+        ],
+        "change": [
+          0.03896,
+          113
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": [
+      {
+        "name": "轮与线  ·  wheel",
+        "type": "MESH",
+        "space": "小满的线轮  ·  reel",
+        "rotation": [
+          28.72876,
+          88
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      }
+    ]
+  },
+  "aloft": {
+    "key": [
+      "25fc604c3c528406ba88cfcdf337b660d1cb83ef46d1b3aba4df6e62116ca711",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "aloft",
+    "frames": 144,
+    "animated": 330,
+    "rotation_tracks": 269,
+    "worst": {
+      "rotation": {
+        "name": "梨花  ·  blossom.056",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.36592,
+          4
+        ],
+        "shift": [
+          0.04246,
+          95
+        ],
+        "change": [
+          0.00955,
+          77
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "燕  ·  silk and feather",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          7.61495,
+          105
+        ],
+        "shift": [
+          0.22529,
+          142
+        ],
+        "change": [
+          0.00796,
+          124
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "梨花  ·  blossom.048",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          9.96122,
+          27
+        ],
+        "shift": [
+          0.04474,
+          111
+        ],
+        "change": [
+          0.03896,
+          113
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "scan": {
+    "key": [
+      "58f84d5f47c5d40fa7b0a3ec867af755d14b3e616cb379b1098fe18bc8ca45be",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "scan",
+    "frames": 120,
+    "animated": 35,
+    "rotation_tracks": 30,
+    "worst": {
+      "rotation": {
+        "name": "面 · scarf",
+        "type": "MESH",
+        "space": "船工  ·  爹  ·  024",
+        "rotation": [
+          1.63445,
+          70
+        ],
+        "shift": [
+          0.00327,
+          114
+        ],
+        "change": [
+          0.00053,
+          106
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  scan",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.81387,
+          70
+        ],
+        "shift": [
+          0.05946,
+          14
+        ],
+        "change": [
+          0.00169,
+          83
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "交领与系带 · jacket.002",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  2343",
+        "rotation": [
+          1.13335,
+          8
+        ],
+        "shift": [
+          0.01083,
+          23
+        ],
+        "change": [
+          0.0169,
+          19
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "higher": {
+    "key": [
+      "4839d8f06151e7f972658a3ee6d12bdccad4e9a97fc60eaa9d97c1fcaa1c4bb4",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "higher",
+    "frames": 96,
+    "animated": 41,
+    "rotation_tracks": 34,
+    "worst": {
+      "rotation": {
+        "name": "轮与线  ·  wheel",
+        "type": "MESH",
+        "space": "小满的线轮  ·  reel",
+        "rotation": [
+          32.41203,
+          67
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "往来  ·  passerby  ·  2472",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          0.0,
+          0
+        ],
+        "shift": [
+          0.04453,
+          77
+        ],
+        "change": [
+          0.0,
+          76
+        ],
+        "format": null
+      },
+      "change": {
+        "name": "担头 · hanging load.001",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  2468",
+        "rotation": [
+          1.2402,
+          20
+        ],
+        "shift": [
+          0.02247,
+          8
+        ],
+        "change": [
+          0.02298,
+          13
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": [
+      {
+        "name": "轮与线  ·  wheel",
+        "type": "MESH",
+        "space": "小满的线轮  ·  reel",
+        "rotation": [
+          32.41203,
+          67
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      }
+    ]
+  },
+  "gust": {
+    "key": [
+      "b090d3fd69169e655ecb1884e0eedb8d625aae4bd39a718a827f9004fbd0ef95",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "gust",
+    "frames": 96,
+    "animated": 204,
+    "rotation_tracks": 198,
+    "worst": {
+      "rotation": {
+        "name": "梨花  ·  blossom.056",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.36592,
+          4
+        ],
+        "shift": [
+          0.13963,
+          94
+        ],
+        "change": [
+          0.00955,
+          77
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "梨花  ·  blossom.167",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.10657,
+          20
+        ],
+        "shift": [
+          0.14056,
+          79
+        ],
+        "change": [
+          0.11585,
+          93
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "梨花  ·  blossom.131",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.10524,
+          20
+        ],
+        "shift": [
+          0.13982,
+          24
+        ],
+        "change": [
+          0.13488,
+          29
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "strain": {
+    "key": [
+      "ba35cb6212b1542fcf625bfaefd7fdf076a2e7f8d6a233508cf12be4e1eab6a0",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "strain",
+    "frames": 120,
+    "animated": 129,
+    "rotation_tracks": 117,
+    "worst": {
+      "rotation": {
+        "name": "轮与线  ·  wheel",
+        "type": "MESH",
+        "space": "小满的线轮  ·  reel",
+        "rotation": [
+          19.0091,
+          36
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "梨花  ·  blossom.029",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.04442,
+          23
+        ],
+        "shift": [
+          0.12737,
+          84
+        ],
+        "change": [
+          0.07467,
+          89
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "梨花  ·  blossom.037",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.30666,
+          4
+        ],
+        "shift": [
+          0.12494,
+          37
+        ],
+        "change": [
+          0.12261,
+          37
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "snap": {
+    "key": [
+      "1fa9d9bbec810c264f0f8e651e5862300e6a8c3d0d5b5ff61ccf4b95dfa6be2a",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "snap",
+    "frames": 72,
+    "animated": 35,
+    "rotation_tracks": 29,
+    "worst": {
+      "rotation": {
+        "name": "交领与系带 · jacket.009",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  2472",
+        "rotation": [
+          1.27783,
+          23
+        ],
+        "shift": [
+          0.01282,
+          21
+        ],
+        "change": [
+          0.01569,
+          13
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "往来  ·  passerby  ·  2472",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          0.0,
+          0
+        ],
+        "shift": [
+          0.04453,
+          2
+        ],
+        "change": [
+          0.0,
+          2
+        ],
+        "format": null
+      },
+      "change": {
+        "name": "担头 · hanging load.001",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  2468",
+        "rotation": [
+          1.2402,
+          20
+        ],
+        "shift": [
+          0.02247,
+          8
+        ],
+        "change": [
+          0.02298,
+          13
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "escape": {
+    "key": [
+      "d2c0ceb8d98c12e4a16348fa63babd3a5236fc011c9b004ea64952c25cad7df3",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "escape",
+    "frames": 120,
+    "animated": 480,
+    "rotation_tracks": 413,
+    "worst": {
+      "rotation": {
+        "name": "纸燕  ·  swallow kite",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          13.49923,
+          51
+        ],
+        "shift": [
+          0.22024,
+          34
+        ],
+        "change": [
+          0.01145,
+          2
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "纸燕  ·  swallow kite",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          13.49923,
+          51
+        ],
+        "shift": [
+          0.22024,
+          34
+        ],
+        "change": [
+          0.01145,
+          2
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "梨花  ·  blossom.094",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.094,
+          19
+        ],
+        "shift": [
+          0.14663,
+          106
+        ],
+        "change": [
+          0.14394,
+          113
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "pursuit": {
+    "key": [
+      "a83c8b44044bfaefb224c1d07781f43ff376e6a6c7ea335794cd39a725114809",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "pursuit",
+    "frames": 120,
+    "animated": 147,
+    "rotation_tracks": 136,
+    "worst": {
+      "rotation": {
+        "name": "小满的线轮  ·  reel",
+        "type": "EMPTY",
+        "space": "小满  ·  915",
+        "rotation": [
+          16.49643,
+          64
+        ],
+        "shift": [
+          0.13577,
+          64
+        ],
+        "change": [
+          0.07541,
+          61
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "小满的线轮  ·  reel",
+        "type": "EMPTY",
+        "space": "小满  ·  915",
+        "rotation": [
+          16.49643,
+          64
+        ],
+        "shift": [
+          0.13577,
+          64
+        ],
+        "change": [
+          0.07541,
+          61
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "小满的线轮  ·  reel",
+        "type": "EMPTY",
+        "space": "小满  ·  915",
+        "rotation": [
+          16.49643,
+          64
+        ],
+        "shift": [
+          0.13577,
+          64
+        ],
+        "change": [
+          0.07541,
+          61
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "spill": {
+    "key": [
+      "0d4c474291e5db71159b9ac3bb0fd7c21300d2f2e802663dd31b357803662152",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "spill",
+    "frames": 96,
+    "animated": 150,
+    "rotation_tracks": 139,
+    "worst": {
+      "rotation": {
+        "name": "橘子  ·  6",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          40.25404,
+          33
+        ],
+        "shift": [
+          0.1628,
+          32
+        ],
+        "change": [
+          0.20995,
+          32
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "橘子  ·  5",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          28.68517,
+          30
+        ],
+        "shift": [
+          0.17075,
+          29
+        ],
+        "change": [
+          0.21983,
+          29
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "橘子  ·  5",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          28.68517,
+          30
+        ],
+        "shift": [
+          0.17075,
+          29
+        ],
+        "change": [
+          0.21983,
+          29
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": [
+      {
+        "name": "橘子  ·  2",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          27.14625,
+          24
+        ],
+        "shift": [
+          0.14988,
+          31
+        ],
+        "change": [
+          0.1023,
+          31
+        ],
+        "format": "rotation_quaternion"
+      },
+      {
+        "name": "橘子  ·  3",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          34.56789,
+          28
+        ],
+        "shift": [
+          0.1506,
+          35
+        ],
+        "change": [
+          0.11203,
+          36
+        ],
+        "format": "rotation_quaternion"
+      },
+      {
+        "name": "橘子  ·  4",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          27.30642,
+          40
+        ],
+        "shift": [
+          0.15673,
+          38
+        ],
+        "change": [
+          0.12969,
+          39
+        ],
+        "format": "rotation_quaternion"
+      },
+      {
+        "name": "橘子  ·  5",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          28.68517,
+          30
+        ],
+        "shift": [
+          0.17075,
+          29
+        ],
+        "change": [
+          0.21983,
+          29
+        ],
+        "format": "rotation_quaternion"
+      },
+      {
+        "name": "橘子  ·  6",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          40.25404,
+          33
+        ],
+        "shift": [
+          0.1628,
+          32
+        ],
+        "change": [
+          0.20995,
+          32
+        ],
+        "format": "rotation_quaternion"
+      }
+    ]
+  },
+  "choice": {
+    "key": [
+      "0b3f3dc7d11d5c12eb49d05fea1316b217091b7d1d893b496c157a6c2f6f6e95",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "choice",
+    "frames": 120,
+    "animated": 143,
+    "rotation_tracks": 132,
+    "worst": {
+      "rotation": {
+        "name": "梨花  ·  blossom.056",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.36592,
+          4
+        ],
+        "shift": [
+          0.04184,
+          94
+        ],
+        "change": [
+          0.00955,
+          77
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "面 · double",
+        "type": "MESH",
+        "space": "小满  ·  915",
+        "rotation": [
+          2.2352,
+          102
+        ],
+        "shift": [
+          0.05665,
+          13
+        ],
+        "change": [
+          0.01037,
+          21
+        ],
+        "format": "rotation_euler"
+      },
+      "change": {
+        "name": "梨花  ·  blossom.037",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.30666,
+          4
+        ],
+        "shift": [
+          0.04104,
+          34
+        ],
+        "change": [
+          0.03804,
+          41
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "caught": {
+    "key": [
+      "18f8a5c33a16d3907c4db68b4affd51895acd8fc429f180c1a0a789bfd56b5c9",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "caught",
+    "frames": 120,
+    "animated": 805,
+    "rotation_tracks": 627,
+    "worst": {
+      "rotation": {
+        "name": "燕 2 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          17.36653,
+          39
+        ],
+        "shift": [
+          0.42296,
+          56
+        ],
+        "change": [
+          0.01365,
+          37
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "燕 2 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          17.36653,
+          39
+        ],
+        "shift": [
+          0.42296,
+          56
+        ],
+        "change": [
+          0.01365,
+          37
+        ],
+        "format": "rotation_euler"
+      },
+      "change": {
+        "name": "纸燕  ·  swallow kite",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          9.73186,
+          60
+        ],
+        "shift": [
+          0.13219,
+          37
+        ],
+        "change": [
+          0.06651,
+          54
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "find": {
+    "key": [
+      "8584ea76778861660cae3c9e5246ecd436fb73cb4e44db71e5a6ddd33d600fcb",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "find",
+    "frames": 144,
+    "animated": 809,
+    "rotation_tracks": 630,
+    "worst": {
+      "rotation": {
+        "name": "燕 2 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          17.36653,
+          39
+        ],
+        "shift": [
+          0.42296,
+          56
+        ],
+        "change": [
+          0.01563,
+          130
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "燕 2 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          17.36653,
+          39
+        ],
+        "shift": [
+          0.42296,
+          56
+        ],
+        "change": [
+          0.01563,
+          130
+        ],
+        "format": "rotation_euler"
+      },
+      "change": {
+        "name": "担头 · hanging load.011",
+        "type": "MESH",
+        "space": "挑夫  ·  373",
+        "rotation": [
+          1.15387,
+          7
+        ],
+        "shift": [
+          0.02136,
+          6
+        ],
+        "change": [
+          0.019,
+          10
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "call": {
+    "key": [
+      "fc259172815f8fa56a09b431e7b2b9cc84ab717934b2af19fd6480c123d188c3",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "call",
+    "frames": 96,
+    "animated": 809,
+    "rotation_tracks": 629,
+    "worst": {
+      "rotation": {
+        "name": "船橹 1  •  sweep",
+        "type": "MESH",
+        "space": "漕舟   •   Main boat",
+        "rotation": [
+          6.98649,
+          11
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "漕舟   •   Main boat",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          0.10724,
+          86
+        ],
+        "shift": [
+          0.04229,
+          2
+        ],
+        "change": [
+          0.00123,
+          22
+        ],
+        "format": "rotation_euler"
+      },
+      "change": {
+        "name": "担头 · hanging load.011",
+        "type": "MESH",
+        "space": "挑夫  ·  373",
+        "rotation": [
+          1.15387,
+          4
+        ],
+        "shift": [
+          0.02136,
+          3
+        ],
+        "change": [
+          0.019,
+          7
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "purchase": {
+    "key": [
+      "25f7eacecfec20a2ce6c1f12de0c7bd83681ce1436ac4a3a6c4590c001fddd51",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "purchase",
+    "frames": 96,
+    "animated": 804,
+    "rotation_tracks": 626,
+    "worst": {
+      "rotation": {
+        "name": "船橹 1  •  sweep",
+        "type": "MESH",
+        "space": "漕舟   •   Main boat",
+        "rotation": [
+          6.98649,
+          5
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "抵篙 · quant",
+        "type": "MESH",
+        "space": "漕舟   •   Main boat",
+        "rotation": [
+          1.75771,
+          57
+        ],
+        "shift": [
+          0.05274,
+          56
+        ],
+        "change": [
+          0.01552,
+          29
+        ],
+        "format": "rotation_euler"
+      },
+      "change": {
+        "name": "担头 · hanging load.011",
+        "type": "MESH",
+        "space": "挑夫  ·  373",
+        "rotation": [
+          1.15387,
+          19
+        ],
+        "shift": [
+          0.02136,
+          18
+        ],
+        "change": [
+          0.019,
+          22
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "listen": {
+    "key": [
+      "24b67011b90c3ccd108485bd5332f8f8a762d9ac2f1d1ecc0b88d9455bc69d89",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "listen",
+    "frames": 96,
+    "animated": 809,
+    "rotation_tracks": 630,
+    "worst": {
+      "rotation": {
+        "name": "船橹 1  •  sweep",
+        "type": "MESH",
+        "space": "漕舟   •   Main boat",
+        "rotation": [
+          6.98649,
+          17
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "漕舟   •   Main boat",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          0.05198,
+          2
+        ],
+        "shift": [
+          0.05034,
+          93
+        ],
+        "change": [
+          0.00145,
+          7
+        ],
+        "format": "rotation_euler"
+      },
+      "change": {
+        "name": "担头 · hanging load.011",
+        "type": "MESH",
+        "space": "挑夫  ·  373",
+        "rotation": [
+          1.15387,
+          13
+        ],
+        "shift": [
+          0.02136,
+          12
+        ],
+        "change": [
+          0.019,
+          16
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "loose": {
+    "key": [
+      "65964bd92e23564753287e04aed006a54830a78afe01fe642088772cfe165f5a",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "loose",
+    "frames": 120,
+    "animated": 806,
+    "rotation_tracks": 628,
+    "worst": {
+      "rotation": {
+        "name": "燕 3 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          22.79363,
+          98
+        ],
+        "shift": [
+          0.42781,
+          87
+        ],
+        "change": [
+          0.02891,
+          74
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "燕 4 · swallow",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          22.57298,
+          103
+        ],
+        "shift": [
+          0.43787,
+          116
+        ],
+        "change": [
+          0.02911,
+          80
+        ],
+        "format": "rotation_euler"
+      },
+      "change": {
+        "name": "半翅  ·  remnant",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          19.99382,
+          71
+        ],
+        "shift": [
+          0.1927,
+          71
+        ],
+        "change": [
+          0.1054,
+          64
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "fall": {
+    "key": [
+      "877c978a10a5bcf38d450963e8a1743e49033e59222cfd9ff4380fb37e24ca0a",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "fall",
+    "frames": 120,
+    "animated": 182,
+    "rotation_tracks": 97,
+    "worst": {
+      "rotation": {
+        "name": "失翼  ·  swallow kite",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          6.33674,
+          74
+        ],
+        "shift": [
+          0.32325,
+          2
+        ],
+        "change": [
+          0.05988,
+          95
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "摄影机  ·  fall",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          1.36664,
+          95
+        ],
+        "shift": [
+          0.35322,
+          2
+        ],
+        "change": [
+          0.05913,
+          95
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "水珠  ·  spray.023",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          0.0,
+          0
+        ],
+        "shift": [
+          0.09132,
+          106
+        ],
+        "change": [
+          0.09132,
+          106
+        ],
+        "format": null
+      }
+    },
+    "flags": []
+  },
+  "spot": {
+    "key": [
+      "8ea80f9b1d1a29d2a8271c49ee564379b08e63636cd65ed8efacdc67c5bcffe6",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "spot",
+    "frames": 96,
+    "animated": 34,
+    "rotation_tracks": 29,
+    "worst": {
+      "rotation": {
+        "name": "面 · scarf",
+        "type": "MESH",
+        "space": "船工  ·  爹  ·  024",
+        "rotation": [
+          3.16512,
+          24
+        ],
+        "shift": [
+          0.0113,
+          24
+        ],
+        "change": [
+          0.00141,
+          33
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  spot",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          2.46862,
+          23
+        ],
+        "shift": [
+          0.1236,
+          26
+        ],
+        "change": [
+          0.0245,
+          32
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "摄影机  ·  spot",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          2.46862,
+          23
+        ],
+        "shift": [
+          0.1236,
+          26
+        ],
+        "change": [
+          0.0245,
+          32
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "rescue": {
+    "key": [
+      "50fab02e4a61079c8a856121a0edfd220f05ceedf5259e42d9951b9d6ee28717",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "rescue",
+    "frames": 144,
+    "animated": 111,
+    "rotation_tracks": 29,
+    "worst": {
+      "rotation": {
+        "name": "失翼  ·  swallow kite",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          3.38594,
+          79
+        ],
+        "shift": [
+          0.07535,
+          61
+        ],
+        "change": [
+          0.01811,
+          43
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "水珠  ·  spray.060",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          0.0,
+          0
+        ],
+        "shift": [
+          0.22803,
+          123
+        ],
+        "change": [
+          0.22803,
+          123
+        ],
+        "format": null
+      },
+      "change": {
+        "name": "水珠  ·  spray.060",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          0.0,
+          0
+        ],
+        "shift": [
+          0.22803,
+          123
+        ],
+        "change": [
+          0.22803,
+          123
+        ],
+        "format": null
+      }
+    },
+    "flags": []
+  },
+  "recognize": {
+    "key": [
+      "a9a88d5b93d9f459ac282ff4bdbe27482c90fe87678002e09448381b9d0e5fab",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "recognize",
+    "frames": 120,
+    "animated": 19,
+    "rotation_tracks": 14,
+    "worst": {
+      "rotation": {
+        "name": "面 · scarf",
+        "type": "MESH",
+        "space": "船工  ·  爹  ·  024",
+        "rotation": [
+          3.58815,
+          106
+        ],
+        "shift": [
+          0.00692,
+          68
+        ],
+        "change": [
+          0.00083,
+          56
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "摄影机  ·  recognize",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          1.35958,
+          12
+        ],
+        "shift": [
+          0.05485,
+          9
+        ],
+        "change": [
+          0.00158,
+          83
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "交领与系带 · jacket.002",
+        "type": "MESH",
+        "space": "往来  ·  passerby  ·  2343",
+        "rotation": [
+          1.13335,
+          8
+        ],
+        "shift": [
+          0.01083,
+          23
+        ],
+        "change": [
+          0.0169,
+          19
+        ],
+        "format": "rotation_euler"
+      }
+    },
+    "flags": []
+  },
+  "patch": {
+    "key": [
+      "2ac08e09a433075b0e442b35cdb82b7942c5ba9e64f5e49116c43f12dd1bbc98",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "patch",
+    "frames": 144,
+    "animated": 7,
+    "rotation_tracks": 6,
+    "worst": {
+      "rotation": {
+        "name": "剪柄  ·  steel",
+        "type": "MESH",
+        "space": "剪刀  ·  spring shears",
+        "rotation": [
+          2.8046,
+          56
+        ],
+        "shift": [
+          0.0,
+          2
+        ],
+        "change": [
+          0.0,
+          2
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "摄影机  ·  patch",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          1.34435,
+          137
+        ],
+        "shift": [
+          0.02585,
+          137
+        ],
+        "change": [
+          0.00351,
+          34
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "摄影机  ·  patch",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          1.34435,
+          137
+        ],
+        "shift": [
+          0.02585,
+          137
+        ],
+        "change": [
+          0.00351,
+          34
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "sew": {
+    "key": [
+      "3cf9f58f48e953d67cff659dd11662675be28c68c27cca09d3799e982aad3f17",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "sew",
+    "frames": 120,
+    "animated": 9,
+    "rotation_tracks": 8,
+    "worst": {
+      "rotation": {
+        "name": "针  ·  fine sewing needle",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          24.14612,
+          54
+        ],
+        "shift": [
+          0.02335,
+          98
+        ],
+        "change": [
+          0.01075,
+          99
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "摄影机  ·  sew",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          1.06531,
+          95
+        ],
+        "shift": [
+          0.07088,
+          116
+        ],
+        "change": [
+          0.00662,
+          104
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "针  ·  fine sewing needle",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          24.14612,
+          54
+        ],
+        "shift": [
+          0.02335,
+          98
+        ],
+        "change": [
+          0.01075,
+          99
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "answer": {
+    "key": [
+      "f67485f1c9131c9a953e1f4d611f55b0fd63da34ccadfdc638174ca651536642",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "answer",
+    "frames": 168,
+    "animated": 51,
+    "rotation_tracks": 46,
+    "worst": {
+      "rotation": {
+        "name": "梨花  ·  blossom.019",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.36165,
+          3
+        ],
+        "shift": [
+          0.0239,
+          7
+        ],
+        "change": [
+          0.01575,
+          29
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "摄影机  ·  answer",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          2.09727,
+          122
+        ],
+        "shift": [
+          0.1139,
+          12
+        ],
+        "change": [
+          0.00541,
+          32
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "梨花  ·  blossom.011",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.04436,
+          24
+        ],
+        "shift": [
+          0.03636,
+          82
+        ],
+        "change": [
+          0.03101,
+          137
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "echo": {
+    "key": [
+      "f723de55a69340f22186bbf35831e0b32d3c96479f16a99493caa78e41d26772",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "echo",
+    "frames": 120,
+    "animated": 86,
+    "rotation_tracks": 74,
+    "worst": {
+      "rotation": {
+        "name": "轮与线  ·  wheel",
+        "type": "MESH",
+        "space": "小满的线轮  ·  reel",
+        "rotation": [
+          13.60903,
+          2
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "小满的线轮  ·  reel",
+        "type": "EMPTY",
+        "space": "小满  ·  915",
+        "rotation": [
+          7.78651,
+          98
+        ],
+        "shift": [
+          0.08399,
+          114
+        ],
+        "change": [
+          0.06376,
+          118
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "小满的线轮  ·  reel",
+        "type": "EMPTY",
+        "space": "小满  ·  915",
+        "rotation": [
+          7.78651,
+          98
+        ],
+        "shift": [
+          0.08399,
+          114
+        ],
+        "change": [
+          0.06376,
+          118
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "runhome": {
+    "key": [
+      "98c0725afe6dc4eb74ea44aea97e3987a5db5caf2ba48bae5a5b2fc0326e6164",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "runhome",
+    "frames": 120,
+    "animated": 141,
+    "rotation_tracks": 129,
+    "worst": {
+      "rotation": {
+        "name": "梨花  ·  blossom.072",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.74772,
+          119
+        ],
+        "shift": [
+          0.03543,
+          6
+        ],
+        "change": [
+          0.00934,
+          21
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "小满的线轮  ·  reel",
+        "type": "EMPTY",
+        "space": "小满  ·  915",
+        "rotation": [
+          2.48844,
+          58
+        ],
+        "shift": [
+          0.08451,
+          107
+        ],
+        "change": [
+          0.06383,
+          58
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "小满的线轮  ·  reel",
+        "type": "EMPTY",
+        "space": "小满  ·  915",
+        "rotation": [
+          2.48844,
+          58
+        ],
+        "shift": [
+          0.08451,
+          107
+        ],
+        "change": [
+          0.06383,
+          58
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "return": {
+    "key": [
+      "bc6b229e0ca226d2c7e2ec6b82ba6711324e32ba0e5c3661526a0d5e7188f41f",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "return",
+    "frames": 144,
+    "animated": 71,
+    "rotation_tracks": 63,
+    "worst": {
+      "rotation": {
+        "name": "梨花  ·  blossom.039",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.16733,
+          4
+        ],
+        "shift": [
+          0.03372,
+          36
+        ],
+        "change": [
+          0.01232,
+          61
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "摄影机  ·  return",
+        "type": "CAMERA",
+        "space": null,
+        "rotation": [
+          0.95717,
+          128
+        ],
+        "shift": [
+          0.06659,
+          137
+        ],
+        "change": [
+          0.00502,
+          114
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "梨花  ·  blossom.008",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.00722,
+          15
+        ],
+        "shift": [
+          0.03732,
+          48
+        ],
+        "change": [
+          0.03732,
+          49
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "embrace": {
+    "key": [
+      "bd6db8b1f8e2f983050f917e954a29450a541f649ab0fa82a98e77f588e92221",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "embrace",
+    "frames": 144,
+    "animated": 71,
+    "rotation_tracks": 63,
+    "worst": {
+      "rotation": {
+        "name": "梨花  ·  blossom.005",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          11.26187,
+          112
+        ],
+        "shift": [
+          0.03873,
+          103
+        ],
+        "change": [
+          0.00963,
+          117
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "小满  ·  915",
+        "type": "EMPTY",
+        "space": null,
+        "rotation": [
+          1.53865,
+          21
+        ],
+        "shift": [
+          0.0484,
+          2
+        ],
+        "change": [
+          0.01044,
+          23
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "梨花  ·  blossom",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          8.75515,
+          4
+        ],
+        "shift": [
+          0.0422,
+          4
+        ],
+        "change": [
+          0.03728,
+          9
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "blue": {
+    "key": [
+      "9e25cd628a79aa835bdefafed1e3f5b4ebb83008c1ce21a208e694cc920d2ad4",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "blue",
+    "frames": 96,
+    "animated": 42,
+    "rotation_tracks": 40,
+    "worst": {
+      "rotation": {
+        "name": "梨花  ·  blossom.019",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.36165,
+          3
+        ],
+        "shift": [
+          0.02408,
+          6
+        ],
+        "change": [
+          0.01664,
+          25
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "梨花  ·  blossom.003",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          9.9594,
+          28
+        ],
+        "shift": [
+          0.03624,
+          86
+        ],
+        "change": [
+          0.00966,
+          73
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "梨花  ·  blossom.018",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          10.20709,
+          3
+        ],
+        "shift": [
+          0.03158,
+          36
+        ],
+        "change": [
+          0.02987,
+          89
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "together": {
+    "key": [
+      "1be7e9d3de9b7a2489ba37d9e886dafa46b63dc6c0e23997a817d14d0302b145",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "together",
+    "frames": 144,
+    "animated": 292,
+    "rotation_tracks": 229,
+    "worst": {
+      "rotation": {
+        "name": "轮与线  ·  wheel",
+        "type": "MESH",
+        "space": "小满的线轮  ·  reel",
+        "rotation": [
+          17.52301,
+          39
+        ],
+        "shift": [
+          0.0,
+          0
+        ],
+        "change": [
+          0.0,
+          0
+        ],
+        "format": "rotation_euler"
+      },
+      "shift": {
+        "name": "短渡  ·  ferry",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          0.0925,
+          144
+        ],
+        "shift": [
+          0.05947,
+          93
+        ],
+        "change": [
+          0.0003,
+          42
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "梨花  ·  blossom.003",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          9.6971,
+          92
+        ],
+        "shift": [
+          0.03977,
+          104
+        ],
+        "change": [
+          0.03428,
+          109
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  },
+  "home": {
+    "key": [
+      "6db1b900258b15dc45a1a28c8058d6f79ba80ddeb9f9496d3b849830e20136dd",
+      "fdb4525fa84219405afc6bb111ee1c695af0449ccb1db73a1ea78123cc576b1a"
+    ],
+    "slug": "home",
+    "frames": 144,
+    "animated": 264,
+    "rotation_tracks": 201,
+    "worst": {
+      "rotation": {
+        "name": "燕  ·  silk and feather",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          24.73751,
+          42
+        ],
+        "shift": [
+          0.25567,
+          114
+        ],
+        "change": [
+          0.01471,
+          20
+        ],
+        "format": "rotation_quaternion"
+      },
+      "shift": {
+        "name": "燕  ·  silk and feather.001",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          13.36804,
+          54
+        ],
+        "shift": [
+          0.3615,
+          3
+        ],
+        "change": [
+          0.03402,
+          11
+        ],
+        "format": "rotation_quaternion"
+      },
+      "change": {
+        "name": "燕  ·  silk and feather.001",
+        "type": "MESH",
+        "space": null,
+        "rotation": [
+          13.36804,
+          54
+        ],
+        "shift": [
+          0.3615,
+          3
+        ],
+        "change": [
+          0.03402,
+          11
+        ],
+        "format": "rotation_quaternion"
+      }
+    },
+    "flags": []
+  }
+}

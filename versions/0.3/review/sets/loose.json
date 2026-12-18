@@ -1,0 +1,14 @@
+{
+  "shot": "loose",
+  "name": "纸燕过虹桥  ·  47  裂帛",
+  "order": 47,
+  "frames": 120,
+  "objects": 2381,
+  "actors": 259,
+  "meshes": 1729,
+  "vertices": 3297156,
+  "deformations": 603,
+  "limbs": {},
+  "external": [],
+  "sha256": "65964bd92e23564753287e04aed006a54830a78afe01fe642088772cfe165f5a"
+}

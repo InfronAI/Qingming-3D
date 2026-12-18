@@ -1,0 +1,273 @@
+{
+  "source": "93408f6fa33f59da5749950f710c71ec9f7ad89e3fd18420b2bf0576aebffbd6",
+  "signal": "d7f793fb8f99844b6cdcb552f183d64854ff29bce80803d4b70aac5ff86f0350",
+  "sample_rate": 48000,
+  "max_abs_offset_ms": 0.6667,
+  "minimum_contrast_db": 7.97,
+  "beats": [
+    {
+      "shot": "knock",
+      "beat": 1,
+      "time": 12.623,
+      "frame": 304,
+      "heard_only": false,
+      "sample": 605881,
+      "offset_samples": -23,
+      "attack_ms": -0.4792,
+      "first_frame_db_above_rest": 19.98
+    },
+    {
+      "shot": "knock",
+      "beat": 2,
+      "time": 13.343,
+      "frame": 321,
+      "heard_only": false,
+      "sample": 640438,
+      "offset_samples": -26,
+      "attack_ms": -0.5417,
+      "first_frame_db_above_rest": 18.83
+    },
+    {
+      "shot": "knock",
+      "beat": 3,
+      "time": 13.604,
+      "frame": 327,
+      "heard_only": false,
+      "sample": 652972,
+      "offset_samples": -20,
+      "attack_ms": -0.4167,
+      "first_frame_db_above_rest": 21.37
+    },
+    {
+      "shot": "knock",
+      "beat": 1,
+      "time": 14.674,
+      "frame": 353,
+      "heard_only": false,
+      "sample": 704349,
+      "offset_samples": -3,
+      "attack_ms": -0.0625,
+      "first_frame_db_above_rest": 21.35
+    },
+    {
+      "shot": "knock",
+      "beat": 2,
+      "time": 15.335,
+      "frame": 369,
+      "heard_only": false,
+      "sample": 736048,
+      "offset_samples": -32,
+      "attack_ms": -0.6667,
+      "first_frame_db_above_rest": 10.79
+    },
+    {
+      "shot": "knock",
+      "beat": 3,
+      "time": 15.611,
+      "frame": 376,
+      "heard_only": false,
+      "sample": 749302,
+      "offset_samples": -26,
+      "attack_ms": -0.5417,
+      "first_frame_db_above_rest": 14.53
+    },
+    {
+      "shot": "promise",
+      "beat": 1,
+      "time": 17.071,
+      "frame": 411,
+      "heard_only": false,
+      "sample": 819382,
+      "offset_samples": -26,
+      "attack_ms": -0.5417,
+      "first_frame_db_above_rest": 13.04
+    },
+    {
+      "shot": "promise",
+      "beat": 2,
+      "time": 17.769,
+      "frame": 427,
+      "heard_only": false,
+      "sample": 852882,
+      "offset_samples": -30,
+      "attack_ms": -0.625,
+      "first_frame_db_above_rest": 12.61
+    },
+    {
+      "shot": "promise",
+      "beat": 3,
+      "time": 18.054,
+      "frame": 434,
+      "heard_only": false,
+      "sample": 866567,
+      "offset_samples": -25,
+      "attack_ms": -0.5208,
+      "first_frame_db_above_rest": 13.69
+    },
+    {
+      "shot": "promise",
+      "beat": 1,
+      "time": 19.486,
+      "frame": 469,
+      "heard_only": false,
+      "sample": 935309,
+      "offset_samples": -19,
+      "attack_ms": -0.3958,
+      "first_frame_db_above_rest": 10.81
+    },
+    {
+      "shot": "promise",
+      "beat": 2,
+      "time": 20.199,
+      "frame": 486,
+      "heard_only": false,
+      "sample": 969521,
+      "offset_samples": -31,
+      "attack_ms": -0.6458,
+      "first_frame_db_above_rest": 9.17
+    },
+    {
+      "shot": "promise",
+      "beat": 3,
+      "time": 20.489,
+      "frame": 493,
+      "heard_only": false,
+      "sample": 983452,
+      "offset_samples": -20,
+      "attack_ms": -0.4167,
+      "first_frame_db_above_rest": 12.71
+    },
+    {
+      "shot": "listen",
+      "beat": 1,
+      "time": 198.181,
+      "frame": 4757,
+      "heard_only": false,
+      "sample": 9512661,
+      "offset_samples": -27,
+      "attack_ms": -0.5625,
+      "first_frame_db_above_rest": 22.3
+    },
+    {
+      "shot": "listen",
+      "beat": 2,
+      "time": 198.902,
+      "frame": 4775,
+      "heard_only": false,
+      "sample": 9547277,
+      "offset_samples": -19,
+      "attack_ms": -0.3958,
+      "first_frame_db_above_rest": 19.66
+    },
+    {
+      "shot": "listen",
+      "beat": 3,
+      "time": 199.183,
+      "frame": 4781,
+      "heard_only": false,
+      "sample": 9560756,
+      "offset_samples": -28,
+      "attack_ms": -0.5833,
+      "first_frame_db_above_rest": 20.45
+    },
+    {
+      "shot": "answer",
+      "beat": 1,
+      "time": 257.127,
+      "frame": 6172,
+      "heard_only": false,
+      "sample": 12342066,
+      "offset_samples": -30,
+      "attack_ms": -0.625,
+      "first_frame_db_above_rest": 15.32
+    },
+    {
+      "shot": "answer",
+      "beat": 2,
+      "time": 257.833,
+      "frame": 6189,
+      "heard_only": false,
+      "sample": 12375958,
+      "offset_samples": -26,
+      "attack_ms": -0.5417,
+      "first_frame_db_above_rest": 17.63
+    },
+    {
+      "shot": "answer",
+      "beat": 3,
+      "time": 258.102,
+      "frame": 6195,
+      "heard_only": false,
+      "sample": 12388877,
+      "offset_samples": -19,
+      "attack_ms": -0.3958,
+      "first_frame_db_above_rest": 16.89
+    },
+    {
+      "shot": "answer",
+      "beat": 1,
+      "time": 260.126,
+      "frame": 6244,
+      "heard_only": false,
+      "sample": 12486020,
+      "offset_samples": -28,
+      "attack_ms": -0.5833,
+      "first_frame_db_above_rest": 7.97
+    },
+    {
+      "shot": "answer",
+      "beat": 2,
+      "time": 260.833,
+      "frame": 6261,
+      "heard_only": false,
+      "sample": 12519952,
+      "offset_samples": -32,
+      "attack_ms": -0.6667,
+      "first_frame_db_above_rest": 8.35
+    },
+    {
+      "shot": "answer",
+      "beat": 3,
+      "time": 261.102,
+      "frame": 6267,
+      "heard_only": false,
+      "sample": 12532872,
+      "offset_samples": -24,
+      "attack_ms": -0.5,
+      "first_frame_db_above_rest": 14.17
+    },
+    {
+      "shot": "echo",
+      "beat": 1,
+      "time": 262.689,
+      "frame": 6306,
+      "heard_only": true,
+      "sample": 12609056,
+      "offset_samples": -16,
+      "attack_ms": -0.3333,
+      "first_frame_db_above_rest": 12.44
+    },
+    {
+      "shot": "echo",
+      "beat": 2,
+      "time": 263.398,
+      "frame": 6323,
+      "heard_only": true,
+      "sample": 12643078,
+      "offset_samples": -26,
+      "attack_ms": -0.5417,
+      "first_frame_db_above_rest": 14.86
+    },
+    {
+      "shot": "echo",
+      "beat": 3,
+      "time": 263.677,
+      "frame": 6329,
+      "heard_only": true,
+      "sample": 12656480,
+      "offset_samples": -16,
+      "attack_ms": -0.3333,
+      "first_frame_db_above_rest": 17.82
+    }
+  ]
+}

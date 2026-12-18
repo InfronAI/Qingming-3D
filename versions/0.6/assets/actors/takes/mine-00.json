@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "serena",
+    "text": "哥，今儿这面鼓，我自己卖。",
+    "instruct": "年轻女孩，清亮灵动的少女音，普通话，像在跟熟人说话。向哥哥宣布一件大事，得意又兴奋，强调自己。",
+    "seed": 162059874,
+    "temperature": 0.78
+  },
+  "seconds": 3.12,
+  "rate": 24000,
+  "elapsed": 4.794,
+  "hash": "4b530fbb78bc18fdc1418432a540a0bad1a57665b27bc554d61a200aaa40a17f"
+}

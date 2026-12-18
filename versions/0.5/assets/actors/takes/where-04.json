@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "ryan",
+    "text": "大哥，这包搁哪儿？",
+    "instruct": "年轻男人扛着行李，朝远处大声问一句，声音亮，嘈杂码头，语气自然。",
+    "seed": 227518289,
+    "temperature": 0.78
+  },
+  "seconds": 1.84,
+  "rate": 24000,
+  "elapsed": 3.007,
+  "hash": "6fe506cca26c5823272e5b5857906ac1edc86443ff13a126d1807768a4203ebe"
+}

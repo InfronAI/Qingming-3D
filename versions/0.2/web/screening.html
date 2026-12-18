@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{{title}} · 汴河 {{edition}}</title>
+<meta name="description" content="船到虹桥下，长桅还在半空。沿汴水看一条漕船过桥，对照《清明上河图》与立体模型。">
+<style>{{common.css}}
+{{screening.css}}</style>
+</head>
+<body id="top">
+<a class="skip" href="#shots">跳到镜头索引</a>
+<header class="wrap mast">
+  <a href="../../index.html" id="foyer" class="mark"><span class="stamp" aria-hidden="true">汴<br>河</span><strong>上河图</strong><span class="sub">三维影像　／　{{edition}}</span></a>
+  <nav aria-label="页面"><a href="#theatre" aria-current="page">观片</a><a href="research/index.html">读卷</a><a href="studio/index.html">模型</a><a href="#files">下载</a></nav>
+</header>
+<main>
+<section class="dark" id="theatre" aria-label="影片放映">
+ <div class="wrap stage">
+  <div class="screen">
+   <video id="film" aria-label="{{title}} · {{label}}" preload="metadata" playsinline controls src="{{video}}" poster="{{poster}}">请直接打开<a href="{{video}}">影片文件</a>。</video>
+   <div id="deck" hidden>
+    <output class="mono" id="clock" aria-label="分、秒、帧">00:00:00</output>
+    <div class="steps"><button id="prev" aria-label="上一帧" title="上一帧（←）">−1 帧</button><button id="next" aria-label="下一帧" title="下一帧（→）">＋1 帧</button></div>
+    <button aria-pressed="false" id="loop" title="循环当前镜头（L）">循环本镜</button>
+    <label><span class="sr">字幕语言</span><select id="lang" aria-label="字幕语言"><option value="off">字幕关</option><option value="zh">中文</option><option value="en">English</option></select></label>
+   </div>
+   <p id="fallback" hidden>浏览器未能加载影片。<a href="{{video}}" download>下载 MP4 播放 ↗</a></p>
+  </div>
+  <aside class="notes">
+   <p class="kicker">{{label}}　/　{{seconds}} 秒</p>
+   <h1>{{title}}</h1>
+   <p class="scope">{{detail}}</p>
+   <div id="shot-note" hidden>
+    <p class="kicker" id="where"></p>
+    <h2 id="name"></h2>
+    <p id="description"></p>
+    <nav><a id="origin"></a><a id="model">看此刻的船位 ↗</a></nav>
+   </div>
+   <noscript>桥上人探身投绳，桥下漕船落桅。<a href="{{video}}">直接播放{{label}} ↗</a></noscript>
+  </aside>
+ </div>
+</section>
+<div class="wrap">
+<section id="shots" hidden>
+ <div class="headline">
+  <div><p class="kicker">{{count}} 镜　／　{{seconds}} 秒</p><h2>一条船过虹桥</h2></div>
+  <p>点画面从这一镜看起。放映时按左右键逐帧看，按 L 循环本镜，按 C 切换中英字幕。每一镜都能回到宋本的对应位置。</p>
+ </div>
+ <div id="contact"></div>
+ <div id="sources"><span id="source-title"></span><nav id="refs" aria-label="本镜引用的图像、影像及文献"></nav></div>
+</section>
+<section id="files">
+ <div class="headline"><div><p class="kicker">放映资料　／　{{edition}}</p><h2>影片与原声</h2></div>
+ <p>这段过桥的故事取意于《清明上河图》。船的航迹、桅杆的落点和人物的应答是为影片设计的。<a href="studio/index.html#pass-31">转动模型看桥下 ↗</a></p></div>
+ <div class="archive">
+  <div><h3>放映与剪辑</h3>
+    <a href="{{video}}" download>{{label}} MP4 ↓</a>{{extra}}
+    <a href="output/shots.csv" download>镜头表 CSV ↓</a>
+    <a href="output/Rainbow-Bridge.edl" download>剪辑表 EDL ↓</a>
+  </div>
+  <div><h3>双语字幕</h3>
+    <a href="output/captions/Rainbow-Bridge.zh-Hans.srt" download>中文 SRT ↓</a>
+    <a href="output/captions/Rainbow-Bridge.en.srt" download>English SRT ↓</a>
+    <a href="output/captions/Rainbow-Bridge.zh-Hans.vtt" download>中文 WebVTT ↓</a>
+    <a href="output/captions/Rainbow-Bridge.en.vtt" download>English WebVTT ↓</a>
+  </div>
+  <div class="sound"><h3>《{{music}}》</h3><audio preload="none" controls aria-label="完整原声" src="{{wav}}"></audio>
+    <a href="{{wav}}" download>立体声混音 · 48 kHz / 24 bit ↓</a>
+    <details><summary>独立分轨 WAV</summary><div>{{stems}}</div></details>
+  </div>
+ </div>
+</section>
+<footer class="foot"><span>{{title}}　<span class="mono">{{edition}}</span></span>
+<nav><a href="research/index.html">读卷与影像</a><a href="studio/index.html">桥船工坊</a><a href="#top">回到放映 ↑</a></nav></footer>
+</div>
+</main>
+<script>const REEL={{data}};
+{{screening.js}}</script>
+</body>
+</html>

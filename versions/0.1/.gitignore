@@ -1,0 +1,12 @@
+.tools/
+__pycache__/
+*.blend1
+renders/
+*.log
+.DS_Store
+review/detail/
+*.partial.*
+*.blend[1-9]
+output/*.zip
+versions/
+output/*.mov

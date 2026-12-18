@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "aiden",
+    "text": "抓牢了！",
+    "instruct": "普通话，年轻的男声，一边使力一边短促有力地回答。",
+    "seed": 264913802,
+    "temperature": 0.78
+  },
+  "seconds": 0.72,
+  "rate": 24000,
+  "elapsed": 0.425,
+  "hash": "07246cf953e1c7fde9f08ac10ed3ae5251df7b55072466c1c6eade89fa8b5f66"
+}

@@ -1,0 +1,99 @@
+{
+  "frames": 7200,
+  "seconds": 300,
+  "rate": 24,
+  "shots": 54,
+  "chapters": [
+    [
+      "郊野行旅",
+      "On the outskirts",
+      0
+    ],
+    [
+      "汴河舟楫",
+      "Working the river",
+      52
+    ],
+    [
+      "虹桥一霎",
+      "Under Rainbow Bridge",
+      110
+    ],
+    [
+      "桥市沿街",
+      "From bridge to street",
+      180
+    ],
+    [
+      "城门内外",
+      "At the city gate",
+      220
+    ],
+    [
+      "汴京市井",
+      "Within the city",
+      258
+    ]
+  ],
+  "restored": {
+    "first": 2641,
+    "last": 4320,
+    "frames": 1680,
+    "shots": 16,
+    "identical_graded_inputs": true
+  },
+  "basis": {
+    "original": "0.2",
+    "restoration": "0.3",
+    "edit": "1dabfb140f82da5f11048fe8a8b1d6dfdb77927f619eb623be1759f03327e5c7",
+    "scene": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+    "source_changes": [
+      "production.json",
+      "src/build.py",
+      "src/deck.py",
+      "src/lens.py"
+    ],
+    "first": 2641,
+    "last": 4320
+  },
+  "movement": {
+    "sets": 39,
+    "tracks": 8111,
+    "rotations": 6830,
+    "offscreen": 3,
+    "visible_flags": 0
+  },
+  "reading": {
+    "song": 54,
+    "carts": 528,
+    "contacts": 74
+  },
+  "native": {
+    "output/Rainbow-Bridge.mp4": 50,
+    "output/Rainbow-Bridge.mov": 50,
+    "review/oars-in-motion.mp4": 11,
+    "review/oar-detail.mp4": 74,
+    "output/Qingming.mp4": 126,
+    "output/Qingming.mov": 126,
+    "output/Qingming-Share.mp4": 126,
+    "output/Qingming-Scroll.mp4": 126
+  },
+  "presented_per_browser": 150,
+  "manifests": {
+    "conform.json": "4b9675cb28f2b4b9b993515aea48a6b535599d33990dacb7ec3508d71308acf7",
+    "cinema.json": "828ba9a5b5c93f6245e68fef27d17b65d39087ad86ce6fb26783a9416996734b",
+    "negative.json": "483b7e080f9e8835059bb3e2b12ad7f93413e4c5df0cd397656948995395e29a",
+    "transfer.json": "97164d868ccd14df5a06f06e1e3d1eb46e1c294f8dfecf54448f4a73f3e240f8",
+    "reading-print.json": "c691819c48decbed70625bef4c5b268569bc6bf3bb8c75589b8eaac2525cf21d",
+    "playback.json": "65d7cebe2f93f9081c1bf055df3673cb55538334ca7f26ad4e02fa917a70f918",
+    "presented.json": "3e9ae76a0c8e4a0a788622df6044087c08ee94621e6a9e2f0e9789fab435300a",
+    "cart-motion.json": "af48d3308f468855f75d2ff9ad31f07c21423230a3c7c571346b206d7e0ebec2",
+    "feature-cut.json": "0d234b27e78d5fb0dbf2725ffd3e2f129ea168fa2ec9f9461bb1be226122688e",
+    "oar-registration.json": "cac95dea4f27e65eb8359aacd3a5b375628470a71c791cc97afeb7b184fd977c",
+    "oar-pixels.json": "dc5160f4a679e3406c105e3d47c397082fd51b9dd61996ab6f33e418f6e20a9d",
+    "sequence.json": "25be36f3da0a92afd6b29c4732c6037ae641319547a6cc6e5e741c35417b8974",
+    "edges.json": "a65ec4474d85cfc42f8fde252acb3f1ee5cf5cce84cd8104e071cd08638b70f0",
+    "edits.json": "9c5a0abec83889c92793d963634e465dbdcc30e8e491c568150d29df904955ec",
+    "score.json": "8d1a81e063b4589dca0ccf544afd7b1a737b2af30bfc65591c8483c1935cb7b7"
+  }
+}

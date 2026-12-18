@@ -1,0 +1,783 @@
+{
+  "feature": 7200,
+  "short": 1680,
+  "unique_exposures": 8184,
+  "total_rays": 40920,
+  "rays_per_exposure": 5,
+  "threshold_m": "min(0.35, focus_distance/3)",
+  "three_or_more_hits": 0,
+  "feature_shots": {
+    "skim": {
+      "key": "38aadd12914acd9ce01e934d94f204204944cfd18df9cd4fbe931836711e4841",
+      "shot": "skim",
+      "scene": "01-skim.blend",
+      "source": "ea995e3d7ef5b4327e2f45a9a8c674d8210dc031157d35f2725301e92a837c93",
+      "exposures": 144,
+      "points": 720,
+      "touches": 0,
+      "flagged": []
+    },
+    "willow": {
+      "key": "c9e99f6dcfd065fb187c172126446528cf69b76ecd2e3fcbf9ab6f0469e05e27",
+      "shot": "willow",
+      "scene": "02-willow.blend",
+      "source": "233ec49abff801cd3ff519315576070e762d139d2f3e8608543389640e433ff1",
+      "exposures": 144,
+      "points": 720,
+      "touches": 0,
+      "flagged": []
+    },
+    "knock": {
+      "key": "a0fe89c68f0c0429bea57350141d21b471c04f6dbfd25504cbd0e594e81806df",
+      "shot": "knock",
+      "scene": "03-knock.blend",
+      "source": "681fe89ad077e18499d5a862dadbf0e15a4fc9f0e6a3b8ac47f091c8fa8fcf13",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "promise": {
+      "key": "6836bc8930610054cb2ff554ea9f7e0a1679c90d0124df6f4d606c48200dbc34",
+      "shot": "promise",
+      "scene": "04-promise.blend",
+      "source": "f42f608f27b31050c22d50771b545fffa849cc621c4f72f77cdf31621be29851",
+      "exposures": 144,
+      "points": 720,
+      "touches": 0,
+      "flagged": []
+    },
+    "sign": {
+      "key": "85ae0ebc5061e431f4cb980cfed5c15745473f251d2528e9c80d2ff69a1f79fe",
+      "shot": "sign",
+      "scene": "05-sign.blend",
+      "source": "19e29c53ab3748e4fbb0e7cc566a4b207c3ae0c476d3e113081a6e8d59ad4f34",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "rush": {
+      "key": "8e3fbca0a2bf1aa86d1da69d16ee283eac3464c8366b61ee55f46c4345cface2",
+      "shot": "rush",
+      "scene": "06-rush.blend",
+      "source": "a44e14ca9c7134b6fe311ec0e08daaa9c6e67472bb39099b4eda07909692ad7e",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "shop": {
+      "key": "b9ba17e41a87eef00c95997d45cd1b2cebec977680e59671ac60d93c0f693b10",
+      "shot": "shop",
+      "scene": "07-shop.blend",
+      "source": "0638ac2ca91bb1b53ba5e1f2af70becd2109aff517259926faca7e29c9807ae0",
+      "exposures": 144,
+      "points": 720,
+      "touches": 0,
+      "flagged": []
+    },
+    "ribs": {
+      "key": "56110613419ca3421134eb35cf3cf7b27e5413feb6fdec4ff0a219fd7eb1f326",
+      "shot": "ribs",
+      "scene": "08-ribs.blend",
+      "source": "bad51dd3d0f2c6af3aff7e699488a5647d0fa4de2ff706054bc748c01addc034",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "brush": {
+      "key": "c684d696f9bf5884d944430c32984f8010813d19db4bde122f1094ca5c4c5b1e",
+      "shot": "brush",
+      "scene": "09-brush.blend",
+      "source": "ad3eef21390b02f2af7615840a0535c35838a1927bd5cd3aacae183f87c15d14",
+      "exposures": 168,
+      "points": 840,
+      "touches": 0,
+      "flagged": []
+    },
+    "tails": {
+      "key": "a72991a7271a543b01b0f98e1be2afdcbb740784c7d964eb9acfa16260661bbf",
+      "shot": "tails",
+      "scene": "10-tails.blend",
+      "source": "e9b5d5e362c218020f360e7616a383c67b7f7755a9b2df8a5066b8ad43c2efef",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "reveal": {
+      "key": "3b103efac85f12e80fa4d1a3fb2d20b0697eb246997cc6abb85042b430c8bf94",
+      "shot": "reveal",
+      "scene": "11-reveal.blend",
+      "source": "7e6a2691c2b77884f75a74f1e3010097448683688fbcb7ecbc92ad7ec5331915",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "carry": {
+      "key": "8e3fa57507811a3eed3260eabaa8a6d2e6d7b84f8aaddcd33db4690faffec523",
+      "shot": "carry",
+      "scene": "12-carry.blend",
+      "source": "aac42cb501217e4278a19209a53e90b2cbb28c9aba73b4170f1dbe98f38ec345",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "launch": {
+      "key": "e02a4269d3f30f654ea9686a9df27f583983a2cdb33161b3a1e2e53a1d0bbcd9",
+      "shot": "launch",
+      "scene": "13-launch.blend",
+      "source": "da67c252094faa09e33795c116d7f8f3dee407721cc4699e6050e2f03f5a9469",
+      "exposures": 144,
+      "points": 720,
+      "touches": 0,
+      "flagged": []
+    },
+    "reel": {
+      "key": "232e7920043d16536f3c1d6a48fd7858c1b45cbfbaa6510400c506fa237b6c9d",
+      "shot": "reel",
+      "scene": "14-reel.blend",
+      "source": "d3eaabfc17df1dc69feeb75a836b4565f9debbc320e7d70d9b6824b8f2708785",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "wind": {
+      "key": "03d3c6ed45eefa88ca75a56af43c4b59b6f3f4627df2d44565f1abee80c08deb",
+      "shot": "wind",
+      "scene": "15-wind.blend",
+      "source": "6fb3579ad12ac302146b9784f91704d3f83e8288175a5ffb4874429b80c2a63c",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "aloft": {
+      "key": "9eb5c56eebc93ee1fd285399e49463617d7c32945880ffa7aa60bb5b8d0c4d05",
+      "shot": "aloft",
+      "scene": "16-aloft.blend",
+      "source": "25fc604c3c528406ba88cfcdf337b660d1cb83ef46d1b3aba4df6e62116ca711",
+      "exposures": 144,
+      "points": 720,
+      "touches": 0,
+      "flagged": []
+    },
+    "scan": {
+      "key": "c417c2a94f478071ea2f7d9563ccadb9feac247058a52e337d51d3e1fadae9f7",
+      "shot": "scan",
+      "scene": "17-scan.blend",
+      "source": "58f84d5f47c5d40fa7b0a3ec867af755d14b3e616cb379b1098fe18bc8ca45be",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "higher": {
+      "key": "1b9c064d8339461b3755d30b3713ee8a058ec01af7fd0bd601fad898623c1bd8",
+      "shot": "higher",
+      "scene": "18-higher.blend",
+      "source": "4839d8f06151e7f972658a3ee6d12bdccad4e9a97fc60eaa9d97c1fcaa1c4bb4",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "gust": {
+      "key": "20a8ccc34cc224fa0686cfbc06bf60c1fac220f45f67a35e9b94f2cae099f3dc",
+      "shot": "gust",
+      "scene": "19-gust.blend",
+      "source": "b090d3fd69169e655ecb1884e0eedb8d625aae4bd39a718a827f9004fbd0ef95",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "strain": {
+      "key": "fd906c10176db272d519e487b2e3209fcbb11c68159cba5460a303de91b30d9c",
+      "shot": "strain",
+      "scene": "20-strain.blend",
+      "source": "ba35cb6212b1542fcf625bfaefd7fdf076a2e7f8d6a233508cf12be4e1eab6a0",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "snap": {
+      "key": "31bddae0494571eb5f11ae0be4d8b5b04fb50d620c16a1f8d2668b7df9320cc7",
+      "shot": "snap",
+      "scene": "21-snap.blend",
+      "source": "1fa9d9bbec810c264f0f8e651e5862300e6a8c3d0d5b5ff61ccf4b95dfa6be2a",
+      "exposures": 72,
+      "points": 360,
+      "touches": 0,
+      "flagged": []
+    },
+    "escape": {
+      "key": "39e87ffa764c5fed9167d1bd50b1e41d62569a96b58458c13804f5ccbc84c1cf",
+      "shot": "escape",
+      "scene": "22-escape.blend",
+      "source": "d2c0ceb8d98c12e4a16348fa63babd3a5236fc011c9b004ea64952c25cad7df3",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "pursuit": {
+      "key": "f67f0b832ae667369d213e063353e2ac773b553c422e1b414e0f672e78f1fd8c",
+      "shot": "pursuit",
+      "scene": "23-pursuit.blend",
+      "source": "a83c8b44044bfaefb224c1d07781f43ff376e6a6c7ea335794cd39a725114809",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "spill": {
+      "key": "e07e393bbd94d68827b512cc1dfb7c6f407cada4018232d5eb84225fc3d366b5",
+      "shot": "spill",
+      "scene": "24-spill.blend",
+      "source": "0d4c474291e5db71159b9ac3bb0fd7c21300d2f2e802663dd31b357803662152",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "choice": {
+      "key": "d91b26e5288669357589a078a5e9f93c109e23081025465a6c2e7d02cab5fff7",
+      "shot": "choice",
+      "scene": "25-choice.blend",
+      "source": "0b3f3dc7d11d5c12eb49d05fea1316b217091b7d1d893b496c157a6c2f6f6e95",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "caught": {
+      "key": "8c5fdf222a7e1853b4ccee995e03f9cb749b9e32aeec4d5e2612501705639dee",
+      "shot": "caught",
+      "scene": "26-caught.blend",
+      "source": "18f8a5c33a16d3907c4db68b4affd51895acd8fc429f180c1a0a789bfd56b5c9",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "find": {
+      "key": "235cb36925db77e2339b52e3b6a2304c3e444a21c657de31f023b7c640a9021c",
+      "shot": "find",
+      "scene": "27-find.blend",
+      "source": "8584ea76778861660cae3c9e5246ecd436fb73cb4e44db71e5a6ddd33d600fcb",
+      "exposures": 144,
+      "points": 720,
+      "touches": 0,
+      "flagged": []
+    },
+    "reach": {
+      "key": "2103232427dfad6e08a739a00899819264b0734fbf14e712156044f395cdad2e",
+      "shot": "reach",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 144,
+      "points": 720,
+      "touches": 0,
+      "flagged": []
+    },
+    "tow": {
+      "key": "1f8110e494cbeba0ec88082b52d8e5aa8a95bbafd4c570557cea8c7d94c3ea20",
+      "shot": "tow",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "hull": {
+      "key": "d6d8008aea64145d0184a4ef594ac6b3c72cca3a2d5d1fa5f8f5351fc8f9f036",
+      "shot": "hull",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "street": {
+      "key": "1c526fe96f757fb9b468330d3eb6c56e2c3b1c2ba7f41b9868a152cc392c7784",
+      "shot": "street",
+      "scene": "Continuity.blend",
+      "source": "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "call": {
+      "key": "4a21ae04331c0a449d453da1e434bca30241e0bd0e12dafa5e1313324548239f",
+      "shot": "call",
+      "scene": "32-call.blend",
+      "source": "fc259172815f8fa56a09b431e7b2b9cc84ab717934b2af19fd6480c123d188c3",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "look": {
+      "key": "75dce9158f6b01c2c8525df1e51691c7ca4c7690cc7e2e6765d24372a4caac0f",
+      "shot": "look",
+      "scene": "Continuity.blend",
+      "source": "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "bow": {
+      "key": "1d1b33636601bbbc8021c176101f6fc17c52ed00e4113bab40cdebcc7a36d807",
+      "shot": "bow",
+      "scene": "Continuity.blend",
+      "source": "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "coil": {
+      "key": "9c05f62812b9d99f7f340e09929298306d1c709b52dc07f110b5f41438b3322f",
+      "shot": "coil",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 72,
+      "points": 360,
+      "touches": 0,
+      "flagged": []
+    },
+    "scroll": {
+      "key": "930484efbf8e821460e0dca8428b2f96411c724484414729a307bd294b5e13c4",
+      "shot": "scroll",
+      "scene": "Continuity.blend",
+      "source": "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "purchase": {
+      "key": "80f4057780903b483c3970a1077210a7e1a257c7d1465c42a8c786ed18ab0537",
+      "shot": "purchase",
+      "scene": "37-purchase.blend",
+      "source": "25f7eacecfec20a2ce6c1f12de0c7bd83681ce1436ac4a3a6c4590c001fddd51",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "haul": {
+      "key": "655971ebcee44e0b950bb02cf01f1a4238163d98b38b5826b6a3b9a95b841d18",
+      "shot": "haul",
+      "scene": "Continuity.blend",
+      "source": "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "step": {
+      "key": "3bc81589351477ded16e5f322a39a035c73a77d72caa714ae7e028a0e6aef838",
+      "shot": "step",
+      "scene": "Continuity.blend",
+      "source": "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "align": {
+      "key": "64f1d0f145403175d0d2205ed72d00d6a0cbb41e8194ef708fb66cb1630a63e4",
+      "shot": "align",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "belly": {
+      "key": "a4bad562c0034ba038b37f87dd153bbf23d6fe356e5637dfc8e747b338b5582b",
+      "shot": "belly",
+      "scene": "Continuity.blend",
+      "source": "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "listen": {
+      "key": "29e1bca0d60a0480d1c1014bb0b8e1e8ad09646e3a8512994971cac201421eeb",
+      "shot": "listen",
+      "scene": "42-listen.blend",
+      "source": "24b67011b90c3ccd108485bd5332f8f8a762d9ac2f1d1ecc0b88d9455bc69d89",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "out": {
+      "key": "ebba85d667aade57a77041a16248a5e61b208073604ffa483f6d050a8f43c1fb",
+      "shot": "out",
+      "scene": "Continuity.blend",
+      "source": "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "relief": {
+      "key": "5de5651b3869254cb945319f43932b8e41e6f69d7fcd0316c719108073f16b06",
+      "shot": "relief",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "wake": {
+      "key": "44be552a133451d34a5712f2f9fac89584725a1e21e8b0dd03cd4e092bf94c1e",
+      "shot": "wake",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "part": {
+      "key": "60242984686bcf50169c6fb6c119bb27113afa8c601dbf905d42f1e38f2ac87d",
+      "shot": "part",
+      "scene": "Continuity.blend",
+      "source": "99659b6ed7c310edf55dac7da812d4d500d81b6b6e8b0676db30073db84472d9",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "loose": {
+      "key": "b21a59b9220585c589f0665d21558d8f25fc59f6c7a74cde08e8461f906b33f5",
+      "shot": "loose",
+      "scene": "47-loose.blend",
+      "source": "65964bd92e23564753287e04aed006a54830a78afe01fe642088772cfe165f5a",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "fall": {
+      "key": "c53770fd5a11f2fab123ba08b53a39925626af49864d3553ceaa3a7ed2bc0299",
+      "shot": "fall",
+      "scene": "48-fall.blend",
+      "source": "877c978a10a5bcf38d450963e8a1743e49033e59222cfd9ff4380fb37e24ca0a",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "spot": {
+      "key": "4d5a77f251474f655656d4c975a5d4d3d65acfed4e1de3ae6b10cbdcd3ce0dc3",
+      "shot": "spot",
+      "scene": "49-spot.blend",
+      "source": "8ea80f9b1d1a29d2a8271c49ee564379b08e63636cd65ed8efacdc67c5bcffe6",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "rescue": {
+      "key": "7063d65ccbbd0b022adb4685f619bd3f4183e406769d0d7e9b8624d02e0d2308",
+      "shot": "rescue",
+      "scene": "50-rescue.blend",
+      "source": "50fab02e4a61079c8a856121a0edfd220f05ceedf5259e42d9951b9d6ee28717",
+      "exposures": 144,
+      "points": 720,
+      "touches": 0,
+      "flagged": []
+    },
+    "recognize": {
+      "key": "338bb06e6cc03318e9fe1d8c48700d0243b2cf01f0eb9eb1364188a1aac6d200",
+      "shot": "recognize",
+      "scene": "51-recognize.blend",
+      "source": "a9a88d5b93d9f459ac282ff4bdbe27482c90fe87678002e09448381b9d0e5fab",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "patch": {
+      "key": "9e60e78b725e442c5e39adeb91b29530d1bfc31b20c346a42cc322584c926492",
+      "shot": "patch",
+      "scene": "52-patch.blend",
+      "source": "2ac08e09a433075b0e442b35cdb82b7942c5ba9e64f5e49116c43f12dd1bbc98",
+      "exposures": 144,
+      "points": 720,
+      "touches": 0,
+      "flagged": []
+    },
+    "sew": {
+      "key": "96677c02975d5d070b88cbd50fdd33424c4d7b66a410f1595bc089781c29ac44",
+      "shot": "sew",
+      "scene": "53-sew.blend",
+      "source": "3cf9f58f48e953d67cff659dd11662675be28c68c27cca09d3799e982aad3f17",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "answer": {
+      "key": "e6befd3f44d85bf50608d438f222447f522291285a9cb435cb46f079db107cd6",
+      "shot": "answer",
+      "scene": "54-answer.blend",
+      "source": "f67485f1c9131c9a953e1f4d611f55b0fd63da34ccadfdc638174ca651536642",
+      "exposures": 168,
+      "points": 840,
+      "touches": 0,
+      "flagged": []
+    },
+    "echo": {
+      "key": "dbb832be40f6c896d771135d7fb66d5836146ffd904dd21f6f7cac7f43d56ae4",
+      "shot": "echo",
+      "scene": "55-echo.blend",
+      "source": "f723de55a69340f22186bbf35831e0b32d3c96479f16a99493caa78e41d26772",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "runhome": {
+      "key": "d934b6a4133c769f57ee08df41ed0d68573b0bc6db4139fdd0ad141155aeefc8",
+      "shot": "runhome",
+      "scene": "56-runhome.blend",
+      "source": "98c0725afe6dc4eb74ea44aea97e3987a5db5caf2ba48bae5a5b2fc0326e6164",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "return": {
+      "key": "971126baf6a33b1b87a26a33089c466d451f632e84b462301211ca8175ebf09f",
+      "shot": "return",
+      "scene": "57-return.blend",
+      "source": "bc6b229e0ca226d2c7e2ec6b82ba6711324e32ba0e5c3661526a0d5e7188f41f",
+      "exposures": 144,
+      "points": 720,
+      "touches": 0,
+      "flagged": []
+    },
+    "embrace": {
+      "key": "6fa68ca2bbcda90eb664ae1cfb81321bcbbdd06d2308b78eff4c5af60e57aa89",
+      "shot": "embrace",
+      "scene": "58-embrace.blend",
+      "source": "bd6db8b1f8e2f983050f917e954a29450a541f649ab0fa82a98e77f588e92221",
+      "exposures": 144,
+      "points": 720,
+      "touches": 0,
+      "flagged": []
+    },
+    "blue": {
+      "key": "b0d0fb882d84fd4118a06216b8fdfaa53007e0dbf31fdf0a43f88efc43502a21",
+      "shot": "blue",
+      "scene": "59-blue.blend",
+      "source": "9e25cd628a79aa835bdefafed1e3f5b4ebb83008c1ce21a208e694cc920d2ad4",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "together": {
+      "key": "75f94cb7e44aa7acbaca970450005a4336f36894d2eae4d5211e3327891b10bc",
+      "shot": "together",
+      "scene": "60-together.blend",
+      "source": "1be7e9d3de9b7a2489ba37d9e886dafa46b63dc6c0e23997a817d14d0302b145",
+      "exposures": 144,
+      "points": 720,
+      "touches": 0,
+      "flagged": []
+    },
+    "home": {
+      "key": "0ec79cb7bab1ec3fcd1cb5ba08cae52ac9dadb8e0fd05b5a2815d878601a3f6a",
+      "shot": "home",
+      "scene": "61-home.blend",
+      "source": "6db1b900258b15dc45a1a28c8058d6f79ba80ddeb9f9496d3b849830e20136dd",
+      "exposures": 144,
+      "points": 720,
+      "touches": 0,
+      "flagged": []
+    }
+  },
+  "short_shots": {
+    "reach": {
+      "key": "2103232427dfad6e08a739a00899819264b0734fbf14e712156044f395cdad2e",
+      "shot": "reach",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 144,
+      "points": 720,
+      "touches": 0,
+      "flagged": []
+    },
+    "tow": {
+      "key": "1f8110e494cbeba0ec88082b52d8e5aa8a95bbafd4c570557cea8c7d94c3ea20",
+      "shot": "tow",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "hull": {
+      "key": "d6d8008aea64145d0184a4ef594ac6b3c72cca3a2d5d1fa5f8f5351fc8f9f036",
+      "shot": "hull",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "street": {
+      "key": "36be966e436f705560302f6b6d586e6cee5c6027f66951bbec7b03b6c85d2917",
+      "shot": "street",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "look": {
+      "key": "ea04870ffaf2657ec3f9812b3d5dd999e8ed721990996981f6cdd0db6a8205bd",
+      "shot": "look",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "bow": {
+      "key": "7402cd6f5eb9a70456e7395ebf493e8e73d928637a309b01f468498ec7e10b09",
+      "shot": "bow",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "coil": {
+      "key": "9c05f62812b9d99f7f340e09929298306d1c709b52dc07f110b5f41438b3322f",
+      "shot": "coil",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 72,
+      "points": 360,
+      "touches": 0,
+      "flagged": []
+    },
+    "scroll": {
+      "key": "3fc966cce8cc8959a4fa5427e02ed394bbf55c87f2b999195d72a880d06f21a1",
+      "shot": "scroll",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "haul": {
+      "key": "32e518f69233113a9fc627b0be103c4dfcfbebde765aecc28b7ebb413c54931a",
+      "shot": "haul",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "step": {
+      "key": "57fbbedac2d1a03b91356b781cb5193e1c99fbba17bb4c97a58bd9f2f6217323",
+      "shot": "step",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "align": {
+      "key": "64f1d0f145403175d0d2205ed72d00d6a0cbb41e8194ef708fb66cb1630a63e4",
+      "shot": "align",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "belly": {
+      "key": "591de916eee5f8871e3853363ee008e65a229eb6b451163a388d72caf1a32782",
+      "shot": "belly",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "out": {
+      "key": "8a81953da999b9c2a190432be32c1d5ac89c149f45f094deb40515319d1a2801",
+      "shot": "out",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    },
+    "relief": {
+      "key": "5de5651b3869254cb945319f43932b8e41e6f69d7fcd0316c719108073f16b06",
+      "shot": "relief",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "wake": {
+      "key": "44be552a133451d34a5712f2f9fac89584725a1e21e8b0dd03cd4e092bf94c1e",
+      "shot": "wake",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 96,
+      "points": 480,
+      "touches": 0,
+      "flagged": []
+    },
+    "part": {
+      "key": "bc78d1c1dd432992c4de36e99a368de3bf95cbebbeb6540e54f4aed2117ca703",
+      "shot": "part",
+      "scene": "Crossing.blend",
+      "source": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+      "exposures": 120,
+      "points": 600,
+      "touches": 0,
+      "flagged": []
+    }
+  }
+}

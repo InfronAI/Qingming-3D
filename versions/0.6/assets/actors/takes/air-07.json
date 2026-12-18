@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "vivian",
+    "text": "爹，你漏气了！",
+    "instruct": "清脆自然的小男孩，语速稍快，笑着说。",
+    "seed": 207673843,
+    "temperature": 0.95
+  },
+  "seconds": 2.0,
+  "rate": 24000,
+  "elapsed": 0.943,
+  "hash": "7c0a6d02b9875fdf68796c1f99de3c9d754986f27ce19aba0c46dcc3753999e5"
+}

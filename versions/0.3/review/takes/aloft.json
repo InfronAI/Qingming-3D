@@ -1,0 +1,903 @@
+{
+  "uid": "ef009bf47cd2386e05a972ca08542e272fc7d5a9d3f256ea0fcbc959c2815258",
+  "slug": "aloft",
+  "source": {
+    "file": "16-aloft.blend",
+    "scene_sha256": "25fc604c3c528406ba88cfcdf337b660d1cb83ef46d1b3aba4df6e62116ca711",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 1,
+  "last": 144,
+  "frames": 144,
+  "seconds": 182.964,
+  "bytes": 412273945,
+  "sha256": "a3478cb13ad2764c9516b2311589e669939a1a0757bc12b1328e6dc382bdd710",
+  "decoded_sha256": "9b0a28fd5ee453ead45c05dca852545b486906b556bdc75aa6ce878734beb808",
+  "exposures": [
+    {
+      "frame": 1,
+      "hash": "3375885274638b0af392b9eebf2d94da0631367ce56ee28637ded4edaca1d873",
+      "time": 1.246,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 2,
+      "hash": "e60d501181e29fcd679b796f7946cfe520b9f4aeba2d8b1c2a400b50c0dfe108",
+      "time": 0.964,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 3,
+      "hash": "8e59682de822664002cc27a346f649b57d38f384da0bc51b9488304611dcb140",
+      "time": 0.882,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 4,
+      "hash": "c9cfc75501c966061068f860000c3f77501850f47a941222689ff16e83c5d4c2",
+      "time": 0.901,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 5,
+      "hash": "54807ee365d3977f5df62d1fa2c2b8e42666650c2eed4431174ba04e522e47ab",
+      "time": 0.876,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 6,
+      "hash": "f4daa01f78bb3dfed6ee45a181ed91468ba82fe6a6a897946bcbc08b3b8d1525",
+      "time": 0.88,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 7,
+      "hash": "4fc9f76fbada11749a58ac2ac3bdb3e2d3514a4784906fed1294e87701870d2d",
+      "time": 0.863,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 8,
+      "hash": "2f16e303a8b55770af85a9cb4122bda7920c18ebf12d9fdfd2a7a1a49f1d3305",
+      "time": 0.856,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 9,
+      "hash": "1895f6fa7086e48e630d1726cbd5b39cd432b81c5bcb135d13df99bc8548349d",
+      "time": 0.855,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 10,
+      "hash": "6b725687ed35ec6fb01e1acc209add8091c5c54fa1eaf8ef02eeec8da55d5c69",
+      "time": 0.863,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 11,
+      "hash": "a157dbd9bdbad645ca2d7ceecb8f2fac4be92f73086f7a0430dac5154d6daef7",
+      "time": 0.859,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 12,
+      "hash": "64d3b0e6e23f3fbea91b55435fb5048b7c7bd6115b9a7ebb7eb742e73af6cad8",
+      "time": 0.849,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 13,
+      "hash": "46cf49550637e586b9fc271061e45bced9da02e99848d2f49efaa590a44b304f",
+      "time": 0.845,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 14,
+      "hash": "79ac4995a520a3905f05ce2b151af9b6bfe6b7b38c25fed2934d507da3695872",
+      "time": 0.847,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 15,
+      "hash": "4e450307bb4bb236c8c59621d06b640c3eca78adddef7231999e57f9decd1303",
+      "time": 0.836,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 16,
+      "hash": "c5fe7f9f023103e8ce68cdb049aeb429ea5bddf2f473de4b69f2b42cf749a951",
+      "time": 0.85,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 17,
+      "hash": "c279a1e211ec6f9b176bad81bc2b5c04147c8aa8ef0f5c2a1a2e5972bebd78bf",
+      "time": 0.848,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 18,
+      "hash": "0603db40bf0e3973bd42b2e712a866be366db516dcd03da115cca9e8fa72b144",
+      "time": 0.837,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 19,
+      "hash": "8fcfb813826d778e349ce47c4c3c03044bbdc42da2adb0a960ae662904d8ba00",
+      "time": 0.841,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 20,
+      "hash": "43e554d458b1e93a9cbd6d269558fc4d23938278efd54b00762cd93851e7b018",
+      "time": 0.834,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 21,
+      "hash": "cc512c3197db819a55580151fdd65d4f61ffe7b0f0a9082c17059e93291568b3",
+      "time": 0.822,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 22,
+      "hash": "538677070136b137e82baaff106d95549a2f72e35304384152d7075f4f09370d",
+      "time": 0.877,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 23,
+      "hash": "7e7dfa55cc9d7b25f344d30c9d2c6e53037aba18dd5e8e9afdc89dd5ba3b3856",
+      "time": 0.855,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 24,
+      "hash": "13bf600cb6a566a5bdfb42c35ed8743b6e3f4109bcf8d23c7f22e6a5aa370d01",
+      "time": 0.894,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 25,
+      "hash": "7ec4197a1e5a427d22c3a094ac9d698cb4c39a35900146d38fa2f0b3a1a0c42f",
+      "time": 0.852,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 26,
+      "hash": "98f157eebaf3dbe656675239bafc7744afb2fb5f05568032ff010d83216a9e38",
+      "time": 0.848,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 27,
+      "hash": "2b6948322015e3a8b4f579c8712e3edc1d1a0ea5f7b3216d7c23a602a458f9e3",
+      "time": 0.844,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 28,
+      "hash": "2b083f3a03f31d6162e3fef89f401ecf048a6c9af09a4dfdac154a9d53255bc9",
+      "time": 0.861,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 29,
+      "hash": "a81617ec82116afd7d0d1472f73022a242289118c9d97bfc67dfb74439709fdf",
+      "time": 0.876,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 30,
+      "hash": "c34d85979a536067532f9d53dbc29fd04c451cc24fc3494fc6fe74dd774ed740",
+      "time": 0.878,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 31,
+      "hash": "c11f98a231ee0839802ed93241cbbb3a163f03cc9ac9fdb5335e01adcd6e2928",
+      "time": 0.868,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 32,
+      "hash": "8425329cb22d447c667978b83968346b08ba49e2a1773a0436312d818ee12e92",
+      "time": 0.856,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 33,
+      "hash": "4235b615d72316bd9b3e9e6b071daf6770e3b718bb0f2817580cce63869cba40",
+      "time": 0.865,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 34,
+      "hash": "315c334ce2bdceef7fbabd30a670943eb893236f27968c767c7568f66b5408bb",
+      "time": 0.917,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 35,
+      "hash": "bca4891ae0b2188d106971675b6664316025ffd14523d6dfd07c353090b6c503",
+      "time": 0.895,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 36,
+      "hash": "a513ab57ecb7cba3c9414bed4db0e6191458f9e3dc3c18971cd01ecc2f59d620",
+      "time": 0.949,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 37,
+      "hash": "f5bb456a134933db7b1099a00535e4c4d03b7fe50e654fa073ebffea66e76f8b",
+      "time": 0.925,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 38,
+      "hash": "1023d05da69cc5d598abc5dd049666f1300cdc654da5fa5d9439957b3a592a99",
+      "time": 0.886,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 39,
+      "hash": "59c6453684d6140fcf285c7fda9a7846b78118cb7aef2c28a60fbb536d616d54",
+      "time": 0.892,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 40,
+      "hash": "acbf7c468ede6f945b845618a8a81e6b5bddcf9fde68216a2527012f252f4364",
+      "time": 0.907,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 41,
+      "hash": "44ef8efa0fdc70607a0e71672543cd3c2cb998ab21609f162284f87b3ed7144b",
+      "time": 0.9,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 42,
+      "hash": "f2ac7b30724df3fcfc194e1098810fe8945dc5e17db7cba72c44870dff1709af",
+      "time": 0.907,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 43,
+      "hash": "bf85720cb4dc532be51f3efa7ce6e0cd2885aefb6fd6e60b463ac31e15f5a11d",
+      "time": 0.891,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 44,
+      "hash": "691fa5cf937569b2c4ed862060809a9ef8b76f2edda66eae4e5daa13191c4f07",
+      "time": 0.931,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 45,
+      "hash": "6441c49e30ad08bb9d53cccd0dd6c5feca8085d1442ea53a3b710cb6ac39a639",
+      "time": 0.91,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 46,
+      "hash": "f74e5dfc87cdef1c91c6c4dc81ae768b69f16ee646ccfe0c8db034b331ab7d91",
+      "time": 0.916,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 47,
+      "hash": "7a928cc177672c02bf6922912742dc75cf85e8384c354d81aff95eb3b49b1ead",
+      "time": 0.913,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 48,
+      "hash": "3f654bdb016e5426fb80a948c2ca5c4b7ca2e396214a2a35b653f2dae30eb524",
+      "time": 0.951,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 49,
+      "hash": "bc41ba512511e40e38bbda2f3d26ebaa7a326bcc5b2a6f5f5f86dbeba7b49611",
+      "time": 0.91,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 50,
+      "hash": "27678ab86f9059c01466c1a30c65f48fc40091345c1ceb27fb399570851f2bce",
+      "time": 0.912,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 51,
+      "hash": "9c82b954b2b171847d4c83bcd4fd1d030ea40ebe55cf0ebc809bc92e07650d80",
+      "time": 0.909,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 52,
+      "hash": "172bedd9842f48177eacaf31b04a62ef459eb7ddd9e087635b363352323d2be1",
+      "time": 0.932,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 53,
+      "hash": "064af1925e45449bac28778fe77aa9b1524581ed5f21d99e9bdd4ae1a5687425",
+      "time": 0.927,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 54,
+      "hash": "a54eb76c2e00f75f3ec38ae13db278c0dc49851fc758e657ca78e004ca4b3c22",
+      "time": 0.988,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 55,
+      "hash": "1ad18626570add86caba1a8bcd02a14b6483127cb2dec5b16db04443f0aae13b",
+      "time": 0.925,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 56,
+      "hash": "f0efadc6bf674d006bbfe323e693ef417fd52a0aa26042e6a76a294e5e0f2fbf",
+      "time": 0.935,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 57,
+      "hash": "e8e2915a3c5018e4220b249563b7fc4a2b7b1f5481c4bf811b4166e864b9c1b6",
+      "time": 0.93,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 58,
+      "hash": "14a46fd000dbbe57fd38ac3a71e987e685c615170b289fd6d213e4852e0bc055",
+      "time": 0.945,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 59,
+      "hash": "950de823797cf8edff22b2dbe84f58e993a570527459f6077fa1a280c57a1d21",
+      "time": 0.938,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 60,
+      "hash": "30f5bcf7b0d33847e478124a82c9d0bd5dec400ed4c58a0972d5c99db5b2faa1",
+      "time": 0.979,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 61,
+      "hash": "87037a0a2e01618fb70d8d0180f3876bb399851642b6cb0b7e332f69ab3dc29e",
+      "time": 0.963,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 62,
+      "hash": "0bdc2491043f281ec4d3a642ad1d0a35fe4b930f56376d0405b5d9ea56b7acd7",
+      "time": 0.958,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 63,
+      "hash": "18eb4cd4bbd7935bbde42a7468f2106325af3730d7a7bdd3c90d71425fccd185",
+      "time": 1.06,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 64,
+      "hash": "c7b31702cfc810be7432bc3e9612680f39142f236d1bf160a83d1ce63858c897",
+      "time": 1.016,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 65,
+      "hash": "eef694774710ec3ada33980d588cdf2e03e92fdfdeb69bf7ac3cf1a379267768",
+      "time": 0.958,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 66,
+      "hash": "681e29b7176ef9f7e6f88151e3656fadfcf45f57892194248454f717e6b518b6",
+      "time": 0.957,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 67,
+      "hash": "d624233ac756b9401db66f1da333b8f4ddc901f28461366d3ce05949ac4186f6",
+      "time": 0.993,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 68,
+      "hash": "133cd5eca32d1cfa978fc5fc5266b2f53fef1923c2fc183de5e48ad2803bc886",
+      "time": 1.009,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 69,
+      "hash": "6c3cad968d95f03fdceb4b55d88e8f71f4e1bb71fdb7155436b3f079aa1855b3",
+      "time": 0.974,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 70,
+      "hash": "1f63763b868e2c03b1e5643b5aa22fb52fa467c21da969ecc68e6db3f1934b26",
+      "time": 0.998,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 71,
+      "hash": "f72284dea863f153eab6bf260a1c812f202c3fc2432308110726927ab6ce8d1f",
+      "time": 0.981,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 72,
+      "hash": "32cfcdc391ee6266a59d685c9a02cb2ac586ab6241eea106d08fb6d25f115f63",
+      "time": 1.001,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 73,
+      "hash": "79283c3a656a829fed399f70b0adef42c8821541a6adfc319bb6069db5da6177",
+      "time": 0.989,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 74,
+      "hash": "934744c0f2b53f2b6fe11d5c7a5410990b28773d499a17ac20e8d7e72fc532fe",
+      "time": 1.005,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 75,
+      "hash": "b80f237df8f3de916469eb8d825615b9ef23d198a19708c746714f2e02a8ed74",
+      "time": 1.024,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 76,
+      "hash": "6a3fe562a92e37132818c8ea02f026f071bcea56a964c600bee988d0dbbbe6d1",
+      "time": 1.058,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 77,
+      "hash": "e129e9bdf6dff7ca2fdc24b56c108aa7a3158b95b8170c4878e2d4564742b106",
+      "time": 1.022,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 78,
+      "hash": "d938a05bf24f19add1b3c569b4aaaa17ffda559c92f5ead497a8866340eccdc5",
+      "time": 1.058,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 79,
+      "hash": "850bb8eafdfbfba33f53bc5fbf5ebd75a9b2f194a894e6b890ff240f4c8d7053",
+      "time": 1.074,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 80,
+      "hash": "b07e3b5577f4a8b8aad7f8c2605a308c9062ef2db794ad57a2d0fae26624d33e",
+      "time": 1.06,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 81,
+      "hash": "a8a4e7ad748e229490199a817f5d3d898ac63b485a1d6f364bab9d696cb4b2ab",
+      "time": 1.103,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 82,
+      "hash": "e5741621d3b93c471ee4551942dcee3bd9267a106c6cbec6a07623be5c8962dc",
+      "time": 1.095,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 83,
+      "hash": "907632a58dc639d0ebf7a049b02c9adf449eab0eb77e0c98449344d432e43538",
+      "time": 1.086,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 84,
+      "hash": "dd23da517ef2bc27977e059e96f8b3b87edb3016d7e7027afc733b23ede87e87",
+      "time": 1.125,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 85,
+      "hash": "bdb5a9946db689d83632ec4c2892b4e584bdf94921b2fa4e33a1191cf7d83b27",
+      "time": 1.111,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 86,
+      "hash": "e23d09c772fb9fbef8b61e0348c378c4fe2564bf63700d5997cc81a0e5d1c98c",
+      "time": 1.172,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 87,
+      "hash": "a3c7bdb9506121b61fa0a95a1fea2c6d8590c1746c939ea125426733b3a99227",
+      "time": 1.076,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 88,
+      "hash": "5f1db8ec75eb211e3f9a9399d7523603f5f16755979dc14fa17337880a30902f",
+      "time": 1.147,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 89,
+      "hash": "fb4023b88fffaa1cdbaee8154e06cc9a70465c9d0d5ac50bc2e115f0b5839893",
+      "time": 1.109,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 90,
+      "hash": "bc25054d50de34848c56efab6abf7a66fa2944b2fb0c9e6f3c748c55ef2c47a0",
+      "time": 1.163,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 91,
+      "hash": "61d1cf8f7056ff1d7e55a34895fe005c9645f5e5dd142571286c5158921fd230",
+      "time": 1.245,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 92,
+      "hash": "87b84e92c67b1d4aa60c16c49bc64ef67f8cabc5841c8faff01160626835bc6e",
+      "time": 1.18,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 93,
+      "hash": "0b6b1d3d71b9f3e22153aaa61d56e07e173342dbfe6fd46a34c68ffc2abd6dff",
+      "time": 1.191,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 94,
+      "hash": "e888b060eced4b37f90acbce91bcdcc4457abe819011357225da419d555a347e",
+      "time": 1.154,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 95,
+      "hash": "20d30e6ad3064cc4b7a30456851ceb67d2a83ba64bb5411d6e373bc262b87f3d",
+      "time": 1.17,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 96,
+      "hash": "889adf47c650e0d68efc7db638f20a75684c977a5523a78b1317f28f1d4ca150",
+      "time": 1.214,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 97,
+      "hash": "94a375b3321aa5ef04571c0db7e5c6680442731ab37a782b66581cf0a2b92579",
+      "time": 1.201,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 98,
+      "hash": "7432574ac56684f99b09103072fa4c9464193772ee7364ba3eb1812bdb194aa7",
+      "time": 1.156,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 99,
+      "hash": "76e61834c24ca1ef2ec6c1f5177d749b0e0a777c464d50954edb95558521c12a",
+      "time": 1.136,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 100,
+      "hash": "11ac2c2d5327d52107f2181d438f9bde5f6e627943d56c2a959c78592baf4868",
+      "time": 1.145,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 101,
+      "hash": "0b306e613d8faaa948762601b973081f856f9c960436b5f7464cdce7bfd321e0",
+      "time": 1.142,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 102,
+      "hash": "e5ebd78ff9470e785e6e57a9950268befe52bd973d0de509b3fe7a086385e2cf",
+      "time": 1.142,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 103,
+      "hash": "fc586bccbe185e323e8bc3ba9d7d1fa54932e200b5cdfaa8b1e650ea9d147a2b",
+      "time": 1.158,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 104,
+      "hash": "efca4ab4cc253fa498d9e75d97d0d42819ec6d4a9703aa04a39046eebacac9c2",
+      "time": 1.197,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 105,
+      "hash": "9ce7705d0598662d499f2221135881cf78eb9954d5773ad46d0096809de12647",
+      "time": 1.15,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 106,
+      "hash": "58f7eed3f901b8e33a64862e3ff9bd6d8566f92457f026a419311bc5d59c959a",
+      "time": 1.158,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 107,
+      "hash": "b6f3e50ed9ea04cf30aa09890ab1197cc01b33ecbb97e4eeaac98d5b343ce503",
+      "time": 1.274,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 108,
+      "hash": "6aeae7fd90727e37e86b705fc4199b5c86b82032363b1707ff148f48269edeee",
+      "time": 1.167,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 109,
+      "hash": "d73f2cdfbdb8965bef1e0664addf4dfbcff7bb32c09b2eb8b7d0df7cd0cdcefd",
+      "time": 1.272,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 110,
+      "hash": "f9ae5d82ba47013b8e3a78f64ded60ccd709b056aa97000a2cad3eaad4cfcd63",
+      "time": 1.293,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 111,
+      "hash": "010af05dfdafc6993f12eaa81abb7946d103f3d495fd5d69a1ae77e262ecbed9",
+      "time": 1.208,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 112,
+      "hash": "71da53cdf137916124963f56b1002121fc7c59cf1b14ea9693974ba7e167b94b",
+      "time": 1.177,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 113,
+      "hash": "e17a510570b0aa1adda36ae9287dafd4d17d83fc2e21046a2789c02ec7bc2512",
+      "time": 1.328,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 114,
+      "hash": "a753469f4e370f1a63fae21c9d3fbe68c50d976eda12535115ae940d978232e5",
+      "time": 1.238,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 115,
+      "hash": "c8edf81c3e98203c390e834953b957d36f71721065038b60523b21f4bdc5b766",
+      "time": 1.216,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 116,
+      "hash": "d742eab144ce6c8c1e73f41802da85c52bb56801d5b2d240c9a6495726382b10",
+      "time": 1.199,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 117,
+      "hash": "597bc88eaea1c8d6c6b6eab13cef4cf4b11e7a19a2df1af13554ead51652e32f",
+      "time": 1.186,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 118,
+      "hash": "593b27ec5c8c94d961e16d1ef08035b1fda9ace7a1c0a27b0372de67f585fab6",
+      "time": 1.201,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 119,
+      "hash": "9eda7a82c437dfd018ab6a73a509c1de221f092b4512ed085d8780e9feb63d08",
+      "time": 1.209,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 120,
+      "hash": "14355cbd38547c40527002c791e998786ebb311e34b9dff180395f2cb390b29e",
+      "time": 1.154,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 121,
+      "hash": "6f1faaba3ef76aa27475dcc1f6a4db617b9280248e8633295cf593a536320bef",
+      "time": 1.172,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 122,
+      "hash": "490c5771538041d012d55d18b6a22598e28fea633dec6ce3e1a805b3492aec6f",
+      "time": 1.212,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 123,
+      "hash": "81accb409a769f197d2194631b053d9b5cbca561408be9ed979ef3fd17e60896",
+      "time": 1.183,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 124,
+      "hash": "090c513f746bac6c81a217e7343450f4f68a627f883c3e3406ca578cb1a34748",
+      "time": 1.167,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 125,
+      "hash": "c4192ce39a40498d23dc4aae64a4633da7d927f2448e086e5d7842c7de02e5e7",
+      "time": 1.216,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 126,
+      "hash": "94d2406d6b9ee6175c4bef8f991232136362328b3fac80e5ebad5b160bf4af78",
+      "time": 1.228,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 127,
+      "hash": "9d43f71b53889e57c74a65f03fc997265421d8889367884f639e9475f35ac108",
+      "time": 1.307,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 128,
+      "hash": "8714935cd12f6547bedff1631084b422a4c100c27dc0d2f7e798d807fcf1b7f4",
+      "time": 1.155,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 129,
+      "hash": "5aa507458c616d30531d30f7be9d3cd01af33d6915436a4b3ed405e47c3c275b",
+      "time": 1.129,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 130,
+      "hash": "ddc8b19c2ea342a7970b63844a251a1429ef3f1f7668aeeb7e96f6601a07eacf",
+      "time": 1.154,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 131,
+      "hash": "61674d4e43885267f9a10977d770d94b1fb348d89cdda4ff0655df6a8b05c897",
+      "time": 1.151,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 132,
+      "hash": "6fc4419b812ff89af419413f22e8afe5b6e4716717386e0d691f4b3d07355ed4",
+      "time": 1.22,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 133,
+      "hash": "2266d26f309c265c1c222749997f89b46a659f5ed27c03c3382853336d355e75",
+      "time": 1.306,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 134,
+      "hash": "d83db87bf42009c9eed70f47a41802ef08a50ed0c4e9495809f5a7b3cd56bd63",
+      "time": 1.282,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 135,
+      "hash": "cc9673fbf5a557731e5b7c4e555b20aa16badead64db006f72d5f50ba90fa24c",
+      "time": 1.137,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 136,
+      "hash": "610c492f86a03076b45d2f64fc10e3c740287ca9683d3e817d4c36c159946893",
+      "time": 1.141,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 137,
+      "hash": "e6d7665419f12646fb0b12a4ccb583d11ae5f344e6a9f20a20371629f6869f44",
+      "time": 1.095,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 138,
+      "hash": "50b337e75bd00c810a7d9f293e5817576e722c7034f67a4682d716a35f8e5e46",
+      "time": 1.084,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 139,
+      "hash": "ea703a14c861fb156b22fc5f76f6e7dad2417b95618cfcb01b17ff9c73898e2e",
+      "time": 1.105,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 140,
+      "hash": "2a39f25f102e7063a576165602b3e7e194c2a8efd638ced9940421ede485555c",
+      "time": 1.119,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 141,
+      "hash": "78fdf356214584b5aac4b01adacd4612d911168efdc746c1da01c451a80ba5c8",
+      "time": 1.12,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 142,
+      "hash": "83f16c542dea58996443bf171af1842fb3dad0b08c8b6e9660a0fe19bc2ee71d",
+      "time": 1.131,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 143,
+      "hash": "f46138daf4f34c5292db76bea8c34fc1382ccd2486909924e72a3b0a7d458ebf",
+      "time": 1.121,
+      "camera": "摄影机  ·  aloft"
+    },
+    {
+      "frame": 144,
+      "hash": "483bb681b0670cc63f289da04ccfc11c89bfd98854c5c55bc5c2e1e36473426d",
+      "time": 1.086,
+      "camera": "摄影机  ·  aloft"
+    }
+  ]
+}

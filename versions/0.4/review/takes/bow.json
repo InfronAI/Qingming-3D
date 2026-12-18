@@ -1,0 +1,615 @@
+{
+  "uid": "c5df96e438360c082375f181de70ad5054f2f4ce2d06061038fae23f03e0e9d2",
+  "slug": "bow",
+  "source": {
+    "file": "Crossing.blend",
+    "scene_sha256": "32aadc15ca704f074ea074c326f1ab6a8534e1eae73424ef71fe470d86512d7f",
+    "render_sha256": {
+      "instant.py": "45d70c3c40a44c0af8503fa81d05c69f0a60d6f7e6e216829bb204d40a2ff6a9",
+      "Frame.mm": "febe54013782c668e4483a52a9ee4e15695177a618e7d58fb3fdc710c8a6585e",
+      "River.metal": "a0d2b375f205d01dd389a346734c987dbfc8ab5896649283a9b5984919dad379",
+      "rushes.py": "ab6f052ec4761ccc7247080642325dc53b9b774c79555d25cdf23c9496dfc4b4"
+    },
+    "settings": [
+      2160,
+      1080,
+      2,
+      4608,
+      3584,
+      1792,
+      6,
+      16
+    ],
+    "spatial_samples": 64,
+    "instantaneous": true,
+    "shutter": 0,
+    "previous_frame_weight": 0,
+    "fps": 24,
+    "format": "ffv1/gbrp12le"
+  },
+  "first": 553,
+  "last": 648,
+  "frames": 96,
+  "seconds": 424.28,
+  "bytes": 482749040,
+  "sha256": "2f6b238da37f23df7cc925f0af1a5d07b5684dc183a5d9f4002d9b0374e5bc47",
+  "decoded_sha256": "5fe174e9f9e94af895fd6678bcdd0765f53ddaf8524215fa9fa40a8ab8dc3da6",
+  "exposures": [
+    {
+      "frame": 553,
+      "hash": "4eed220840961b5b8904a7b3d299a0c8d28c74a59e629a4a99c4126ddef45205",
+      "time": 6.06,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 554,
+      "hash": "21e5fb245e9766a467613243a78d903063a3ec016a84425c975a4d039a126014",
+      "time": 3.074,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 555,
+      "hash": "895f59e787e25a5bc280301fa0b68639da151304253e6cd3aeb7742c33bc6363",
+      "time": 2.503,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 556,
+      "hash": "faf74764266bb2bec8ebe6dabbd217f9c452228531cf3b052aa84e73173d79c5",
+      "time": 2.933,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 557,
+      "hash": "8cc539641eeb8c53bacb6bfba32bb584dc5b541aeeec8e04e56c89e0db8c9d1c",
+      "time": 3.523,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 558,
+      "hash": "8f3323321e702c4774c3c37c809ec0191c9eeb91ea3731a07db6013cbb7a1b3a",
+      "time": 3.812,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 559,
+      "hash": "fff08e09957ffc6912a88c6e2763d759d527473a5cf2d1b8ab35accf279f6711",
+      "time": 3.733,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 560,
+      "hash": "8aba90dc6cdb55e5064b90b7f767823771d6847a8d03cdc9489af3c1f6acba18",
+      "time": 3.744,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 561,
+      "hash": "436406071c0e9d31320a6183eaf11316050c90ff7091e0c97837e47766ae5bda",
+      "time": 2.463,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 562,
+      "hash": "b3f658dc13c4ee67b27fef20c37f7e95aaec0a0919b84a981cbf652fa0befbd7",
+      "time": 2.341,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 563,
+      "hash": "6259d2e4a82b5ed0fe9b90ce25c631eabb552690cd8d84841227fa633e35f346",
+      "time": 3.361,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 564,
+      "hash": "977a50d96627a32eb615023b7b8194e59657cd9a21137980d3229958261aecab",
+      "time": 3.622,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 565,
+      "hash": "a8bda7c1ea54a83133ecec7b4db373ea1760eee71a5f27a67a7f016e8c44c0ab",
+      "time": 4.403,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 566,
+      "hash": "67fc154fdcbb4817aa9fd597c7d24bb9cff863af14f6960f3043c2ee000a31bd",
+      "time": 4.629,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 567,
+      "hash": "126a26853e51ce05ba252859ee9e25b23646a1f45565c957a4f4d9c2e082666b",
+      "time": 4.914,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 568,
+      "hash": "656046649f1e5cce456c3cef903a266c63841e3c3909881090c4fccf3ea0d347",
+      "time": 3.866,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 569,
+      "hash": "91293492187722658757ba49754ae01b8a9d0730ea0ae4bba7ecab9102028e92",
+      "time": 3.731,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 570,
+      "hash": "4743d826db088b770a2e6fe58810c214ed340c4fa66bbb0db513b141a0907bf3",
+      "time": 3.747,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 571,
+      "hash": "0584786e13f7a05eda4176e482218dc9b20880b73ff179802d089aeeea4dd329",
+      "time": 4.303,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 572,
+      "hash": "79cd72ef61c170386e9c59e36b815f4acfe0f7ca54a07f851a5d4d5767b47095",
+      "time": 6.359,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 573,
+      "hash": "fbab923d264c3c18ef7c6fa6ed44b1aa6b77911bc70212be896db410e481f7b6",
+      "time": 3.959,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 574,
+      "hash": "bf410fae2854e3b54151000e7e7b47452cf809e843caaac43d76b4df4107b29e",
+      "time": 4.309,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 575,
+      "hash": "76ebfc3f7943c7fe03d6d65b50fd99916e5181525bec5b4008728eac2796cf2c",
+      "time": 4.219,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 576,
+      "hash": "eb287c89223a615c7697311fb62ea0efb42609bf5d2a8d92f97183aa49e72eb2",
+      "time": 5.881,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 577,
+      "hash": "3a19e9a9c8ec570acf941f593bbdfda8d9fc61dcdfd93ba44d492e0e5f89c981",
+      "time": 4.172,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 578,
+      "hash": "19e2af510dff279e93352c86185516bf3bfa5e601afbc3f8a6d2f0ce3fc8a2f7",
+      "time": 4.298,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 579,
+      "hash": "b1eaee02ed2a64489d998f393f981985d623fb0044b0d2df1f47c05de3ceecc7",
+      "time": 4.108,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 580,
+      "hash": "9af7f037f306a767b5a3f59cc6fa5b78ad1ac8bb51e6f1d85497c850be754bbe",
+      "time": 3.765,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 581,
+      "hash": "a467dd394df2c8c1f1f36fc93df1b0c34ff95183737d83f918a70a16adabd20a",
+      "time": 2.635,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 582,
+      "hash": "f1740dc2917de47e64cb6580dcfc9dfa8f69f88691f9b465a25ad9bc901869f5",
+      "time": 2.505,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 583,
+      "hash": "7550b5225a53748c47a95c1b4d9d9d221b2eb980737820ddc0842e112c430256",
+      "time": 2.639,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 584,
+      "hash": "a1faefbcacf2c694214ec7e8a533708320e86c6c904e960719d473b5166a8903",
+      "time": 2.785,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 585,
+      "hash": "6d65bb86f9e2309f832fbe5a81ffd43e03331fba4fa647eb13dbf9b3eefa18ca",
+      "time": 3.182,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 586,
+      "hash": "ec9a6384be21aafd811a37cefe0709845ab02cb1908481e28a777e051643a83a",
+      "time": 2.599,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 587,
+      "hash": "b035d425a730811a498dd4b37955cca730f5034daab74e6fc2acfcb079317351",
+      "time": 3.755,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 588,
+      "hash": "81d9e4c381e5b66186894c6a34b2894eea1096f6486022f479a6439262dc8d29",
+      "time": 3.012,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 589,
+      "hash": "140d56716e6bbf39f7ca685ea11ea5d8d9bbfe310d4da759948ed04f6f608126",
+      "time": 3.515,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 590,
+      "hash": "169d394fa4a4ba72dac1e87dc186b26bec2c93d67b3f993ff37ffbfabb3d4725",
+      "time": 5.491,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 591,
+      "hash": "cd7f8c920b7e34aad190089d1dab69a4ebc05397bb869d1942d6748745036cbd",
+      "time": 3.389,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 592,
+      "hash": "8d0fef21ec484e0f3c52b6d951d9aebb4c1739d6dfd4d405bb4c8d8c9ba8edf3",
+      "time": 2.381,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 593,
+      "hash": "b99d80288e0812cd9f00b386244cf73aa1d62ef9d77803c6b75f6cbdcfebfe2f",
+      "time": 2.283,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 594,
+      "hash": "b289c5858afcb45e1794e9c476fe58db7bd987b1378b6f49d299def06295a93d",
+      "time": 3.217,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 595,
+      "hash": "914b0afa9a1829fdfb80292a47e473639b5e37be7fce7ae73261c17451599245",
+      "time": 4.703,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 596,
+      "hash": "fe561027d6a4fa241e41a2f409fd84cae0e807183992b62a64191fc9a73735be",
+      "time": 5.757,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 597,
+      "hash": "578f547ca9518afbe3a6dda1ce1ccb1478acc1db53a6643a94757a00201b7622",
+      "time": 3.613,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 598,
+      "hash": "34b36b68b5b7d7b3a469c48f73fe2af790cdcedc115288bbb03353872d4a29b2",
+      "time": 2.615,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 599,
+      "hash": "918dae4ac4c78499e0bd17b7ddbc6b284b8b0fcaf26ef5c5e9b7fab1f1a6f0db",
+      "time": 2.66,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 600,
+      "hash": "2339a9d8f86e1755133d66c65be795c6a814ba4955fe9eef2ca08d921837af81",
+      "time": 2.507,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 601,
+      "hash": "499c57c00a0eb2ecbe1e7354ba24794025d80a22273456e9335e17f9cbc108ea",
+      "time": 3.002,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 602,
+      "hash": "dac7cb360ecfd7b314d7cbfae33b24b8a4fa6aad2d55875106100effabcd0b65",
+      "time": 3.487,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 603,
+      "hash": "aec06b32a708c3921b8a4d94e37e01c18fd61e126df92c5bdc6da9a9feb8d295",
+      "time": 6.349,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 604,
+      "hash": "1925a8050f1c68d5045055af1b12862b6b3296102e5d18bcb2d3a864ea216ae8",
+      "time": 4.45,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 605,
+      "hash": "27c8cca66ddadf17839bb7838b51deab26ad5c79311ab8b53182facd90abf4aa",
+      "time": 4.552,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 606,
+      "hash": "868ede896d8a5c958aa9cd94c250b36212b2cf67eaebb51b878dfff845f624f2",
+      "time": 3.959,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 607,
+      "hash": "46314d702580241901a65865f7794607b3f6b0d883d66f63565c8af6be908cea",
+      "time": 3.187,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 608,
+      "hash": "a4fbe45a26ee7f4a50da648fe5b33cfbc929bc9907057ab6e10f4406912a6078",
+      "time": 5.052,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 609,
+      "hash": "b8ad8316002b36b5d0f14637e4255486a9bb011029507aa99472241f86740dde",
+      "time": 3.985,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 610,
+      "hash": "94f7672678c8dc57753516ed120099ee871035174c7092757635b0e44253abef",
+      "time": 6.026,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 611,
+      "hash": "fa9c544c2b40c813b6bfc93310dbdb30ba667222efd016d55efe5d3b60c925b4",
+      "time": 3.182,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 612,
+      "hash": "c707da5676714fefad818dbe9aa102f22441c7de78a562e87238d204dca1108e",
+      "time": 3.546,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 613,
+      "hash": "68f39be57c93c1be4ce6e5e5f8328cbd132226712c7372519d5ec951b0cadb84",
+      "time": 3.686,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 614,
+      "hash": "436cf2fd5ff40522cd7506666823b9b96575a5aa16d8848577e4ea70d69cf0a0",
+      "time": 3.928,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 615,
+      "hash": "5038f551063f98a724cac4159a80184d32b6c072656b2f2f050bf83b96bbd11e",
+      "time": 3.686,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 616,
+      "hash": "c9fa9bb4758beec91d4c8058ccb2ca6f90c86d5f704c064c4dd627e4484b654a",
+      "time": 6.405,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 617,
+      "hash": "517036d6c00a1f694012b9783547f975acb25984f47a160e0544227ef3b42709",
+      "time": 7.348,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 618,
+      "hash": "41d027f3018fa9c8954f18d519106c350d178bbeb504f4c2db95b8e298c3f37d",
+      "time": 4.218,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 619,
+      "hash": "c3e7ab57d21642f960d1ac61137654b1fc4980564b9f80c64e2c544186d2bf3c",
+      "time": 3.518,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 620,
+      "hash": "6600004324014e7688748d9baba9e22d880102fdf7f59d516f74b8808f90e733",
+      "time": 9.821,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 621,
+      "hash": "d24aa40141057d9f1106a201bd747842d755a9da62ee57d822cfb5baf8208cce",
+      "time": 5.632,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 622,
+      "hash": "b9974fba9aeb73dfdf18fe21a8ea9edf5edf0f7f2f760b3c3c6144bb0025839a",
+      "time": 4.219,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 623,
+      "hash": "2329d11c79acc20da9ea6b946909dcc2ecdf15e8e4906c20c51013dab2d6f501",
+      "time": 4.726,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 624,
+      "hash": "948857dc66cea2d35c8ab57082f9a66656182228f2331bf7c3d465858c176d96",
+      "time": 4.056,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 625,
+      "hash": "b798deee603d8391a99d3335ccd53e7ea942749170a191a43ab64ce99ce5cd82",
+      "time": 9.161,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 626,
+      "hash": "9cd5be9715e8a00a223426fad20b60c51c5a35d67bdf9e45dd1b73a5c032bd15",
+      "time": 3.789,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 627,
+      "hash": "757f27082080df1b6ace8ff0c4329ce618aaa21a820b84a233412c944a7cc49c",
+      "time": 3.721,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 628,
+      "hash": "97c2fddac21a7130b8acda4b7417105598fc6f8153e71dbfe436c6cfc16d10f3",
+      "time": 4.638,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 629,
+      "hash": "ffc8dd6c25578cbd032743724726bc7ddcc583b953e5b086e579830350115b19",
+      "time": 4.467,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 630,
+      "hash": "1da8e3d036df55bea476c2b821ef7ac2807c3efe27f93b85244422525cde3da7",
+      "time": 3.056,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 631,
+      "hash": "8da1906bbe4a6daa98fe514a107a5fed081a4eaad62360fcb024be6a14fa09ea",
+      "time": 2.602,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 632,
+      "hash": "9e25764ea6263f2d708e9cde518547645e3495b4d497d255e4f2d337d4b084ff",
+      "time": 2.708,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 633,
+      "hash": "a3b539d7ca26e77f464340eb8eb7743fc5a519559cbe248205e5f08aae52c9cf",
+      "time": 3.497,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 634,
+      "hash": "352dc48482c480d91fdaf3d63aa928aa9590e709ccfc5d800940a5ea7fbb4d1e",
+      "time": 2.415,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 635,
+      "hash": "7ad4b03d80223fd40397ca21eb7c4ba490a343941f7d0a7fa933b07917d26252",
+      "time": 2.3,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 636,
+      "hash": "c4275ec25cfec71974c2ab7f171e2847bbad9aad2b7f27f87a618a7494a4ffd2",
+      "time": 2.425,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 637,
+      "hash": "0cd4d0fe5ca38085997c7125fdfef93a8953bc8ba9e3bb243d5d7bef952ee34e",
+      "time": 2.657,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 638,
+      "hash": "253081f4b9dfaaace249de6a21e98b81649501c07793d23c0c7c6be53b1b91d2",
+      "time": 3.313,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 639,
+      "hash": "e2571f1989a2aec8a79fcd4a6c64b711c6b83c594e78c1d0bee12acd728b88a7",
+      "time": 3.032,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 640,
+      "hash": "9b8b0e2d55c906673e8260d12e37e3ea3dc6a2bd53cae31df5dc15f2e1eb74f7",
+      "time": 2.926,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 641,
+      "hash": "b404878aae592d589eeead5e89ab650911ec534cd6e4f73378e6c3237b7724a8",
+      "time": 2.867,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 642,
+      "hash": "28df1c7fce6cf53e61e393ffbcf16e1a1a2b8d9ce6990036e27d40acbde2bc77",
+      "time": 2.736,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 643,
+      "hash": "bec0e915a245bb201897ff4fc9c84b712a504b3fc227a3c893d3120202e1e0df",
+      "time": 3.722,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 644,
+      "hash": "b674669788c8c898e23e6a40b61a47aa704b4e8b0b6c9fd96b0575845538dbe8",
+      "time": 3.011,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 645,
+      "hash": "45b8dcd6b99fff926d038c853d8659c89c80bfc6fe1f39352d23404d6f19cb15",
+      "time": 3.68,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 646,
+      "hash": "0b59dba440617566559dcfda36a5c059a440e60ceae4e8496d752ba6c50e38bc",
+      "time": 3.493,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 647,
+      "hash": "7b7e55243d8838dbbec461eaec53099212b062160f5d30a01123ad861ca23432",
+      "time": 3.034,
+      "camera": "CAM 06  抵篙   •   bow"
+    },
+    {
+      "frame": 648,
+      "hash": "1c7356b32573a9116dcbf0ea22e34f45e24b2a510bb30442bf8fbdc8d6c84437",
+      "time": 3.141,
+      "camera": "CAM 06  抵篙   •   bow"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "uncle_fu",
+    "text": "当心，别洒了！",
+    "instruct": "年长的汉子一边忙活一边关照身边的年轻人，关切，有点笑意，语速快。",
+    "seed": 69034889,
+    "temperature": 0.95
+  },
+  "seconds": 2.0,
+  "rate": 24000,
+  "elapsed": 1.716,
+  "hash": "b1bc02b16d7b05bc40a95bd1f6f5e20d175e36896d6949361e850faae0a421bf"
+}

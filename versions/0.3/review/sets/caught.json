@@ -1,0 +1,14 @@
+{
+  "shot": "caught",
+  "name": "纸燕过虹桥  ·  26  檐钩",
+  "order": 26,
+  "frames": 120,
+  "objects": 2379,
+  "actors": 259,
+  "meshes": 1727,
+  "vertices": 3287901,
+  "deformations": 602,
+  "limbs": {},
+  "external": [],
+  "sha256": "18f8a5c33a16d3907c4db68b4affd51895acd8fc429f180c1a0a789bfd56b5c9"
+}

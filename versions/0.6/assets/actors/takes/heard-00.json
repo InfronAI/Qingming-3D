@@ -1,0 +1,13 @@
+{
+  "params": {
+    "voice": "ryan",
+    "text": "听见啦！",
+    "instruct": "成年男声，远远地大声应答，响亮清楚。",
+    "seed": 224122449,
+    "temperature": 0.78
+  },
+  "seconds": 0.72,
+  "rate": 24000,
+  "elapsed": 0.419,
+  "hash": "cb41a31993890dd999e451e8ae8dcc1b53fe7e971a7d6b3f52196f409c9cc55f"
+}

@@ -1,0 +1,14 @@
+{
+  "shot": "purchase",
+  "name": "纸燕过虹桥  ·  37  绳紧",
+  "order": 37,
+  "frames": 96,
+  "objects": 2372,
+  "actors": 259,
+  "meshes": 1721,
+  "vertices": 3255755,
+  "deformations": 600,
+  "limbs": {},
+  "external": [],
+  "sha256": "25f7eacecfec20a2ce6c1f12de0c7bd83681ce1436ac4a3a6c4590c001fddd51"
+}
